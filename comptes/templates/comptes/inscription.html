@@ -29,7 +29,7 @@
 <input type="search" class="specialites-search" placeholder="Chercher une spécialité" aria-label="Chercher une spécialité">
 <p class="specialites-help">Coche une ou plusieurs spécialités. <b class="specialites-count">0 choisie</b></p>
 <div class="specialites-list">
-{% for code, nom in specialites %}<label class="specialite-choice"><input type="checkbox" name="specialites" value="{{ code }}"> {{ nom }}</label>{% endfor %}
+{% for groupe in specialites_groupes %}<div class="specialite-groupe"><label class="specialite-choice"><input type="checkbox" name="specialites" value="{{ groupe.code }}"> <strong>{{ groupe.nom }}</strong></label><p class="specialites-help">{{ groupe.domaines|join:", " }}</p></div>{% endfor %}
 </div>
 </div>
 <button type="submit">Créer mon compte</button>

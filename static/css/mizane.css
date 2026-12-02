@@ -796,3 +796,18 @@ html,body{overflow-x:hidden}
 .specialite-choice:hover{background:#f3ead2}
 
 .specialite-choice[hidden]{display:none!important}
+
+/* logo-arriere-plan : logo Mizane en fond de toutes les pages */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("../img/logo-mizane.png");
+  background-repeat: no-repeat;
+  background-position: center 38%;
+  background-size: min(560px, 72vw);
+  opacity: 0.055;
+  pointer-events: none;
+  z-index: 0;
+}
+.site-head, main, footer { position: relative; z-index: 1; }

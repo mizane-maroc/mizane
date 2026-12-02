@@ -6,7 +6,7 @@ from django.contrib.auth import login, logout
 from django.shortcuts import redirect, render
 from django.urls import reverse
 
-from communs.constantes import SPECIALITES
+from communs.constantes import SPECIALITES, SPECIALITES_DOMAINES
 from comptes import views as vues_api
 
 
@@ -37,6 +37,20 @@ def _erreurs_texte(contenu):
     if contenu.get("detail"):
         lignes.append(str(contenu["detail"]))
     return lignes
+
+
+def _specialites_groupes():
+    from corpus.models import Domaine
+
+    noms = {d.slug: d.nom for d in Domaine.objects.all()}
+    return [
+        {
+            "code": code,
+            "nom": nom,
+            "domaines": [noms.get(slug, slug) for slug in SPECIALITES_DOMAINES.get(code, [])],
+        }
+        for code, nom in SPECIALITES
+    ]
 
 
 def page_inscription(request):
@@ -97,7 +111,7 @@ def page_inscription(request):
     return render(
         request,
         "comptes/inscription.html",
-        {"erreurs": erreurs, "valeurs": valeurs, "specialites": SPECIALITES},
+        {"erreurs": erreurs, "valeurs": valeurs, "specialites": SPECIALITES, "specialites_groupes": _specialites_groupes()},
     )
 
 
