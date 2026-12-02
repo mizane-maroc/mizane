@@ -21,7 +21,7 @@ class PagesPaiementHtmlTests(TestCase):
             {"type_abonnement": "citoyen_mensuel"},
         )
         self.assertEqual(reponse.status_code, 200)
-        self.assertContains(reponse, "Recapitulatif du paiement")
+        self.assertContains(reponse, "Récapitulatif du paiement")
         self.assertContains(reponse, "149")
 
     def test_checkout_cree_paiement_en_attente(self):

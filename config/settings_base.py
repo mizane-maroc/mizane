@@ -240,9 +240,9 @@ MIZANE_F8_RAPPELS_HEURES = [24, 48]
 # valider avant le lancement.
 MIZANE_AVERTISSEMENT = {
     "fr": (
-        "Information juridique generale. Elle ne remplace pas la "
-        "consultation d'un avocat inscrit a un barreau marocain "
-        "pour un cas precis."
+        "Information juridique générale. Elle ne remplace pas la "
+        "consultation d'un avocat inscrit à un barreau marocain "
+        "pour un cas précis."
     ),
     "ar": (
         "معلومة قانونية عامة. وهي لا تغني عن استشارة محام مسجل "

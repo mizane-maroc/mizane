@@ -36,21 +36,21 @@
 <a href="{% url 'mre:accueil' %}">Parcours MRE</a>
 <a href="{% url 'parcours:page_checklist_mre' %}">{{ textes.checklist_mre|default:"Checklist MRE" }}</a>
 <a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
-<a href="{% url 'calculateurs:index' %}">Outils pratiques</a>
+<a href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
 <a class="nav-cta" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
 <a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
 {% elif user.is_authenticated %}
 <a href="{% url 'parcours:accueil' %}">{{ textes.accueil|default:"Accueil" }}</a>
-<a href="{% url 'recherche:page_recherche' %}">Recherche</a>
+<a href="{% url 'recherche:page_recherche' %}">{{ textes.recherche|default:"Recherche" }}</a>
 <a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
-<a href="{% url 'calculateurs:index' %}">Outils pratiques</a>
+<a href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
 <a class="nav-cta" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
 <a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
 {% else %}
 <a href="{% url 'parcours:accueil' %}">{{ textes.accueil|default:"Accueil" }}</a>
-<a href="{% url 'recherche:page_recherche' %}">Recherche</a>
+<a href="{% url 'recherche:page_recherche' %}">{{ textes.recherche|default:"Recherche" }}</a>
 <a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
-<a href="{% url 'calculateurs:index' %}">Outils pratiques</a>
+<a href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
 <a class="nav-cta" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
 <a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
 {% endif %}

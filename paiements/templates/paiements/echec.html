@@ -1,6 +1,6 @@
 {% extends "base.html" %}
-{% block titre %}Paiement non confirme | Mizane{% endblock %}
+{% block titre %}Paiement non confirmé | Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Abonnement</p><h1>Paiement non confirme</h1><p>Aucun abonnement n est active sans confirmation reelle du paiement.</p></section>
+<section class="page-hero"><p class="section-kicker">Abonnement</p><h1>Paiement non confirmé</h1><p>Aucun abonnement n'est activé sans confirmation réelle du paiement.</p></section>
 <section class="content-card"><p><a href="{% url 'paiements:page_checkout' %}">Reprendre le paiement</a></p><p><a href="{% url 'parcours:abonnement' %}">Revenir aux abonnements</a></p></section>
 {% endblock %}

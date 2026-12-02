@@ -7,7 +7,7 @@
 <p>Montant : {{ paiement.montant }} DH</p>
 <p>Moyen : {{ paiement.get_moyen_display }}</p>
 {% if paiement.code_reference_agent %}<p>Code especes : {{ paiement.code_reference_agent }}</p>{% endif %}
-{% if recu_url %}<p><a href="{{ recu_url }}">Telecharger le recu PDF</a></p>{% else %}<p>Le recu PDF sera disponible apres confirmation reelle du paiement.</p>{% endif %}
+{% if recu_url %}<p><a href="{{ recu_url }}">Télécharger le reçu PDF</a></p>{% else %}<p>Le reçu PDF sera disponible après confirmation réelle du paiement.</p>{% endif %}
 <p><a href="{% url 'parcours:abonnement' %}">Revenir aux abonnements</a></p>
 </section>
 {% endblock %}
