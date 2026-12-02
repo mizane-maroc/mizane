@@ -6,6 +6,8 @@ services:
     buildCommand: ./build.sh
     startCommand: ./start.sh
     envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: config.settings_prod
       - key: DJANGO_SECRET_KEY
         generateValue: true
       - key: ALLOWED_HOSTS
