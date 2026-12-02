@@ -1,4 +1,4 @@
-{% extends "parcours/base.html" %}
+{% extends "base.html" %}
 {% block titre %}Abonnements | Mizane{% endblock %}
 {% block contenu %}
 <section class="page-hero">
@@ -26,7 +26,7 @@
 <section class="content-card">
 <h2>Compte requis</h2>
 {% if user.is_authenticated %}
-<p>Tu es connecté. Choisis une formule et un moyen de paiement. Le paiement reste en attente jusqu'à confirmation réelle.</p>
+<p>Tu es connecté. Choisis une formule et un moyen de paiement. Le paiement reste en attente jusqu'à confirmation réelle.</p><p><a href="{% url 'paiements:page_checkout' %}">Passer au recapitulatif de paiement</a></p>
 {% else %}
 <p>Crée un compte ou connecte-toi pour choisir une formule.</p>
 <p><a href="{% url 'comptes:page_inscription' %}">Créer un compte</a> · <a href="{% url 'comptes:page_connexion' %}?next={% url 'parcours:abonnement' %}">Se connecter</a></p>

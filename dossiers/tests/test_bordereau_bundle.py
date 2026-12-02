@@ -279,7 +279,7 @@ class BordereauTestCase(TestCase):
             tz_django.now().strftime("%d/%m/%Y"), garde
         )
         self.assertIn("Dossier licenciement test", garde)
-        self.assertIn("Travail", garde)
+        self.assertIn("Droit du travail et droit social", garde)
         self.assertIn("Casablanca", garde)
         self.assertIn("Maitre Avocat Test", garde)
 

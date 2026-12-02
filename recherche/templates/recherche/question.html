@@ -1,4 +1,4 @@
-{% extends "recherche/base.html" %}
+{% extends "base.html" %}
 {% block contenu %}
 <section class="page-hero">
 <p class="section-kicker">{{ t.reponse_verifiee }}</p>
@@ -21,6 +21,7 @@
 {% endfor %}
 </ul>
 {% else %}<p>{{ t.aucune_source }}</p>{% endif %}
+<section class="content-card"><h3>Actions liees a cette reponse</h3><div class="cta-row"><a href="{% url 'calculateurs:delais' %}">Calculer un delai lie</a><a href="{% url 'corpus:page_modeles' %}">Ouvrir un modele associe</a><a href="{% url 'avocats:page_avocats' %}">Contacter un avocat du domaine</a></div></section>
 <p class="avertissement">{{ rendu.avertissement }}</p>
 <p><a href="{% url 'recherche:page_recherche' %}?langue={{ langue }}">{{ t.retour_recherche }}</a> | <a href="{% url 'recherche:mes_reponses' %}?langue={{ langue }}">{{ t.mes_reponses }}</a></p>
 </section>

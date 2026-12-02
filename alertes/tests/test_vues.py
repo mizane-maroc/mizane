@@ -246,7 +246,7 @@ class TestNouvelleAlerte(TestCase):
             0,
         )
 
-    def test_citoyen_sans_compte_avocat_sans_formulaire(self):
+    def test_citoyen_peut_enregistrer_une_alerte_f4(self):
         utilisateur_citoyen = Utilisateur(
             email="citoyen2@exemple.ma", role="citoyen"
         )
@@ -257,7 +257,19 @@ class TestNouvelleAlerte(TestCase):
         reponse = client_citoyen.get(reverse("alertes:nouveau"))
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(reponse, services.AVERTISSEMENT, html=True)
-        self.assertNotContains(reponse, "Enregistrer le délai")
+        self.assertContains(reponse, "Enregistrer le délai")
+        reponse = client_citoyen.post(
+            reverse("alertes:nouveau"),
+            {
+                "libelle": "Delai citoyen",
+                "type_delai": "mise_en_demeure",
+                "date_limite": "2027-01-15",
+            },
+        )
+        self.assertEqual(reponse.status_code, 302)
+        alerte = AlerteDelai.objects.get(libelle="Delai citoyen")
+        self.assertEqual(alerte.utilisateur, utilisateur_citoyen)
+        self.assertIsNone(alerte.avocat)
 
 
 class TestMarquerTraitee(TestCase):

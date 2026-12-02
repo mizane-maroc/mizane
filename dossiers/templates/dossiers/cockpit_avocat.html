@@ -1,4 +1,4 @@
-{% extends "recherche/base.html" %}
+{% extends "base.html" %}
 
 {% block contenu %}
 <h1>Cockpit avocat</h1>
@@ -6,7 +6,7 @@
 <nav class="cockpit-nav" aria-label="Outils avocat">
 <a href="{% url 'dossiers:page_reception_mre' %}">Réception des dossiers MRE</a>
 <a href="{% url 'dossiers:page_controleur_avocat' %}">Contrôleur de clauses</a>
-<a href="{% url 'page_redacteur' %}">Rédacteur d'actes</a>
+<a href="{% url 'corpus:page_redacteur' %}">Rédacteur d'actes</a>
 <a href="{% url 'communaute:page_bourse' %}">Bourse aux jurisprudences</a>
 </nav>
 

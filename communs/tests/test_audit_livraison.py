@@ -32,6 +32,7 @@ def _ecrire(dossier, nom, contenu):
 
 
 class TestsAuditLivraison(TestCase):
+    @override_settings(ALLOWED_HOSTS=["mizane.ma", "www.mizane.ma"])
     def test_projet_propre_reussit(self):
         with tempfile.TemporaryDirectory() as tmp:
             _ecrire(tmp, "code.py", "x = 1\n")
@@ -99,6 +100,7 @@ class TestsAuditLivraison(TestCase):
             with self.assertRaises(CommandError):
                 call_command("audit_livraison", racine=tmp)
 
+    @override_settings(ALLOWED_HOSTS=["mizane.ma", "www.mizane.ma"])
     def test_env_sans_ia_reussit(self):
         with tempfile.TemporaryDirectory() as tmp:
             _ecrire(

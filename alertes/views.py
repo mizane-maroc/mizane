@@ -22,6 +22,7 @@
 import json
 
 from django.contrib.auth.decorators import login_required
+from django.db.models import Q
 from django.http import JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.utils import timezone
@@ -78,14 +79,15 @@ def liste_alertes(request):
     le lien vers le calcul sans enregistrement."""
     avocat = _profil_avocat(request)
     maintenant = timezone.now()
-    alertes = []
+    filtre = Q(utilisateur=request.user)
     if avocat is not None:
-        alertes = [
-            _enrichir_alerte(alerte, maintenant)
-            for alerte in AlerteDelai.objects.filter(
-                avocat=avocat
-            ).select_related("dossier", "detail").order_by("date_limite")
-        ]
+        filtre = filtre | Q(avocat=avocat)
+    alertes = [
+        _enrichir_alerte(alerte, maintenant)
+        for alerte in AlerteDelai.objects.filter(
+            filtre
+        ).select_related("dossier", "detail").order_by("date_limite")
+    ]
     contexte = _contexte_commun()
     contexte.update(
         {
@@ -102,18 +104,13 @@ def nouvelle_alerte(request):
     Sans compte avocat, le formulaire n'est pas propose : le
     calcul sans enregistrement reste disponible."""
     avocat = _profil_avocat(request)
-    if request.method == "POST" and avocat is None:
-        return render(
-            request, "alertes/nouvelle.html",
-            {**_contexte_commun(), "avocat": None, "form": None},
-            status=403,
-        )
     if request.method == "POST":
         formulaire = DelaiForm(request.POST, avocat=avocat)
         if formulaire.is_valid():
             donnees = formulaire.cleaned_data
             alerte = AlerteDelai.objects.create(
                 avocat=avocat,
+                utilisateur=request.user,
                 dossier=donnees.get("dossier"),
                 libelle=donnees["libelle"],
                 date_limite=services.fin_de_journee(
@@ -131,7 +128,14 @@ def nouvelle_alerte(request):
             )
             return redirect("alertes:liste")
     else:
-        formulaire = DelaiForm(avocat=avocat) if avocat else None
+        initial = {}
+        if request.GET.get("libelle"):
+            initial["libelle"] = request.GET["libelle"]
+        if request.GET.get("type_delai"):
+            initial["type_delai"] = request.GET["type_delai"]
+        if request.GET.get("date_limite"):
+            initial["date_limite"] = request.GET["date_limite"]
+        formulaire = DelaiForm(initial=initial, avocat=avocat)
     contexte = _contexte_commun()
     contexte.update({"avocat": avocat, "form": formulaire})
     return render(request, "alertes/nouvelle.html", contexte)
@@ -143,14 +147,11 @@ def marquer_traitee(request, alerte_id):
     """POST /alertes/<id>/traitee/ : marque une alerte traitee.
     Seul l'avocat proprietaire de l'alerte peut le faire."""
     avocat = _profil_avocat(request)
-    if avocat is None:
-        return render(
-            request, "alertes/liste.html",
-            {**_contexte_commun(), "avocat": None, "alertes": []},
-            status=403,
-        )
+    filtre = Q(utilisateur=request.user)
+    if avocat is not None:
+        filtre = filtre | Q(avocat=avocat)
     alerte = get_object_or_404(
-        AlerteDelai, pk=alerte_id, avocat=avocat
+        AlerteDelai.objects.filter(filtre), pk=alerte_id
     )
     alerte.statut = AlerteDelai.STATUT_TRAITEE
     alerte.save(update_fields=["statut"])

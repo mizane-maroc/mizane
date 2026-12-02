@@ -1,6 +1,6 @@
 """Tests du service H7 (bibliotheque privee de modeles et clauses du cabinet, palier 3)."""
 from django.core.exceptions import PermissionDenied, ValidationError
-from django.test import TestCase
+from django.test import TestCase, override_settings
 
 from communs.constantes import (
     PALIER_2,
@@ -19,6 +19,7 @@ from dossiers.services_h7 import (
 )
 
 
+@override_settings(MIZANE_ACCES_OUVERT=False)
 class BibliothequePriveeCabinetH7Tests(TestCase):
     def setUp(self):
         self.user_p3 = Utilisateur.objects.create_user(

@@ -1,4 +1,4 @@
-{% extends "parcours/base.html" %}
+{% extends "base.html" %}
 {% block titre %}Boîte à Idées | Mizane{% endblock %}
 {% block contenu %}
 <section class="page-hero"><p class="section-kicker">Boîte à Idées Mizane</p><h1>Sondo9 L'afkar</h1><p>Idées publiées après validation. Examen officiel à 15 votes, priorité à 50, 10 votes actifs maximum par compte.</p><div class="meta-row"><span class="meta-badge">{{ idees|length }} idée(s) publiée(s)</span></div>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>

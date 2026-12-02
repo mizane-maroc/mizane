@@ -144,7 +144,7 @@ class TestAjouts3(TestCase):
         crees = creer_modeles_bilingues_a_valider()
         self.assertEqual(len(crees), 4)
         self.assertEqual(ModeleActe.objects.filter(statut="a_valider").count(), 4)
-        reponse = self.client.get(reverse("page_redacteur"))
+        reponse = self.client.get(reverse("corpus:page_redacteur"))
         self.assertNotContains(reponse, "Moudawana bilingue")
         modele = ModeleActe.objects.get(domaine_modele="moudawana")
         valider_modele_bilingue(modele, self.avocat)

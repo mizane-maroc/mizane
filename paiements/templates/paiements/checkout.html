@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block titre %}Paiement | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Abonnement</p><h1>Recapitulatif du paiement</h1><p>Choisis la formule et le moyen. Le paiement reste en attente jusqu a confirmation reelle.</p></section>
+{% if erreur %}<section class="content-card"><p>{{ erreur }}</p><p><a href="{% url 'parcours:abonnement' %}">Revenir aux abonnements</a></p></section>{% endif %}
+<section class="content-card">
+<form method="post">
+{% csrf_token %}
+<label>Formule
+<select name="type_abonnement">
+{% for formule in formules %}<option value="{{ formule.type }}"{% if formule.type == type_choisi %} selected{% endif %}>{{ formule.libelle }} : {{ formule.montant }} DH</option>{% endfor %}
+</select></label>
+<label>Moyen
+<select name="moyen"><option value="especes">Especes chez un agent</option><option value="mobile_money">Mobile Money</option><option value="CMI">Carte CMI, apres affiliation</option></select></label>
+{% if formule_choisie %}<p>Montant de la formule : <strong>{{ formule_choisie.montant }} DH</strong></p>{% endif %}
+<button type="submit">Confirmer le recapitulatif</button>
+</form>
+<p><a href="{% url 'paiements:page_echec' %}">Annuler et revenir plus tard</a></p>
+</section>
+{% endblock %}

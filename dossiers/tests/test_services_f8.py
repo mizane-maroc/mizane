@@ -8,7 +8,7 @@ seul autre avocat apres expiration, rappels reellement livres.
 from datetime import timedelta
 
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.utils import timezone
 
 from comptes.models import Avocat, Citoyen, Specialite
@@ -73,6 +73,7 @@ def creer_dossier(citoyen=None, specialite=None, ville="Casablanca"):
     )
 
 
+@override_settings(MIZANE_ACCES_OUVERT=False)
 class TransmettreTests(TestCase):
     def test_transmission_palier_2_ok_et_journal(self):
         citoyen = creer_citoyen()

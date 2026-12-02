@@ -1,10 +1,10 @@
-{% extends "parcours/base.html" %}
+{% extends "base.html" %}
 {% block titre %}Enregistrer un délai - Mizane{% endblock %}
 {% block contenu %}
 <p class="avertissement">{{ avertissement }}</p>
 <section class="page-hero"><p class="section-kicker">Mizane</p><h1>Enregistrer un délai</h1></section>
 <p class="note">{{ note_fetes_religieuses }}</p>
-{% if avocat %}
+{% if user.is_authenticated %}
 <p>Saisissez votre propre délai : soit une date limite connue directement, soit une date de départ et une durée en jours. Si la date limite tombe un samedi, un dimanche ou un jour férié fixe, elle est reportée au premier jour ouvrable suivant, et le report est affiché.</p>
 {% if form.errors %}<p class="erreurs">Vérifiez les champs indiqués ci-dessous.</p>{% endif %}
 <form method="post">
@@ -14,6 +14,6 @@
 </form>
 <p><a href="{% url 'alertes:liste' %}">Retour à mes alertes</a></p>
 {% else %}
-<p>L'enregistrement des délais est lié à un compte avocat. Sans compte avocat, vous pouvez calculer une échéance sans enregistrement : <a href="{% url 'alertes:calculer' %}">calculer un délai</a>.</p>
+<p>Connectez-vous pour enregistrer un délai. Sans compte, vous pouvez calculer une échéance sans enregistrement : <a href="{% url 'alertes:calculer' %}">calculer un délai</a>.</p>
 {% endif %}
 {% endblock %}

@@ -16,4 +16,4 @@ class EvaluationsTests(TestCase):
         self.assertEqual(EvaluationAvocat.objects.count(), 1)
         self.assertEqual(self.client.get(reverse("comptes:page_inviter_avocat")).status_code, 200)
         self.assertEqual(self.client.get(reverse("comptes:page_suivi_pilotes")).status_code, 200)
-        self.assertEqual(self.client.get(reverse("page_redacteur")).status_code, 200)
+        self.assertEqual(self.client.get(reverse("corpus:page_redacteur")).status_code, 200)

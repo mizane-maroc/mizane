@@ -1,4 +1,4 @@
-{% extends "parcours/base.html" %}
+{% extends "base.html" %}
 {% block titre %}Modifier mon modèle : Mizane{% endblock %}
 {% block contenu %}
 <section class="content-card"><h1>Modifier mon modèle</h1>
@@ -8,5 +8,5 @@
 <label>Type<select name="type_acte">{% for valeur, libelle in types_acte %}<option value="{{ valeur }}"{% if valeur == modele.type_acte %} selected{% endif %}>{{ libelle }}</option>{% endfor %}</select></label>
 <label>Texte du modèle<textarea name="texte" rows="12" required>{{ modele.texte }}</textarea></label>
 <button type="submit">Enregistrer</button></form>
-<p><a href="{% url 'page_mes_modeles' %}">Retour à ma bibliothèque</a></p>
+<p><a href="{% url 'corpus:page_mes_modeles' %}">Retour à ma bibliothèque</a></p>
 </section>{% endblock %}

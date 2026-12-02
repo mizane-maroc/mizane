@@ -10,7 +10,7 @@ import json
 
 from django.conf import settings
 from django.core.management import call_command
-from django.test import Client, TestCase
+from django.test import Client, TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
@@ -96,6 +96,7 @@ class TestsTotp(TestCase):
         self.assertIsNone(dechiffrer_secret("format-invalide"))
 
 
+@override_settings(MIZANE_ACCES_OUVERT=False)
 class TestsDoubleAuthentification(TestCase):
     def test_avocat_palier_2_connexion_bloquee_sans_2fa(self):
         _creer_avocat("p2@exemple.ma", palier=2)

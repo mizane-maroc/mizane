@@ -4,7 +4,7 @@ import datetime
 
 from django.core.exceptions import PermissionDenied, ValidationError
 from django.core.files.uploadedfile import SimpleUploadedFile
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.utils import timezone
 
 from alertes.services import COULEUR_ORANGE, COULEUR_ROUGE
@@ -41,6 +41,7 @@ from mre.services_h4 import obtenir_contexte_multilingue_mre_h4
 from parcours.models import ArgumentMiroir, VerificationF10
 
 
+@override_settings(MIZANE_ACCES_OUVERT=False)
 class LotHNonRegressionTests(TestCase):
     def setUp(self):
         self.spec_mre, _ = Specialite.objects.get_or_create(nom="mre")

@@ -1,4 +1,4 @@
-{% extends "parcours/base.html" %}
+{% extends "base.html" %}
 {% block titre %}Migration de mes modèles : Mizane{% endblock %}
 {% block contenu %}
 <section class="content-card"><h1>Migration assistée de mes modèles</h1>
@@ -25,5 +25,5 @@
 {% endif %}
 </article>
 {% empty %}<p>Aucun modèle personnel pour le moment.</p>{% endfor %}
-<p><a href="{% url 'page_mes_modeles' %}">Retour à ma bibliothèque</a></p>
+<p><a href="{% url 'corpus:page_mes_modeles' %}">Retour à ma bibliothèque</a></p>
 </section>{% endblock %}

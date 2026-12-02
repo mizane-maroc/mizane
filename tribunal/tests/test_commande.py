@@ -1,6 +1,7 @@
 """Tests de la commande d'import admin des tribunaux."""
 import os
 import tempfile
+from pathlib import Path
 
 from django.core.management import call_command
 from django.test import TestCase
@@ -83,3 +84,27 @@ class ImporterTribunauxTests(TestCase):
         with self.assertRaises(Exception):
             call_command("importer_tribunaux", fichier=chemin)
         self.assertEqual(Tribunal.objects.count(), 0)
+
+    def test_brouillon_carte_judiciaire_importable_sans_adresse(self):
+        chemin = (
+            Path(__file__).resolve().parents[1]
+            / "data"
+            / "tribunaux-carte-judiciaire-brouillon.csv"
+        )
+        call_command("importer_tribunaux", fichier=str(chemin))
+        self.assertEqual(Tribunal.objects.count(), 142)
+        self.assertEqual(
+            Tribunal.objects.filter(type_tribunal="tpi").count(), 87
+        )
+        self.assertEqual(
+            Tribunal.objects.filter(type_tribunal="cour_appel").count(), 24
+        )
+        self.assertEqual(
+            Tribunal.objects.filter(type_tribunal="commerce").count(), 10
+        )
+        self.assertEqual(
+            Tribunal.objects.filter(type_tribunal="administratif").count(), 10
+        )
+        self.assertFalse(Tribunal.objects.exclude(adresse="").exists())
+        self.assertFalse(Tribunal.objects.exclude(telephone="").exists())
+        self.assertFalse(Tribunal.objects.filter(verifie=True).exists())

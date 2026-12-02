@@ -1,7 +1,7 @@
 """Tests Lot 6 : Bourse, Traducteur, SOS (criteres 4.14.3,
 4.14.6 et 4.14.7)."""
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import TestCase, override_settings
 
 from communaute.donnees_sos import (
     AVERTISSEMENT_SOS,
@@ -50,6 +50,7 @@ def creer_avocat(email, palier=2, verifie=True):
     )
 
 
+@override_settings(MIZANE_ACCES_OUVERT=False)
 class BourseTests(TestCase):
     def setUp(self):
         self.citoyen = creer_utilisateur("citoyen@example.ma")

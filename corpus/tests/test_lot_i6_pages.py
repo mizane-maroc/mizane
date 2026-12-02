@@ -53,7 +53,7 @@ class TestPagesG1EtG2I6(TestCase):
         self.question.articles.add(self.article)
 
     def test_page_g1_version_a_date_et_diff(self):
-        url = reverse("page_article_version_diff_g1", args=[self.article.id])
+        url = reverse("corpus:page_article_version_diff_g1", args=[self.article.id])
         reponse = self.client.get(
             url,
             {
@@ -69,7 +69,7 @@ class TestPagesG1EtG2I6(TestCase):
         self.assertContains(reponse, "[ajoute]")
 
     def test_page_g2_graphe_question(self):
-        url = reverse("page_graphe_question_g2", args=[self.question.id])
+        url = reverse("corpus:page_graphe_question_g2", args=[self.question.id])
         reponse = self.client.get(url)
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(reponse, "Question I6 graphe")

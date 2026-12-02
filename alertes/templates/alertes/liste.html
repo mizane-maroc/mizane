@@ -1,10 +1,10 @@
-{% extends "parcours/base.html" %}
+{% extends "base.html" %}
 {% block titre %}Mes alertes de délais - Mizane{% endblock %}
 {% block contenu %}
 <p class="avertissement">{{ avertissement }}</p>
 <section class="page-hero"><p class="section-kicker">Mizane</p><h1>Mes alertes de délais</h1></section>
 <p class="note">{{ note_fetes_religieuses }}</p>
-{% if avocat %}
+{% if user.is_authenticated %}
 <p><a href="{% url 'alertes:nouveau' %}">Enregistrer un nouveau délai</a></p>
 {% if alertes %}
 <table>
@@ -27,10 +27,10 @@
 </tbody>
 </table>
 {% else %}
-<p>Aucune alerte enregistrée pour le moment.</p>
+{% include "partials/_empty_state.html" with empty_titre="Aucune alerte enregistree" empty_texte="Aucune alerte de delai n est enregistree pour le moment." %}
 {% endif %}
 <p>Code couleur : rouge si moins de 48h restantes, orange entre 48h et 7 jours, normal au-dela.</p>
 {% else %}
-<p>L'enregistrement des délais est lié à un compte avocat. Sans compte avocat, vous pouvez calculer une échéance sans enregistrement : <a href="{% url 'alertes:calculer' %}">calculer un délai</a>.</p>
+<p>Connectez-vous pour enregistrer un délai. Sans compte, vous pouvez calculer une échéance sans enregistrement : <a href="{% url 'alertes:calculer' %}">calculer un délai</a>.</p>
 {% endif %}
 {% endblock %}

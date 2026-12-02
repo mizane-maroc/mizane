@@ -1,0 +1,5 @@
+<footer>
+{% load parcours_tags %}
+<p>{% avertissement_mizane langue %}</p>
+<p><a href="{% url 'parcours:page_mentions_legales' %}">{{ textes.mentions|default:"Mentions legales" }}</a></p>
+</footer>

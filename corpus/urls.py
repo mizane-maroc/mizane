@@ -8,6 +8,8 @@ from corpus import views_validation_bo
 from corpus import views_bibliotheque, views_modeles, views_redacteur
 from corpus import views_modeles_personnels
 
+app_name = "corpus"
+
 urlpatterns = [
     path(
         "redacteur/",

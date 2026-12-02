@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="{{ langue|default:'fr' }}"{% if langue == "ar" or langue == "dar" %} dir="rtl"{% else %} dir="ltr"{% endif %}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/tailwind.css' %}">
+<link rel="stylesheet" href="{% static 'css/mizane.css' %}">
+<script src="{% static 'js/vendor/htmx.min.js' %}" defer></script>
+<script src="{% static 'js/vendor/alpine.min.js' %}" defer></script>
+<title>{% block titre %}{% if t.titre %}Mizane : {{ t.titre }}{% else %}Mizane{% endif %}{% endblock %}</title>
+</head>
+<body>
+{% include "partials/_header.html" %}
+<main>
+{% include "partials/_breadcrumb.html" %}
+{% include "partials/_messages.html" %}
+{% block contenu %}{% endblock %}
+</main>
+{% include "partials/_footer.html" %}
+{% include "partials/_modal_disclaimer.html" %}
+<nav class="mobile-action-bar"><a href="{% url 'recherche:page_recherche' %}">Rechercher</a><a href="{% url 'comptes:page_inscription' %}">Créer un compte</a></nav>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/sw.js", {scope: "/"});
+}
+</script>
+</body>
+</html>

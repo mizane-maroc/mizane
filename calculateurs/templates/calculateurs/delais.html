@@ -1,9 +1,9 @@
-{% extends "parcours/base.html" %}
+{% extends "base.html" %}
 {% block titre %}Calculateur de delais - Mizane{% endblock %}
 {% block contenu %}
 <section class="page-hero"><p class="section-kicker">Mizane</p><h1>Calculateur de delais</h1></section>
 <p>{{ avertissement }}</p>
-<p><a href="{% url 'index' %}">Retour aux calculateurs</a></p>
+<p><a href="{% url 'calculateurs:index' %}">Retour aux calculateurs</a></p>
 <form method="post">
 {% csrf_token %}
 {{ formulaire.as_p }}
@@ -31,6 +31,11 @@
 <p>{{ resultat.avertissement }}</p>
 {% if enregistre %}
 <p>Calcul enregistre dans ton historique.</p>
+{% endif %}
+{% if user.is_authenticated %}
+<p><a href="{% url 'alertes:nouveau' %}?libelle={{ resultat.delai_libelle|urlencode }}&amp;type_delai={{ resultat.delai_id|urlencode }}&amp;date_limite={{ resultat.date_limite }}">Creer une alerte F4</a></p>
+{% else %}
+<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'calculateurs:delais' %}">Connecte-toi pour creer une alerte F4</a></p>
 {% endif %}
 {% endif %}
 {% endblock %}

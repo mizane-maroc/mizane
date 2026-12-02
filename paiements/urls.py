@@ -6,6 +6,9 @@ from paiements import views
 app_name = "paiements"
 
 urlpatterns = [
+    path("checkout/", views.page_checkout, name="page_checkout"),
+    path("confirmation/<int:paiement_id>/", views.page_confirmation, name="page_confirmation"),
+    path("echec/", views.page_echec, name="page_echec"),
     path(
         "api/initier/",
         views.api_initier_paiement,

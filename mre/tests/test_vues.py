@@ -7,7 +7,7 @@ from django.urls import reverse
 from corpus.models import Domaine, QuestionVerifiee
 
 AVERTISSEMENT = "ne remplace pas la consultation d'un avocat"
-LIBELLE_DEPOT = "Mizane ne depose rien pour l'utilisateur."
+LIBELLE_DEPOT = "Mizane ne dépose rien pour l'utilisateur."
 
 
 def _contenu(reponse):
@@ -64,7 +64,7 @@ class MreVuesTests(TestCase):
         contenu = _contenu(reponse)
         self.assertIn("Documents", contenu)
         self.assertIn("Procuration", contenu)
-        self.assertIn("Depot a distance", contenu)
+        self.assertIn("Dépôt à distance", contenu)
         self.assertIn("Faut-il s'inscrire au consulat", contenu)
 
     def test_accueil_renvoie_vers_parcours_f3_par_lien(self):
@@ -75,7 +75,7 @@ class MreVuesTests(TestCase):
         self.assertContains(reponse, "/parcours/domaine/mre/")
         self.assertContains(reponse, "/parcours/")
         self.assertContains(
-            reponse, "Suivre le parcours guide MRE (F3)"
+            reponse, "Suivre le parcours guidé MRE (F3)"
         )
 
     def test_accueil_liens_questions_vers_moteur(self):
@@ -92,4 +92,4 @@ class MreVuesTests(TestCase):
         self.assertContains(reponse, "Bloc B")
         self.assertContains(reponse, "Services consulaires")
         self.assertContains(reponse, "Bloc D")
-        self.assertContains(reponse, "Propriete immobiliere au Maroc")
+        self.assertContains(reponse, "Propriété immobilière au Maroc")

@@ -4,6 +4,8 @@ from django.http import JsonResponse
 from django.urls import include, path
 from django.views.generic import RedirectView
 
+from recherche.views import service_worker
+
 
 def sante(request):
     """Point de controle simple, sans donnee personnelle."""
@@ -14,6 +16,7 @@ urlpatterns = [
     path("", RedirectView.as_view(pattern_name="parcours:accueil", permanent=False), name="accueil"),
     path("admin/", admin.site.urls),
     path("sante/", sante, name="sante"),
+    path("sw.js", service_worker, name="service_worker_global"),
     path("comptes/", include("comptes.urls")),
     path("avocats/", include("comptes.urls_avocats")),
     path("api/", include("moteur.urls")),

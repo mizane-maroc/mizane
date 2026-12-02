@@ -296,7 +296,7 @@ class RechercheVuesTestCase(TestCase):
         self.assertEqual(reponse.status_code, 200)
         self.assertIn("javascript", reponse["Content-Type"])
         texte = reponse.content.decode("utf-8")
-        self.assertIn("mizane-recherche-v1", texte)
+        self.assertIn("mizane-global-v1", texte)
         self.assertIn("/recherche/mes-reponses/", texte)
         self.assertIn("/recherche/questions/", texte)
 

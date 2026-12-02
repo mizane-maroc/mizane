@@ -509,6 +509,16 @@ class AlerteDelai(ModeleBase):
         on_delete=models.CASCADE,
         related_name="alertes_delai",
         verbose_name="Avocat",
+        null=True,
+        blank=True,
+    )
+    utilisateur = models.ForeignKey(
+        "comptes.Utilisateur",
+        on_delete=models.CASCADE,
+        related_name="alertes_delai",
+        verbose_name="Utilisateur",
+        null=True,
+        blank=True,
     )
     dossier = models.ForeignKey(
         DossierF8,

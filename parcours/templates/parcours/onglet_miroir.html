@@ -8,9 +8,9 @@
 {% if miroir %}
 {% for item in miroir %}
 <h3>{% if langue == "ar" %}الحجة {{ item.ordre }}{% elif langue == "dar" %}L-hojja {{ item.ordre }}{% elif langue == "en" %}Argument {{ item.ordre }}{% else %}Argument {{ item.ordre }}{% endif %}</h3>
-<p>{{ item.argument }}</p>
+<p><span data-sans-traduction>{{ item.argument }}</span></p>
 <p>{% if langue == "ar" %}الأساس القانوني{% elif langue == "dar" %}L-asas l-qanouni{% elif langue == "en" %}Legal basis{% else %}Base légale{% endif %} : Loi {{ item.article.loi_numero }}, art. {{ item.article.article_numero }}{% if item.article.bo_numero %} (BO n° {{ item.article.bo_numero }}){% endif %}.</p>
-<p>{% if langue == "ar" %}الدليل الذي يجب جمعه من اليوم{% elif langue == "dar" %}D-dalil li khassek tjem3o men l-youm{% elif langue == "en" %}Evidence to gather from today{% else %}Preuve à réunir dès aujourd'hui{% endif %} : {{ item.preuve }}</p>
+<p>{% if langue == "ar" %}الدليل الذي يجب جمعه من اليوم{% elif langue == "dar" %}D-dalil li khassek tjem3o men l-youm{% elif langue == "en" %}Evidence to gather from today{% else %}Preuve à réunir dès aujourd'hui{% endif %} : <span data-sans-traduction>{{ item.preuve }}</span></p>
 {% endfor %}
 {% if parcours %}
 <p><a href="{% url 'dossiers:fiche_pacte' question_id=question.id %}">{% if langue == "ar" %}حلّ المسألة بالتراضي أولا؟ أنشئ بطاقة تذكير قانوني{% elif langue == "dar" %}Hall l-mochkil b t-taradi l-owwel? Khrej fiche tadkir qanouni{% elif langue == "en" %}Settle amicably first? Generate a legal reminder sheet{% else %}Régler à l'amiable d'abord ? Générer une fiche de rappel légal{% endif %}</a></p>
