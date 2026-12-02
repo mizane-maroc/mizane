@@ -806,7 +806,7 @@ body::before {
   background-repeat: no-repeat;
   background-position: center 38%;
   background-size: min(560px, 72vw);
-  opacity: 0.055;
+  opacity: 0.09;
   pointer-events: none;
   z-index: 0;
 }
@@ -825,3 +825,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 .tool-card, .role-card, .domain-card, .question-card { transition: transform 180ms ease, box-shadow 180ms ease; }
 .tool-card:hover, .role-card:hover, .domain-card:hover, .question-card:hover { transform: translateY(-2px); }
+
+/* hero-logo-arriere-plan */
+.hero-maquette { position: relative; overflow: hidden; }
+.hero-maquette::before { content: ""; position: absolute; inset: 0; background-image: url("../img/logo-mizane.png"); background-repeat: no-repeat; background-position: center; background-size: min(520px, 70vw); opacity: 0.12; pointer-events: none; }
+.hero-maquette-in { position: relative; z-index: 1; }
