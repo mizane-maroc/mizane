@@ -21401,3 +21401,9 @@ TRADUCTIONS_INTERFACE["Choisis ton espace :"] = {"ar": "اختر فضاءك :", 
 TRADUCTIONS_INTERFACE["Choisis ton espace"] = {"ar": "اختر فضاءك", "dar": "ختار الفضاء ديالك", "en": "Choose your space"}
 TRADUCTIONS_INTERFACE["Parcours guidés pour les citoyens."] = {"ar": "مسارات موجهة للمواطنين.", "dar": "مسارات موجهة للمواطنين.", "en": "Guided paths for citizens."}
 TRADUCTIONS_INTERFACE["Cockpit et dossiers pour les avocats."] = {"ar": "المكتب والملفات للمحامين.", "dar": "المكتب والملفات للمحامين.", "en": "Cockpit and files for lawyers."}
+
+TRADUCTIONS_INTERFACE["Parcours MRE"] = {"ar": "مسار مغاربة العالم", "dar": "مسار مغاربة العالم", "en": "MRE path"}
+TRADUCTIONS_INTERFACE["Domaine MRE"] = {"ar": "مجال مغاربة العالم", "dar": "مجال مغاربة العالم", "en": "MRE domain"}
+TRADUCTIONS_INTERFACE["Les étapes MRE dans l'ordre, depuis l'étranger."] = {"ar": "خطوات مغاربة العالم بالترتيب، من الخارج.", "dar": "خطوات مغاربة العالم بالترتيب، من الخارج.", "en": "The MRE steps in order, from abroad."}
+TRADUCTIONS_INTERFACE["Un espace MRE séparé, avec les accès MRE."] = {"ar": "فضاء خاص بمغاربة العالم، مع ولوج مغاربة العالم.", "dar": "فضاء خاص بمغاربة العالم، مع ولوج مغاربة العالم.", "en": "A separate MRE space, with MRE access."}
+TRADUCTIONS_INTERFACE["Tous les parcours guidés de Mizane."] = {"ar": "كل المسارات الموجهة في ميزان.", "dar": "كل المسارات الموجهة في ميزان.", "en": "All Mizane guided paths."}

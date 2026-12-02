@@ -1,36 +1,45 @@
 {% extends "parcours/base.html" %}
 {% block titre %}Mode MRE - Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Mode MRE : Marocains résidant à l'étranger</h1></section>
-<p>Parcours adapté aux Marocains résidant à l'étranger : consulat, procuration, immobilier à distance, divorce à l'étranger, succession.</p>
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Mode MRE : Marocains résidant à l'étranger</h1><p>Parcours adapté aux Marocains résidant à l'étranger : consulat, procuration, immobilier à distance, divorce à l'étranger, succession.</p></section>
+<section class="content-card">
 <p><strong>{{ libelle_depot }}</strong></p>
 <p>Le dépôt sur le portail e-Justice (Mahakim) reste une action de l'avocat, avec ses propres identifiants. Mizane prépare ton dossier, il ne le dépose pas.</p>
 {% if domaine %}
 <p>Contenu vérifié du domaine {{ nom_domaine }} : {{ nombre_questions }} questions.</p>
-<h2>Parcours par thème</h2>
+{% endif %}
+</section>
+{% if domaine %}
+<div class="sec-head"><div><p class="section-kicker">Parcours MRE</p><h2>Parcours par thème</h2></div></div>
 {% for theme in themes %}
+<section class="content-card">
 <h3>{{ theme.titre }}</h3>
 <p>{{ theme.description }}</p>
-<ul>
+<div class="question-cards">
   {% for question in theme.questions %}
-  <li><a href="/recherche/questions/{{ question.id }}/">Q{{ question.numero }} : <span data-sans-traduction>{{ question.titre }}</span></a></li>
+  <a class="question-card" href="/recherche/questions/{{ question.id }}/"><strong>Q{{ question.numero }}</strong><span data-sans-traduction>{{ question.titre }}</span></a>
   {% endfor %}
-</ul>
+</div>
+</section>
 {% endfor %}
-<p><a href="{{ url_parcours_mre }}">Suivre le parcours guidé MRE (F3)</a></p>
-<h2>Tout le domaine MRE, par bloc</h2>
+<div class="tool-grid">
+<a class="tool-card" href="{{ url_parcours_mre }}"><strong>Suivre le parcours guidé MRE (F3)</strong><span>Les étapes MRE dans l'ordre, depuis l'étranger.</span></a>
+<a class="tool-card" href="{% url 'comptes:page_inscription' %}?role=citoyen&mre=1"><strong>Créer mon compte MRE</strong><span>Un espace MRE séparé, avec les accès MRE.</span></a>
+<a class="tool-card" href="{{ url_parcours }}"><strong>Voir tous les parcours guidés (F3)</strong><span>Tous les parcours guidés de Mizane.</span></a>
+</div>
+<div class="sec-head"><div><p class="section-kicker">Domaine MRE</p><h2>Tout le domaine MRE, par bloc</h2></div></div>
 {% for bloc in blocs %}
+<section class="content-card">
 <h3>Bloc {{ bloc.lettre }} : {{ bloc.titre }} (Q{{ bloc.debut }} à Q{{ bloc.fin }})</h3>
-<ul>
+<div class="question-cards">
   {% for question in bloc.questions %}
-  <li><a href="/recherche/questions/{{ question.id }}/">Q{{ question.numero }} : <span data-sans-traduction>{{ question.titre }}</span></a></li>
+  <a class="question-card" href="/recherche/questions/{{ question.id }}/"><strong>Q{{ question.numero }}</strong><span data-sans-traduction>{{ question.titre }}</span></a>
   {% endfor %}
-</ul>
+</div>
+</section>
 {% endfor %}
 {% else %}
-<p>Contenu MRE non disponible pour le moment : le corpus n'a pas encore été importé.</p>
+<section class="content-card"><p>Contenu MRE non disponible pour le moment : le corpus n'a pas encore été importé.</p></section>
 {% endif %}
-<p><a href="{% url 'comptes:page_inscription' %}?role=citoyen&mre=1">Créer mon compte MRE</a></p>
-<p><a href="{{ url_parcours }}">Voir tous les parcours guidés (F3)</a></p>
 <p>{{ avertissement }}</p>
 {% endblock %}
