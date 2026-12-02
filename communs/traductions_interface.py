@@ -21396,3 +21396,8 @@ TRADUCTIONS_INTERFACE.update({
 })
 
 TRADUCTIONS_INTERFACE["Créer mon compte MRE"] = {"ar": "إنشاء حسابي كمغربي مقيم بالخارج", "dar": "صاوب حسابي كمغربي مقيم بالخارج", "en": "Create my MRE account"}
+
+TRADUCTIONS_INTERFACE["Choisis ton espace :"] = {"ar": "اختر فضاءك :", "dar": "ختار الفضاء ديالك :", "en": "Choose your space:"}
+TRADUCTIONS_INTERFACE["Choisis ton espace"] = {"ar": "اختر فضاءك", "dar": "ختار الفضاء ديالك", "en": "Choose your space"}
+TRADUCTIONS_INTERFACE["Parcours guidés pour les citoyens."] = {"ar": "مسارات موجهة للمواطنين.", "dar": "مسارات موجهة للمواطنين.", "en": "Guided paths for citizens."}
+TRADUCTIONS_INTERFACE["Cockpit et dossiers pour les avocats."] = {"ar": "المكتب والملفات للمحامين.", "dar": "المكتب والملفات للمحامين.", "en": "Cockpit and files for lawyers."}

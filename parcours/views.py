@@ -34,7 +34,7 @@ TAILLE_PAGE = 20
 
 TEXTES_ACCUEIL = {
     "fr": {
-        "teste": "Teste Mizane comme :",
+        "teste": "Choisis ton espace :",
         "citoyen": "Je suis citoyen",
         "avocat": "Je suis avocat",
         "mre": "Je suis MRE",
