@@ -1,0 +1,22 @@
+name: Import Mizane
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extraire le code
+        run: |
+          cat mizane-part-* > /tmp/mizane-repo.tar.gz
+          tar -xzf /tmp/mizane-repo.tar.gz
+          rm -f mizane-part-*
+      - name: Enregistrer le code
+        run: |
+          git config user.name "mizane-maroc"
+          git config user.email "med.elmajnaoui@gmail.com"
+          git add -A
+          git commit -m "Import du code Mizane"
+          git push
