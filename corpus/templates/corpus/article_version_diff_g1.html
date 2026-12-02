@@ -1,0 +1,65 @@
+{% extends "recherche/base.html" %}
+
+{% block contenu %}
+<h1>Texte en vigueur a une date et diff juridique (G1)</h1>
+<p class="avertissement">{{ avertissement }}</p>
+
+{% if erreur_message %}
+<p role="alert">{{ erreur_message }}</p>
+{% endif %}
+
+{% if article %}
+<h2>Article : Loi {{ article.loi_numero }}, art. {{ article.article_numero }}</h2>
+
+<form method="get">
+<input type="hidden" name="langue" value="{{ langue }}">
+<p>
+<label for="id_date_cible">Date en vigueur recherchee (AAAA-MM-JJ)</label><br>
+<input id="id_date_cible" type="text" name="date_cible" value="{{ date_cible_str }}">
+</p>
+<p>
+<label for="id_date_avant">Date de debut du diff (AAAA-MM-JJ)</label><br>
+<input id="id_date_avant" type="text" name="date_avant" value="{{ date_avant_str }}">
+</p>
+<p>
+<label for="id_date_apres">Date de fin du diff (AAAA-MM-JJ)</label><br>
+<input id="id_date_apres" type="text" name="date_apres" value="{{ date_apres_str }}">
+</p>
+<button type="submit">Afficher la version et le diff</button>
+</form>
+
+{% if etat_date %}
+<hr>
+<h3>Texte en vigueur au {{ etat_date.date_cible }}</h3>
+<p class="avertissement">{{ etat_date.mention_regle }}</p>
+<p>Source de l'etat : {{ etat_date.source_etat }}</p>
+<p>Texte arabe (fait foi) : {{ etat_date.texte_arabe }}</p>
+<p>Traduction francaise (signalee comme traduction) : {{ etat_date.traduction_francaise }}</p>
+{% endif %}
+
+{% if comparaison %}
+<hr>
+<h3>Diff visuel : texte arabe</h3>
+{% if comparaison.diff_texte_arabe.a_changements %}
+<ul>
+{% for ligne in comparaison.diff_texte_arabe.lignes %}
+<li>[{{ ligne.type }}] {{ ligne.contenu }}</li>
+{% endfor %}
+</ul>
+{% else %}
+<p>Aucun changement sur le texte arabe entre ces deux dates.</p>
+{% endif %}
+
+<h3>Diff visuel : traduction francaise</h3>
+{% if comparaison.diff_traduction_francaise.a_changements %}
+<ul>
+{% for ligne in comparaison.diff_traduction_francaise.lignes %}
+<li>[{{ ligne.type }}] {{ ligne.contenu }}</li>
+{% endfor %}
+</ul>
+{% else %}
+<p>Aucun changement sur la traduction francaise entre ces deux dates.</p>
+{% endif %}
+{% endif %}
+{% endif %}
+{% endblock %}

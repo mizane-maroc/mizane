@@ -1,0 +1,10 @@
+Bonjour,
+
+Vous avez demande la reinitialisation du mot de passe de votre compte Mizane.
+
+Pour choisir un nouveau mot de passe, suivez ce lien :
+{{ protocol }}://{{ domain }}{% url 'comptes:reinitialisation_confirmer' uidb64=uid token=token %}
+
+Si vous n'avez pas fait cette demande, ignorez ce courriel.
+
+L'equipe Mizane

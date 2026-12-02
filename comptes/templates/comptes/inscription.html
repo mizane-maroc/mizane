@@ -1,0 +1,50 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Créer un compte | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Compte Mizane</p><h1>Crée ton compte</h1><p>Citoyen, MRE ou avocat. Le compte avocat reste à vérifier avant la transmission de dossiers et la Bourse.</p></section>
+<section class="content-card">
+{% if erreurs %}<ul>{% for erreur in erreurs %}<li>{{ erreur }}</li>{% endfor %}</ul>{% endif %}
+<form method="post">
+{% csrf_token %}
+<label>Je crée un compte comme
+<select name="role">
+<option value="citoyen"{% if valeurs.role != "avocat" %} selected{% endif %}>Citoyen</option>
+<option value="avocat"{% if valeurs.role == "avocat" %} selected{% endif %}>Avocat</option>
+</select></label>
+<label>Nom complet <input name="nom_complet" required value="{{ valeurs.nom_complet }}"></label>
+<label>Courriel <input type="email" name="email" required value="{{ valeurs.email }}"></label>
+<label>Téléphone <input name="telephone" value="{{ valeurs.telephone }}"></label>
+<label>Mot de passe <input type="password" name="mot_de_passe" required></label>
+<label>Ville <input name="ville" value="{{ valeurs.ville }}"></label>
+<label>Pays de résidence <input name="pays_residence" value="Maroc"></label>
+<label><input type="checkbox" name="est_mre" value="1"{% if valeurs.est_mre %} checked{% endif %}> Je suis MRE, Marocain résidant à l'étranger</label>
+<h2>Si tu es avocat</h2>
+<label>Barreau <input name="barreau" value="{{ valeurs.barreau }}"></label>
+<label>Années au barreau <input name="annees_barreau" inputmode="numeric"></label>
+<label>Taille du cabinet <input name="taille_cabinet" inputmode="numeric"></label>
+<label>Palier <select name="palier"><option value="1"{% if valeurs.palier == "1" %} selected{% endif %}>Palier 1 : 499 DH par mois</option><option value="2"{% if valeurs.palier == "2" %} selected{% endif %}>Palier 2 : 999 DH par mois</option><option value="3"{% if valeurs.palier == "3" %} selected{% endif %}>Palier 3 : 1 999 DH par mois</option></select></label>
+<p>Palier 1 : fiche vérifiée, bibliothèque, Bourse, sans réception de dossiers. Palier 2 : réception des dossiers citoyens et MRE, cockpit et outils. Palier 3 : palier 2, analytics marché et exports.</p>
+<div class="specialites-box">
+<span class="specialites-title">Spécialités</span>
+<input type="search" class="specialites-search" placeholder="Chercher une spécialité" aria-label="Chercher une spécialité">
+<p class="specialites-help">Coche une ou plusieurs spécialités. <b class="specialites-count">0 choisie</b></p>
+<div class="specialites-list">
+{% for code, nom in specialites %}<label class="specialite-choice"><input type="checkbox" name="specialites" value="{{ code }}"> {{ nom }}</label>{% endfor %}
+</div>
+</div>
+<button type="submit">Créer mon compte</button>
+</form>
+<p>Déjà un compte ? <a href="{% url 'comptes:page_connexion' %}">Se connecter</a></p>
+</section>
+<script>
+(function(){
+  var search=document.querySelector('.specialites-search');
+  var choices=Array.prototype.slice.call(document.querySelectorAll('.specialite-choice'));
+  var count=document.querySelector('.specialites-count');
+  function updateCount(){var n=choices.filter(function(c){return c.querySelector('input').checked;}).length; count.textContent=n+(n>1?' choisies':' choisie');}
+  choices.forEach(function(c){c.querySelector('input').addEventListener('change',updateCount);});
+  if(search){search.addEventListener('input',function(){var q=search.value.toLowerCase(); choices.forEach(function(c){c.hidden=c.textContent.toLowerCase().indexOf(q)===-1;});});}
+  updateCount();
+})();
+</script>
+{% endblock %}

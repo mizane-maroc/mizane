@@ -1,0 +1,563 @@
+{
+ "abroges": [],
+ "references": [
+  {
+   "domaine": "agriculture-monde-rural",
+   "numero": 70,
+   "article": "573",
+   "contexte": "Dahir des obligations et contrats, art. 571 et 573, lus sur le texte consolidé, édition du 16 juillet 2026, traductions de"
+  },
+  {
+   "domaine": "agriculture-monde-rural",
+   "numero": 70,
+   "article": "573",
+   "contexte": "ou s'il a stipulé qu'il n'est pas responsable de la garantie. Art. 573, modifié par la loi 40-24 : toute action née des défauts donnant lieu à"
+  },
+  {
+   "domaine": "artisanat",
+   "numero": 80,
+   "article": "573",
+   "contexte": "du Code des obligations et contrats, dahir du 12 août 1913, articles 549 à 575 pour la garantie, dont les fassls 549 et 553 sont lus en lecture dire"
+  },
+  {
+   "domaine": "auto-entrepreneur",
+   "numero": 65,
+   "article": "5",
+   "contexte": "arts 255, 381 et 387) : 5 ans pour les obligations commerciales, art. 5, 15 ans pour les obligations civiles, art. 387, 1 an pour le recours du por"
+  },
+  {
+   "domaine": "commercial",
+   "numero": 17,
+   "article": "573",
+   "contexte": "Délai d'action, art. 573 (texte RÉÉCRIT par la loi 40-24, dahir 1.24.38 du 7 août 2024, BO 732"
+  },
+  {
+   "domaine": "commercial",
+   "numero": 21,
+   "article": "425",
+   "contexte": "est due dès que le contrat prévu a été conclu avec les tiers. » article 425 (privilège du commissionnaire) de la loi n° 15-95. Arabe : « للوكيل بالعمولة سواء كان مشتريا أو بائعا، حق الامتياز على"
+  },
+  {
+   "domaine": "commercial",
+   "numero": 21,
+   "article": "426",
+   "contexte": "sa créance, par priorité sur les autres créanciers du commettant ; art. 426 : le privilège du commissionnaire subsiste sur les marchandises en sa possession, même si elles ne sont pas la s"
+  },
+  {
+   "domaine": "construction",
+   "numero": 44,
+   "article": "573",
+   "contexte": "mobilières vendues et livrées à l'acheteur. Les dispositions de l'article 573 s'appliquent en ce qui concerne le délai dans lequel le maître de l'o"
+  },
+  {
+   "domaine": "credit-banque",
+   "numero": 28,
+   "article": "1218",
+   "contexte": ": « Outre les modes de réalisation prévus aux 1, 2 et 4 de l'article 1218 du Code des obligations et des contrats, le vendeur et le créancier n"
+  },
+  {
+   "domaine": "credit-banque",
+   "numero": 28,
+   "article": "5",
+   "contexte": "Complément, art. 111, 3e à 5e alinéas (arabe vérifié mot à mot, p. 39 ; traduction de travail, seul l"
+  },
+  {
+   "domaine": "doc",
+   "numero": 3,
+   "article": "23",
+   "contexte": "DOC, art. 23, texte consolidé, édition du 16 juillet 2026, p. 11, lu en lecture dire"
+  },
+  {
+   "domaine": "doc",
+   "numero": 8,
+   "article": "23",
+   "contexte": "titre.\" DOC, art. 65-2, même édition : \"Les dispositions des articles 23 à 30 et 32 ci-dessus ne sont pas applicables au présent chapitre.\" La loi 53-05"
+  },
+  {
+   "domaine": "doc",
+   "numero": 20,
+   "article": "5",
+   "contexte": "rescision dans les conditions établies par le présent dahir.\" DOC, art. 5, même édition : \"Le mineur et l'incapable peuvent améliorer leur situat"
+  },
+  {
+   "domaine": "doc",
+   "numero": 28,
+   "article": "194",
+   "contexte": "de la loi, soit en vertu d'une convention entre les parties. » DOC, art. 194, lu dans la même édition : « La cession contractuelle d'une créance, ou"
+  },
+  {
+   "domaine": "doc",
+   "numero": 28,
+   "article": "197",
+   "contexte": "date certaine, sauf le cas prévu à l'article 209 ci-dessous. » DOC, art. 197, lu dans la même édition : « Entre deux cessionnaires de la même créanc"
+  },
+  {
+   "domaine": "doc",
+   "numero": 49,
+   "article": "573",
+   "contexte": "et, d'autre part, la valeur qu'elle a en l'état où elle se trouve.\" Art. 573, texte consolidé du DOC, édition du 16 juillet 2026, p. 126, lu en lect"
+  },
+  {
+   "domaine": "doc",
+   "numero": 49,
+   "article": "573",
+   "contexte": "du texte consolidé du DOC, édition du 16 juillet 2026, p. 126 : art. 573 réécrit par la loi 40-24, dahir 1-24-38 du 7 août 2024, BO 7328 du 22"
+  },
+  {
+   "domaine": "doc",
+   "numero": 63,
+   "article": "106-10",
+   "contexte": "elles ont agi comme instigateurs, complices ou auteurs principaux.\" Art. 106-10, même édition, p. 33 : \"La personne responsable est tenue de réparer l'"
+  },
+  {
+   "domaine": "doc",
+   "numero": 64,
+   "article": "106-1",
+   "contexte": "défaut d'entretien, ou par le vice de la construction\" (voir Q59). Art. 106-1, même édition, p. 31 : \"Le producteur est responsable du dommage causé"
+  },
+  {
+   "domaine": "doc",
+   "numero": 64,
+   "article": "106-7",
+   "contexte": "est responsable du dommage causé par un défaut de son produit.\" Art. 106-7, même édition, p. 33 : \"Pour avoir droit à réparation, la victime est t"
+  },
+  {
+   "domaine": "doc",
+   "numero": 64,
+   "article": "106-8",
+   "contexte": "preuve du dommage qui lui a été causé par le produit défectueux.\" Art. 106-8, même édition, p. 33 : \"Le producteur peut être responsable du défaut a"
+  },
+  {
+   "domaine": "doc",
+   "numero": 64,
+   "article": "106-13",
+   "contexte": "ou qu'il a fait l'objet d'une autorisation administrative.\" Art. 106-13, même édition, p. 33 : sont nulles les clauses limitant, supprimant ou"
+  },
+  {
+   "domaine": "doc",
+   "numero": 66,
+   "article": "106",
+   "contexte": "DOC, art. 106, version corrigée par vérification BO des chercheurs (lot 00) : \"L'acti"
+  },
+  {
+   "domaine": "doc",
+   "numero": 70,
+   "article": "443",
+   "contexte": "DOC, articles 443, 444, 445 et 446, texte consolidé, édition du 16 juillet 2026, p. 101 et 102, lus en lec"
+  },
+  {
+   "domaine": "doc",
+   "numero": 70,
+   "article": "443",
+   "contexte": "édition du 16 juillet 2026, p. 101 et 102, lus en lecture directe. Article 443 : « Les conventions ou autres faits juridiques ayant pour but de cree"
+  },
+  {
+   "domaine": "doc",
+   "numero": 70,
+   "article": "443",
+   "contexte": "s'agisse d'une somme ou valeur inférieure au quantum prevu à l'article 443. Cette règle recoit exception au cas ou il s'agit de prouver des fait"
+  },
+  {
+   "domaine": "doc",
+   "numero": 70,
+   "article": "443",
+   "contexte": "qui a formé une demande excédant la somme ou le quantum prevu à l'article 443 ne peut plus être admis à la preuve testimoniale, même en restreignan"
+  },
+  {
+   "domaine": "doc",
+   "numero": 70,
+   "article": "443",
+   "contexte": "demande d'une somme dont le quantum est inférieur à celui prevu à l'article 443 ne peut être admise lorsque cette somme est declaree faire partie d'u"
+  },
+  {
+   "domaine": "doc",
+   "numero": 77,
+   "article": "440",
+   "contexte": "DOC, articles 440 et 448, texte consolidé, édition du 16 juillet 2026, p. 100 et 102, lus en lec"
+  },
+  {
+   "domaine": "doc",
+   "numero": 77,
+   "article": "440",
+   "contexte": "se procurer une preuve écrite est remise à la prudence du juge. » Article 440 : « Les copies faites sur les originaux des titres authentiques ou de"
+  },
+  {
+   "domaine": "doc",
+   "numero": 77,
+   "article": "440",
+   "contexte": "chaque partie de disposer d'un exemplaire ou d'y avoir acces. » Les art. 440 et 448 sont désormais vérifiés par lecture directe du texte consolidé du DOC"
+  },
+  {
+   "domaine": "doc",
+   "numero": 80,
+   "article": "106",
+   "contexte": "DOC, articles 388, 391, 392 et 106, texte consolidé, édition du 16 juillet 2026, p. 87, 89, 89 et 31, lus"
+  },
+  {
+   "domaine": "doc",
+   "numero": 80,
+   "article": "106",
+   "contexte": "prescrivent par cinq ans, sauf dispositions spéciales contraires. » Les art. 388, 391, 392 et 106 du DOC sont désormais vérifiés par lecture directe du texte consolidé, éditi"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-1",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-2",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-3",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-4",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-5",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-6",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-7",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-8",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-9",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-10",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-11",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-12",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-13",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 114,
+   "article": "106-14",
+   "contexte": "du dommage causé par sa faute. DOC, art. 85, art. 86, art. 88, art. 106-1 à 106-14, même édition, p. 26-28 et 31-33, lus en lecture directe : responsabili"
+  },
+  {
+   "domaine": "doc",
+   "numero": 115,
+   "article": "443",
+   "contexte": "et il n'existe pas d'art. 417-4. Le seuil de 10 000 dirhams est l'art. 443 (p. 101). (Correction du 2026-11-16, lecture directe du texte consoli"
+  },
+  {
+   "domaine": "eau-electricite-telecoms",
+   "numero": 20,
+   "article": "5",
+   "contexte": "à un particulier pour son usage propre : le délai de 2 ans de l'art. 388, 5°, est donc la règle du DOC applicable en principe, sauf si le distrib"
+  },
+  {
+   "domaine": "eau-electricite-telecoms",
+   "numero": 99,
+   "article": "106",
+   "contexte": "Code des obligations et des contrats, article 106, lu directement dans le texte consolidé du 16 juillet 2026 : l'action e"
+  },
+  {
+   "domaine": "eau-electricite-telecoms",
+   "numero": 99,
+   "article": "106",
+   "contexte": "arrêt du 23 mai 2024, a retenu la prescription quinquennale de l'article 106 pour une action tendant à la réparation d'un dommage, et elle a jugé"
+  },
+  {
+   "domaine": "energie-solaire",
+   "numero": 54,
+   "article": "5",
+   "contexte": "qu'ils ont faites à des particuliers pour leur usage propre, art. 388, 5°, et une prescription de cinq ans pour les fournitures faites à d'aut"
+  },
+  {
+   "domaine": "energie-solaire",
+   "numero": 54,
+   "article": "5",
+   "contexte": "à un particulier pour son usage propre : le délai de deux ans de l'art. 388, 5°, est donc la règle du DOC applicable en principe à une facture d'éle"
+  },
+  {
+   "domaine": "energie-solaire",
+   "numero": 54,
+   "article": "5",
+   "contexte": "ans pour les fournitures aux particuliers pour leur usage propre, art. 388, 5°, et de cinq ans pour les fournitures entre professionnels, art. 388,"
+  },
+  {
+   "domaine": "energie-solaire",
+   "numero": 54,
+   "article": "5",
+   "contexte": "contraires (« ما لم توجد مقتضيات خاصة مخالفة »), et le DOC art. 388, 5° est une telle disposition spéciale : le conflit entre 2 ans et 5 ans"
+  },
+  {
+   "domaine": "energie-solaire",
+   "numero": 54,
+   "article": "5",
+   "contexte": "spéciale : le conflit entre 2 ans et 5 ans n'est qu'apparent, l'art. 5 lui-même le résout en faveur du délai de 2 ans pour une facture de mé"
+  },
+  {
+   "domaine": "finance-participative",
+   "numero": 28,
+   "article": "573",
+   "contexte": "moyennant un prix que cette derniere s'oblige a lui payer. » DOC, art. 573, reecrit par la loi 40-24 (dahir 1-24-38 du 7 aout 2024, BO n° 7328 du"
+  },
+  {
+   "domaine": "finance-participative",
+   "numero": 69,
+   "article": "1170",
+   "contexte": "DOC, art. 1170 et suivants, modifies par la loi 21-18 (dahir 1-19-76 du 17 avril 2019, B"
+  },
+  {
+   "domaine": "finance-participative",
+   "numero": 76,
+   "article": "194",
+   "contexte": "DOC, art. 189 a 208 (cession de creance), cites d'apres le corpus DOC, non relus article par article dans cette"
+  },
+  {
+   "domaine": "finance-participative",
+   "numero": 76,
+   "article": "197",
+   "contexte": "DOC, art. 189 a 208 (cession de creance), cites d'apres le corpus DOC, non relus article par article dans cette"
+  },
+  {
+   "domaine": "finance-participative",
+   "numero": 76,
+   "article": "200",
+   "contexte": "DOC, art. 189 a 208 (cession de creance), cites d'apres le corpus DOC, non relus article par article dans cette"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-1",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-2",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-3",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-4",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-5",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-6",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-7",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-8",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-9",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-10",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-11",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-12",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-13",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "influenceurs",
+   "numero": 62,
+   "article": "106-14",
+   "contexte": "DOC, art. 106-1 à 106-14, texte consolidé arabe, édition du 16 juillet 2026, vérifiés dans le co"
+  },
+  {
+   "domaine": "responsabilite-medicale",
+   "numero": 55,
+   "article": "106",
+   "contexte": "DOC, art. 106 (arabe, texte consolide, edition du 16 juillet 2026) : \"إن دعوى التعويض من جراء جريمة أو شبه جريمة تتقادم بمضي خمس سنوات، ب"
+  },
+  {
+   "domaine": "responsabilite-medicale",
+   "numero": 114,
+   "article": "106",
+   "contexte": "DOC, art. 106 (voir Q55) ; loi n° 08-12, art. 59, 80 et 83 (voir Q70 et Q69) ; loi n° 58-25, ar"
+  },
+  {
+   "domaine": "responsabilite-medicale",
+   "numero": 115,
+   "article": "106",
+   "contexte": "voir Q21) ; Code penal, art. 431 (non-assistance, voir Q59) ; DOC, art. 106 (prescription, voir Q55) ; loi n° 08-12, art. 73 (plainte disciplinaire, voir Q65)."
+  },
+  {
+   "domaine": "sarl",
+   "numero": 51,
+   "article": "426",
+   "contexte": "à l'écriture et la signature (art. 89 CPC), pas au cachet ; l'art. 426 DOC refuse toute valeur probante au cachet en lieu et place de la sig"
+  },
+  {
+   "domaine": "securite-sanitaire-aliments",
+   "numero": 7,
+   "article": "106-1",
+   "contexte": "IV, De la responsabilité civile du fait des produits défectueux. Article 106-1. Le producteur est responsable du dommage causé par un défaut de son"
+  },
+  {
+   "domaine": "securite-sanitaire-aliments",
+   "numero": 7,
+   "article": "106-2",
+   "contexte": "est responsable du dommage causé par un défaut de son produit. Article 106-2. Le terme \"produit\" désigne tout produit mis à disposition sur le mar"
+  },
+  {
+   "domaine": "securite-sanitaire-aliments",
+   "numero": 95,
+   "article": "106-1",
+   "contexte": "alimentaires. Les recours de droit commun sont établis par : DOC art. 106-1 (loi 24-09, art. 65, BO français n° 5984 du 6 octobre 2011, p. 2176)"
+  },
+  {
+   "domaine": "transports-voyageurs",
+   "numero": 88,
+   "article": "106",
+   "contexte": "Article 106 du dahir des obligations et des contrats, lu en arabe dans le texte c"
+  },
+  {
+   "domaine": "transports-voyageurs",
+   "numero": 88,
+   "article": "106",
+   "contexte": "du texte consolidé du dahir des obligations et des contrats, art. 106 : texte confirmé en arabe.) Pour la Convention de Montréal, les plafo"
+  },
+  {
+   "domaine": "vefa",
+   "numero": 65,
+   "article": "573",
+   "contexte": "DOC, art. 573, texte consolidé arabe, édition du 16 juillet 2026, p. 126, lu en lectu"
+  },
+  {
+   "domaine": "vefa",
+   "numero": 105,
+   "article": "573",
+   "contexte": "les exceptions prévues par la loi dans des cas particuliers. » DOC, art. 573, même édition, p. 126 : pour les immeubles, l'action en garantie des vi"
+  },
+  {
+   "domaine": "victimes",
+   "numero": 89,
+   "article": "106",
+   "contexte": "contraires des lois spéciales ; la version 20/5/2 est écartée. Dahir des obligations et contrats, art. 106, lu en direct : l'action en réparation du dommage causé par un délit ou un quasi-dé"
+  },
+  {
+   "domaine": "victimes",
+   "numero": 89,
+   "article": "5",
+   "contexte": "Code de procédure pénale, édition mise à jour au 8 septembre 2025, BO 7437, art. 5, et du texte consolidé du Dahir des obligations et contrats, art. 106 et 387)"
+  },
+  {
+   "domaine": "victimes",
+   "numero": 89,
+   "article": "106",
+   "contexte": "art. 5, et du texte consolidé du Dahir des obligations et contrats, art. 106 et 387)"
+  },
+  {
+   "domaine": "victimes",
+   "numero": 105,
+   "article": "106",
+   "contexte": "Dahir des obligations et contrats, art. 106, lu en direct : l'action en réparation du dommage causé par un délit ou"
+  },
+  {
+   "domaine": "victimes",
+   "numero": 118,
+   "article": "106",
+   "contexte": "faits commis avant le 8 décembre 2025 n'est pas établi (réserve). L'art. 106 du Dahir des obligations et contrats est lu en direct, tranché 5 ans"
+  },
+  {
+   "domaine": "voisinage",
+   "numero": 18,
+   "article": "106",
+   "contexte": "DOC, art. 106, modifié par la loi n° 04-19 (BO n° 6754 du 21 février 2019) : prescrip"
+  },
+  {
+   "domaine": "voisinage",
+   "numero": 105,
+   "article": "106",
+   "contexte": "DOC, art. 106 : voir Q18. Loi 18-00, art. 59 bis 11 : voir Q79. Loi 58-25, art. 47"
+  }
+ ]
+}

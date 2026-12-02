@@ -1,0 +1,592 @@
+{
+ "8735": {
+  "ar": "ما هو الشيك، وبماذا يختلف عن القرض؟",
+  "dar": "شنو هو الشيك، وشنو الفرق بينو وبين الكريدي؟",
+  "en": "What is a cheque, and how is it different from a loan?"
+ },
+ "8736": {
+  "ar": "ما هي البيانات الإلزامية الستة في الشيك؟",
+  "dar": "شنو هما البيانات الستة لي خاص يكونو في الشيك؟",
+  "en": "What are the 6 mandatory particulars of a cheque?"
+ },
+ "8737": {
+  "ar": "ينقص بيان في شيكي: هل يبقى صالحا؟",
+  "dar": "ناقص بيان في الشيك ديالي: واش باقي صالح؟",
+  "en": "A particular is missing from my cheque: is it still valid?"
+ },
+ "8738": {
+  "ar": "المؤونة: من يجب عليه تكوينها، ومن يجب عليه إثباتها؟",
+  "dar": "المؤونة: شكون خاصو يوفرها، وشكون خاصو يثبتها؟",
+  "en": "The provision: who must provide it, and who must prove it?"
+ },
+ "8739": {
+  "ar": "الشيك واجب الأداء عند الاطلاع: هل يوجد الشيك المؤجل التاريخ؟",
+  "dar": "الشيك كيتخلص عند التقديم: واش كاين شيك بتاريخ مؤجل؟",
+  "en": "A cheque is payable on demand: does a postdated cheque exist?"
+ },
+ "8740": {
+  "ar": "في أي أجل يجب تقديم الشيك للأداء؟",
+  "dar": "في شحال ديال الوقت خاص الشيك يتقدم للخلاص؟",
+  "en": "Within what time limit must a cheque be presented for payment?"
+ },
+ "8741": {
+  "ar": "هل يجب على البنك أداء شيكي حتى بعد أجل التقديم؟",
+  "dar": "واش خاص البنك يخلص الشيك ديالي حتى من بعد أجل التقديم؟",
+  "en": "Must the bank pay my cheque even after the presentation deadline?"
+ },
+ "8742": {
+  "ar": "الشيك المصدق: ما فائدته، وما هو التجميد الإلكتروني؟",
+  "dar": "الشيك المصدق: لاش كيصلح، وشنو هو التجميد الإلكتروني؟",
+  "en": "The certified cheque: what is it for, and what is the electronic freeze?"
+ },
+ "8743": {
+  "ar": "ما هو الشيك المسطر، وما الفرق بين التسطير العام والخاص؟",
+  "dar": "شنو هو الشيك المسطر، وشنو الفرق بين التسطير العام والخاص؟",
+  "en": "What is a crossed cheque, and what is the difference between a general and a special crossing?"
+ },
+ "8744": {
+  "ar": "هل يمكن التعرض على أداء شيك سلم من قبل؟",
+  "dar": "واش يمكن نتعرض على خلاص شيك تسلم من قبل؟",
+  "en": "Can payment of a cheque already delivered be stopped?"
+ },
+ "8745": {
+  "ar": "ضاع شيكي أو سرق: ماذا أفعل لأحصل على الأداء رغم ذلك؟",
+  "dar": "ضاع ليا الشيك ولا تسرق: شنو ندير باش نتخلص وخا هكاك؟",
+  "en": "My cheque was lost or stolen: what can I do to still be paid?"
+ },
+ "8746": {
+  "ar": "سلم إلي شيك بدون مؤونة: ماذا أفعل أولا؟",
+  "dar": "عطاوني شيك بلا مؤونة: شنو ندير في الأول؟",
+  "en": "I was given a cheque without provision: what should I do first?"
+ },
+ "8747": {
+  "ar": "المؤونة لا تغطي إلا جزءا من الشيك: هل يجب على البنك أن يدفع لي ما يوجد؟",
+  "dar": "المؤونة كتغطي غير شوية من الشيك: واش خاص البنك يخلصني داكشي لي كاين؟",
+  "en": "The provision covers only part of the cheque: must the bank pay me what there is?"
+ },
+ "8748": {
+  "ar": "الاحتجاج: ما هو، ومن يقوم به، وفي أي أجل؟",
+  "dar": "الاحتجاج: شنو هو، وشكون كيديرو، وفي شحال ديال الوقت؟",
+  "en": "The protest: what is it, who draws it up, and within what time limit?"
+ },
+ "8749": {
+  "ar": "بعد الاحتجاج، من يجب علي إشعاره، وفي أي أجل؟",
+  "dar": "من بعد الاحتجاج، شكون خاصني نعلم، وفي شحال ديال الوقت؟",
+  "en": "After the protest, whom must I notify, and within what time limit?"
+ },
+ "8750": {
+  "ar": "ماذا يمكنني أن أطالب به الساحب والمظهرين عندما لا يؤدى الشيك؟",
+  "dar": "شنو يمكنني نطالب به الساحب والمظهرين ملي الشيك ما كيتخلصش؟",
+  "en": "What can I claim from the drawer and the endorsers when the cheque is not paid?"
+ },
+ "8751": {
+  "ar": "هل يمكنني حجز أموال الساحب بمجرد تحرير الاحتجاج؟",
+  "dar": "واش يمكنني نحجز على أموال الساحب غير يتحرر الاحتجاج؟",
+  "en": "Can I have the drawer's assets seized as soon as the protest is drawn up?"
+ },
+ "8752": {
+  "ar": "كم لدي من الوقت لرفع دعوى بعد شيك غير مؤدى؟",
+  "dar": "شحال عندي ديال الوقت باش نمشي للمحكمة من بعد شيك ما تخلصش؟",
+  "en": "How long do I have to take legal action after an unpaid cheque?"
+ },
+ "8753": {
+  "ar": "شيكي غير صالح كشيك: هل يمكنني رغم ذلك إثبات ديني به؟",
+  "dar": "الشيك ديالي ما صالحش كشيك: واش نقدر وخا هكاك نثبت به الدين ديالي؟",
+  "en": "My cheque is not valid as a cheque: can I still prove my debt with it?"
+ },
+ "8754": {
+  "ar": "قدمت شيكي متأخرا: ماذا أخسر؟",
+  "dar": "قدمت الشيك ديالي معطل: شنو غادي نخسر؟",
+  "en": "I presented my cheque late: what do I lose?"
+ },
+ "8755": {
+  "ar": "قبل المستفيد شيكي: هل انقضى ديني؟",
+  "dar": "المستفيد قبل الشيك ديالي: واش سالا الدين ديالي؟",
+  "en": "The beneficiary accepted my cheque: is my debt extinguished?"
+ },
+ "8756": {
+  "ar": "أمام أي محكمة تقام الدعوى من أجل شيك غير مؤدى؟",
+  "dar": "قدام أي محكمة كنمشيو على شيك ما تخلصش؟",
+  "en": "Before which court should proceedings be brought for an unpaid cheque?"
+ },
+ "8757": {
+  "ar": "ماذا يحدث عندما يرفض بنكي شيكي لعدم وجود المؤونة؟",
+  "dar": "شنو كيوقع ملي البنك ديالي كيرفض الشيك حيت ما كايناش المؤونة؟",
+  "en": "What happens when my bank refuses my cheque for lack of provision?"
+ },
+ "8758": {
+  "ar": "المنع البنكي، كم يدوم، وما هو الممنوع بالضبط؟",
+  "dar": "المنع البنكي، شحال كيدوم، وشنو هو الممنوع بالضبط؟",
+  "en": "The banking ban: how long does it last, and what exactly is prohibited?"
+ },
+ "8759": {
+  "ar": "هل يجب علي إرجاع دفاتر شيكاتي، وإلى جميع بنوكي؟",
+  "dar": "واش خاصني نرجع دفاتر الشيكات ديالي، ولجميع البنوك ديالي؟",
+  "en": "Must I return my cheque books, and to all my banks?"
+ },
+ "8760": {
+  "ar": "رجعت عدة شيكات لي غير مؤداة في اليوم نفسه: أمر واحد أم عدة أوامر؟",
+  "dar": "رجعو ليا بزاف ديال الشيكات ما تخلصوش في نفس النهار: أمر واحد ولا بزاف ديال الأوامر؟",
+  "en": "Several of my cheques bounced on the same day: one order or several orders?"
+ },
+ "8761": {
+  "ar": "إنه حساب مشترك: هل يتأثر زوجي بشيكي بدون مؤونة؟",
+  "dar": "هذا حساب مشترك: واش الزوج ديالي كيتأثر بالشيك ديالي بلا مؤونة؟",
+  "en": "It is a joint account: is my spouse affected by my cheque without provision?"
+ },
+ "8762": {
+  "ar": "هل يمكن لبنكي أن يرفض تسليمي دفتر شيكات؟",
+  "dar": "واش يقدر البنك ديالي يرفض يعطيني دفتر شيكات؟",
+  "en": "Can my bank refuse to give me a cheque book?"
+ },
+ "8763": {
+  "ar": "هل يجب على بنكي التحقق من تقييدي قبل تسليمي شيكات؟",
+  "dar": "واش خاص البنك ديالي يتحقق من التسجيل ديالي قبل ما يعطيني الشيكات؟",
+  "en": "Must my bank check my listing before giving me cheques?"
+ },
+ "8764": {
+  "ar": "ماذا يخاطر به بنكي إذا سلمني شيكات وأنا ممنوع؟",
+  "dar": "شنو كيخاطر به البنك ديالي إلا عطاني الشيكات وأنا ممنوع؟",
+  "en": "What does my bank risk if it gives me cheques while I am banned?"
+ },
+ "8765": {
+  "ar": "ماذا يخاطر به بنكي إذا رفض الأداء ولدي المؤونة؟",
+  "dar": "شنو كيخاطر به البنك ديالي إلا رفض يخلص وعندي المؤونة؟",
+  "en": "What does my bank risk if it refuses to pay while I have the provision?"
+ },
+ "8766": {
+  "ar": "المنع القضائي: متى تضيفه المحكمة، وماذا يحدث؟",
+  "dar": "المنع القضائي: إمتى كتزيدو المحكمة، وشنو كيوقع؟",
+  "en": "The judicial ban: when does the court add it, and what happens?"
+ },
+ "8767": {
+  "ar": "أصدرت شيكا رغم الأمر أو المنع: ماذا يخاطر به المرء؟",
+  "dar": "خرجت شيك وخا كاين الأمر ولا المنع: شنو كيخاطر به الواحد؟",
+  "en": "I issued a cheque despite the order or the ban: what is risked?"
+ },
+ "8768": {
+  "ar": "كيف تسوى وضعية شيك بدون مؤونة ويرفع المنع البنكي؟",
+  "dar": "كيفاش كتسوى وضعية شيك بلا مؤونة وكيترفع المنع البنكي؟",
+  "en": "How can a cheque without provision be regularised and the banking ban lifted?"
+ },
+ "8769": {
+  "ar": "غرامة التسوية: كم تبلغ، وكيف تحسب؟",
+  "dar": "غرامة التسوية: شحال، وكيفاش كتحسب؟",
+  "en": "The regularisation fine: how much is it, and how is it calculated?"
+ },
+ "8770": {
+  "ar": "أسوي وضعيتي في ظرف 3 أشهر: هل أؤدي الغرامة رغم ذلك؟",
+  "dar": "كنسوي الوضعية في 3 شهور: واش كنخلص الغرامة وخا هكاك؟",
+  "en": "I regularise within 3 months: do I still pay the fine?"
+ },
+ "8771": {
+  "ar": "هل تطبق الغرامة على الشيك كله أم على المكشوف فقط؟",
+  "dar": "واش الغرامة كتطبق على الشيك كامل ولا غير على المكشوف؟",
+  "en": "Does the fine apply to the whole cheque or only to the shortfall?"
+ },
+ "8772": {
+  "ar": "بعد التسوية، هل يرفع المنع فورا؟",
+  "dar": "من بعد التسوية، واش كيترفع المنع دابا نيت؟",
+  "en": "Once regularised, is the ban lifted straight away?"
+ },
+ "8773": {
+  "ar": "بنكي لا يصرح بتسويتي لدى خدمة SCIP: ماذا أفعل؟",
+  "dar": "البنك ديالي ما صرحش بالتسوية ديالي عند خدمة SCIP: شنو ندير؟",
+  "en": "My bank does not report my regularisation to the SCIP: what can I do?"
+ },
+ "8774": {
+  "ar": "هل يمكنني التسوية بعد السنتين المنصوص عليهما في المادة 313؟",
+  "dar": "واش نقدر نسوي الوضعية من بعد عامين لي في المادة 313؟",
+  "en": "Can I regularise after the 2 years provided for in art. 313?"
+ },
+ "8775": {
+  "ar": "تسوية شيكي، هل تمحو أيضا الجانب الجنائي؟",
+  "dar": "تسوية الشيك ديالي، واش كتمحي حتى الجانب الجنائي؟",
+  "en": "Does regularising my cheque also erase the criminal side?"
+ },
+ "8776": {
+  "ar": "ليس لدي المال: هل يمكنني أداء الشيك على دفعات من أجل التسوية؟",
+  "dar": "ما عنديش الفلوس: واش نقدر نخلص الشيك على دفعات باش نسوي الوضعية؟",
+  "en": "I do not have the money: can I pay the cheque in instalments to regularise it?"
+ },
+ "8777": {
+  "ar": "يرفض المستفيد أدائي: ماذا أفعل؟",
+  "dar": "المستفيد كيرفض الخلاص ديالي: شنو ندير؟",
+  "en": "The beneficiary refuses my payment: what can I do?"
+ },
+ "8778": {
+  "ar": "التسوية والتقييد: ماذا يبقى ظاهرا، وكم من الوقت؟",
+  "dar": "التسوية والتسجيل: شنو كيبقى باين، وشحال ديال الوقت؟",
+  "en": "Regularisation and listing: what remains visible, and for how long?"
+ },
+ "8779": {
+  "ar": "هل الشيك بدون مؤونة جنحة، وماذا يخاطر به الساحب؟",
+  "dar": "واش الشيك بلا مؤونة جنحة، وشنو كيخاطر به الساحب؟",
+  "en": "Is a cheque without provision an offence, and what does the drawer risk?"
+ },
+ "8780": {
+  "ar": "التعرض بدون حق على شيكي الخاص: ماذا يخاطر به المرء؟",
+  "dar": "التعرض بلا حق على الشيك ديالي: شنو كيخاطر به الواحد؟",
+  "en": "Stopping payment of my own cheque without right: what is risked?"
+ },
+ "8781": {
+  "ar": "الشيك المزور: التزوير والاستعمال والقبول عن علم؟",
+  "dar": "الشيك المزور: التزوير والاستعمال والقبول ونتا عارف؟",
+  "en": "The forged cheque: forgery, use and knowing acceptance?"
+ },
+ "8782": {
+  "ar": "شيك الضمان: ماذا يخاطر به المرء عند قبوله أو تسليمه؟",
+  "dar": "شيك الضمان: شنو كيخاطر به الواحد ملي كيقبلو ولا كيعطيه؟",
+  "en": "The guarantee cheque: what is risked by accepting it or handing it over?"
+ },
+ "8783": {
+  "ar": "قبل أي متابعة من أجل شيك بدون مؤونة: ما هو إعذار 30 يوما؟",
+  "dar": "قبل أي متابعة على شيك بلا مؤونة: شنو هو إعذار 30 يوم؟",
+  "en": "Before any prosecution for a cheque without provision: what is the 30 day formal notice?"
+ },
+ "8784": {
+  "ar": "أداء الشيك زائد 2 %: هل ينهي المتابعات فعلا؟",
+  "dar": "خلاص الشيك زائد 2 %: واش كيسالي المتابعات بصح؟",
+  "en": "Paying the cheque plus 2 %: does it really end the proceedings?"
+ },
+ "8785": {
+  "ar": "رد الاعتبار القضائي بعد شيك بدون مؤونة: كيف يعمل؟",
+  "dar": "رد الاعتبار القضائي من بعد شيك بلا مؤونة: كيفاش كيخدم؟",
+  "en": "Judicial rehabilitation after a cheque without provision: how does it work?"
+ },
+ "8786": {
+  "ar": "شيك بدون مؤونة بين الزوجين أو داخل الأسرة: هل توجد جنحة؟",
+  "dar": "شيك بلا مؤونة بين الزوجين ولا في العائلة: واش كاينة جنحة؟",
+  "en": "A cheque without provision between spouses or within the family: is there an offence?"
+ },
+ "8787": {
+  "ar": "هل يقول القانون الجنائي الشيء نفسه الذي تقوله مدونة التجارة عن الشيك بدون مؤونة؟",
+  "dar": "واش القانون الجنائي كيقول نفس الشي لي كتقولو مدونة التجارة على الشيك بلا مؤونة؟",
+  "en": "Does the Penal Code say the same thing as the Commercial Code about cheques without provision?"
+ },
+ "8788": {
+  "ar": "هل يمكن للمستفيد أن يتنصب مطالبا بالحق المدني وأن يطلب مبلغ الشيك أمام القضاء الجنائي؟",
+  "dar": "واش يقدر المستفيد يتنصب مطالب بالحق المدني ويطلب مبلغ الشيك قدام القضاء الجنائي؟",
+  "en": "Can the beneficiary join as civil party and claim the cheque amount in the criminal court?"
+ },
+ "8789": {
+  "ar": "هل يمكن الحصول على وقف التنفيذ أو عقوبة بديلة من أجل شيك بدون مؤونة؟",
+  "dar": "واش يمكن يكون وقف التنفيذ ولا عقوبة بديلة على شيك بلا مؤونة؟",
+  "en": "Can a suspended sentence or an alternative penalty be obtained for a cheque without provision?"
+ },
+ "8790": {
+  "ar": "ما هي خدمة SCIP، ملف الشيكات بدون مؤونة؟",
+  "dar": "شنو هي خدمة SCIP، ملف الشيكات بلا مؤونة؟",
+  "en": "What is the SCIP, the file of cheques without provision?"
+ },
+ "8791": {
+  "ar": "من يصرح بالحادث لدى بنك المغرب، وفي أي أجل؟",
+  "dar": "شكون كيصرح بالحادث عند بنك المغرب، وفي شحال ديال الوقت؟",
+  "en": "Who reports the incident to Bank Al-Maghrib, and within what time limit?"
+ },
+ "8792": {
+  "ar": "ماذا يحتوي ملف SCIP عني بالضبط؟",
+  "dar": "شنو فيه ملف SCIP عليا بالضبط؟",
+  "en": "What exactly does the SCIP hold on me?"
+ },
+ "8793": {
+  "ar": "كم من الوقت يبقى حادث غير مسوى ظاهرا في خدمة SCIP؟",
+  "dar": "شحال ديال الوقت كيبقى حادث ما تسواش باين في خدمة SCIP؟",
+  "en": "How long does an unregularised incident remain visible in the SCIP?"
+ },
+ "8794": {
+  "ar": "هل يختفي حادث مسوى من خدمة SCIP؟",
+  "dar": "واش حادث تسوى كيختفي من خدمة SCIP؟",
+  "en": "Does a regularised incident disappear from the SCIP?"
+ },
+ "8795": {
+  "ar": "المنع القضائي: كم من الوقت يبقى في الملف؟",
+  "dar": "المنع القضائي: شحال ديال الوقت كيبقى في الملف؟",
+  "en": "Judicial bans: how long do they remain in the file?"
+ },
+ "8796": {
+  "ar": "ما هي خدمة الشيكات غير الصحيحة؟",
+  "dar": "شنو هي خدمة الشيكات غير الصحيحة؟",
+  "en": "What is the irregular cheques service?"
+ },
+ "8797": {
+  "ar": "مركزية المخاطر: ما هي، وكم من الوقت تبقى قروضي فيها؟",
+  "dar": "مركزية المخاطر: شنو هي، وشحال ديال الوقت كيبقاو الكريديات ديالي فيها؟",
+  "en": "The credit risk register: what is it, and how long do my loans stay in it?"
+ },
+ "8798": {
+  "ar": "كيف أرى ملفي لدى خدمة SCIP ومركزية المخاطر؟",
+  "dar": "كيفاش نشوف الملف ديالي عند خدمة SCIP ومركزية المخاطر؟",
+  "en": "How can I see my file at the SCIP and at the credit risk register?"
+ },
+ "8799": {
+  "ar": "معلومة خاطئة واردة في ملفي: كيف أجعلها تصحح؟",
+  "dar": "معلومة غلاطة كاينة في الملف ديالي: كيفاش نخليها تتصحح؟",
+  "en": "False information appears in my file: how can I have it corrected?"
+ },
+ "8800": {
+  "ar": "هل معطياتي البنكية محمية عندما توجد في هذه الملفات؟",
+  "dar": "واش المعطيات البنكية ديالي محمية ملي كتكون في هاد الملفات؟",
+  "en": "Is my banking data protected when it is in these files?"
+ },
+ "8801": {
+  "ar": "ما هي المديونية المفرطة في المغرب، وهل توجد مسطرة للخواص؟",
+  "dar": "شنو هي المديونية المفرطة في المغرب، وواش كاينة مسطرة للخواص؟",
+  "en": "What is overindebtedness in Morocco, and is there a procedure for individuals?"
+ },
+ "8802": {
+  "ar": "متى أعتبر في حالة تعثر في قرضي؟",
+  "dar": "إمتى كنعتبر متعثر في الكريدي ديالي؟",
+  "en": "When am I considered in default on my loan?"
+ },
+ "8803": {
+  "ar": "ماذا يمكن لبنكي أن يطالب به إذا كنت في حالة تعثر في قرضي؟",
+  "dar": "شنو يقدر البنك ديالي يطالب به إلا كنت متعثر في الكريدي ديالي؟",
+  "en": "What can my bank demand if I am in default on my loan?"
+ },
+ "8804": {
+  "ar": "هل التعويضات التي يطالبني بها بنكي مسقفة؟",
+  "dar": "واش التعويضات لي كيطالبني بها البنك ديالي عندها سقف؟",
+  "en": "Are the charges my bank claims from me capped?"
+ },
+ "8805": {
+  "ar": "هل يجب على بنكي أن يتحرك في أجل من أجل متابعتي؟",
+  "dar": "واش خاص البنك ديالي يتحرك في أجل باش يتابعني؟",
+  "en": "Must my bank act within a time limit to pursue me?"
+ },
+ "8806": {
+  "ar": "هل يمكن للقاضي تعليق أقساط قرضي؟ ما هو أجل الإمهال؟",
+  "dar": "واش يقدر القاضي يوقف أقساط الكريدي ديالي؟ شنو هو أجل الإمهال؟",
+  "en": "Can the judge suspend my loan instalments? What is the grace period?"
+ },
+ "8807": {
+  "ar": "هل يجب على البنك المرور عبر وساطة قبل متابعتي؟",
+  "dar": "واش خاص البنك يدوز من وساطة قبل ما يتابعني؟",
+  "en": "Must the bank go through mediation before pursuing me?"
+ },
+ "8808": {
+  "ar": "هل يمكنني تسديد قرضي مسبقا، بدون تعويض؟",
+  "dar": "واش نقدر نخلص الكريدي ديالي قبل الوقت، بلا تعويض؟",
+  "en": "Can I repay my loan early, without compensation?"
+ },
+ "8809": {
+  "ar": "هل يمكن للقاضي أن يمنحني آجالا لأداء دين عادي، خارج قرض الاستهلاك؟",
+  "dar": "واش يقدر القاضي يعطيني آجال باش نخلص دين عادي، خارج كريدي الاستهلاك؟",
+  "en": "Can the judge give me time to pay an ordinary debt, outside consumer credit?"
+ },
+ "8810": {
+  "ar": "تقادم ديوني: 15 سنة، 5 سنوات أم سنتان؟",
+  "dar": "تقادم الديون ديالي: 15 عام، 5 سنين ولا عامين؟",
+  "en": "Limitation of my debts: 15 years, 5 years or 2 years?"
+ },
+ "8811": {
+  "ar": "أنا تاجر ولم أعد قادرا على الأداء: هل توجد مسطرة لمقاولتي؟",
+  "dar": "أنا تاجر وما بقيتش قادر نخلص: واش كاينة مسطرة للمقاولة ديالي؟",
+  "en": "I am a trader and I can no longer pay: is there a procedure for my business?"
+ },
+ "8812": {
+  "ar": "كيف أتفاوض على إعادة جدولة مع بنكي؟",
+  "dar": "كيفاش نتفاوض على إعادة جدولة مع البنك ديالي؟",
+  "en": "How do I negotiate a rescheduling with my bank?"
+ },
+ "8813": {
+  "ar": "هل يمكن للبنك محو جزء من ديني؟ ما هو الإبراء من الدين؟",
+  "dar": "واش يقدر البنك يمحي شوية من الدين ديالي؟ شنو هو الإبراء من الدين؟",
+  "en": "Can the bank write off part of my debt? What is debt remission?"
+ },
+ "8814": {
+  "ar": "هل يمكنني أداء ديني بشيء آخر غير المال؟ ما هو الوفاء بمقابل؟",
+  "dar": "واش نقدر نخلص الدين ديالي بشي حاجة أخرى من غير الفلوس؟ شنو هو الوفاء بمقابل؟",
+  "en": "Can I pay my debt with something other than money? What is payment in kind?"
+ },
+ "8815": {
+  "ar": "ما هو التجديد: هل يمكنني تعويض دين قديم بدين جديد؟",
+  "dar": "شنو هو التجديد: واش نقدر نبدل دين قديم بدين جديد؟",
+  "en": "What is novation: can I replace an old debt with a new one?"
+ },
+ "8816": {
+  "ar": "هل يمكنني أن أقاص ما لي بما علي؟ ما هي المقاصة؟",
+  "dar": "واش نقدر نواجه داكشي لي عندي عند الناس مع داكشي لي عليا؟ شنو هي المقاصة؟",
+  "en": "Can I set off what I am owed against what I owe? What is set-off?"
+ },
+ "8817": {
+  "ar": "كيف أشتكي لدى بنكي عندما يكون مخطئا؟",
+  "dar": "كيفاش نشتكي عند البنك ديالي ملي كيكون غالط؟",
+  "en": "How do I complain to my bank when it is in the wrong?"
+ },
+ "8818": {
+  "ar": "بنكي لا يجيب: هل يمكنني إحالة الأمر إلى بنك المغرب؟",
+  "dar": "البنك ديالي ما كيجاوبش: واش نقدر نمشي لبنك المغرب؟",
+  "en": "My bank does not reply: can I refer the matter to Bank Al-Maghrib?"
+ },
+ "8819": {
+  "ar": "ما هو الوسيط البنكي، وكيف تتم إحالة الأمر إليه؟",
+  "dar": "شنو هو الوسيط البنكي، وكيفاش كنمشيو عندو؟",
+  "en": "What is the banking mediator, and how is a case referred to it?"
+ },
+ "8820": {
+  "ar": "هل يمكن لجمعيات المستهلكين مساعدتي عندما أكون في مديونية مفرطة؟",
+  "dar": "واش تقدر جمعيات المستهلكين تعاونني ملي كنكون في مديونية مفرطة؟",
+  "en": "Can consumer associations help me when I am overindebted?"
+ },
+ "8821": {
+  "ar": "بنكي يضايقني أو يهددني لأؤدي: ماذا أفعل؟",
+  "dar": "البنك ديالي كيضايقني ولا كيهددني باش نخلص: شنو ندير؟",
+  "en": "My bank harasses or threatens me to make me pay: what can I do?"
+ },
+ "8822": {
+  "ar": "لم أعد قادرا على الأداء إطلاقا: ما هي آخر وسائلي قبل المحكمة؟",
+  "dar": "ما بقيتش قادر نخلص بصفة نهائية: شنو هما آخر الحلول قبل المحكمة؟",
+  "en": "I can no longer pay at all: what are my last remedies before court?"
+ },
+ "8823": {
+  "ar": "أخطأ البنك: صرح بحادث غير موجود. ماذا أفعل؟",
+  "dar": "البنك غلط: صرح بحادث ما كاينش. شنو ندير؟",
+  "en": "The bank made a mistake: it reported an incident that does not exist. What can I do?"
+ },
+ "8824": {
+  "ar": "سرق شيكي: هل أنا مسؤول إذا صرف؟",
+  "dar": "تسرق ليا الشيك: واش أنا مسؤول إلا تصرف؟",
+  "en": "My cheque was stolen: am I liable if it is cashed?"
+ },
+ "8825": {
+  "ar": "قلد توقيعي على شيك: ماذا أفعل؟",
+  "dar": "تقلد التوقيع ديالي على شيك: شنو ندير؟",
+  "en": "My signature was forged on a cheque: what can I do?"
+ },
+ "8826": {
+  "ar": "تعرضت بسبب خلاف تجاري: هل أخطأت؟",
+  "dar": "درت تعرض بسباب خلاف تجاري: واش غلطت؟",
+  "en": "I stopped payment because of a commercial dispute: was I wrong?"
+ },
+ "8827": {
+  "ar": "جعلوني أوقع شيكا على بياض: ماذا يخاطر به المرء؟",
+  "dar": "خلاوني نوقع شيك على بياض: شنو كيخاطر به الواحد؟",
+  "en": "I was made to sign a blank cheque: what is risked?"
+ },
+ "8828": {
+  "ar": "كيف أطعن في أمر بنكي؟",
+  "dar": "كيفاش نطعن في الأمر ديال البنك ديالي؟",
+  "en": "How can I challenge my bank's order?"
+ },
+ "8829": {
+  "ar": "كيف أطعن في منع قضائي من إصدار الشيكات؟",
+  "dar": "كيفاش نطعن في منع قضائي من إصدار الشيكات؟",
+  "en": "How can I challenge a judicial ban on issuing cheques?"
+ },
+ "8830": {
+  "ar": "أدى البنك شيكي رغم تعرضي الصحيح: ماذا أفعل؟",
+  "dar": "البنك خلص الشيك ديالي وخا التعرض ديالي صحيح: شنو ندير؟",
+  "en": "The bank paid my cheque despite my valid stop payment: what can I do?"
+ },
+ "8831": {
+  "ar": "يطالبونني بشيك أديته من قبل: كيف أثبت الأداء؟",
+  "dar": "كيطالبوني بشيك خلصتو من قبل: كيفاش نثبت الخلاص؟",
+  "en": "I am being asked for a cheque I already paid: how do I prove payment?"
+ },
+ "8832": {
+  "ar": "هل يمكن حجز راتبي أو أموالي من أجل ديوني؟",
+  "dar": "واش يمكن يتحجز على الصالير ديالي ولا على الأموال ديالي على الديون ديالي؟",
+  "en": "Can my salary or my assets be seized for my debts?"
+ },
+ "8833": {
+  "ar": "أتلقى استدعاء من النيابة العامة من أجل شيك: ماذا أفعل؟",
+  "dar": "وصلني استدعاء من النيابة العامة على شيك: شنو ندير؟",
+  "en": "I receive a summons from the public prosecutor for a cheque: what should I do?"
+ },
+ "8834": {
+  "ar": "الشيك بالعملات الأجنبية: كيف يؤدى؟",
+  "dar": "الشيك بالعملات الأجنبية: كيفاش كيتخلص؟",
+  "en": "A cheque in foreign currency: how is it paid?"
+ },
+ "8835": {
+  "ar": "شيك صادر في الخارج ومؤدى في المغرب: ما هي القواعد؟",
+  "dar": "شيك تصدر في الخارج وكيتخلص في المغرب: شنو هما القواعد؟",
+  "en": "A cheque issued abroad and payable in Morocco: what are the rules?"
+ },
+ "8836": {
+  "ar": "هل يمكن لقاصر أو فاقد للأهلية إصدار شيك؟",
+  "dar": "واش يقدر قاصر ولا فاقد للأهلية يصدر شيك؟",
+  "en": "Can a minor or a person lacking capacity issue a cheque?"
+ },
+ "8837": {
+  "ar": "هل يمكن توقيع شيك لشخص آخر، بوكالة؟",
+  "dar": "واش يمكن نوقع شيك لشي واحد آخر، بوكالة؟",
+  "en": "Can a cheque be signed for someone else, by power of attorney?"
+ },
+ "8838": {
+  "ar": "ماذا يصبح الشيك عندما يتوفى الساحب؟",
+  "dar": "شنو كيولي الشيك ملي كيموت الساحب؟",
+  "en": "What happens to a cheque when the drawer dies?"
+ },
+ "8839": {
+  "ar": "الشيك والطلاق: ماذا يحدث بين الزوجين السابقين؟",
+  "dar": "الشيك والطلاق: شنو كيوقع بين الزوجين السابقين؟",
+  "en": "Cheques and divorce: what happens between former spouses?"
+ },
+ "8840": {
+  "ar": "أنا مغربي مقيم بالخارج: شيك صادر من الخارج، ماذا يغير ذلك؟",
+  "dar": "أنا مغربي ساكن في الخارج: شيك تصدر من الخارج، شنو كيبدل؟",
+  "en": "I am a Moroccan living abroad: a cheque issued from abroad, what does it change?"
+ },
+ "8841": {
+  "ar": "الأداءات بين التجار التي تفوق 10 000 درهم: هل يجب الأداء بشيك مسطر أو بتحويل؟",
+  "dar": "الخلاص بين التجار لي كثر من 10 000 درهم: واش خاص الخلاص يكون بشيك مسطر ولا بتحويل؟",
+  "en": "Payments between traders over 10 000 DH: must payment be by crossed cheque or by transfer?"
+ },
+ "8842": {
+  "ar": "غرامة 6 % من أجل شيك بدون تاريخ ولا مكان، أو بدون مؤونة: ما هي؟",
+  "dar": "غرامة 6 % على شيك بلا تاريخ بلا مكان، ولا بلا مؤونة: شنو هي؟",
+  "en": "The 6 % fine for a cheque without date or place, or without provision: what is it?"
+ },
+ "8843": {
+  "ar": "شيكي عمره أكثر من سنتين: هل يبقى قابلا للأداء؟",
+  "dar": "الشيك ديالي عندو كثر من عامين: واش باقي قابل للخلاص؟",
+  "en": "My cheque is more than 2 years old: is it still payable?"
+ },
+ "8844": {
+  "ar": "لم يعد لدي دفتر شيكات إطلاقا: كيف أؤدي ديوني؟",
+  "dar": "ما بقى عندي حتى دفتر شيكات: كيفاش نخلص الديون ديالي؟",
+  "en": "I no longer have a cheque book at all: how can I pay my debts?"
+ },
+ "8845": {
+  "ar": "إلغاء التجريم الجزئي للشيك بدون مؤونة: هل ألغى القانون 71-24 السجن؟",
+  "dar": "إلغاء التجريم الجزئي للشيك بلا مؤونة: واش القانون 71-24 حيد الحبس؟",
+  "en": "The partial decriminalisation of cheques without provision: did Law 71-24 abolish prison?"
+ },
+ "8846": {
+  "ar": "المنع البنكي: تدبير حماية أم عقوبة مقنعة؟",
+  "dar": "المنع البنكي: تدبير حماية ولا عقوبة مقنعة؟",
+  "en": "The banking ban: a protective measure or a disguised penalty?"
+ },
+ "8847": {
+  "ar": "خدمة SCIP: 5 سنوات أم 10 سنوات؟ التباين بين القانون وممارسة بنك المغرب",
+  "dar": "خدمة SCIP: 5 سنين ولا 10 سنين؟ الفرق بين القانون والممارسة ديال بنك المغرب",
+  "en": "SCIP: 5 years or 10 years? The divergence between the law and Bank Al-Maghrib practice"
+ },
+ "8848": {
+  "ar": "الشيك، وسيلة أداء أم وسيلة قرض مقنعة؟",
+  "dar": "الشيك، وسيلة خلاص ولا وسيلة كريدي مقنعة؟",
+  "en": "The cheque: a payment instrument or a disguised credit instrument?"
+ },
+ "8849": {
+  "ar": "إعذار 30 يوما مع السوار الإلكتروني: مسطرة أم إكراه؟",
+  "dar": "إعذار 30 يوم مع السوار الإلكتروني: مسطرة ولا إكراه؟",
+  "en": "The 30 day formal notice with an electronic bracelet: procedure or constraint?"
+ },
+ "8850": {
+  "ar": "مديونية الخواص المفرطة: هل تلزم مسطرة جماعية كما في فرنسا؟",
+  "dar": "المديونية المفرطة ديال الخواص: واش خاص مسطرة جماعية بحال في فرنسا؟",
+  "en": "Overindebtedness of individuals: is a collective procedure needed, as in France?"
+ },
+ "8851": {
+  "ar": "تعايش القانون الجنائي (المادتان 543 و544) ومدونة التجارة (المادة 316): أي قانون يطبق؟",
+  "dar": "التعايش ديال القانون الجنائي (المادتين 543 و544) ومدونة التجارة (المادة 316): أي قانون كيتطبق؟",
+  "en": "The coexistence of the Penal Code (art. 543 and 544) and the Commercial Code (art. 316): which law applies?"
+ },
+ "8852": {
+  "ar": "مركزة المعطيات البنكية: حماية القرض أم مراقبة المواطن؟",
+  "dar": "مركزة المعطيات البنكية: حماية الكريدي ولا مراقبة المواطن؟",
+  "en": "The centralisation of banking data: protection of credit or surveillance of the citizen?"
+ }
+}

@@ -1,0 +1,592 @@
+{
+ "6801": {
+  "ar": "ماذا يضمن الفصلان 25 و28 من الدستور؟",
+  "dar": "شنو كيضمنو الفصل 25 والفصل 28 ديال الدستور؟",
+  "en": "What do Articles 25 and 28 of the Constitution guarantee?"
+ },
+ "6802": {
+  "ar": "ماذا ينص عليه القانون رقم 88-13، وماذا تشكل القوانين الثلاثة لقانون الصحافة؟",
+  "dar": "شنو كيقول القانون 88-13، وشنو كيشكلو القوانين الثلاثة ديال قانون الصحافة؟",
+  "en": "What does Law 88-13 say, and what do the three laws of the Press Code form?"
+ },
+ "6803": {
+  "ar": "ماذا غير القانون رقم 88-13 مقارنة بقانون الصحافة القديم لسنة 1958؟",
+  "dar": "شنو بدل القانون 88-13 مقارنة مع قانون الصحافة القديم ديال 1958؟",
+  "en": "What did Law 88-13 change compared with the old Press Code of 1958?"
+ },
+ "6804": {
+  "ar": "هل تعود حرية التعبير إلى الصحافيين وحدهم؟",
+  "dar": "واش حرية التعبير خاصة غير بالصحافيين بوحدهم؟",
+  "en": "Does freedom of expression belong only to journalists?"
+ },
+ "6805": {
+  "ar": "ما هي الرقابة القبلية، وهل هي ممنوعة؟",
+  "dar": "شنو هي الرقابة القبلية، وواش هي ممنوعة؟",
+  "en": "What is prior censorship, and is it prohibited?"
+ },
+ "6806": {
+  "ar": "ما هي حدود حرية الصحافة: النظام العام، الدين، الملكية، الوحدة الترابية؟",
+  "dar": "شنو هي الحدود ديال حرية الصحافة: النظام العام، الدين، الملكية، الوحدة الترابية؟",
+  "en": "What are the limits of press freedom: public order, religion, monarchy, territorial integrity?"
+ },
+ "6807": {
+  "ar": "القذف والسب بواسطة الصحافة: التعريفات، الغرامات، إثبات الحقيقة؟",
+  "dar": "القذف والسب بالصحافة: التعريفات، الغرامات، إثبات الحقيقة؟",
+  "en": "Defamation and insult through the press: definitions, fines, proof of truth?"
+ },
+ "6808": {
+  "ar": "نشر خبر زائف: ما هو، وكم يكلف؟",
+  "dar": "نشر خبر زائف: شنو هو، وشحال كيكلف؟",
+  "en": "Publishing false news: what is it, and how much does it cost?"
+ },
+ "6809": {
+  "ar": "الحياة الخاصة والحق في الصورة: ماذا يمكن لجريدة أو لمواطن أن ينشر عن شخص ما؟",
+  "dar": "الحياة الخاصة والحق في الصورة: شنو تقدر جريدة ولا مواطن تنشر على شي شخص؟",
+  "en": "Privacy and the right to one's image: what can a newspaper or a citizen publish about a person?"
+ },
+ "6810": {
+  "ar": "سرية التحقيق وقرينة البراءة وتقارير المحاكمات: ماذا يمكن للصحافي أن ينشر؟",
+  "dar": "سرية التحقيق وقرينة البراءة وتقارير المحاكمات: شنو يقدر الصحافي ينشر؟",
+  "en": "Secrecy of the investigation, presumption of innocence and trial reports: what can a journalist publish?"
+ },
+ "6811": {
+  "ar": "كيف نميز بين الرأي والمخالفة؟",
+  "dar": "كيفاش نفرقو بين الرأي والمخالفة؟",
+  "en": "How can an opinion be distinguished from an offence?"
+ },
+ "6812": {
+  "ar": "من هو الصحافي المهني بمفهوم القانون رقم 89-13؟",
+  "dar": "شكون هو الصحافي المهني بمفهوم القانون 89-13؟",
+  "en": "Who is a professional journalist within the meaning of Law 89-13?"
+ },
+ "6813": {
+  "ar": "بطاقة الصحافة المهنية: من يسلمها، وبأي شروط، ولأي مدة؟",
+  "dar": "بطاقة الصحافة المهنية: شكون كيسلمها، وبأي شروط، وشحال ديال المدة؟",
+  "en": "The press card: who issues it, under what conditions, and for how long?"
+ },
+ "6814": {
+  "ar": "متى يمكن سحب بطاقة الصحافة المهنية، وماذا يخاطر به من ينتحل صفة صحافي؟",
+  "dar": "إمتى تقدر تتسحب بطاقة الصحافة المهنية، وشنو كيخاطر بيه اللي كيدعي بلي هو صحافي؟",
+  "en": "When can the press card be withdrawn, and what does a person who passes himself off as a journalist risk?"
+ },
+ "6815": {
+  "ar": "الصحافي المتدرب والصحافي الشرفي ومن في حكمهم: ما هي حقوقهم، وما هي بطاقتهم؟",
+  "dar": "الصحافي المتدرب والصحافي الشرفي واللي في حكمهم: شنو هي الحقوق ديالهم، وشنو هي البطاقة ديالهم؟",
+  "en": "The trainee journalist, the honorary journalist and those assimilated to them: what rights, what card?"
+ },
+ "6816": {
+  "ar": "المجلس الوطني للصحافة: ما هو، وماذا يفعل؟",
+  "dar": "المجلس الوطني للصحافة: شنو هو، وشنو كيدير؟",
+  "en": "The National Press Council: what is it, and what does it do?"
+ },
+ "6817": {
+  "ar": "من يتكون منه المجلس الوطني للصحافة، وكيف هو منظم؟",
+  "dar": "مناش كيتكون المجلس الوطني للصحافة، وكيفاش منظم؟",
+  "en": "Who makes up the National Press Council, and how is it organised?"
+ },
+ "6818": {
+  "ar": "حماية المصادر: هل يجب على الصحافي أن يكشف عن مصادره؟",
+  "dar": "حماية المصادر: واش خاص الصحافي يكشف على المصادر ديالو؟",
+  "en": "Protection of sources: must a journalist reveal his sources?"
+ },
+ "6819": {
+  "ar": "السر المهني للصحافي والحق في الحصول على المعلومة: ماذا يمكنه أن يطلب، وماذا يجب عليه أن يكتم؟",
+  "dar": "السر المهني ديال الصحافي والحق في المعلومة: شنو يقدر يطلب، وشنو خاصو يكتم؟",
+  "en": "The journalist's professional secrecy and the right of access to information: what can he ask for, what must he keep silent?"
+ },
+ "6820": {
+  "ar": "ما هي حقوق الصحافي أمام الشرطة والقضاء؟",
+  "dar": "شنو هي الحقوق ديال الصحافي قدام البوليس والقضاء؟",
+  "en": "What are the journalist's rights before the police and the courts?"
+ },
+ "6821": {
+  "ar": "الصحافي الأجير: العقد، فترة الاختبار، شرط الضمير، الفصل، التحكيم؟",
+  "dar": "الصحافي الأجير: العقد، فترة الاختبار، شرط الضمير، الطرد، التحكيم؟",
+  "en": "The salaried journalist: contract, trial period, conscience clause, dismissal, arbitration?"
+ },
+ "6822": {
+  "ar": "الصحافي المستقل (المتعاون بالقطعة) والصحافي المعتمد (المراسل الأجنبي): ما هو وضعهما، وما هي بطاقتهما؟",
+  "dar": "الصحافي المستقل (اللي كيخدم بالقطعة) والصحافي المعتمد (المراسل الأجنبي): شنو هو الوضع ديالهم، وشنو هي البطاقة ديالهم؟",
+  "en": "The independent journalist (freelancer) and the accredited journalist (foreign correspondent): what status, what card?"
+ },
+ "6823": {
+  "ar": "ما هو القذف في القانون المغربي؟",
+  "dar": "شنو هو القذف في القانون المغربي؟",
+  "en": "What is defamation in Moroccan law?"
+ },
+ "6824": {
+  "ar": "القذف أو السب: كيف نفرق بينهما؟",
+  "dar": "القذف ولا السب: كيفاش نفرقو بيناتهم؟",
+  "en": "Defamation or insult: how can the difference be made?"
+ },
+ "6825": {
+  "ar": "ما هي العقوبات على القذف والسب بالصحافة منذ القانون رقم 88-13؟",
+  "dar": "شنو هي العقوبات على القذف والسب بالصحافة من نهار القانون 88-13؟",
+  "en": "What penalties apply to press defamation and insult since Law 88-13?"
+ },
+ "6826": {
+  "ar": "قذف موظف أو وزير أو محكمة أو منتخب: هل العقوبات مختلفة؟",
+  "dar": "قذف موظف ولا وزير ولا محكمة ولا منتخب: واش العقوبات مختلفة؟",
+  "en": "Defaming a civil servant, a minister, a court or an elected official: are the penalties different?"
+ },
+ "6827": {
+  "ar": "إثبات الحقيقة: متى يمكن إثبات أن الواقعة صحيحة؟",
+  "dar": "إثبات الحقيقة: إمتى نقدرو نثبتو بلي الواقعة صحيحة؟",
+  "en": "Proof of truth: when can it be proved that the fact is true?"
+ },
+ "6828": {
+  "ar": "القذف على مواقع التواصل الاجتماعي: هل تسري القواعد نفسها؟",
+  "dar": "القذف في مواقع التواصل الاجتماعي: واش كتسري نفس القواعد؟",
+  "en": "Defamation on social networks: do the same rules apply?"
+ },
+ "6829": {
+  "ar": "حق الرد: من يمكنه ممارسته وكيف؟",
+  "dar": "حق الرد: شكون يقدر يستعملو وكيفاش؟",
+  "en": "The right of reply: who can exercise it and how?"
+ },
+ "6830": {
+  "ar": "حق التصحيح: ما الفرق بينه وبين حق الرد؟",
+  "dar": "حق التصحيح: شنو الفرق بينو وبين حق الرد؟",
+  "en": "The right of rectification: how does it differ from the right of reply?"
+ },
+ "6831": {
+  "ar": "الآجال: التقادم والشكاية والدعوى المدنية في القذف بالصحافة؟",
+  "dar": "الآجال: التقادم والشكاية والدعوى المدنية في القذف بالصحافة؟",
+  "en": "Time limits: limitation, complaint and civil action in press defamation?"
+ },
+ "6832": {
+  "ar": "القذف ضد امرأة بسبب جنسها، والوشاية الكاذبة: جاران لا ينبغي الخلط بينهما؟",
+  "dar": "القذف ضد مرا بسبب الجنس ديالها، والوشاية الكاذبة: جوج جيران ما خاصناش نخلطو بيناتهم؟",
+  "en": "Defamation against a woman because of her sex, and false denunciation: two neighbours not to be confused?"
+ },
+ "6833": {
+  "ar": "ماذا تفعل إذا تعرضت للقذف: الخطوات والأدلة والشكاية؟",
+  "dar": "شنو تدير إلا تقذفتي: الخطوات والأدلة والشكاية؟",
+  "en": "What to do if you are defamed: steps, evidence and complaint?"
+ },
+ "6834": {
+  "ar": "ما يحميه الفصل 24 من الدستور: الحياة الخاصة والمسكن والمراسلات",
+  "dar": "شنو كيحمي الفصل 24 ديال الدستور: الحياة الخاصة والدار والمراسلات",
+  "en": "What Article 24 of the Constitution protects: privacy, the home, correspondence"
+ },
+ "6835": {
+  "ar": "تصوير شخص بالفيديو أو بالصورة في مكان خاص دون موافقته",
+  "dar": "تصوير شي شخص بالفيديو ولا بالتصاور في بلاصة خاصة بلا الموافقة ديالو",
+  "en": "Filming or photographing someone in a private place without his consent"
+ },
+ "6836": {
+  "ar": "نشر هذه الصور أو هذه الأقوال الخاصة: التركيب والادعاءات الكاذبة",
+  "dar": "نشر هاد التصاور ولا هاد الهضرة الخاصة: التركيب والادعاءات الكاذبة",
+  "en": "Disseminating these private images or words: montage and false allegations"
+ },
+ "6837": {
+  "ar": "العقوبات المشددة: العود، قريب الضحية، المرأة، القاصر",
+  "dar": "العقوبات المشددة: العود، قريب الضحية، المرا، القاصر",
+  "en": "Aggravated penalties: repeat offence, relative of the victim, woman, minor"
+ },
+ "6838": {
+  "ar": "التصوير في مكان عمومي: عون أثناء مزاولة مهامه، مواطن عادي، تظاهرة",
+  "dar": "التصوير في بلاصة عمومية: عون وهو خدام، مواطن عادي، مظاهرة",
+  "en": "Filming in a public place: an officer on duty, an ordinary citizen, a demonstration"
+ },
+ "6839": {
+  "ar": "حق الطفل في الصورة",
+  "dar": "حق الدرّي في الصورة",
+  "en": "A child's right to his image"
+ },
+ "6840": {
+  "ar": "نشر اسم أو صورة قاصر ضحية أو متابع",
+  "dar": "نشر الاسم ولا التصويرة ديال قاصر ضحية ولا متابع",
+  "en": "Publishing the name or photo of a minor who is a victim or is being prosecuted"
+ },
+ "6841": {
+  "ar": "الحياة الخاصة للشخصيات العمومية: أين يقع الحد؟",
+  "dar": "الحياة الخاصة ديال الشخصيات العمومية: فين كاين الحد؟",
+  "en": "The private life of public figures: where is the limit?"
+ },
+ "6842": {
+  "ar": "التسجيلات الصوتية والمرئية كأدلة: ما هي قيمتها أمام القاضي؟",
+  "dar": "التسجيلات الصوتية والفيديو كأدلة: شنو هي القيمة ديالهم قدام القاضي؟",
+  "en": "Audio and video recordings as evidence: what weight do they carry before the judge?"
+ },
+ "6843": {
+  "ar": "حذف منشور يمس الحياة الخاصة أو الصورة: من نراجع، وما هي المسطرة؟",
+  "dar": "حذف منشور كيمس الحياة الخاصة ولا الصورة: شكون نمشيو عندو، وشنو هي المسطرة؟",
+  "en": "Having a publication that infringes privacy or image removed: whom to apply to, what procedure?"
+ },
+ "6844": {
+  "ar": "المساس بالحياة الخاصة بواسطة الصحافة: المادة 89 من القانون رقم 88-13 والتعويض",
+  "dar": "المساس بالحياة الخاصة بالصحافة: المادة 89 ديال القانون 88-13 والتعويض",
+  "en": "Infringement of privacy by the press: Article 89 of Law 88-13 and compensation"
+ },
+ "6845": {
+  "ar": "ماذا يمكنني أن أنشر على مواقع التواصل الاجتماعي، وماذا يعاقب عليه؟",
+  "dar": "شنو نقدر ننشر في مواقع التواصل الاجتماعي، وشنو اللي كيتعاقب عليه؟",
+  "en": "What can I publish on social networks, and what is punishable?"
+ },
+ "6846": {
+  "ar": "ما هو الخبر الزائف (الأخبار الكاذبة)، وما هو النص الذي يعاقب عليه؟",
+  "dar": "شنو هو الخبر الزائف (الأخبار الكاذبة)، وشنو هو النص اللي كيعاقب عليه؟",
+  "en": "What is false news (fake news), and what text punishes it?"
+ },
+ "6847": {
+  "ar": "الأخبار الزائفة في فترة الانتخابات: هل يوجد قانون خاص؟",
+  "dar": "الأخبار الزائفة في فترة الانتخابات: واش كاين قانون خاص؟",
+  "en": "False news during elections: is there a special law?"
+ },
+ "6848": {
+  "ar": "الكراهية على الإنترنت والتحريض: ما هي المواد، وما هي العقوبات؟",
+  "dar": "الكراهية في الإنترنت والتحريض: شنو هي المواد، وشنو هي العقوبات؟",
+  "en": "Online hate and incitement: which articles, which penalties?"
+ },
+ "6849": {
+  "ar": "السب والقذف على الإنترنت: هل تسري القواعد نفسها كما في الصحافة؟",
+  "dar": "السب والقذف في الإنترنت: واش كتسري نفس القواعد بحال في الصحافة؟",
+  "en": "Insult and defamation online: do the same rules apply as in the press?"
+ },
+ "6850": {
+  "ar": "إذا شاركت منشورا غير مشروع، فهل أكون معرضا للعقاب؟",
+  "dar": "إلا بارتاجيت منشور ماشي قانوني، واش نقدر نتعاقب؟",
+  "en": "If I share an unlawful publication, am I punishable?"
+ },
+ "6851": {
+  "ar": "في مجموعة واتساب أو منتدى، هل يكون المشرف مسؤولا؟",
+  "dar": "في مجموعة واتساب ولا منتدى، واش المشرف مسؤول؟",
+  "en": "In a WhatsApp group or a forum, is the administrator liable?"
+ },
+ "6852": {
+  "ar": "كيف نبلغ عن محتوى غير مشروع: المنصة، الشرطة، القضاء؟",
+  "dar": "كيفاش نبلغو على محتوى ماشي قانوني: المنصة، البوليس، القضاء؟",
+  "en": "How to report unlawful content: platform, police, courts?"
+ },
+ "6853": {
+  "ar": "هل يمكن للسلطات حذف حساب أو منشور؟",
+  "dar": "واش السلطات تقدر تحذف حساب ولا منشور؟",
+  "en": "Can the authorities delete an account or a publication?"
+ },
+ "6854": {
+  "ar": "إخفاء الهوية والحسابات الوهمية: هل هو ممنوع؟",
+  "dar": "إخفاء الهوية والحسابات الوهمية: واش ممنوع؟",
+  "en": "Anonymity and fake accounts: is it prohibited?"
+ },
+ "6855": {
+  "ar": "المؤثرون والإشهار المقنع: ما هي القواعد؟",
+  "dar": "المؤثرين والإشهار المقنع: شنو هي القواعد؟",
+  "en": "Influencers and disguised advertising: what are the rules?"
+ },
+ "6856": {
+  "ar": "ما هي الهيئة العليا للاتصال السمعي البصري؟",
+  "dar": "شنو هي الهيئة العليا للاتصال السمعي البصري؟",
+  "en": "What is the HACA?"
+ },
+ "6857": {
+  "ar": "من يتكون منه المجلس الأعلى للهيئة العليا للاتصال السمعي البصري، وكيف تضمن استقلاليته؟",
+  "dar": "مناش كيتكون المجلس الأعلى ديال الهيئة العليا للاتصال السمعي البصري، وكيفاش كتضمن الاستقلالية ديالو؟",
+  "en": "Who makes up the Higher Council of the HACA, and how is its independence guaranteed?"
+ },
+ "6858": {
+  "ar": "ما هو دور الهيئة العليا للاتصال السمعي البصري: التراخيص، الرخص، دفاتر التحملات؟",
+  "dar": "شنو هو الدور ديال الهيئة العليا للاتصال السمعي البصري: التراخيص، الرخص، دفاتر التحملات؟",
+  "en": "What is the role of the HACA: authorisations, licences, specifications?"
+ },
+ "6859": {
+  "ar": "تراقب الهيئة العليا للاتصال السمعي البصري البرامج وتضمن التعددية: كيف؟",
+  "dar": "الهيئة العليا للاتصال السمعي البصري كتراقب البرامج وكتضمن التعددية: كيفاش؟",
+  "en": "The HACA monitors programmes and guarantees pluralism: how?"
+ },
+ "6860": {
+  "ar": "ما هي العقوبات التي يمكن للهيئة العليا للاتصال السمعي البصري أن تفرضها؟",
+  "dar": "شنو هي العقوبات اللي تقدر الهيئة العليا للاتصال السمعي البصري تفرضها؟",
+  "en": "What sanctions can the HACA impose?"
+ },
+ "6861": {
+  "ar": "كيف نطعن في قرار للهيئة العليا للاتصال السمعي البصري: الطعن، الآجال، المحكمة المختصة؟",
+  "dar": "كيفاش نطعنو في قرار ديال الهيئة العليا للاتصال السمعي البصري: الطعن، الآجال، المحكمة المختصة؟",
+  "en": "How to challenge a HACA decision: appeal, time limits, competent court?"
+ },
+ "6862": {
+  "ar": "من ينظم القنوات العمومية والقنوات الخاصة؟",
+  "dar": "شكون كينظم القنوات العمومية والقنوات الخاصة؟",
+  "en": "Who regulates public channels and private channels?"
+ },
+ "6863": {
+  "ar": "الحصص واللغة والمحتوى: ماذا يجب على القنوات احترامه؟",
+  "dar": "الحصص واللغة والمحتوى: شنو خاص القنوات يحترمو؟",
+  "en": "Quotas, language and content: what must channels comply with?"
+ },
+ "6864": {
+  "ar": "هل تخضع الإذاعات والتلفزات على الإنترنت لتنظيم الهيئة العليا للاتصال السمعي البصري؟",
+  "dar": "واش الإذاعات والتلفزات في الإنترنت خاضعين لتنظيم الهيئة العليا للاتصال السمعي البصري؟",
+  "en": "Are online radio and television regulated by the HACA?"
+ },
+ "6865": {
+  "ar": "كيف يحمى القاصرون في التلفزة: علامات التصنيف العمري والتوقيت؟",
+  "dar": "كيفاش كيتحماو القاصرين في التلفزة: علامات التصنيف العمري والتوقيت؟",
+  "en": "How are minors protected on television: age-rating signs and scheduling?"
+ },
+ "6866": {
+  "ar": "كيف نراجع الهيئة العليا للاتصال السمعي البصري عندما لا تحترم قناة أو إذاعة القواعد؟",
+  "dar": "كيفاش نمشيو عند الهيئة العليا للاتصال السمعي البصري ملي قناة ولا إذاعة ما كتحترمش القواعد؟",
+  "en": "How to refer a matter to the HACA when a channel or radio station does not respect the rules?"
+ },
+ "6867": {
+  "ar": "كيف ننشئ جريدة ورقية في المغرب: تصريح أم ترخيص؟",
+  "dar": "كيفاش نديرو جريدة ورقية في المغرب: تصريح ولا ترخيص؟",
+  "en": "How to create a print newspaper in Morocco: declaration or authorisation?"
+ },
+ "6868": {
+  "ar": "كيف ننشئ موقعا إخباريا على الإنترنت: هل تسري القواعد نفسها كما على الجريدة الورقية؟",
+  "dar": "كيفاش نديرو موقع إخباري في الإنترنت: واش كتسري نفس القواعد بحال الجريدة الورقية؟",
+  "en": "How to create an online news site: do the same rules apply as for a print newspaper?"
+ },
+ "6869": {
+  "ar": "من هو مدير النشر، وما هي الشروط التي يجب أن تتوفر فيه؟",
+  "dar": "شكون هو مدير النشر، وشنو هي الشروط اللي خاص تكون عندو؟",
+  "en": "Who is the publication director, and what conditions must he meet?"
+ },
+ "6870": {
+  "ar": "من يتحمل مسؤولية ما تنشره الجريدة: المدير، الناشر، الصحافي؟",
+  "dar": "شكون مسؤول على داكشي اللي كتنشرو الجريدة: المدير، الناشر، الصحافي؟",
+  "en": "Who is liable for what a newspaper publishes: the director, the publisher, the journalist?"
+ },
+ "6871": {
+  "ar": "ما هي البيانات الإلزامية التي يجب أن تظهر على الجريدة أو الموقع الإخباري؟",
+  "dar": "شنو هي البيانات الإلزامية اللي خاص تبان في الجريدة ولا الموقع الإخباري؟",
+  "en": "What mandatory information must appear in a newspaper or on a news site?"
+ },
+ "6872": {
+  "ar": "ما هو الإيداع القانوني، ولمن يجب تسليم نسخ من الجريدة؟",
+  "dar": "شنو هو الإيداع القانوني، ولمن خاصنا نعطيو نسخ من الجريدة؟",
+  "en": "What is legal deposit, and to whom must copies of the newspaper be delivered?"
+ },
+ "6873": {
+  "ar": "كيف توزع الجرائد وتباع: الأكشاك، الاشتراكات، البيع المتجول؟",
+  "dar": "كيفاش كتوزع الجرائد وكتباع: الأكشاك، الاشتراكات، البيع المتجول؟",
+  "en": "How are newspapers distributed and sold: kiosks, subscriptions, hawking?"
+ },
+ "6874": {
+  "ar": "هل تخضع الصحافة الإلكترونية للقواعد نفسها كما الصحافة المكتوبة؟",
+  "dar": "واش الصحافة الإلكترونية خاضعة لنفس القواعد بحال الصحافة المكتوبة؟",
+  "en": "Does online press follow the same rules as print press?"
+ },
+ "6875": {
+  "ar": "هل المدونة أو الموقع الشخصي يعد صحافة؟",
+  "dar": "واش المدونة ولا الموقع الشخصي كيتعتبر صحافة؟",
+  "en": "Is a blog or a personal site press?"
+ },
+ "6876": {
+  "ar": "ما هي قواعد الإشهار في الصحافة؟",
+  "dar": "شنو هي القواعد ديال الإشهار في الصحافة؟",
+  "en": "What are the rules on advertising in the press?"
+ },
+ "6877": {
+  "ar": "من يمكنه إغلاق جريدة أو توقيفها، ولأي أسباب؟",
+  "dar": "شكون يقدر يسد جريدة ولا يوقفها، وبأي أسباب؟",
+  "en": "Who can close or suspend a newspaper, and on what grounds?"
+ },
+ "6878": {
+  "ar": "ماذا ينص عليه الفصل 29 من الدستور بشأن الاجتماع والتظاهر؟",
+  "dar": "شنو كيقول الفصل 29 ديال الدستور على الاجتماع والتظاهر؟",
+  "en": "What does Article 29 of the Constitution say about assembly and demonstration?"
+ },
+ "6879": {
+  "ar": "كيف نصرح بتظاهرة: الأجل، لمن، وماذا يجب أن نكتب؟",
+  "dar": "كيفاش نصرحو بمظاهرة: الأجل، لمن، وشنو خاصنا نكتبو؟",
+  "en": "How to declare a demonstration: deadline, to whom, and what must be written?"
+ },
+ "6880": {
+  "ar": "من يمكنه منع تظاهرة، ولأي أسباب، وكيف نطعن؟",
+  "dar": "شكون يقدر يمنع مظاهرة، وبأي أسباب، وكيفاش نطعنو؟",
+  "en": "Who can ban a demonstration, on what grounds, and how can it be challenged?"
+ },
+ "6881": {
+  "ar": "ماذا نخاطر به إذا تظاهرنا دون تصريح، أو رغم المنع؟",
+  "dar": "شنو كنخاطرو بيه إلا تظاهرنا بلا تصريح، ولا رغم المنع؟",
+  "en": "What do we risk if we demonstrate without a declaration, or despite a ban?"
+ },
+ "6882": {
+  "ar": "هل يمكن تصوير تظاهرة بالفيديو أو بالصورة: الصحافي والمواطن العادي؟",
+  "dar": "واش نقدرو نصورو مظاهرة بالفيديو ولا بالتصاور: الصحافي والمواطن العادي؟",
+  "en": "Can a demonstration be filmed and photographed: journalist and ordinary citizen?"
+ },
+ "6883": {
+  "ar": "ما هي حقوق المتظاهر أمام الشرطة؟",
+  "dar": "شنو هي الحقوق ديال المتظاهر قدام البوليس؟",
+  "en": "What are the demonstrator's rights before the police?"
+ },
+ "6884": {
+  "ar": "هل يمكننا الاجتماع بحرية في المنزل أو في قاعة، دون تصريح؟",
+  "dar": "واش نقدرو نجتمعو بحرية في الدار ولا في قاعة، بلا تصريح؟",
+  "en": "Can we meet freely at home or in a hall, without a declaration?"
+ },
+ "6885": {
+  "ar": "ما هي العريضة الموجهة إلى السلطات العمومية، وكيف نودعها؟",
+  "dar": "شنو هي العريضة للسلطات العمومية، وكيفاش نحطوها؟",
+  "en": "What is a petition to the public authorities, and how is one filed?"
+ },
+ "6886": {
+  "ar": "ما هو الملتمس في مجال التشريع، وكيف نودعه؟",
+  "dar": "شنو هو الملتمس في مجال التشريع، وكيفاش نحطوه؟",
+  "en": "What is a legislative motion, and how is one filed?"
+ },
+ "6887": {
+  "ar": "ماذا يحدث بعد إيداع عريضة أو ملتمس، وإذا رفض؟",
+  "dar": "شنو كيوقع من بعد ما كنحطو عريضة ولا ملتمس، وإلا ترفض؟",
+  "en": "What happens after a petition or a motion is filed, and if it is rejected?"
+ },
+ "6888": {
+  "ar": "ماذا يجب أن نتذكر من الكتلتين G وH، وماذا سيعالج مجال الحريات العمومية؟",
+  "dar": "شنو خاصنا نتفكرو من الكتلتين G وH، وشنو غادي يعالج مجال الحريات العمومية؟",
+  "en": "What should be remembered from blocks G and H, and what will the Public Freedoms domain cover?"
+ },
+ "6889": {
+  "ar": "تعرضت للقذف في وسيلة إعلام: ما هي سبل الانتصاف المتاحة لي، باختصار؟",
+  "dar": "تقذفت في وسيلة إعلام: شنو هي الطرق اللي عندي، باختصار؟",
+  "en": "I was defamed in a media outlet: what are my remedies, in summary?"
+ },
+ "6890": {
+  "ar": "كيف أقدم شكاية جنائية من أجل القذف بواسطة الصحافة؟",
+  "dar": "كيفاش ندير شكاية جنائية على القذف بالصحافة؟",
+  "en": "How to file a criminal complaint for defamation through the press?"
+ },
+ "6891": {
+  "ar": "كيف أطلب التعويض من وسيلة إعلام أمام المحكمة المدنية؟",
+  "dar": "كيفاش نطلب التعويض من وسيلة إعلام قدام المحكمة المدنية؟",
+  "en": "How to claim compensation from a media outlet before the civil court?"
+ },
+ "6892": {
+  "ar": "ما هو حق الرد وحق التصحيح، وكيف نمارسهما؟",
+  "dar": "شنو هو حق الرد وحق التصحيح، وكيفاش نمارسوهم؟",
+  "en": "What are the right of reply and the right of rectification, and how are they exercised?"
+ },
+ "6893": {
+  "ar": "ما هي الآجال التي يجب احترامها: الشكاية، التقادم، حق الرد؟",
+  "dar": "شنو هي الآجال اللي خاصنا نحترمو: الشكاية، التقادم، حق الرد؟",
+  "en": "What time limits must be respected: complaint, limitation, right of reply?"
+ },
+ "6894": {
+  "ar": "ما هي المحكمة المختصة: المدنية، الجنائية، قضاء القرب؟",
+  "dar": "شنو هي المحكمة المختصة: المدنية، الجنائية، قضاء القرب؟",
+  "en": "Which court has jurisdiction: civil, criminal, proximity court?"
+ },
+ "6895": {
+  "ar": "ما هي الأدلة التي يجب جمعها ضد وسيلة إعلام: لقطات الشاشة، التسجيلات، الشهود، محضر معاينة المفوض القضائي؟",
+  "dar": "شنو هي الأدلة اللي خاصنا نجمعو ضد وسيلة إعلام: لقطات الشاشة، التسجيلات، الشهود، محضر معاينة المفوض القضائي؟",
+  "en": "What evidence should be gathered against a media outlet: screenshots, recordings, witnesses, bailiff's report?"
+ },
+ "6896": {
+  "ar": "التعويض عن الضرر ضد وسيلة إعلام: كيف يحسب المبلغ؟",
+  "dar": "التعويض على الضرر ضد وسيلة إعلام: كيفاش كيتحسب المبلغ؟",
+  "en": "Damages against a media outlet: how is the amount calculated?"
+ },
+ "6897": {
+  "ar": "كيف نجعل منشورا يحذف بقرار قضائي؟",
+  "dar": "كيفاش نخليو منشور يتحذف بقرار ديال القضاء؟",
+  "en": "How to have a publication removed by a court decision?"
+ },
+ "6898": {
+  "ar": "كيف نطعن في قرار للهيئة العليا للاتصال السمعي البصري؟",
+  "dar": "كيفاش نطعنو في قرار ديال الهيئة العليا للاتصال السمعي البصري؟",
+  "en": "How to challenge a HACA decision?"
+ },
+ "6899": {
+  "ar": "المساعدة القضائية، الوساطة مع وسيلة إعلام، جمعيات الدفاع عن الصحافة: من يمكنه مساعدتي إذا لم تكن لدي الإمكانيات؟",
+  "dar": "المساعدة القضائية، الوساطة مع وسيلة إعلام، جمعيات الدفاع على الصحافة: شكون يقدر يعاوني إلا ما عنديش الإمكانيات؟",
+  "en": "Legal aid, mediation with a media outlet, press defence associations: who can help me if I do not have the means?"
+ },
+ "6900": {
+  "ar": "هل يمكن نشر اسم طفل أو صورته في وسيلة إعلام؟",
+  "dar": "واش نقدرو ننشرو الاسم ولا التصويرة ديال درّي في وسيلة إعلام؟",
+  "en": "Can a child's name or photo be published in a media outlet?"
+ },
+ "6901": {
+  "ar": "هل يمكن نشر هوية طفل ضحية مخالفة؟",
+  "dar": "واش نقدرو ننشرو الهوية ديال درّي ضحية مخالفة؟",
+  "en": "Can the identity of a child who is the victim of an offence be published?"
+ },
+ "6902": {
+  "ar": "الانتخابات ووسائل الإعلام: كيف يوزع الحيز الزمني للبث بين المرشحين؟",
+  "dar": "الانتخابات ووسائل الإعلام: كيفاش كيتوزع وقت البث بين المرشحين؟",
+  "en": "Elections and media: how is airtime allocated among candidates?"
+ },
+ "6903": {
+  "ar": "الانتخابات ووسائل الإعلام: استطلاعات الرأي، فترة الصمت الانتخابي والمعلومات الزائفة؟",
+  "dar": "الانتخابات ووسائل الإعلام: استطلاعات الرأي، فترة الصمت الانتخابي والمعلومات الزائفة؟",
+  "en": "Elections and media: opinion polls, silence period and false information?"
+ },
+ "6904": {
+  "ar": "الإشهار الكاذب في الصحافة: ماذا يقول القانون؟",
+  "dar": "الإشهار الكاذب في الصحافة: شنو كيقول القانون؟",
+  "en": "Misleading advertising in the press: what does the law say?"
+ },
+ "6905": {
+  "ar": "الإشهار المقارن والرعاية: ما هي القواعد؟",
+  "dar": "الإشهار المقارن والرعاية: شنو هي القواعد؟",
+  "en": "Comparative advertising and sponsorship: what are the rules?"
+ },
+ "6906": {
+  "ar": "الصحافي الأجنبي في المغرب: الاعتماد، بطاقة الصحافة المهنية، شروط العمل؟",
+  "dar": "الصحافي الأجنبي في المغرب: الاعتماد، بطاقة الصحافة المهنية، شروط الخدمة؟",
+  "en": "Foreign journalist in Morocco: accreditation, press card, working conditions?"
+ },
+ "6907": {
+  "ar": "وسائل الإعلام الأجنبية المبثوثة في المغرب: ما هي القواعد؟",
+  "dar": "وسائل الإعلام الأجنبية اللي كتبث في المغرب: شنو هي القواعد؟",
+  "en": "Foreign media broadcast in Morocco: what are the rules?"
+ },
+ "6908": {
+  "ar": "الصحافة الساخرة والكاريكاتير: إلى أي حد يمكن الذهاب؟",
+  "dar": "الصحافة الساخرة والكاريكاتير: حتى لفين نقدرو نمشيو؟",
+  "en": "Satirical press and caricature: how far can one go?"
+ },
+ "6909": {
+  "ar": "المبلغ عن المخالفات في وسائل الإعلام: من يحمي مصادري وتبليغي؟",
+  "dar": "المبلغ على المخالفات في وسائل الإعلام: شكون كيحمي المصادر ديالي والتبليغ ديالي؟",
+  "en": "Whistleblower in the media: who protects my sources and my report?"
+ },
+ "6910": {
+  "ar": "أرشيف الصحافة والحق في النسيان: هل يمكن محو مقال قديم؟",
+  "dar": "أرشيف الصحافة والحق في النسيان: واش نقدرو نمسحو مقال قديم؟",
+  "en": "Press archives and the right to be forgotten: can an old article be erased?"
+ },
+ "6911": {
+  "ar": "إلغاء عقوبات الحبس على جنح الصحافة: تقدم أم إفلات من العقاب؟",
+  "dar": "حذف عقوبات الحبس على جنح الصحافة: تقدم ولا إفلات من العقاب؟",
+  "en": "Abolishing prison sentences for press offences: progress or impunity?"
+ },
+ "6912": {
+  "ar": "هل يجب أن يكون سر المصادر مطلقا؟",
+  "dar": "واش خاص سر المصادر يكون مطلق؟",
+  "en": "Should the secrecy of sources be absolute?"
+ },
+ "6913": {
+  "ar": "القذف: هل يجب أن يعفي إثبات الحقيقة دائما من المسؤولية؟",
+  "dar": "القذف: واش خاص إثبات الحقيقة يعفي ديما من المسؤولية؟",
+  "en": "Defamation: should proof of truth always exonerate?"
+ },
+ "6914": {
+  "ar": "هل يجب تنظيم مواقع التواصل الاجتماعي كما تنظم الصحافة؟",
+  "dar": "واش خاص مواقع التواصل الاجتماعي تنظم بحال الصحافة؟",
+  "en": "Should social networks be regulated like the press?"
+ },
+ "6915": {
+  "ar": "الهيئة العليا للاتصال السمعي البصري: منظم مستقل أم ذراع للدولة؟",
+  "dar": "الهيئة العليا للاتصال السمعي البصري: منظم مستقل ولا ذراع ديال الدولة؟",
+  "en": "The HACA: independent regulator or arm of the State?"
+ },
+ "6916": {
+  "ar": "هل يلزم قانون عام لحماية المبلغين عن المخالفات؟",
+  "dar": "واش خاص قانون عام لحماية المبلغين على المخالفات؟",
+  "en": "Is a general law on whistleblowers needed?"
+ },
+ "6917": {
+  "ar": "حرية التعبير في فترة الانتخابات: مساواة أم رقابة؟",
+  "dar": "حرية التعبير في فترة الانتخابات: مساواة ولا رقابة؟",
+  "en": "Freedom of expression during elections: equality or censorship?"
+ },
+ "6918": {
+  "ar": "هل يوجد الحق في النسيان في المغرب، وهل يجب إحداثه؟",
+  "dar": "واش كاين الحق في النسيان في المغرب، وواش خاصنا نحدثوه؟",
+  "en": "Does the right to be forgotten exist in Morocco, and should it be created?"
+ }
+}

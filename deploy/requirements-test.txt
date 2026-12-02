@@ -1,0 +1,9 @@
+# Dependances de l'environnement de test PythonAnywhere.
+# PostgreSQL n'est pas installe : le test utilise SQLite nettoyee.
+Django==5.1.15
+Pillow==11.0.0
+arabic-reshaper==3.0.0
+python-bidi==0.6.12
+pypdf==5.1.0
+qrcode==8.2
+reportlab==4.2.5

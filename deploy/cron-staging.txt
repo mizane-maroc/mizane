@@ -1,0 +1,20 @@
+# Taches planifiees du staging Mizane (Genious, VPS Maroc).
+# Installation : sudo crontab -u mizane -e, puis coller ces lignes.
+# Le fuseau horaire du serveur doit etre Africa/Casablanca
+# (timedatectl set-timezone Africa/Casablanca) pour que les heures
+# ci-dessous correspondent a l'heure du Maroc.
+#
+# Les variables d'environnement sont chargees depuis /srv/mizane/.env
+# a chaque execution. Les sorties vont dans /var/log/mizane/cron.log.
+
+# Compteur F8 (72h, rappels a 24h et 48h) et cycle pilote (J23, J27,
+# J29, expiration) : au moins une fois par heure, pour que les
+# echeances soient respectees a l'heure pres.
+0 * * * * cd /srv/mizane/plateforme && set -a && . /srv/mizane/.env && set +a && /srv/mizane/venv/bin/python manage.py run_cron_f8_pilote >> /var/log/mizane/cron.log 2>&1
+
+# Rappel J-3 des paiements en especes : une fois par jour, a 8h.
+0 8 * * * cd /srv/mizane/plateforme && set -a && . /srv/mizane/.env && set +a && /srv/mizane/venv/bin/python manage.py envoyer_rappels_j3 >> /var/log/mizane/cron.log 2>&1
+
+# Sauvegarde quotidienne (base + media) : tous les jours a 3h.
+# Retention de 7 jours, geree par le script lui-meme.
+0 3 * * * /srv/mizane/plateforme/deploy/sauvegarde.sh >> /var/log/mizane/cron.log 2>&1

@@ -1,0 +1,8 @@
+"""Point d'entree WSGI de la plateforme Mizane."""
+import os
+
+from django.core.wsgi import get_wsgi_application
+
+os.environ.setdefault("DJANGO_SETTINGS_MODULE", "config.settings_dev")
+
+application = get_wsgi_application()

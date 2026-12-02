@@ -1,0 +1,43 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Tribunal competent - Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Tribunal competent</h1></section>
+{% if erreur_montant %}
+<p>{{ erreur_montant }}</p>
+{% endif %}
+{% if donnees.erreur %}
+<p>{{ donnees.erreur }}</p>
+{% else %}
+<p><strong>{{ donnees.type_tribunal_libelle }}</strong>{% if donnees.ville %} a {{ donnees.ville }}{% endif %}</p>
+<p>{{ donnees.regle }}</p>
+<p>Reference : {{ donnees.reference }}</p>
+{% for note in donnees.notes %}
+<p>{{ note }}</p>
+{% endfor %}
+<h2>Adresse</h2>
+{% if donnees.tribunal %}
+<p>{{ donnees.tribunal }}</p>
+<p>Adresse : {{ donnees.tribunal.adresse_affichee }}</p>
+{% if donnees.tribunal.telephone %}
+<p>Telephone : {{ donnees.tribunal.telephone }}</p>
+{% endif %}
+{% if donnees.tribunal.verifie %}
+<p>Donnee verifiee. Source : {{ donnees.tribunal.source_verification }}</p>
+{% else %}
+<p>Adresse non verifiee, donnee manquante signalee. Source : {{ donnees.tribunal.source_verification }}</p>
+{% endif %}
+{% else %}
+<p>Aucun tribunal de ce type enregistre{% if donnees.ville %} a {{ donnees.ville }}{% endif %}.</p>
+<p>Adresse : adresse non verifiee, donnee manquante signalee</p>
+<p>Les adresses des tribunaux doivent etre fournies et verifiees avant le lancement. Confirme le tribunal et la ville au greffe ou aupres d'un avocat avant de deposer.</p>
+{% endif %}
+<h2>Rappels</h2>
+<ul>
+  {% for rappel in donnees.rappels %}
+  <li>{{ rappel }}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+<p><a href="{% url 'tribunal:accueil' %}">Nouvelle recherche</a></p>
+<p>{{ avertissement }}</p>
+{% endblock %}

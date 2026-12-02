@@ -1,0 +1,26 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Note vocale darija : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card"><h1>Note vocale darija</h1>
+<p>Enregistre ta note vocale. Mizane produit une transcription candidate. Tu confirmes ou corriges avant toute création F8. Aucune analyse n'est faite sur une transcription non confirmée.</p>
+{% if message %}<p>{{ message }}</p>{% endif %}
+{% if erreur %}<p role="alert">{{ erreur }}</p>{% endif %}
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="creer_note">
+<label>Transcription candidate<textarea name="transcription_candidate" required></textarea></label>
+<button type="submit">Créer la transcription candidate</button></form>
+{% for note in notes %}
+<article>
+<h2>Note {{ note.id }} : {{ note.get_statut_display }}</h2>
+<p>{{ note.transcription_candidate }}</p>
+{% if note.statut == "a_confirmer" %}
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="confirmer_note"><input type="hidden" name="note_id" value="{{ note.id }}">
+<label>Transcription confirmée ou corrigée<textarea name="transcription_confirmee">{{ note.transcription_candidate }}</textarea></label>
+<button type="submit">Confirmer</button></form>
+{% else %}
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="creer_f8"><input type="hidden" name="note_id" value="{{ note.id }}">
+<label>Ville<input name="ville" required></label>
+<button type="submit">Créer le dossier F8</button></form>
+{% endif %}
+</article>
+{% endfor %}
+</section>{% endblock %}

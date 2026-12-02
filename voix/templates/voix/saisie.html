@@ -1,0 +1,453 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Mizane : poser une question a voix haute{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Poser une question a voix haute</h1></section>
+
+<div class="limites">
+  <h2>Avant de dicter, lisez ceci</h2>
+  <ul>
+    <li>La reconnaissance vocale darija est faible. La transcription affichee ci-dessous peut contenir des erreurs.</li>
+    <li>La transcription n'est qu'une aide. Vous la voyez, vous la verifiez et vous la corrigez avant d'envoyer.</li>
+    <li>La reponse est calculee a partir du texte que vous corrigez, jamais a partir de la transcription brute.</li>
+    <li>Votre voix n'est ni enregistree ni conservee par Mizane. La reconnaissance se fait dans votre navigateur.</li>
+    <li>Si la dictee echoue, ecrivez votre question au clavier : le clavier reste le chemin principal.</li>
+  </ul>
+  <p>
+    Lecture vocale en darija : voix {{ voix_nom }} ({{ voix_id }}, locale {{ voix_locale }}, ecriture arabe),
+    choisie par Moulay le {{ voix_choisie_le }}.
+    Voix disponibles : {% for voix in voix_disponibles %}{{ voix.nom }} ({{ voix.id }}{% if voix.defaut %}, voix par defaut{% else %}, en option{% endif %}){% if not forloop.last %}, {% endif %}{% endfor %}.
+    {% if fournisseur_disponible %}
+    Le fournisseur de synthese vocale est branche.
+    {% else %}
+    Le fournisseur de synthese vocale ne peut pas etre joint
+    pour l'instant (identifiant indisponible) : la lecture audio
+    n'est pas disponible pour l'instant. Le texte a lire reste
+    affiche a l'ecran.
+    {% endif %}
+  </p>
+  <p>
+    Voix de lecture :
+    {% for voix in voix_disponibles %}
+    <label><input type="radio" name="voix" value="{{ voix.nom|lower }}"{% if voix.defaut %} checked{% endif %}> {{ voix.nom }}{% if voix.defaut %} (par defaut){% else %} (en option){% endif %}</label>
+    {% endfor %}
+  </p>
+</div>
+
+<div class="avertissement">{{ avertissement }}</div>
+
+<h2>1. Dictez votre question</h2>
+<p>
+  <label><input type="radio" name="langue" value="dar" checked> Darija</label>
+  <label><input type="radio" name="langue" value="fr"> Francais</label>
+</p>
+<p>
+  <button type="button" id="bouton-dictee">Demarrer la dictee</button>
+  <span id="etat-dictee" class="etat"></span>
+</p>
+<p id="message-navigateur" class="erreur" hidden>
+  Votre navigateur ne propose pas la reconnaissance vocale. Ecrivez votre question au clavier
+  dans le champ ci-dessous.
+</p>
+
+<h2>2. Verifiez et corrigez le texte avant d'envoyer</h2>
+<label for="texte-corrige">Texte a envoyer (corrigez-le si la transcription contient une erreur) :</label>
+<textarea id="texte-corrige" placeholder="Dictez ou ecrivez votre question ici, puis corrigez-la avant d'envoyer."></textarea>
+<p>
+  <button type="button" id="bouton-envoyer">Envoyer le texte corrige</button>
+</p>
+
+<div id="resultat"></div>
+
+<script>
+(function () {
+  var champ = document.getElementById("texte-corrige");
+  var boutonDictee = document.getElementById("bouton-dictee");
+  var etatDictee = document.getElementById("etat-dictee");
+  var boutonEnvoyer = document.getElementById("bouton-envoyer");
+  var resultat = document.getElementById("resultat");
+  var messageNavigateur = document.getElementById("message-navigateur");
+  var derniereTranscription = "";
+  var enDictee = false;
+  var reconnaissance = null;
+  var synthese = window.speechSynthesis || null;
+  var lecteur = { chapitres: [], courant: 0, enLecture: false, enPause: false };
+  var generationLecture = 0;
+
+  var Reconnaissance = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!Reconnaissance) {
+    boutonDictee.disabled = true;
+    messageNavigateur.hidden = false;
+  } else {
+    reconnaissance = new Reconnaissance();
+    reconnaissance.interimResults = true;
+    reconnaissance.continuous = false;
+    reconnaissance.onresult = function (evenement) {
+      var final = "";
+      for (var i = evenement.resultIndex; i < evenement.results.length; i++) {
+        if (evenement.results[i].isFinal) {
+          final += evenement.results[i][0].transcript;
+        }
+      }
+      if (final) {
+        derniereTranscription = final;
+        champ.value = champ.value ? champ.value + " " + final : final;
+      }
+    };
+    reconnaissance.onerror = function (evenement) {
+      enDictee = false;
+      boutonDictee.textContent = "Demarrer la dictee";
+      etatDictee.textContent = "La dictee a echoue (" + evenement.error + "). Corrigez le texte au clavier ou recommencez.";
+    };
+    reconnaissance.onend = function () {
+      if (enDictee) {
+        enDictee = false;
+        boutonDictee.textContent = "Demarrer la dictee";
+        etatDictee.textContent = "Dictee terminee. Verifiez le texte ci-dessous et corrigez-le avant d'envoyer.";
+      }
+    };
+  }
+
+  function langueChoisie() {
+    var choix = document.querySelector('input[name="langue"]:checked');
+    return choix ? choix.value : "dar";
+  }
+
+  function voixChoisie() {
+    var choix = document.querySelector('input[name="voix"]:checked');
+    return choix ? choix.value : "jamal";
+  }
+
+  boutonDictee.addEventListener("click", function () {
+    if (!reconnaissance) { return; }
+    if (enDictee) {
+      reconnaissance.stop();
+      return;
+    }
+    reconnaissance.lang = langueChoisie() === "dar" ? "ar-MA" : "fr-FR";
+    enDictee = true;
+    boutonDictee.textContent = "Arreter la dictee";
+    etatDictee.textContent = "Ecoute en cours. Parlez maintenant.";
+    try {
+      reconnaissance.start();
+    } catch (erreur) {
+      enDictee = false;
+      boutonDictee.textContent = "Demarrer la dictee";
+      etatDictee.textContent = "Impossible de demarrer la dictee. Ecrivez votre question au clavier.";
+    }
+  });
+
+  function echapper(texte) {
+    return String(texte)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+  }
+
+  function afficherReponse(donnees) {
+    var html = "";
+    if (donnees.statut === "reponse") {
+      html += "<h2>Reponse</h2>";
+      html += "<p><strong>" + echapper(donnees.question.intitule) + "</strong></p>";
+      donnees.points.forEach(function (point) {
+        html += '<p class="point"><strong>Point ' + point.numero + "</strong>" + echapper(point.texte) + "</p>";
+      });
+      html += '<div class="avertissement">' + echapper(donnees.avertissement) + "</div>";
+      if (donnees.sources && donnees.sources.length) {
+        html += "<h3>Sources</h3><ul>";
+        donnees.sources.forEach(function (source) {
+          html += "<li>Loi " + echapper(source.loi_numero) + ", article " + echapper(source.article_numero);
+          if (source.bo_numero) { html += ", BO " + echapper(source.bo_numero); }
+          html += "</li>";
+        });
+        html += "</ul>";
+      }
+      html += '<p><button type="button" id="bouton-ecouter" data-question-id="' + donnees.question.id + '">Ecouter la reponse en darija</button></p>';
+      html += '<div id="lecture"></div>';
+    } else if (donnees.statut === "liste_proches") {
+      html += "<h2>Questions proches</h2><p>Aucune reponse exacte. Choisissez une question proche :</p><ul>";
+      donnees.questions_proches.forEach(function (proche) {
+        html += '<li><button type="button" class="choix-proche" data-intitule="' + echapper(proche.intitule) + '">' + echapper(proche.intitule) + "</button></li>";
+      });
+      html += "</ul>";
+      html += '<div class="avertissement">' + echapper(donnees.avertissement) + "</div>";
+    } else {
+      html += '<div class="message"><p>Je ne sais pas. Aucune question verifiee du corpus ne correspond a votre texte. Reformulez votre question ou parcourez les domaines.</p></div>';
+      html += '<div class="avertissement">' + echapper(donnees.avertissement) + "</div>";
+    }
+    resultat.innerHTML = html;
+    var boutonEcouter = document.getElementById("bouton-ecouter");
+    if (boutonEcouter) {
+      boutonEcouter.addEventListener("click", ecouterReponse);
+    }
+    var choix = resultat.querySelectorAll(".choix-proche");
+    choix.forEach(function (bouton) {
+      bouton.addEventListener("click", function () {
+        champ.value = bouton.getAttribute("data-intitule");
+        champ.focus();
+      });
+    });
+  }
+
+  function ecouterReponse(evenement) {
+    var questionId = evenement.target.getAttribute("data-question-id");
+    var zone = document.getElementById("lecture");
+    if (synthese) {
+      generationLecture += 1;
+      synthese.cancel();
+    }
+    lecteur.enLecture = false;
+    lecteur.enPause = false;
+    zone.innerHTML = "<p>Preparation de la lecture...</p>";
+    fetch("/voix/lecture-web/" + questionId + "/?voix=" + encodeURIComponent(voixChoisie()))
+      .then(function (reponse) { return reponse.json(); })
+      .then(function (donnees) {
+        var html = "";
+        if (!donnees.disponible) {
+          html += '<div class="message"><p>' + echapper(donnees.message) + "</p></div>";
+        }
+        html += "<p>Voix : " + echapper(donnees.voix.nom) + " (" + echapper(donnees.voix.id) + ", ecriture arabe" + (donnees.voix.defaut ? ", voix par defaut" : ", en option") + ").</p>";
+        if (donnees.lecture_continue && donnees.lecture_continue.mode === "continue_automatique") {
+          html += '<div id="lecteur-continu">';
+          html += "<h3>Lecture continue</h3>";
+          html += "<p>Les passages s'enchainent tout seuls, comme les chapitres d'un livre audio. Vous pouvez mettre en pause, revenir a un passage precis, ou reecouter un seul passage.</p>";
+          html += "<p>Apercu avec la voix de votre navigateur (ce n'est pas la voix " + echapper(donnees.voix.nom) + " choisie). La voix " + echapper(donnees.voix.nom) + " sera utilisee quand le fournisseur Azure sera branche.</p>";
+          html += '<p><span id="progression-lecture"></span> <span id="etat-lecture"></span></p>';
+          html += '<p><button type="button" id="bouton-lecture">Lecture</button> <button type="button" id="bouton-pause">Pause</button> <button type="button" id="bouton-reprendre">Reprendre</button> <button type="button" id="bouton-precedent">Precedent</button> <button type="button" id="bouton-suivant">Suivant</button> <button type="button" id="bouton-reecouter">Reecouter ce passage</button></p>';
+          html += '<p id="chapitres-lecture">';
+          donnees.lecture_continue.chapitres.forEach(function (chapitre) {
+            html += '<button type="button" data-chapitre="' + chapitre.index + '">Passage ' + (chapitre.index + 1) + " (" + chapitre.longueur + " car.)</button> ";
+          });
+          html += "</p>";
+          html += '<p id="message-lecteur" class="erreur" hidden></p>';
+          html += "</div>";
+        }
+        if (donnees.intitule_arabe) {
+          html += '<p dir="rtl">' + echapper(donnees.intitule_arabe) + "</p>";
+        }
+        donnees.points.forEach(function (point) {
+          if (point.texte_arabe) {
+            html += '<p dir="rtl"><strong>' + point.numero + ".</strong> " + echapper(point.texte_arabe) + "</p>";
+          } else {
+            html += "<p>Point " + point.numero + " : texte darija en ecriture arabe pas encore fourni.</p>";
+          }
+        });
+        zone.innerHTML = html;
+        if (donnees.lecture_continue && donnees.lecture_continue.mode === "continue_automatique") {
+          initialiserLecteurContinu(donnees.lecture_continue);
+        }
+      })
+      .catch(function () {
+        zone.innerHTML = '<p class="erreur">La lecture n\'a pas pu etre preparee. Reessayez.</p>';
+      });
+  }
+
+  function voixArabe() {
+    if (!synthese) { return null; }
+    var voix = synthese.getVoices();
+    for (var i = 0; i < voix.length; i++) {
+      if (voix[i].lang && voix[i].lang.toLowerCase().indexOf("ar") === 0) {
+        return voix[i];
+      }
+    }
+    return null;
+  }
+
+  function mettreAJourLecteur() {
+    var total = lecteur.chapitres.length;
+    var progression = document.getElementById("progression-lecture");
+    if (progression) {
+      progression.textContent = total ? ("Passage " + (lecteur.courant + 1) + " sur " + total) : "";
+    }
+    var etat = document.getElementById("etat-lecture");
+    if (etat) {
+      if (lecteur.enLecture && !lecteur.enPause) {
+        etat.textContent = "Lecture en cours.";
+      } else if (lecteur.enLecture && lecteur.enPause) {
+        etat.textContent = "Lecture en pause.";
+      } else {
+        etat.textContent = "Lecture arretee.";
+      }
+    }
+    var boutons = document.querySelectorAll("#chapitres-lecture button");
+    boutons.forEach(function (bouton) {
+      var index = parseInt(bouton.getAttribute("data-chapitre"), 10);
+      if (index === lecteur.courant) {
+        bouton.classList.add("chapitre-courant");
+      } else {
+        bouton.classList.remove("chapitre-courant");
+      }
+    });
+  }
+
+  function parlerChapitre(index) {
+    if (!synthese) { return; }
+    var chapitre = lecteur.chapitres[index];
+    if (!chapitre) { return; }
+    generationLecture += 1;
+    var maGeneration = generationLecture;
+    synthese.cancel();
+    lecteur.courant = index;
+    lecteur.enPause = false;
+    var enonce = new SpeechSynthesisUtterance(chapitre.texte);
+    enonce.lang = "ar";
+    var voix = voixArabe();
+    if (voix) { enonce.voice = voix; }
+    enonce.onend = function () {
+      if (maGeneration !== generationLecture) { return; }
+      if (!lecteur.enLecture || lecteur.enPause) { return; }
+      if (lecteur.courant + 1 < lecteur.chapitres.length) {
+        lecteur.courant += 1;
+        parlerChapitre(lecteur.courant);
+      } else {
+        lecteur.enLecture = false;
+        mettreAJourLecteur();
+      }
+    };
+    enonce.onerror = function () {
+      if (maGeneration !== generationLecture) { return; }
+      lecteur.enLecture = false;
+      mettreAJourLecteur();
+    };
+    synthese.speak(enonce);
+    mettreAJourLecteur();
+  }
+
+  function initialiserLecteurContinu(lectureContinue) {
+    lecteur.chapitres = lectureContinue.chapitres || [];
+    lecteur.courant = 0;
+    lecteur.enLecture = false;
+    lecteur.enPause = false;
+    var message = document.getElementById("message-lecteur");
+    if (!synthese) {
+      if (message) {
+        message.hidden = false;
+        message.textContent = "Votre navigateur ne propose pas de lecture audio : le texte reste affiche a l'ecran.";
+      }
+      ["bouton-lecture", "bouton-pause", "bouton-reprendre", "bouton-precedent", "bouton-suivant", "bouton-reecouter"].forEach(function (id) {
+        var bouton = document.getElementById(id);
+        if (bouton) { bouton.disabled = true; }
+      });
+    } else if (!voixArabe()) {
+      if (message) {
+        message.hidden = false;
+        message.textContent = "Votre navigateur ne propose pas de voix arabe : la lecture utilisera la voix par defaut de votre appareil.";
+      }
+      if (synthese.addEventListener) {
+        synthese.addEventListener("voiceschanged", function () {
+          if (voixArabe() && message) {
+            message.hidden = true;
+            message.textContent = "";
+          }
+        });
+      }
+    }
+    var boutonLecture = document.getElementById("bouton-lecture");
+    if (boutonLecture) {
+      boutonLecture.addEventListener("click", function () {
+        if (!synthese) { return; }
+        if (!lecteur.enLecture && lecteur.courant >= lecteur.chapitres.length - 1) {
+          lecteur.courant = 0;
+        }
+        lecteur.enLecture = true;
+        parlerChapitre(lecteur.courant);
+      });
+    }
+    var boutonPause = document.getElementById("bouton-pause");
+    if (boutonPause) {
+      boutonPause.addEventListener("click", function () {
+        if (!synthese || !lecteur.enLecture) { return; }
+        synthese.pause();
+        lecteur.enPause = true;
+        mettreAJourLecteur();
+      });
+    }
+    var boutonReprendre = document.getElementById("bouton-reprendre");
+    if (boutonReprendre) {
+      boutonReprendre.addEventListener("click", function () {
+        if (!synthese || !lecteur.enLecture || !lecteur.enPause) { return; }
+        synthese.resume();
+        lecteur.enPause = false;
+        mettreAJourLecteur();
+      });
+    }
+    var boutonPrecedent = document.getElementById("bouton-precedent");
+    if (boutonPrecedent) {
+      boutonPrecedent.addEventListener("click", function () {
+        if (!synthese) { return; }
+        var precedent = Math.max(0, lecteur.courant - 1);
+        if (lecteur.enLecture) {
+          parlerChapitre(precedent);
+        } else {
+          lecteur.courant = precedent;
+          mettreAJourLecteur();
+        }
+      });
+    }
+    var boutonSuivant = document.getElementById("bouton-suivant");
+    if (boutonSuivant) {
+      boutonSuivant.addEventListener("click", function () {
+        if (!synthese) { return; }
+        var suivant = Math.min(lecteur.chapitres.length - 1, lecteur.courant + 1);
+        if (lecteur.enLecture) {
+          parlerChapitre(suivant);
+        } else {
+          lecteur.courant = suivant;
+          mettreAJourLecteur();
+        }
+      });
+    }
+    var boutonReecouter = document.getElementById("bouton-reecouter");
+    if (boutonReecouter) {
+      boutonReecouter.addEventListener("click", function () {
+        if (!synthese) { return; }
+        lecteur.enLecture = true;
+        parlerChapitre(lecteur.courant);
+      });
+    }
+    var boutonsChapitres = document.querySelectorAll("#chapitres-lecture button");
+    boutonsChapitres.forEach(function (bouton) {
+      bouton.addEventListener("click", function () {
+        if (!synthese) { return; }
+        var index = parseInt(bouton.getAttribute("data-chapitre"), 10);
+        lecteur.enLecture = true;
+        parlerChapitre(index);
+      });
+    });
+    mettreAJourLecteur();
+  }
+
+  boutonEnvoyer.addEventListener("click", function () {
+    var texte = champ.value.trim();
+    if (!texte) {
+      resultat.innerHTML = '<p class="erreur">Ecrivez ou dictez d\'abord votre question, puis corrigez le texte avant d\'envoyer.</p>';
+      return;
+    }
+    resultat.innerHTML = "<p>Recherche en cours...</p>";
+    fetch("/voix/repondre-web/", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-CSRFToken": "{{ csrf_token }}" },
+      body: JSON.stringify({
+        texte_corrige: texte,
+        langue: langueChoisie(),
+        transcription_brute: derniereTranscription || null
+      })
+    })
+      .then(function (reponse) { return reponse.json(); })
+      .then(function (donnees) {
+        if (!donnees.statut) {
+          resultat.innerHTML = '<p class="erreur">' + echapper(donnees.erreur || donnees.detail || "La recherche n a pas abouti. Reessayez.") + "</p>";
+          return;
+        }
+        if (donnees.erreur) {
+          resultat.innerHTML = '<p class="erreur">' + echapper(donnees.erreur) + "</p>";
+          return;
+        }
+        afficherReponse(donnees);
+      })
+      .catch(function () {
+        resultat.innerHTML = '<p class="erreur">La recherche a echoue. Verifiez votre connexion et reessayez.</p>';
+      });
+  });
+})();
+</script>
+{% endblock %}

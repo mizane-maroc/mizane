@@ -1,0 +1,63 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Abonnements | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero">
+<p class="section-kicker">Abonnements</p>
+<h1>Choisis ton abonnement</h1>
+{% if user.is_authenticated and user.role == "avocat" %}
+<p>Avocats : 499, 999 ou 1 999 DH par mois selon le palier. Les frais d'entrée de 999 DH sont convertis en crédit sur le premier trimestre, avec 0 DH pendant le pilote et 0 DH avec l'annuel.</p>
+<p>Palier 1 : présence vérifiée, confiance et statistiques. Aucune promesse de clients. Les preuves de valeur viendront du pilote : temps gagné, dossiers prêts et délais suivis.</p>
+<p>Trimestriel avocats : palier 1 à 1 379 DH, palier 2 à 2 759 DH, palier 3 à 5 519 DH. Mensuel et annuel inchangés.</p>
+<p>Paliers 2 et 3 : garantie de service si aucun dossier F8 n'est reçu pendant 90 jours dans les conditions vérifiables, le mois suivant est gratuit. Ce n'est pas une garantie de volume.</p>
+<p>Palier 3 : analytics marché anonymisées par ville et spécialité, export dossiers et calendrier, contenus relus. Aucun classement payant.</p>
+{% elif user.is_authenticated %}
+<p>Citoyens : {{ mensuel_dh_formate }} DH par mois ou {{ annuel_dh_formate }} DH par an.</p>
+{% else %}
+<p>Citoyens : {{ mensuel_dh_formate }} DH par mois ou {{ annuel_dh_formate }} DH par an. Avocats : 499, 999 ou 1 999 DH par mois selon le palier. Les frais d'entrée de 999 DH sont convertis en crédit sur le premier trimestre, avec 0 DH pendant le pilote et 0 DH avec l'annuel.</p>
+<p>Palier 1 : présence vérifiée, confiance et statistiques. Aucune promesse de clients. Les preuves de valeur viendront du pilote : temps gagné, dossiers prêts et délais suivis.</p>
+<p>Trimestriel avocats : palier 1 à 1 379 DH, palier 2 à 2 759 DH, palier 3 à 5 519 DH. Mensuel et annuel inchangés.</p>
+<p>Paliers 2 et 3 : garantie de service si aucun dossier F8 n'est reçu pendant 90 jours dans les conditions vérifiables, le mois suivant est gratuit. Ce n'est pas une garantie de volume.</p>
+<p>Palier 3 : analytics marché anonymisées par ville et spécialité, export dossiers et calendrier, contenus relus. Aucun classement payant.</p>
+{% endif %}
+<div class="meta-row"><span class="meta-badge">100 domaines</span><span class="meta-badge">Réponses en 8 points</span><span class="meta-badge">Sources BO</span></div>
+</section>
+{% if message %}<section class="content-card"><p>{{ message }}</p></section>{% endif %}
+{% if erreur %}<section class="content-card"><p>{{ erreur }}</p></section>{% endif %}
+<section class="content-card">
+<h2>Compte requis</h2>
+{% if user.is_authenticated %}
+<p>Tu es connecté. Choisis une formule et un moyen de paiement. Le paiement reste en attente jusqu'à confirmation réelle.</p>
+{% else %}
+<p>Crée un compte ou connecte-toi pour choisir une formule.</p>
+<p><a href="{% url 'comptes:page_inscription' %}">Créer un compte</a> · <a href="{% url 'comptes:page_connexion' %}?next={% url 'parcours:abonnement' %}">Se connecter</a></p>
+{% endif %}
+</section>
+<div class="pricing-grid">
+{% for formule in formules %}
+<article class="price-card{% if formule.type == 'citoyen_annuel' %} featured{% endif %}">
+<p class="section-kicker">{{ formule.libelle }}</p>
+<p class="price"><bdi>{{ formule.montant_formate }} DH</bdi></p>
+<p>{% if formule.pro %}Formule avocat. Justificatif de barreau vérifié requis.{% else %}Formule citoyen et MRE.{% endif %}</p>
+{% if user.is_authenticated %}
+<form method="post">
+{% csrf_token %}
+<input type="hidden" name="type_abonnement" value="{{ formule.type }}">
+<label>Moyen <select name="moyen"><option value="especes">Espèces chez un agent</option><option value="mobile_money">Mobile Money</option><option value="CMI">Carte CMI, après affiliation</option></select></label>
+<button type="submit">Choisir cette formule</button>
+</form>
+{% else %}
+<p><a href="{% url 'comptes:page_inscription' %}?{% if formule.pro %}role=avocat&palier={{ formule.palier }}{% else %}role=citoyen{% endif %}">Créer un compte pour cette formule</a></p>
+{% endif %}
+</article>
+{% endfor %}
+</div>
+<section class="content-card">
+<h2>Tes abonnements</h2>
+{% if abonnements %}
+<ul>{% for abonnement in abonnements %}<li>{{ abonnement.get_type_abonnement_display }} : {{ abonnement.statut }}, {{ abonnement.montant }} DH, début {{ abonnement.date_debut }}{% if abonnement.date_fin %}, fin {{ abonnement.date_fin }}{% endif %}</li>{% endfor %}</ul>
+{% else %}
+<p>Aucun abonnement actif ou en attente sur ce compte.</p>
+{% endif %}
+<p>Tout le monde paie : pas d'accès gratuit, pas d'essai. Le paiement CMI réel arrive après la société et l'affiliation. Aucun paiement confirmé n'est simulé ici.</p>
+</section>
+{% endblock %}

@@ -1,0 +1,592 @@
+{
+ "9207": {
+  "ar": "ما هي تذكرة القطار وما قيمة عقد النقل (المكتب الوطني للسكك الحديدية، الشروط العامة)؟",
+  "dar": "شنو هي تذكرة التران وشنو قيمة عقد النقل (ONCF، الشروط العامة)؟",
+  "en": "What is a train ticket and what is the value of the transport contract (ONCF, general conditions)?"
+ },
+ "9208": {
+  "ar": "كيف يمكن شراء تذكرة القطار وما هي التخفيضات (البطاقات، الاشتراكات، الأطفال، الطلبة، المسنون)؟",
+  "dar": "كيفاش نشري تذكرة التران وشنو هما التخفيضات (الكارتات، الاشتراكات، الدراري، الطلبة، الكبار)؟",
+  "en": "How to buy a train ticket and what are the reductions (cards, subscriptions, children, students, seniors)?"
+ },
+ "9209": {
+  "ar": "القطار متأخر: ما هي حقوقي (الاسترجاع، التعويض، الوجبات، الإيواء)؟",
+  "dar": "التران تعطل: شنو هما الحقوق ديالي (رجوع الفلوس، التعويض، الماكلة، السكنى)؟",
+  "en": "Delayed train: what are my rights (refund, compensation, meals, accommodation)?"
+ },
+ "9210": {
+  "ar": "القطار ملغي: الاسترجاع، التأجيل، التعويض، ما العمل في عين المكان؟",
+  "dar": "التران تلغى: رجوع الفلوس، التأجيل، التعويض، شنو ندير في بلاصتي؟",
+  "en": "Cancelled train: refund, postponement, compensation, what to do on site?"
+ },
+ "9211": {
+  "ar": "هل يمكن تبديل تذكرة القطار أو إلغاؤها، وفي أي آجال (المصاريف، الاسترجاع)؟",
+  "dar": "واش يمكن نبدل تذكرة التران ولا نلغيها، وفي شنو آجال (المصاريف، رجوع الفلوس)؟",
+  "en": "Can a train ticket be exchanged or cancelled, and within what deadlines (fees, refund)?"
+ },
+ "9212": {
+  "ar": "الأمتعة في القطار: ما العمل في حالة الضياع أو السرقة أو التلف؟",
+  "dar": "الباكاج في التران: شنو ندير إلا ضاع ولا تسرق ولا تخسر؟",
+  "en": "Luggage on the train: what to do in case of loss, theft or damage?"
+ },
+ "9213": {
+  "ar": "ما العمل إذا فاتنا القطار (تذكرة غير مستعملة، التأجيل إلى القطار الموالي)؟",
+  "dar": "شنو ندير إلا فاتني التران (تذكرة ما تستعملاتش، التأجيل للتران اللي من بعد)؟",
+  "en": "What to do if you miss your train (unused ticket, postponement to the next train)?"
+ },
+ "9214": {
+  "ar": "المراقبة في القطار: تذكرة منسية، تذكرة غير مصادق عليها، غرامة، ما الخطر؟",
+  "dar": "المراقبة في التران: تذكرة منسية، تذكرة ما تصادقش عليها، غرامة، شنو الخطر؟",
+  "en": "Ticket control on the train: forgotten ticket, unvalidated ticket, fine, what is the risk?"
+ },
+ "9215": {
+  "ar": "القطار الليلي والأسرة: القواعد، الحجز، الإلغاء؟",
+  "dar": "تران الليل والبلايص ديال النعاس: القواعد، الحجز، الإلغاء؟",
+  "en": "The night train and couchettes: rules, booking, cancellation?"
+ },
+ "9216": {
+  "ar": "الحيوانات والدراجات في القطار: القواعد، الأسعار، الرفض؟",
+  "dar": "الحيوانات والبيكالا في التران: القواعد، الثمن، الرفض؟",
+  "en": "Animals and bicycles on the train: rules, fares, refusal?"
+ },
+ "9217": {
+  "ar": "إضراب أو حادث: ما هي طرق الطعن عندما تتوقف الخدمة؟",
+  "dar": "إضراب ولا حادث: شنو هما طرق الطعن ملي كتوقف الخدمة؟",
+  "en": "Strike or incident: what remedies when the service is interrupted?"
+ },
+ "9218": {
+  "ar": "ما هي تذكرة الحافلة وما قيمة عقد النقل (CTM، Supratours، أخرى)؟",
+  "dar": "شنو هي تذكرة الكار وشنو قيمة عقد النقل (CTM، Supratours، خرين)؟",
+  "en": "What is a coach ticket and what is the value of the transport contract (CTM, Supratours, others)?"
+ },
+ "9219": {
+  "ar": "كيف يمكن شراء تذكرة الحافلة وما هي التخفيضات (الأطفال، الطلبة، المجموعات)؟",
+  "dar": "كيفاش نشري تذكرة الكار وشنو هما التخفيضات (الدراري، الطلبة، المجموعات)؟",
+  "en": "How to buy a coach ticket and what are the reductions (children, students, groups)?"
+ },
+ "9220": {
+  "ar": "الحافلة متأخرة أو ملغاة: ما هي حقوقي (الاسترجاع، التأجيل)؟",
+  "dar": "الكار تعطل ولا تلغى: شنو هما الحقوق ديالي (رجوع الفلوس، التأجيل)؟",
+  "en": "Delayed or cancelled coach: what are my rights (refund, postponement)?"
+ },
+ "9221": {
+  "ar": "هل يمكن تبديل تذكرة الحافلة أو إلغاؤها، وفي أي آجال؟",
+  "dar": "واش يمكن نبدل تذكرة الكار ولا نلغيها، وفي شنو آجال؟",
+  "en": "Can a coach ticket be exchanged or cancelled, and within what deadlines?"
+ },
+ "9222": {
+  "ar": "الأمتعة في الحافلة: ما العمل في حالة الضياع أو السرقة أو التلف (الحدود، الإثبات)؟",
+  "dar": "الباكاج في الكار: شنو ندير إلا ضاع ولا تسرق ولا تخسر (الحدود، الإثبات)؟",
+  "en": "Luggage on the coach: what to do in case of loss, theft or damage (limits, proof)?"
+ },
+ "9223": {
+  "ar": "ما العمل إذا فاتنا الحافلة (تذكرة غير مستعملة، التأجيل)؟",
+  "dar": "شنو ندير إلا فاتني الكار (تذكرة ما تستعملاتش، التأجيل)؟",
+  "en": "What to do if you miss your coach (unused ticket, postponement)?"
+ },
+ "9224": {
+  "ar": "المراقبة في الحافلة: تذكرة منسية أو غير مصادق عليها، غرامة، ما الخطر؟",
+  "dar": "المراقبة في الكار: تذكرة منسية ولا ما مصادقش عليها، غرامة، شنو الخطر؟",
+  "en": "Ticket control on the coach: forgotten or unvalidated ticket, fine, what is the risk?"
+ },
+ "9225": {
+  "ar": "النقل بين المدن غير المنتظم (الحافلات السرية، النقل غير الرسمي): المخاطر وطرق الطعن؟",
+  "dar": "النقل بين المدن اللي ماشي منتظم (الكيران السرية، النقل غير الرسمي): المخاطر وطرق الطعن؟",
+  "en": "Irregular interurban transport (clandestine coaches, informal transport): risks and remedies?"
+ },
+ "9226": {
+  "ar": "السلامة في الحافلة: الحزام، السرعة، الحمولة الزائدة، ما العمل في حالة الخطر؟",
+  "dar": "السلامة في الكار: الحزام، السرعة، الحمولة الزايدة، شنو ندير في حالة الخطر؟",
+  "en": "Safety on the coach: seatbelt, speed, overloading, what to do in case of danger?"
+ },
+ "9227": {
+  "ar": "الأمتعة الممنوعة أو الخطيرة في الحافلة: القواعد والعقوبات؟",
+  "dar": "الباكاج الممنوع ولا الخطير في الكار: القواعد والعقوبات؟",
+  "en": "Prohibited or dangerous luggage on the coach: rules and sanctions?"
+ },
+ "9228": {
+  "ar": "شكاية ضد شركة حافلات: إلى من نتوجه، الآجال، الأدلة؟",
+  "dar": "شكاية ضد شركة الكيران: عند من نمشي، الآجال، الأدلة؟",
+  "en": "Complaint against a coach company: who to contact, deadlines, evidence?"
+ },
+ "9229": {
+  "ar": "الطاكسي الصغير والطاكسي الكبير: ما هي القواعد (الأسعار، العداد، المناطق)؟",
+  "dar": "الطاكسي الصغير والطاكسي الكبير: شنو هما القواعد (الثمن، الكونتور، المناطق)؟",
+  "en": "Small taxi and large taxi: what are the rules (fares, meter, zones)?"
+ },
+ "9230": {
+  "ar": "عداد الطاكسي: متى يجب أن يشتغل، ما العمل إذا كان مطفأ أو مغشوشا؟",
+  "dar": "الكونتور ديال الطاكسي: فوقاش خاصو يخدم، شنو ندير إلا كان طافي ولا مغشوش؟",
+  "en": "The taxi meter: when must it run, what to do if it is off or tampered with?"
+ },
+ "9231": {
+  "ar": "رفض الرحلة من طرف طاكسي: هل هو قانوني، ما العمل، عند من نشتكي؟",
+  "dar": "رفض الرحلة من الطاكسي: واش قانوني، شنو ندير، عند من نشتكي؟",
+  "en": "Refusal of a ride by a taxi: is it legal, what to do, who to complain to?"
+ },
+ "9232": {
+  "ar": "أسعار الطاكسيات: من يحددها، أين يمكن التحقق منها، ما العمل في حالة الزيادة في الثمن؟",
+  "dar": "أثمنة الطاكسيات: شكون كيحددها، فين نتحقق منها، شنو ندير إلا تزاد الثمن؟",
+  "en": "Taxi fares: who sets them, where to check them, what to do in case of overcharging?"
+ },
+ "9233": {
+  "ar": "رخص الطاكسي: ما هي الرخصة، من يمكنه قيادة طاكسي؟",
+  "dar": "الكريمات ديال الطاكسي: شنو هي الكريمة، شكون يقدر يسوق الطاكسي؟",
+  "en": "Taxi licences: what is a licence, who can drive a taxi?"
+ },
+ "9234": {
+  "ar": "سيارات النقل مع سائق والتطبيقات (من نوع Uber وCareem وinDrive): ما هو الإطار القانوني في المغرب؟",
+  "dar": "الطوموبيلات بالتطبيقات (بحال Uber وCareem وinDrive): شنو هو الإطار القانوني في المغرب؟",
+  "en": "Private hire vehicles and apps (such as Uber, Careem, inDrive): what is the legal framework in Morocco?"
+ },
+ "9235": {
+  "ar": "الأغراض المنسية في طاكسي: ما العمل، إلى من نتوجه، الآجال؟",
+  "dar": "الحوايج المنسية في الطاكسي: شنو ندير، عند من نمشي، الآجال؟",
+  "en": "Items forgotten in a taxi: what to do, who to contact, deadlines?"
+ },
+ "9236": {
+  "ar": "السلامة في الطاكسي: الحزام، السرعة، سلوك السائق، ما العمل؟",
+  "dar": "السلامة في الطاكسي: الحزام، السرعة، تصرف الشيفور، شنو ندير؟",
+  "en": "Safety in a taxi: seatbelt, speed, driver behaviour, what to do?"
+ },
+ "9237": {
+  "ar": "الطاكسي والأمتعة: الزيادات، الرفض، ما العمل؟",
+  "dar": "الطاكسي والباكاج: الزيادات، الرفض، شنو ندير؟",
+  "en": "Taxi and luggage: surcharges, refusal, what to do?"
+ },
+ "9238": {
+  "ar": "شكاية ضد سائق طاكسي: إلى من نتوجه (الجماعة، الولاية، الشرطة)، الأدلة، الآجال؟",
+  "dar": "شكاية ضد شيفور الطاكسي: عند من نمشي (الجماعة، الولاية، البوليس)، الأدلة، الآجال؟",
+  "en": "Complaint against a taxi driver: who to contact (municipality, wilaya, police), evidence, deadlines?"
+ },
+ "9239": {
+  "ar": "طاكسي الليل، طاكسي المطار: قواعد وأسعار خاصة؟",
+  "dar": "طاكسي الليل، طاكسي المطار: قواعد وأثمنة خاصة؟",
+  "en": "Night taxi, airport taxi: specific rules and fares?"
+ },
+ "9240": {
+  "ar": "ما هي تذكرة الطائرة وما قيمة عقد النقل الجوي؟",
+  "dar": "شنو هي تذكرة الطيارة وشنو قيمة عقد النقل الجوي؟",
+  "en": "What is a plane ticket and what is the value of the air transport contract?"
+ },
+ "9241": {
+  "ar": "رحلة متأخرة عند الانطلاق من المغرب: ما هي حقوقي (الوجبات، الإيواء، الاسترجاع)؟",
+  "dar": "رحلة تعطلات من المغرب: شنو هما الحقوق ديالي (الماكلة، السكنى، رجوع الفلوس)؟",
+  "en": "Delayed flight departing from Morocco: what are my rights (meals, accommodation, refund)?"
+ },
+ "9242": {
+  "ar": "رحلة ملغاة: الاسترجاع، إعادة التوجيه، التعويض، ما العمل في المطار؟",
+  "dar": "رحلة تلغات: رجوع الفلوس، رحلة أخرى، التعويض، شنو ندير في المطار؟",
+  "en": "Cancelled flight: refund, rerouting, compensation, what to do at the airport?"
+ },
+ "9243": {
+  "ar": "الحجز الزائد (فوق الطاقة): ما هي حقوقي إذا رفض صعودي إلى الطائرة؟",
+  "dar": "الحجز الزايد: شنو هما الحقوق ديالي إلا ترفض الصعود ديالي للطيارة؟",
+  "en": "Overbooking: what are my rights if boarding is refused?"
+ },
+ "9244": {
+  "ar": "أمتعة ضائعة أو متأخرة أو متضررة في الطائرة: ما العمل، آجال الشكاية، التعويض؟",
+  "dar": "باكاج ضاع ولا تعطل ولا تخسر في الطيارة: شنو ندير، آجال الشكاية، التعويض؟",
+  "en": "Lost, delayed or damaged luggage on a plane: what to do, complaint deadlines, compensation?"
+ },
+ "9245": {
+  "ar": "هل يمكن إلغاء تذكرة الطائرة أو تغييرها، وبأي ثمن (المصاريف، شروط التسعيرة)؟",
+  "dar": "واش يمكن نلغي تذكرة الطيارة ولا نبدلها، وبشحال (المصاريف، شروط الثمن)؟",
+  "en": "Can a plane ticket be cancelled or changed, and at what price (fees, fare conditions)?"
+ },
+ "9246": {
+  "ar": "الأمتعة في المقصورة وفي العنبر: القواعد، الوزن، الأغراض الممنوعة، الزيادات؟",
+  "dar": "الباكاج في الكابينة وفي التحت: القواعد، الوزن، الحوايج الممنوعة، الزيادات؟",
+  "en": "Cabin and hold luggage: rules, weight, prohibited items, surcharges?"
+ },
+ "9247": {
+  "ar": "تأخر الأمتعة: التعويض، مشتريات الضرورة الأولى، الأدلة؟",
+  "dar": "تعطل الباكاج: التعويض، المشتريات الضرورية، الأدلة؟",
+  "en": "Luggage delay: compensation, essential purchases, evidence?"
+ },
+ "9248": {
+  "ar": "ما العمل إذا رفضت الشركة التعويض (الوساطة، الشكاية، المحكمة)؟",
+  "dar": "شنو ندير إلا رفضات الشركة التعويض (الوساطة، الشكاية، المحكمة)؟",
+  "en": "What to do if the airline refuses to compensate (mediation, complaint, court)?"
+ },
+ "9249": {
+  "ar": "الرحلات الداخلية في المغرب: قواعد خاصة، اتفاقية مونتريال، القانون 40-13؟",
+  "dar": "الرحلات الداخلية في المغرب: قواعد خاصة، اتفاقية مونتريال، القانون 40-13؟",
+  "en": "Domestic flights in Morocco: specific rules, Montreal Convention, Law 40-13?"
+ },
+ "9250": {
+  "ar": "التسجيل، الصعود، مراقبة السلامة: ما العمل إذا فاتتنا الرحلة؟",
+  "dar": "التسجيل، الصعود، مراقبة السلامة: شنو ندير إلا فاتتني الرحلة؟",
+  "en": "Check in, boarding, security control: what to do if you miss your flight?"
+ },
+ "9251": {
+  "ar": "الترامواي (الدار البيضاء، الرباط سلا): التذاكر، الاشتراكات، القواعد، الأسعار؟",
+  "dar": "الترامواي (الدار البيضاء، الرباط سلا): التذاكر، الاشتراكات، القواعد، الأثمنة؟",
+  "en": "The tramway (Casablanca, Rabat Sale): tickets, subscriptions, rules, fares?"
+ },
+ "9252": {
+  "ar": "حافلة المدينة: التذاكر، الاشتراكات، الأسعار، التخفيضات (الطلبة، المسنون)؟",
+  "dar": "طوبيس المدينة: التذاكر، الاشتراكات، الأثمنة، التخفيضات (الطلبة، الكبار)؟",
+  "en": "The city bus: tickets, subscriptions, fares, reductions (students, seniors)?"
+ },
+ "9253": {
+  "ar": "السفر دون تذكرة نقل: الغرامة، المبلغ، ما العمل في حالة المراقبة؟",
+  "dar": "السفر بلا تذكرة: الغرامة، المبلغ، شنو ندير في المراقبة؟",
+  "en": "Travelling without a transport ticket: fine, amount, what to do during a control?"
+ },
+ "9254": {
+  "ar": "المراقبة والغرامة في النقل الحضري: هل يمكن الاعتراض، كيف، الآجال؟",
+  "dar": "المراقبة والغرامة في النقل الحضري: واش يمكن نعترض، كيفاش، الآجال؟",
+  "en": "Control and fine in urban transport: can it be contested, how, deadlines?"
+ },
+ "9255": {
+  "ar": "اشتراك شهري أو سنوي: الاسترجاع في حالة عدم الاستعمال، ضياع البطاقة؟",
+  "dar": "اشتراك شهري ولا سنوي: رجوع الفلوس إلا ما تستعملش، ضياع الكارطة؟",
+  "en": "Monthly or annual subscription: refund in case of non use, lost card?"
+ },
+ "9256": {
+  "ar": "تأخر أو توقف الترامواي أو الحافلة: ما هي الحقوق (الاسترجاع، التأجيل)؟",
+  "dar": "تعطل ولا توقف الترامواي ولا الطوبيس: شنو هما الحقوق (رجوع الفلوس، التأجيل)؟",
+  "en": "Delay or interruption of the tramway or bus: what rights (refund, postponement)?"
+ },
+ "9257": {
+  "ar": "السلامة في النقل الحضري: السرقة، الاعتداء، ما العمل، عند من نبلغ؟",
+  "dar": "السلامة في النقل الحضري: السرقة، الاعتداء، شنو ندير، عند من نبلغ؟",
+  "en": "Safety in urban transport: theft, assault, what to do, who to report to?"
+ },
+ "9258": {
+  "ar": "الأغراض الضائعة في الترامواي أو الحافلة: ما العمل، الآجال؟",
+  "dar": "الحوايج الضايعة في الترامواي ولا الطوبيس: شنو ندير، الآجال؟",
+  "en": "Lost items in the tramway or bus: what to do, deadlines?"
+ },
+ "9259": {
+  "ar": "السلوك في النقل الحضري: القواعد، العقوبات، الإقصاء؟",
+  "dar": "التصرف في النقل الحضري: القواعد، العقوبات، الإقصاء؟",
+  "en": "Behaviour in urban transport: rules, sanctions, exclusion?"
+ },
+ "9260": {
+  "ar": "النقل الحضري والأطفال: المجانية، المرافقة، القواعد؟",
+  "dar": "النقل الحضري والدراري: المجانية، المرافقة، القواعد؟",
+  "en": "Urban transport and children: free travel, accompaniment, rules?"
+ },
+ "9261": {
+  "ar": "وسائل حضرية جديدة (المترو، الحافلات عالية الخدمة، الحافلات الكهربائية): قواعد وحقوق المسافر؟",
+  "dar": "وسائل حضرية جديدة (المترو، BHNS، الطوبيسات الكهربائية): قواعد وحقوق المسافر؟",
+  "en": "New urban modes (metro, BHNS, electric buses): rules and passenger rights?"
+ },
+ "9262": {
+  "ar": "حادثة سير بصفتي راكبا: ما هي حقوقي في التعويض؟",
+  "dar": "حادثة سير كراكب: شنو هما الحقوق ديالي في التعويض؟",
+  "en": "Road accident as a passenger: what are my rights to compensation?"
+ },
+ "9263": {
+  "ar": "حادثة قطار: مسؤولية المكتب الوطني للسكك الحديدية، التعويض، الإجراءات؟",
+  "dar": "حادثة تران: مسؤولية ONCF، التعويض، الإجراءات؟",
+  "en": "Train accident: ONCF liability, compensation, procedures?"
+ },
+ "9264": {
+  "ar": "حادثة حافلة أو حافلة مدينة: مسؤولية الناقل، التعويض؟",
+  "dar": "حادثة كار ولا طوبيس: مسؤولية الناقل، التعويض؟",
+  "en": "Coach or bus accident: carrier liability, compensation?"
+ },
+ "9265": {
+  "ar": "حادثة طائرة: مسؤولية الشركة، اتفاقية مونتريال، التعويض؟",
+  "dar": "حادثة طيارة: مسؤولية الشركة، اتفاقية مونتريال، التعويض؟",
+  "en": "Plane accident: airline liability, Montreal Convention, compensation?"
+ },
+ "9266": {
+  "ar": "ما العمل مباشرة بعد حادثة نقل (المحضر، الشهود، الشهادة الطبية)؟",
+  "dar": "شنو ندير مباشرة من بعد حادثة نقل (المحضر، الشهود، الشهادة الطبية)؟",
+  "en": "What to do right after a transport accident (report, witnesses, medical certificate)?"
+ },
+ "9267": {
+  "ar": "تأمين الناقل: من يدفع، ما هي الحدود، آجال التصريح؟",
+  "dar": "تأمين الناقل: شكون كيخلص، شنو هما الحدود، آجال التصريح؟",
+  "en": "Carrier insurance: who pays, what limits, declaration deadlines?"
+ },
+ "9268": {
+  "ar": "تعويض الضرر الجسدي: كيف يحسب (الجدول، الظهير 1-84-177)؟",
+  "dar": "تعويض الضرر الجسدي: كيفاش كيتحسب (الجدول، الظهير 1-84-177)؟",
+  "en": "Compensation for bodily injury: how is it calculated (scale, Dahir 1-84-177)?"
+ },
+ "9269": {
+  "ar": "تعويض الضرر المادي (الأمتعة، الملابس، الهاتف) بعد حادثة؟",
+  "dar": "تعويض الضرر المادي (الباكاج، الحوايج، التليفون) من بعد حادثة؟",
+  "en": "Compensation for material damage (luggage, clothes, phone) after an accident?"
+ },
+ "9270": {
+  "ar": "آجال المطالبة بالتعويض بعد حادثة نقل (التقادم)؟",
+  "dar": "آجال المطالبة بالتعويض من بعد حادثة نقل (التقادم)؟",
+  "en": "Deadlines to claim compensation after a transport accident (limitation period)?"
+ },
+ "9271": {
+  "ar": "ما العمل إذا رفض المؤمن أو الناقل التعويض؟",
+  "dar": "شنو ندير إلا رفض المؤمن ولا الناقل التعويض؟",
+  "en": "What to do if the insurer or carrier refuses to compensate?"
+ },
+ "9272": {
+  "ar": "حادثة مميتة: حقوق ذوي الحقوق، التعويض، الإجراءات؟",
+  "dar": "حادثة مميتة: حقوق ذوي الحقوق، التعويض، الإجراءات؟",
+  "en": "Fatal accident: rights of dependants, compensation, procedures?"
+ },
+ "9273": {
+  "ar": "ولوج المحطات والقطارات لشخص في وضعية إعاقة: حقوق والتزامات المكتب الوطني للسكك الحديدية؟",
+  "dar": "ولوج المحطات والترانات لشخص في وضعية إعاقة: حقوق والتزامات ONCF؟",
+  "en": "Accessibility of stations and trains for a person with a disability: rights and obligations of ONCF?"
+ },
+ "9274": {
+  "ar": "ولوج الحافلات وحافلات المدينة والترامواي: الحقوق، المنحدرات، الأماكن المحفوظة؟",
+  "dar": "ولوج الطوبيسات والكيران والترامواي: الحقوق، المنحدرات، البلايص المحفوظة؟",
+  "en": "Accessibility of buses, coaches and tramways: rights, ramps, reserved seats?"
+ },
+ "9275": {
+  "ar": "ولوج المطارات والطائرات: المساعدة، الحقوق، الإجراءات؟",
+  "dar": "ولوج المطارات والطيارات: المساعدة، الحقوق، الإجراءات؟",
+  "en": "Accessibility of airports and planes: assistance, rights, procedures?"
+ },
+ "9276": {
+  "ar": "المساعدة في المحطة وفي المطار: كيف نطلبها، الآجال، المجانية؟",
+  "dar": "المساعدة في المحطة وفي المطار: كيفاش نطلبها، الآجال، المجانية؟",
+  "en": "Assistance at the station and airport: how to request it, deadlines, free of charge?"
+ },
+ "9277": {
+  "ar": "الكرسي المتحرك والوسائل التقنية في السفر: النقل المجاني، القواعد، الرفض؟",
+  "dar": "الكرسي المتحرك والوسائل التقنية في السفر: النقل المجاني، القواعد، الرفض؟",
+  "en": "Wheelchair and technical aids when travelling: free transport, rules, refusal?"
+ },
+ "9278": {
+  "ar": "حيوان المساعدة في السفر: هل يمكنه الصعود إلى القطار والحافلة والطائرة؟",
+  "dar": "حيوان المساعدة في السفر: واش يقدر يركب في التران والطوبيس والطيارة؟",
+  "en": "Assistance animal when travelling: can it board the train, bus and plane?"
+ },
+ "9279": {
+  "ar": "أسعار مخفضة للأشخاص في وضعية إعاقة (القطار، الطائرة، الحافلة): ما هي، كيف نستفيد منها؟",
+  "dar": "أثمنة مخفضة للأشخاص في وضعية إعاقة (التران، الطيارة، الطوبيس): شنو هما، كيفاش نستافد منها؟",
+  "en": "Reduced fares for persons with disabilities (train, plane, bus): which ones, how to benefit?"
+ },
+ "9280": {
+  "ar": "رفض النقل بسبب الإعاقة: هل هو قانوني، ما العمل، طرق الطعن؟",
+  "dar": "رفض النقل بسبب الإعاقة: واش قانوني، شنو ندير، طرق الطعن؟",
+  "en": "Refusal of transport based on disability: is it legal, what to do, remedies?"
+ },
+ "9281": {
+  "ar": "مرافق شخص في وضعية إعاقة: المجانية، التخفيض، الحقوق؟",
+  "dar": "مرافق شخص في وضعية إعاقة: المجانية، التخفيض، الحقوق؟",
+  "en": "Accompanying person of a person with a disability: free travel, reduction, rights?"
+ },
+ "9282": {
+  "ar": "ولوج الطاكسيات لشخص في وضعية إعاقة: الحقوق وطرق الطعن؟",
+  "dar": "ولوج الطاكسيات لشخص في وضعية إعاقة: الحقوق وطرق الطعن؟",
+  "en": "Accessibility of taxis for a person with a disability: rights and remedies?"
+ },
+ "9283": {
+  "ar": "شكاية من أجل غياب الولوج: إلى من نتوجه، الأدلة، الآجال؟",
+  "dar": "شكاية على غياب الولوج: عند من نمشي، الأدلة، الآجال؟",
+  "en": "Complaint for lack of accessibility: who to contact, evidence, deadlines?"
+ },
+ "9284": {
+  "ar": "شكاية ضد ناقل: كيف نكتب، إلى من، آجال الجواب؟",
+  "dar": "شكاية ضد ناقل: كيفاش نكتب، عند من، آجال الجواب؟",
+  "en": "Complaint against a carrier: how to write, to whom, response deadlines?"
+ },
+ "9285": {
+  "ar": "الوساطة مع ناقل: هل يوجد وسيط (القطار، الطائرة، الحافلة)؟",
+  "dar": "الوساطة مع ناقل: واش كاين وسيط (التران، الطيارة، الطوبيس)؟",
+  "en": "Mediation with a carrier: is there a mediator (train, plane, bus)?"
+ },
+ "9286": {
+  "ar": "شكاية لدى سلطة (الوزارة، المكتب الوطني للسكك الحديدية، المكتب الوطني للمطارات، الوكالة الوطنية لتقنين المواصلات، الشرطة): من يفعل ماذا؟",
+  "dar": "شكاية عند سلطة (الوزارة، ONCF، ONDA، ANRT، البوليس): شكون كيدير شنو؟",
+  "en": "Complaint to an authority (ministry, ONCF, ONDA, ANRT, police): who does what?"
+ },
+ "9287": {
+  "ar": "رفع دعوى أمام المحكمة من أجل نزاع نقل: أي محكمة، أي مسطرة، التكاليف؟",
+  "dar": "رفع دعوى للمحكمة على نزاع نقل: أي محكمة، أي مسطرة، التكاليف؟",
+  "en": "Taking a transport dispute to court: which court, which procedure, costs?"
+ },
+ "9288": {
+  "ar": "الأدلة التي يجب الاحتفاظ بها في حالة نزاع نقل (التذاكر، الصور، الشهادات، المحاضر)؟",
+  "dar": "الأدلة اللي خاص نحتافظ بيها في نزاع نقل (التذاكر، التصاور، الشهادات، المحاضر)؟",
+  "en": "Evidence to keep in a transport dispute (tickets, photos, testimonies, reports)?"
+ },
+ "9289": {
+  "ar": "آجال التقادم للتصرف ضد ناقل (القطار، الطائرة، الحافلة)؟",
+  "dar": "آجال التقادم باش نتحرك ضد ناقل (التران، الطيارة، الكار)؟",
+  "en": "Limitation periods to act against a carrier (train, plane, coach)?"
+ },
+ "9290": {
+  "ar": "ما العمل إذا لم يجب الناقل على الشكاية؟",
+  "dar": "شنو ندير إلا ما جاوبش الناقل على الشكاية؟",
+  "en": "What to do if the carrier does not respond to the complaint?"
+ },
+ "9291": {
+  "ar": "جمعيات المستهلكين: هل يمكنها المساعدة في نزاع نقل؟",
+  "dar": "جمعيات المستهلكين: واش تقدر تعاون في نزاع نقل؟",
+  "en": "Consumer associations: can they help in a transport dispute?"
+ },
+ "9292": {
+  "ar": "نزاع مع وكالة أسفار أو موقع حجز على الإنترنت: من المسؤول؟",
+  "dar": "نزاع مع وكالة أسفار ولا موقع حجز في الإنترنت: شكون المسؤول؟",
+  "en": "Dispute with a travel agency or online booking site: who is responsible?"
+ },
+ "9293": {
+  "ar": "رفض الاسترجاع من طرف الناقل: طرق الطعن، الإنذار، المحكمة؟",
+  "dar": "رفض رجوع الفلوس من الناقل: طرق الطعن، الإنذار، المحكمة؟",
+  "en": "Refund refused by the carrier: remedies, formal notice, court?"
+ },
+ "9294": {
+  "ar": "التعويضات في حالة نزاع نقل: متى يمكن طلبها؟",
+  "dar": "التعويضات في نزاع نقل: فوقاش يمكن نطلبها؟",
+  "en": "Damages in a transport dispute: when can they be claimed?"
+ },
+ "9295": {
+  "ar": "جواز السفر المغربي: كيف نحصل عليه، نجددده، الآجال، الوثائق، التكلفة؟",
+  "dar": "الباسبور المغربي: كيفاش ناخدو، نجددو، الآجال، الوثائق، الثمن؟",
+  "en": "Moroccan passport: how to obtain it, renew it, deadlines, documents, cost?"
+ },
+ "9296": {
+  "ar": "تأشيرة السفر إلى الخارج: أين نطلبها، الآجال، الرفض، طرق الطعن؟",
+  "dar": "الفيزا للسفر للخارج: فين نطلبها، الآجال، الرفض، طرق الطعن؟",
+  "en": "Visa to travel abroad: where to apply, deadlines, refusal, remedies?"
+ },
+ "9297": {
+  "ar": "خروج قاصر مغربي من التراب الوطني: الترخيص، الوثائق، من يجب أن يوقع؟",
+  "dar": "خروج قاصر مغربي من التراب الوطني: الترخيص، الوثائق، شكون خاصو يوقع؟",
+  "en": "Departure of a Moroccan minor from the territory: authorisation, documents, who must sign?"
+ },
+ "9298": {
+  "ar": "الجمارك عند الخروج والدخول إلى المغرب: الإعفاءات، التصريحات، العملات؟",
+  "dar": "الديوانة عند الخروج والدخول للمغرب: الإعفاءات، التصريحات، العملات؟",
+  "en": "Customs on leaving and entering Morocco: allowances, declarations, currencies?"
+ },
+ "9299": {
+  "ar": "تأمين السفر: هل هو إجباري، ما الذي يغطيه، كيف نختار؟",
+  "dar": "تأمين السفر: واش إجباري، شنو كيغطي، كيفاش نختار؟",
+  "en": "Travel insurance: is it compulsory, what does it cover, how to choose?"
+ },
+ "9300": {
+  "ar": "ما العمل إذا ضاع جواز السفر في الخارج (القنصلية، رخصة المرور)؟",
+  "dar": "شنو ندير إلا ضاع الباسبور في الخارج (القنصلية، رخصة المرور)؟",
+  "en": "What to do if you lose your passport abroad (consulate, laissez passer)?"
+ },
+ "9301": {
+  "ar": "رفض الصعود أو التأشيرة في الخارج: الحقوق وطرق الطعن؟",
+  "dar": "رفض الصعود ولا الفيزا في الخارج: الحقوق وطرق الطعن؟",
+  "en": "Refusal of boarding or visa abroad: rights and remedies?"
+ },
+ "9302": {
+  "ar": "الإجلاء الصحي أو الطارئ: من يدفع، ما هي الإجراءات؟",
+  "dar": "الإجلاء الصحي ولا الطارئ: شكون كيخلص، شنو هما الإجراءات؟",
+  "en": "Medical or emergency repatriation: who pays, what procedures?"
+ },
+ "9303": {
+  "ar": "السفر بالأدوية أو بالمعدات الطبية: القواعد، التراخيص؟",
+  "dar": "السفر بالدواء ولا بالمعدات الطبية: القواعد، التراخيص؟",
+  "en": "Travelling with medication or medical equipment: rules, authorisations?"
+ },
+ "9304": {
+  "ar": "تأخر أو إلغاء رحلة دولية عند الانطلاق من المغرب: هل يطبق النظام الأوروبي 261/2004 أم لا؟",
+  "dar": "تعطل ولا إلغاء رحلة دولية من المغرب: واش كيتطبق النظام الأوروبي 261/2004 ولا لا؟",
+  "en": "Delay or cancellation of an international flight departing from Morocco: does European Regulation 261/2004 apply or not?"
+ },
+ "9305": {
+  "ar": "ما العمل في حالة مشكل مع فندق أو مقدم خدمة في الخارج؟",
+  "dar": "شنو ندير إلا كان مشكل مع أوتيل ولا مقدم خدمة في الخارج؟",
+  "en": "What to do in case of a problem with a hotel or provider abroad?"
+ },
+ "9306": {
+  "ar": "الأطفال في السفر: المجانية، المقعد، المرافقة، قاصر دون مرافق؟",
+  "dar": "الدراري في السفر: المجانية، البلاصة، المرافقة، قاصر بلا مرافق؟",
+  "en": "Children travelling: free travel, seat, accompaniment, unaccompanied minor?"
+ },
+ "9307": {
+  "ar": "الحيوانات في السفر: القطار، الطائرة، الحافلة، القواعد، الشهادة البيطرية، الحجر؟",
+  "dar": "الحيوانات في السفر: التران، الطيارة، الطوبيس، القواعد، الشهادة البيطرية، الحجر؟",
+  "en": "Animals travelling: train, plane, bus, rules, veterinary certificate, quarantine?"
+ },
+ "9308": {
+  "ar": "الدراجات والدراجات الصغيرة في السفر: هل يمكن أخذها في القطار والحافلة والطائرة؟",
+  "dar": "البيكالا والتروتينيت في السفر: واش يمكن نهزها في التران والطوبيس والطيارة؟",
+  "en": "Bicycles and scooters travelling: can they be taken on the train, bus and plane?"
+ },
+ "9309": {
+  "ar": "تقاسم السيارة: ما هو الإطار القانوني في المغرب، المسؤوليات، التأمين؟",
+  "dar": "تقاسم الطوموبيل: شنو هو الإطار القانوني في المغرب، المسؤوليات، التأمين؟",
+  "en": "Carpooling: what is the legal framework in Morocco, liabilities, insurance?"
+ },
+ "9310": {
+  "ar": "كراء سيارة من أجل سفر: العقد، الضمان، التأمين، النزاعات؟",
+  "dar": "كراء طوموبيل للسفر: العقد، الضمان، التأمين، النزاعات؟",
+  "en": "Car rental for a trip: contract, deposit, insurance, disputes?"
+ },
+ "9311": {
+  "ar": "السفر في مجموعة أو سفر منظم: مسؤوليات المنظم، الإلغاء؟",
+  "dar": "السفر في مجموعة ولا سفر منظم: مسؤوليات المنظم، الإلغاء؟",
+  "en": "Group travel or organised travel: organiser liabilities, cancellation?"
+ },
+ "9312": {
+  "ar": "المسافرون المسنون: حقوق خاصة، المساعدة، التخفيضات؟",
+  "dar": "المسافرين الكبار: حقوق خاصة، المساعدة، التخفيضات؟",
+  "en": "Elderly travellers: specific rights, assistance, reductions?"
+ },
+ "9313": {
+  "ar": "النساء الحوامل في السفر: قواعد شركات الطيران، الحقوق، رفض الصعود؟",
+  "dar": "العيالات الحوامل في السفر: قواعد شركات الطيران، الحقوق، رفض الصعود؟",
+  "en": "Pregnant women travelling: airline rules, rights, refusal of boarding?"
+ },
+ "9314": {
+  "ar": "السفر بأمتعة كبيرة أو هشة (الآلات، المعدات الرياضية): القواعد والزيادات؟",
+  "dar": "السفر بباكاج كبير ولا هش (الآلات، المعدات الرياضية): القواعد والزيادات؟",
+  "en": "Travelling with bulky or fragile luggage (instruments, sports equipment): rules and surcharges?"
+ },
+ "9315": {
+  "ar": "ما العمل في حالة إضراب عام في النقل (القطار، الطائرة، الحافلة)؟",
+  "dar": "شنو ندير في إضراب عام ديال النقل (التران، الطيارة، الطوبيس)؟",
+  "en": "What to do in case of a general transport strike (train, plane, bus)?"
+ },
+ "9316": {
+  "ar": "النقل والبيئة: هل توجد حقوق أو مساعدات من أجل الأسفار النظيفة؟",
+  "dar": "النقل والبيئة: واش كاينين حقوق ولا مساعدات للأسفار النظيفة؟",
+  "en": "Transport and the environment: are there rights or aid for clean travel?"
+ },
+ "9317": {
+  "ar": "هل يجب قانون واحد لحقوق المسافر في المغرب، مثل النظام الأوروبي 261/2004؟",
+  "dar": "واش خاص قانون واحد لحقوق المسافر في المغرب، بحال النظام الأوروبي 261/2004؟",
+  "en": "Should there be a single passenger rights law in Morocco, like European Regulation 261/2004?"
+ },
+ "9318": {
+  "ar": "هل يجب أن يبقى الطاكسي خدمة عمومية منظمة بالرخصة، أم ينفتح على منافسة سيارات النقل مع سائق؟",
+  "dar": "واش خاص الطاكسي يبقى خدمة عمومية بالكريمة، ولا ينفتح على منافسة الطوموبيلات بالتطبيقات؟",
+  "en": "Should the taxi remain a public service regulated by licence, or open to competition from private hire vehicles?"
+ },
+ "9319": {
+  "ar": "من يجب أن يدفع الولوج: الناقل، الدولة، أم المسافر؟",
+  "dar": "شكون خاصو يخلص الولوج: الناقل، الدولة، ولا المسافر؟",
+  "en": "Who should pay for accessibility: the carrier, the State, or the passenger?"
+ },
+ "9320": {
+  "ar": "التعويض الجزافي أو حسب الضرر المثبت؟",
+  "dar": "التعويض الجزافي ولا حسب الضرر المثبت؟",
+  "en": "Flat rate compensation or compensation for proven loss?"
+ },
+ "9321": {
+  "ar": "هل تقاسم السيارة نقل عمومي أم تقاسم مصاريف بين الأفراد؟",
+  "dar": "واش تقاسم الطوموبيل نقل عمومي ولا تقاسم مصاريف بين الأفراد؟",
+  "en": "Is carpooling public transport or cost sharing between individuals?"
+ },
+ "9322": {
+  "ar": "هل يجب حماية المسافر حتى عندما يسافر دون تذكرة؟",
+  "dar": "واش خاص حماية المسافر حتى ملي كيسافر بلا تذكرة؟",
+  "en": "Should the passenger be protected even when travelling without a ticket?"
+ },
+ "9323": {
+  "ar": "هل يجب وسيط وطني للنقل؟",
+  "dar": "واش خاص وسيط وطني للنقل؟",
+  "en": "Should there be a national transport mediator?"
+ },
+ "9324": {
+  "ar": "الحق في السفر: خدمة عمومية أم سوق؟",
+  "dar": "الحق في السفر: خدمة عمومية ولا سوق؟",
+  "en": "The right to travel: a public service or a market?"
+ }
+}

@@ -1,0 +1,11 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Mot de passe oublie - Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Mot de passe oublie</h1></section>
+<p>Saisissez le courriel de votre compte. Si ce courriel existe, vous recevrez un lien de reinitialisation.</p>
+<form method="post">
+{% csrf_token %}
+{{ form.as_p }}
+<button type="submit">Envoyer le lien</button>
+</form>
+{% endblock %}

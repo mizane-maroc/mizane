@@ -1,0 +1,592 @@
+{
+ "5349": {
+  "ar": "من هو القاصر في القانون المغربي؟",
+  "dar": "شكون هو القاصر في القانون المغربي؟",
+  "en": "Who is a minor under Moroccan law?"
+ },
+ "5350": {
+  "ar": "عتبتا 12 و18 سنة: ماذا تغيّران؟",
+  "dar": "عتبات 12 و18 عام: شنو كيبدلو؟",
+  "en": "The 12 and 18 year thresholds: what do they change?"
+ },
+ "5351": {
+  "ar": "أقل من 12 سنة: لا مسؤولية جنائية، ماذا يحدث؟",
+  "dar": "أقل من 12 عام: ما كاينة حتى مسؤولية جنائية، شنو كيوقع؟",
+  "en": "Under 12 years old: no criminal responsibility, what happens?"
+ },
+ "5352": {
+  "ar": "من 12 إلى 18 سنة: مسؤولية ناقصة، ماذا يعني ذلك؟",
+  "dar": "من 12 حتى 18 عام: مسؤولية ناقصة، شنو كيعني هاد الشي؟",
+  "en": "From 12 to 18 years old: incomplete responsibility, what does that mean?"
+ },
+ "5353": {
+  "ar": "الكتاب الثالث من قانون المسطرة الجنائية (المواد 458 إلى 517): عمّ يتعلق؟",
+  "dar": "الكتاب الثالث ديال قانون المسطرة الجنائية (المواد 458 حتى 517): شنو فيه؟",
+  "en": "Book III of the Code of Criminal Procedure (articles 458 to 517): what is it about?"
+ },
+ "5354": {
+  "ar": "قاضي الأحداث: من هو وماذا يفعل؟",
+  "dar": "قاضي الأحداث: شكون هو وشنو كيدير؟",
+  "en": "The juvenile judge: who is he and what does he do?"
+ },
+ "5355": {
+  "ar": "غرفة الأحداث: التكوين والدور",
+  "dar": "غرفة الأحداث: التركيبة والدور",
+  "en": "The juvenile chamber: composition and role"
+ },
+ "5356": {
+  "ar": "المستشار المكلف بالأحداث: من هو؟",
+  "dar": "المستشار المكلف بالأحداث: شكون هو؟",
+  "en": "The counsellor in charge of minors: who is he?"
+ },
+ "5357": {
+  "ar": "الاتفاقية الدولية لحقوق الطفل (المصادق عليها سنة 1993): ماذا تقول؟",
+  "dar": "الاتفاقية الدولية لحقوق الطفل (تصادق عليها في 1993): شنو كتقول؟",
+  "en": "The International Convention on the Rights of the Child (ratified in 1993): what does it say?"
+ },
+ "5358": {
+  "ar": "القاصر وسن الرشد المدني: 18 سنة، ما الذي يتغير؟",
+  "dar": "القاصر وسن الرشد المدني: 18 عام، شنو كيتبدل؟",
+  "en": "The minor and civil majority: 18 years old, what changes?"
+ },
+ "5359": {
+  "ar": "كيف يُثبت سن القاصر (عقد الازدياد، الخبرة)؟",
+  "dar": "كيفاش كنثبتو سن القاصر (عقد الازدياد، الخبرة)؟",
+  "en": "How to prove a minor's age (birth certificate, expert assessment)?"
+ },
+ "5360": {
+  "ar": "طفلي موقوف: ماذا يجب أن أفعل أولا؟",
+  "dar": "ولدي تشد: شنو خاصني ندير في الأول؟",
+  "en": "My child has been arrested: what should I do first?"
+ },
+ "5361": {
+  "ar": "الاحتفاظ بالقاصر: متى يكون ممكنا (المادة 460، تدبير استثنائي، موافقة مسبقة من النيابة العامة، تعذر التسليم إلى الحاضن أو ضرورات البحث أو سلامة القاصر)؟",
+  "dar": "الاحتفاظ بالقاصر: إمتى ممكن (المادة 460، تدبير استثنائي، موافقة مسبقة ديال النيابة العامة، التسليم للحاضن ما ممكنش أو ضرورات البحث أو سلامة القاصر)؟",
+  "en": "Retaining a minor: when is it possible (article 460, exceptional measure, prior approval of the public prosecutor's office, handover to the guardian impossible or needs of the investigation or the minor's safety)?"
+ },
+ "5362": {
+  "ar": "المكان المخصص للأحداث: أين يُحتفظ بطفلي؟",
+  "dar": "البلاصة المخصصة للأحداث: فين كيتحتفظ بولدي؟",
+  "en": "The place reserved for minors: where is my child held?"
+ },
+ "5363": {
+  "ar": "إخبار العائلة: هل هو إجباري، متى وكيف؟",
+  "dar": "إخبار العائلة: واش إجباري، إمتى وكيفاش؟",
+  "en": "Informing the family: is it mandatory, when and how?"
+ },
+ "5364": {
+  "ar": "محامي القاصر: إجباري منذ الاستماع (القانون 03-23)، كيف نحصل عليه؟",
+  "dar": "المحامي ديال القاصر: إجباري من الاستماع (القانون 03-23)، كيفاش نجيبوه؟",
+  "en": "The minor's lawyer: mandatory from the hearing (law 03-23), how to obtain one?"
+ },
+ "5365": {
+  "ar": "الاستماع إلى القاصر: كيف يجري، هل يمكنني الحضور؟",
+  "dar": "الاستماع للقاصر: كيفاش كيدوز، واش نقدر نحضر؟",
+  "en": "Hearing the minor: how does it take place, can I be present?"
+ },
+ "5366": {
+  "ar": "مدة الاحتفاظ بالقاصر (نفس مدة الحراسة النظرية، التقديم إلى النيابة العامة قبل انتهائها)؟",
+  "dar": "مدة الاحتفاظ بالقاصر (نفس مدة الحراسة النظرية، التقديم للنيابة العامة قبل ما تسالي)؟",
+  "en": "Duration of retaining a minor (same duration as police custody, presentation to the public prosecutor's office before the end)?"
+ },
+ "5367": {
+  "ar": "الحراسة المؤقتة (المادة 471، 15 يوما كحد أقصى، تدبير استثنائي تأمر به النيابة العامة)؟",
+  "dar": "الحراسة المؤقتة (المادة 471، 15 يوم كحد أقصى، تدبير استثنائي كتأمر بيه النيابة العامة)؟",
+  "en": "Temporary custody (article 471, الحراسة المؤقتة, 15 days maximum, exceptional measure ordered by the public prosecutor's office)?"
+ },
+ "5368": {
+  "ar": "الإحالة على قاضي الأحداث (المادة 461، الفصل الإجباري عن المساهمين الراشدين)؟",
+  "dar": "الإحالة على قاضي الأحداث (المادة 461، الفصل الإجباري على المساهمين الراشدين)؟",
+  "en": "Referral to the juvenile judge (article 461, mandatory separation from adult co-offenders)?"
+ },
+ "5369": {
+  "ar": "هل يمكن تكبيل القاصر وتفتيشه وتصويره؟",
+  "dar": "واش يمكن يكبلو القاصر ويفتشوه ويصوروه؟",
+  "en": "Can a minor be handcuffed, searched and photographed?"
+ },
+ "5370": {
+  "ar": "ماذا نفعل إذا لم تُحترم القواعد (شكاية إلى وكيل الملك، المحامي)؟",
+  "dar": "شنو نديرو إلا ما تحترماتش القواعد (شكاية لوكيل الملك، المحامي)؟",
+  "en": "What to do if the rules are not respected (complaint to the public prosecutor, lawyer)?"
+ },
+ "5371": {
+  "ar": "التحقيق مع القاصر: كيف يجري؟",
+  "dar": "التحقيق مع القاصر: كيفاش كيدوز؟",
+  "en": "The investigation of a minor: how does it proceed?"
+ },
+ "5372": {
+  "ar": "قاضي التحقيق والقاصر: ما هي القواعد الخاصة؟",
+  "dar": "قاضي التحقيق والقاصر: شنو هي القواعد الخاصة؟",
+  "en": "The investigating judge and the minor: what special rules apply?"
+ },
+ "5373": {
+  "ar": "البحث الاجتماعي: ما هو ومن يقوم به؟",
+  "dar": "البحث الاجتماعي: شنو هو وشكون كيديرو؟",
+  "en": "The social inquiry: what is it and who carries it out?"
+ },
+ "5374": {
+  "ar": "الفحص الطبي النفسي للقاصر: متى يُؤمر به؟",
+  "dar": "الفحص الطبي النفسي ديال القاصر: إمتى كيتأمر بيه؟",
+  "en": "The medico-psychological examination of the minor: when is it ordered?"
+ },
+ "5375": {
+  "ar": "التدابير التربوية: ما هي الموجودة (التسليم إلى الوالدين، الإيداع، الحرية المراقبة)؟",
+  "dar": "التدابير التربوية: شنو كاين (التسليم للوالدين، الإيداع، الحرية المراقبة)؟",
+  "en": "Educational measures: which ones exist (handover to parents, placement, supervised release)?"
+ },
+ "5376": {
+  "ar": "إيداع القاصر: أين، ولكم من الوقت، ومن يقرر؟",
+  "dar": "إيداع القاصر: فين، وشحال ديال الوقت، وشكون كيقرر؟",
+  "en": "Placement of the minor: where, for how long, who decides?"
+ },
+ "5377": {
+  "ar": "الحرية المراقبة (المادة 500 من قانون المسطرة الجنائية): كيف تعمل؟",
+  "dar": "الحرية المراقبة (المادة 500 من قانون المسطرة الجنائية): كيفاش كتخدم؟",
+  "en": "Supervised release (article 500 of the Code of Criminal Procedure): how does it work?"
+ },
+ "5378": {
+  "ar": "محاكمة القاصر: علنية أم في جلسة سرية؟",
+  "dar": "محاكمة القاصر: علنية ولا في جلسة سرية؟",
+  "en": "The trial of a minor: public or behind closed doors?"
+ },
+ "5379": {
+  "ar": "حضور الوالدين في الجلسة: هل هو إجباري؟",
+  "dar": "حضور الوالدين في الجلسة: واش إجباري؟",
+  "en": "Parents' presence at the hearing: is it mandatory?"
+ },
+ "5380": {
+  "ar": "هل يمكن للقاصر أن يستأنف؟ ومن يمكنه الاستئناف لصالحه؟",
+  "dar": "واش القاصر يقدر يستأنف؟ وشكون يقدر يستأنف لصالحه؟",
+  "en": "Can the minor appeal? Who can appeal on his behalf?"
+ },
+ "5381": {
+  "ar": "الاعتقال الاحتياطي للقاصر: فقط عند الضرورة (المادة 473)، ما هي المدد؟",
+  "dar": "الاعتقال الاحتياطي ديال القاصر: غير إلا كان ضروري (المادة 473)، شنو هي المدد؟",
+  "en": "Pre-trial detention of a minor: only if necessary (article 473), what durations?"
+ },
+ "5382": {
+  "ar": "العقوبات المطبقة على الأحداث: التخفيف مقارنة بالراشدين",
+  "dar": "العقوبات اللي كتطبق على الأحداث: التخفيف مقارنة بالراشدين",
+  "en": "Penalties applicable to minors: mitigation compared with adults"
+ },
+ "5383": {
+  "ar": "السجن بالنسبة للقاصر: كملاذ أخير فقط، ماذا يقول القانون؟",
+  "dar": "الحبس بالنسبة للقاصر: غير كحل أخير، شنو كيقول القانون؟",
+  "en": "Prison for a minor: only as a last resort, what does the law say?"
+ },
+ "5384": {
+  "ar": "العمل من أجل المنفعة العامة بالنسبة للقاصر: هل هو ممكن؟",
+  "dar": "الخدمة من أجل المنفعة العامة بالنسبة للقاصر: واش ممكنة؟",
+  "en": "Community service for a minor: is it possible?"
+ },
+ "5385": {
+  "ar": "مراكز حماية الطفولة: ما هي ومن يُودع فيها؟",
+  "dar": "مراكز حماية الطفولة: شنو هي وشكون كيتحط فيها؟",
+  "en": "Child protection centres: what are they and who is placed there?"
+ },
+ "5386": {
+  "ar": "السجل العدلي للقاصر: ماذا يتضمن ومن يمكنه الاطلاع عليه؟",
+  "dar": "السجل العدلي ديال القاصر: شنو فيه وشكون يقدر يشوفو؟",
+  "en": "The minor's criminal record: what does it contain and who has access to it?"
+ },
+ "5387": {
+  "ar": "محو السجل العدلي للقاصر: متى وكيف؟",
+  "dar": "مسح السجل العدلي ديال القاصر: إمتى وكيفاش؟",
+  "en": "Erasing a minor's criminal record: when and how?"
+ },
+ "5388": {
+  "ar": "رد الاعتبار للقاصر: الشروط والمسطرة",
+  "dar": "رد الاعتبار للقاصر: الشروط والمسطرة",
+  "en": "Rehabilitation of the minor: conditions and procedure"
+ },
+ "5389": {
+  "ar": "القاصر المحكوم عليه يصبح راشدا: ماذا يصبح حكمه؟",
+  "dar": "القاصر المحكوم عليه كيولي راشد: شنو كيوقع للحكم ديالو؟",
+  "en": "The convicted minor becomes an adult: what happens to his conviction?"
+ },
+ "5390": {
+  "ar": "العود عند القاصر: ما هي العواقب؟",
+  "dar": "العود عند القاصر: شنو هي العواقب؟",
+  "en": "Recidivism by a minor: what are the consequences?"
+ },
+ "5391": {
+  "ar": "الغرامات ضد القاصر: من يدفع؟",
+  "dar": "الغرامات ضد القاصر: شكون كيخلص؟",
+  "en": "Fines against a minor: who pays?"
+ },
+ "5392": {
+  "ar": "تدابير السلامة المطبقة على الأحداث",
+  "dar": "تدابير السلامة اللي كتطبق على الأحداث",
+  "en": "Security measures applicable to minors"
+ },
+ "5393": {
+  "ar": "طفلي ضحية جريمة: ماذا أفعل أولا؟",
+  "dar": "ولدي ضحية جريمة: شنو ندير في الأول؟",
+  "en": "My child is a victim of an offence: what should I do first?"
+ },
+ "5394": {
+  "ar": "التبليغ: من يمكنه التبليغ، وأين، وكيف؟",
+  "dar": "التبليغ: شكون يقدر يبلغ، وفين، وكيفاش؟",
+  "en": "Reporting: who can report, where and how?"
+ },
+ "5395": {
+  "ar": "الاستماع إلى الطفل الضحية: ملائم لسنه، دون حضور المعتدي، التسجيل، الأخصائي النفسي.",
+  "dar": "الاستماع للطفل الضحية: مناسب للسن ديالو، بلا حضور المعتدي، التسجيل، الأخصائي النفسي.",
+  "en": "Hearing the child victim: adapted to his age, without the aggressor present, recording, psychologist."
+ },
+ "5396": {
+  "ar": "حماية هوية الطفل الضحية (منع النشر).",
+  "dar": "حماية الهوية ديال الطفل الضحية (منع النشر).",
+  "en": "Protecting the identity of the child victim (ban on publication)."
+ },
+ "5397": {
+  "ar": "الشهادة الطبية للطفل الضحية: أين وكيف ومن يدفع؟",
+  "dar": "الشهادة الطبية للطفل الضحية: فين وكيفاش وشكون كيخلص؟",
+  "en": "The medical certificate for a child victim: where, how and who pays?"
+ },
+ "5398": {
+  "ar": "المطالبة بالحق المدني للطفل الضحية: من يتصرف، هل هو الممثل القانوني؟",
+  "dar": "المطالبة بالحق المدني للطفل الضحية: شكون كيتصرف، واش الممثل القانوني؟",
+  "en": "Civil party claim for a child victim: who acts, the legal representative?"
+ },
+ "5399": {
+  "ar": "تعويض الطفل الضحية: كيف وبأي مبالغ؟",
+  "dar": "تعويض الطفل الضحية: كيفاش وبشحال؟",
+  "en": "Compensation for the child victim: how and in what amounts?"
+ },
+ "5400": {
+  "ar": "المساعدة القضائية للطفل الضحية (المرسوم 65-514).",
+  "dar": "المساعدة القضائية للطفل الضحية (المرسوم 65-514).",
+  "en": "Legal aid for a child victim (decree 65-514)."
+ },
+ "5401": {
+  "ar": "الطفل ضحية العنف الجنسي: مسار خاص، خلايا التكفل.",
+  "dar": "الطفل ضحية العنف الجنسي: مسار خاص، خلايا التكفل.",
+  "en": "The child victim of sexual violence: special pathway, care units."
+ },
+ "5402": {
+  "ar": "الطفل ضحية العنف في المدرسة: ماذا نفعل؟",
+  "dar": "الطفل ضحية العنف في المدرسة: شنو نديرو؟",
+  "en": "The child victim of violence at school: what to do?"
+ },
+ "5403": {
+  "ar": "الطفل الشاهد على جريمة: هل يجب أن يشهد، وكيف يُستمع إليه؟",
+  "dar": "الطفل الشاهد على جريمة: واش خاصو يشهد، وكيفاش كيستمعو ليه؟",
+  "en": "The child witness to an offence: must he testify and how is he heard?"
+ },
+ "5404": {
+  "ar": "ما هو القاصر في خطر؟",
+  "dar": "شنو هو القاصر في خطر؟",
+  "en": "What is a minor in danger?"
+ },
+ "5405": {
+  "ar": "من يمكنه التبليغ عن قاصر في خطر (كل قريب، معلم، طبيب، جار)؟",
+  "dar": "شكون يقدر يبلغ على قاصر في خطر (أي قريب، معلم، طبيب، جار)؟",
+  "en": "Who can report a minor in danger (any relative, teacher, doctor, neighbour)?"
+ },
+ "5406": {
+  "ar": "قاضي الأحداث وحماية الطفولة: ماذا يمكنه أن يأمر به؟",
+  "dar": "قاضي الأحداث وحماية الطفولة: شنو يقدر يأمر بيه؟",
+  "en": "The juvenile judge and child protection: what can he order?"
+ },
+ "5407": {
+  "ar": "إيداع طفل في خطر: أين، ولكم من الوقت، ومن يقرر؟",
+  "dar": "إيداع طفل في خطر: فين، وشحال ديال الوقت، وشكون كيقرر؟",
+  "en": "Placement of a child in danger: where, for how long, who decides?"
+ },
+ "5408": {
+  "ar": "الكفالة: ما هي، ومن يمكنه أن يكون كافلا، وما هي المسطرة (القانون 15-01)؟",
+  "dar": "الكفالة: شنو هي، وشكون يقدر يكون كافل، وشنو هي المسطرة (القانون 15-01)؟",
+  "en": "Kafala: what is it, who can be a kafil, what procedure applies (law 15-01)?"
+ },
+ "5409": {
+  "ar": "الفرق بين الكفالة والتبني (التبني غير موجود في القانون المغربي).",
+  "dar": "الفرق بين الكفالة والتبني (التبني ما كاينش في القانون المغربي).",
+  "en": "The difference between kafala and adoption (adoption does not exist in Moroccan law)."
+ },
+ "5410": {
+  "ar": "الطفل المتخلى عنه: ماذا يحدث ومن يتكفل به؟",
+  "dar": "الطفل المتخلى عنه: شنو كيوقع وشكون كيتكلف بيه؟",
+  "en": "The abandoned child: what happens and who looks after him?"
+ },
+ "5411": {
+  "ar": "مراكز حماية الطفولة: الاستقبال والشروط والخروج.",
+  "dar": "مراكز حماية الطفولة: الاستقبال والشروط والخروج.",
+  "en": "Child protection centres: admission, conditions and departures."
+ },
+ "5412": {
+  "ar": "القاصر في خطر والمدرسة: الانقطاع عن الدراسة، ماذا نفعل؟",
+  "dar": "القاصر في خطر والمدرسة: الانقطاع على الدراسة، شنو نديرو؟",
+  "en": "The minor in danger and school: dropping out, what to do?"
+ },
+ "5413": {
+  "ar": "التبليغ دون كشف الهوية: هل هو ممكن؟",
+  "dar": "التبليغ بلا ما تبان الهوية: واش ممكن؟",
+  "en": "Anonymous reporting: is it possible?"
+ },
+ "5414": {
+  "ar": "ماذا نفعل إذا لم تتفاعل الإدارة مع التبليغ؟",
+  "dar": "شنو نديرو إلا الإدارة ما تفاعلاتش مع التبليغ؟",
+  "en": "What to do if the administration does not react to the report?"
+ },
+ "5415": {
+  "ar": "السلطة الأبوية: من يمارسها وإلى متى؟",
+  "dar": "السلطة الأبوية: شكون كيمارسها وحتى إمتى؟",
+  "en": "Parental authority: who exercises it and until when?"
+ },
+ "5416": {
+  "ar": "حضانة الطفل: من يحصل عليها وما هي معايير القاضي؟",
+  "dar": "حضانة الطفل: شكون كياخدها وشنو هي معايير القاضي؟",
+  "en": "Child custody (hadana): who obtains it and what are the judge's criteria?"
+ },
+ "5417": {
+  "ar": "حق الزيارة: لمن، ومتى، وكيف، وماذا نفعل عند الرفض؟",
+  "dar": "حق الزيارة: لشكون، وإمتى، وكيفاش، وشنو نديرو إلا ترفض؟",
+  "en": "Visitation rights: who, when, how, and what to do in case of refusal?"
+ },
+ "5418": {
+  "ar": "نفقة الطفل: من تجب عليه، وكم، وكيف نحصل عليها؟",
+  "dar": "نفقة الطفل: على شكون واجبة، وشحال، وكيفاش ناخدوها؟",
+  "en": "The maintenance obligation towards the child (nafaka): who owes it, how much, and how to obtain it?"
+ },
+ "5419": {
+  "ar": "عدم أداء نفقة الطفل: جريمة جنائية (المادة 480 من القانون الجنائي، إعذار 30 يوما، المادة 481) وسبل الانتصاف",
+  "dar": "عدم أداء نفقة الطفل: جريمة جنائية (المادة 480 من القانون الجنائي، إعذار 30 يوم، المادة 481) وسبل الانتصاف",
+  "en": "Non-payment of the child's nafaka: criminal offence (article 480 of the Penal Code, formal notice of 30 days, article 481) and remedies"
+ },
+ "5420": {
+  "ar": "هروب القاصر من البيت: ماذا نفعل وما هي العواقب؟",
+  "dar": "هروب القاصر من الدار: شنو نديرو وشنو هي العواقب؟",
+  "en": "A minor running away from home: what to do and what are the consequences?"
+ },
+ "5421": {
+  "ar": "اختطاف طفل من طرف أحد الوالدين: ماذا يقول القانون وماذا نفعل؟",
+  "dar": "خطف طفل من طرف واحد من الوالدين: شنو كيقول القانون وشنو نديرو؟",
+  "en": "Abduction of a child by a parent: what does the law say and what to do?"
+ },
+ "5422": {
+  "ar": "سفر الطفل إلى الخارج: الترخيص، من يقرر؟",
+  "dar": "سفر الطفل للخارج: الترخيص، شكون كيقرر؟",
+  "en": "Taking the child abroad: authorisation, who decides?"
+ },
+ "5423": {
+  "ar": "الوصاية على الطفل اليتيم: من وكيف؟",
+  "dar": "الوصاية على الطفل اليتيم: شكون وكيفاش؟",
+  "en": "Guardianship of the orphaned child: who and how?"
+ },
+ "5424": {
+  "ar": "الطفل المولود خارج الزواج: النسب والاعتراف والحقوق",
+  "dar": "الطفل المولود خارج الزواج: النسب والاعتراف والحقوق",
+  "en": "The child born outside marriage: filiation, recognition and rights"
+ },
+ "5425": {
+  "ar": "تغيير اسم الطفل العائلي أو الشخصي: المسطرة",
+  "dar": "تغيير الاسم العائلي أو الشخصي ديال الطفل: المسطرة",
+  "en": "Changing the child's surname or first name: procedure"
+ },
+ "5426": {
+  "ar": "التمدرس الإجباري: إلى أي سن، وماذا يقول القانون؟",
+  "dar": "التمدرس الإجباري: حتى لأي سن، وشنو كيقول القانون؟",
+  "en": "Compulsory schooling: up to what age, what does the law say?"
+ },
+ "5427": {
+  "ar": "التسجيل في المدرسة: الوثائق، وماذا نفعل عند الرفض؟",
+  "dar": "التسجيل في المدرسة: الوثائق، وشنو نديرو إلا ترفض؟",
+  "en": "School enrolment: documents, what to do in case of refusal?"
+ },
+ "5428": {
+  "ar": "التحرش المدرسي: ماذا نفعل ومن نراجع؟",
+  "dar": "التحرش في المدرسة: شنو نديرو وشكون نراجعو؟",
+  "en": "Bullying at school: what to do and who to turn to?"
+ },
+ "5429": {
+  "ar": "طرد تلميذ: القواعد وسبل الانتصاف",
+  "dar": "طرد تلميذ: القواعد وسبل الانتصاف",
+  "en": "Exclusion of a pupil: rules and remedies"
+ },
+ "5430": {
+  "ar": "الحد الأدنى لسن الشغل: 15 سنة (المادة 143 من مدونة الشغل)، ماذا يقول القانون؟",
+  "dar": "الحد الأدنى لسن الخدمة: 15 عام (المادة 143 من مدونة الشغل)، شنو كيقول القانون؟",
+  "en": "The minimum age for employment: 15 years old (article 143 of the Labour Code), what does the law say?"
+ },
+ "5431": {
+  "ar": "شغل الأحداث من 15 إلى 18 سنة: الممنوعات والأوقات والشروط",
+  "dar": "خدمة الأحداث من 15 حتى 18 عام: الممنوعات والأوقات والشروط",
+  "en": "Work by minors aged 15 to 18: prohibitions, working hours and conditions"
+ },
+ "5432": {
+  "ar": "التدرج المهني: العقد والسن وحقوق المتدرب",
+  "dar": "التدرج المهني: العقد والسن وحقوق المتدرب",
+  "en": "Apprenticeship: contract, age and apprentice's rights"
+ },
+ "5433": {
+  "ar": "الشغل المنزلي للأحداث: القانون 19-12، الحد الأدنى للسن والحماية",
+  "dar": "الخدمة في الديور للأحداث: القانون 19-12، الحد الأدنى للسن والحماية",
+  "en": "Domestic work by minors: law 19-12, minimum age and protections"
+ },
+ "5434": {
+  "ar": "الشغل الليلي والأشغال الخطيرة بالنسبة للأحداث: الممنوعات",
+  "dar": "الخدمة في الليل والأشغال الخطيرة بالنسبة للأحداث: الممنوعات",
+  "en": "Night work and dangerous work for minors: prohibitions"
+ },
+ "5435": {
+  "ar": "ماذا نفعل إذا شغّل مشغّل طفلا دون 15 سنة؟",
+  "dar": "شنو نديرو إلا شي مشغل خدم طفل أقل من 15 عام؟",
+  "en": "What to do if an employer makes a child under 15 work?"
+ },
+ "5436": {
+  "ar": "القاصر والأجر: الحد الأدنى للأجر، الحساب البنكي، من يدبر المال؟",
+  "dar": "القاصر والأجر: الحد الأدنى للأجر، الحساب البنكي، شكون كيدبر الفلوس؟",
+  "en": "The minor and wages: minimum wage, bank account, who manages the money?"
+ },
+ "5437": {
+  "ar": "التصريح بالولادة: الأجل وأين والوثائق، وماذا نفعل عند التأخير؟",
+  "dar": "التصريح بالولادة: الأجل وفين والوثائق، وشنو نديرو إلا تأخرنا؟",
+  "en": "Birth declaration: deadline, where, documents, what to do in case of delay?"
+ },
+ "5438": {
+  "ar": "عقد الازدياد: كيف نحصل عليه وماذا نفعل عند وجود خطأ؟",
+  "dar": "عقد الازدياد: كيفاش ناخدوه وشنو نديرو إلا كان فيه غلط؟",
+  "en": "The birth certificate: how to obtain it and what to do in case of error?"
+ },
+ "5439": {
+  "ar": "نسب الطفل: كيف يثبت (المادة 154 من مدونة الأسرة، الفراش)؟",
+  "dar": "نسب الطفل: كيفاش كيثبت (المادة 154 من مدونة الأسرة، الفراش)؟",
+  "en": "The child's filiation: how is it established (article 154 of the Family Code, marital bed)?"
+ },
+ "5440": {
+  "ar": "الاعتراف بطفل: من وكيف وما هي الآثار؟",
+  "dar": "الاعتراف بطفل: شكون وكيفاش وشنو هي الآثار؟",
+  "en": "Recognition of a child: who, how and what effects?"
+ },
+ "5441": {
+  "ar": "الجنسية المغربية للطفل: بالنسب، بالولادة في المغرب، الشروط.",
+  "dar": "الجنسية المغربية ديال الطفل: بالنسب، بالولادة في المغرب، الشروط.",
+  "en": "The child's Moroccan nationality: by filiation, by birth in Morocco, conditions."
+ },
+ "5442": {
+  "ar": "البطاقة الوطنية للتعريف الإلكترونية للقاصر: ابتداء من أي سن، والمسطرة (القانون 04-20)؟",
+  "dar": "البطاقة الوطنية للتعريف الإلكترونية للقاصر: من أي سن، والمسطرة (القانون 04-20)؟",
+  "en": "The national electronic identity card (CNIE) for a minor: from what age, procedure (law 04-20)?"
+ },
+ "5443": {
+  "ar": "جواز السفر للقاصر: المسطرة وموافقة الوالدين.",
+  "dar": "جواز السفر للقاصر: المسطرة وموافقة الوالدين.",
+  "en": "The passport for a minor: procedure and parents' authorisation."
+ },
+ "5444": {
+  "ar": "الطفل دون أوراق: ماذا نفعل وما هي الإجراءات؟",
+  "dar": "الطفل بلا وراق: شنو نديرو وشنو هي الإجراءات؟",
+  "en": "The child without papers: what to do and what steps to take?"
+ },
+ "5445": {
+  "ar": "الدفتر العائلي: الحصول عليه وتحيينه.",
+  "dar": "الدفتر العائلي: كيفاش ناخدوه ونحينوه.",
+  "en": "The family booklet: obtaining it and updating it."
+ },
+ "5446": {
+  "ar": "تصحيح الحالة المدنية للطفل: المسطرة القضائية.",
+  "dar": "تصحيح الحالة المدنية ديال الطفل: المسطرة القضائية.",
+  "en": "Rectifying a child's civil status: judicial procedure."
+ },
+ "5447": {
+  "ar": "الاسم الشخصي للطفل: الاختيار والممنوعات والتغيير.",
+  "dar": "الاسم الشخصي ديال الطفل: الاختيار والممنوعات والتغيير.",
+  "en": "The child's first name: choice, prohibitions and change."
+ },
+ "5448": {
+  "ar": "القاصر الأجنبي في المغرب: ما هي حقوقه وما هي حمايته؟",
+  "dar": "القاصر الأجنبي في المغرب: شنو هي حقوقو وشنو هي الحماية ديالو؟",
+  "en": "The foreign minor in Morocco: what rights and what protection?"
+ },
+ "5449": {
+  "ar": "القاصر غير المصحوب: من يتكفل به، الإيداع والعودة؟",
+  "dar": "القاصر بلا مرافق: شكون كيتكلف بيه، الإيداع والرجوع؟",
+  "en": "The unaccompanied minor: who looks after him, placement and return?"
+ },
+ "5450": {
+  "ar": "الطفل والكفالة الدولية: القواعد والحدود.",
+  "dar": "الطفل والكفالة الدولية: القواعد والحدود.",
+  "en": "The child and international kafala: rules and limits."
+ },
+ "5451": {
+  "ar": "زواج القاصر: إذن القاضي والسن والشروط (المادتان 19 و20 من مدونة الأسرة، الإعفاء).",
+  "dar": "زواج القاصر: إذن القاضي والسن والشروط (المادتان 19 و20 من مدونة الأسرة، الإعفاء).",
+  "en": "Marriage of a minor: judge's authorisation, age and conditions (articles 19-20 of the Family Code, dispensation)."
+ },
+ "5452": {
+  "ar": "ترشيد القاصر: ما هو ومن يقرر وما هي آثاره؟",
+  "dar": "ترشيد القاصر: شنو هو وشكون كيقرر وشنو هي الآثار ديالو؟",
+  "en": "Emancipation of the minor: what is it, who decides and what are its effects?"
+ },
+ "5453": {
+  "ar": "القاصر ورخصة السياقة: السن والشروط.",
+  "dar": "القاصر ورخصة السياقة: السن والشروط.",
+  "en": "The minor and the driving licence: age and conditions."
+ },
+ "5454": {
+  "ar": "القاصر وشبكات التواصل الاجتماعي: الحماية والتبليغ والمسؤولية.",
+  "dar": "القاصر وشبكات التواصل الاجتماعي: الحماية والتبليغ والمسؤولية.",
+  "en": "The minor and social networks: protection, reporting and responsibility."
+ },
+ "5455": {
+  "ar": "القاصر والمال: الحساب البنكي والإرث وتدبير الأموال.",
+  "dar": "القاصر والفلوس: الحساب البنكي والإرث وتدبير الأموال.",
+  "en": "The minor and money: bank account, inheritance and management of property."
+ },
+ "5456": {
+  "ar": "القاصر والعلاج الطبي: الموافقة، من يقرر، الحالات المستعجلة.",
+  "dar": "القاصر والعلاج الطبي: الموافقة، شكون كيقرر، الحالات المستعجلة.",
+  "en": "The minor and medical care: consent, who decides, emergencies."
+ },
+ "5457": {
+  "ar": "القاصر والدين: الحرية والتربية الدينية.",
+  "dar": "القاصر والدين: الحرية والتربية الدينية.",
+  "en": "The minor and religion: freedom and religious education."
+ },
+ "5458": {
+  "ar": "طفلي في صعوبة: إلى من أتوجه أولا (خلاصة أبواب الدخول: النيابة العامة، قاضي الأحداث، خلايا التكفل، الجمعيات)؟",
+  "dar": "ولدي في صعوبة: عند شكون نمشي في الأول (خلاصة أبواب الدخول: النيابة العامة، قاضي الأحداث، خلايا التكفل، الجمعيات)؟",
+  "en": "My child is in difficulty: who should I turn to first (summary of entry points: public prosecutor's office, juvenile judge, care units, associations)?"
+ },
+ "5459": {
+  "ar": "سن المسؤولية الجنائية: 12 سنة، هل هو منخفض جدا أم مناسب؟",
+  "dar": "سن المسؤولية الجنائية: 12 عام، واش قليل بزاف ولا مناسب؟",
+  "en": "The age of criminal responsibility: 12 years old, too low or just right?"
+ },
+ "5460": {
+  "ar": "التدابير التربوية مقابل العقوبات: هل يجب المعاقبة أم التربية؟",
+  "dar": "التدابير التربوية مقابل العقوبات: واش خاصنا نعاقبو ولا نربيو؟",
+  "en": "Educational measures versus penalties: should we punish or educate?"
+ },
+ "5461": {
+  "ar": "اعتقال الأحداث: ملاذ أخير أم واقع يومي؟",
+  "dar": "اعتقال الأحداث: حل أخير ولا واقع يومي؟",
+  "en": "Detention of minors: last resort or daily reality?"
+ },
+ "5462": {
+  "ar": "الجلسة السرية وعدم كشف هوية القاصر: حماية أم غموض؟",
+  "dar": "الجلسة السرية وعدم كشف هوية القاصر: حماية ولا غموض؟",
+  "en": "Closed hearings and the minor's anonymity: protection or opacity?"
+ },
+ "5463": {
+  "ar": "الطفل الضحية: حماية أم تعرض مفرط للقضاء؟",
+  "dar": "الطفل الضحية: حماية ولا تعرض بزاف للقضاء؟",
+  "en": "The child victim: protection or excessive exposure to the judicial process?"
+ },
+ "5464": {
+  "ar": "الكفالة: هل هي تبن لا يقول اسمه؟",
+  "dar": "الكفالة: واش هي تبني ما كيقولش سميتو؟",
+  "en": "Kafala: an adoption that does not say its name?"
+ },
+ "5465": {
+  "ar": "الطفل والشغل: حماية أم حرمان العائلة من المداخيل؟",
+  "dar": "الطفل والخدمة: حماية ولا حرمان العائلة من المداخيل؟",
+  "en": "The child and work: protection or depriving the family of income?"
+ },
+ "5466": {
+  "ar": "الوكالة الوطنية لحماية الطفولة (القانون 29-24): هل هي منعطف؟",
+  "dar": "الوكالة الوطنية لحماية الطفولة (القانون 29-24): واش هي منعطف؟",
+  "en": "The National Agency for Child Protection (law 29-24): a turning point?"
+ }
+}

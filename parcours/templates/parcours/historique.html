@@ -1,0 +1,23 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Mon historique | Mizane{% endblock %}
+{% block contenu %}
+<h1>Mon historique</h1>
+<p>Questions que tu as posées et réponses que tu as consultées, dans l'ordre récent d'abord.</p>
+<ul>
+{% for ligne in page.object_list %}
+<li>
+<p>{{ ligne.question_texte }}</p>
+<p>{{ ligne.cree_le|date:"d/m/Y H:i" }} : {% if ligne.statut_reponse == "reponse" %}réponse{% elif ligne.statut_reponse == "liste_proches" %}liste de questions proches{% else %}je ne sais pas{% endif %}{% if ligne.question_selectionnee %} : <a href="{% url 'parcours:detail_parcours' question_id=ligne.question_selectionnee.id %}">{{ ligne.question_selectionnee.intitule }}</a>{% endif %}</p>
+</li>
+{% empty %}
+<li>Aucune recherche pour le moment.</li>
+{% endfor %}
+</ul>
+{% if page.has_previous or page.has_next %}
+<p>
+{% if page.has_previous %}<a href="?page={{ page.previous_page_number }}">Page précédente</a>{% endif %}
+Page {{ page.number }} sur {{ page.paginator.num_pages }}
+{% if page.has_next %}<a href="?page={{ page.next_page_number }}">Page suivante</a>{% endif %}
+</p>
+{% endif %}
+{% endblock %}

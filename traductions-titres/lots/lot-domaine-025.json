@@ -1,0 +1,592 @@
+{
+ "2251": {
+  "ar": "ماذا يضمن الفصل 25 من الدستور للمبدع؟",
+  "dar": "شنو كيضمن الفصل 25 من الدستور للمبدع؟",
+  "en": "What does Article 25 of the Constitution guarantee for a creator?"
+ },
+ "2252": {
+  "ar": "ما هي اللغتان الرسميتان للمغرب وماذا يقول الفصل 5؟",
+  "dar": "شنو هما اللغات الرسمية ديال المغرب وشنو كيقول الفصل 5؟",
+  "en": "What are Morocco's official languages and what does Article 5 say?"
+ },
+ "2253": {
+  "ar": "ماذا يقول القانون التنظيمي 26-16 بشأن الأمازيغية؟",
+  "dar": "شنو كيقول القانون التنظيمي 26-16 على الأمازيغية؟",
+  "en": "What does Organic Law 26-16 say about Amazigh?"
+ },
+ "2254": {
+  "ar": "ما هو المجلس الوطني للغات والثقافة المغربية؟",
+  "dar": "شنو هو المجلس الوطني للغات والثقافة المغربية؟",
+  "en": "What is the National Council for Languages and Moroccan Culture?"
+ },
+ "2255": {
+  "ar": "هل لحرية الإبداع حدود؟",
+  "dar": "واش حرية الإبداع عندها حدود؟",
+  "en": "Does freedom of creation have limits?"
+ },
+ "2256": {
+  "ar": "هل يجب على الدولة مساعدة الشباب على الولوج إلى الثقافة؟",
+  "dar": "واش خاص الدولة تعاون الشباب باش يوصلو للثقافة؟",
+  "en": "Must the State help young people access culture?"
+ },
+ "2257": {
+  "ar": "من يتكلف بالثقافة في المغرب: الوزارة أم الجماعات الترابية أم المؤسسات؟",
+  "dar": "شكون كيتكلف بالثقافة في المغرب: الوزارة ولا الجماعات الترابية ولا المؤسسات؟",
+  "en": "Who is in charge of culture in Morocco: the ministry, local authorities, or foundations?"
+ },
+ "2258": {
+  "ar": "هل التراث الثقافي اللامادي محمي بقانون مغربي؟",
+  "dar": "واش التراث الثقافي اللامادي محمي بشي قانون مغربي؟",
+  "en": "Is intangible cultural heritage protected by a Moroccan law?"
+ },
+ "2259": {
+  "ar": "هل يضمن القانون 68-16 حرية إبداع الفنان؟",
+  "dar": "واش القانون 68-16 كيضمن حرية الإبداع ديال الفنان؟",
+  "en": "Does Law 68-16 guarantee the artist's freedom of creation?"
+ },
+ "2260": {
+  "ar": "الثقافة والتربية: ماذا يقول القانون بشأن التعليم الفني؟",
+  "dar": "الثقافة والتربية: شنو كيقول القانون على التعليم الفني؟",
+  "en": "Culture and education: what does the law say about arts education?"
+ },
+ "2261": {
+  "ar": "أنا مبدع: من أين أبدأ، من الناحية القانونية؟",
+  "dar": "أنا مبدع: منين نبدا، من الناحية القانونية؟",
+  "en": "I am a creator: where do I start, legally?"
+ },
+ "2262": {
+  "ar": "ما هو المصنف المحمي بموجب القانون 2-00؟",
+  "dar": "شنو هو المصنف المحمي بالقانون 2-00؟",
+  "en": "What is a work protected by Law 2-00?"
+ },
+ "2263": {
+  "ar": "من هو مؤلف المصنف؟",
+  "dar": "شكون هو المؤلف ديال المصنف؟",
+  "en": "Who is the author of a work?"
+ },
+ "2264": {
+  "ar": "هل يلزم إيداع المصنف أو تسجيله للاستفادة من الحماية؟",
+  "dar": "واش خاصني نحط المصنف ولا نسجلو باش نكون محمي؟",
+  "en": "Must a work be deposited or registered to be protected?"
+ },
+ "2265": {
+  "ar": "هل عنوان المصنف محمي؟",
+  "dar": "واش العنوان ديال المصنف محمي؟",
+  "en": "Is the title of a work protected?"
+ },
+ "2266": {
+  "ar": "هل الترجمة أو الاقتباس أو المجموعة محمية؟",
+  "dar": "واش الترجمة ولا الاقتباس ولا المجموعة محميين؟",
+  "en": "Are a translation, an adaptation or a collection protected?"
+ },
+ "2267": {
+  "ar": "ماذا يقول القانون بشأن نشر المخطوطات القديمة؟",
+  "dar": "شنو كيقول القانون على نشر المخطوطات القديمة؟",
+  "en": "What does the law say about publishing ancient manuscripts?"
+ },
+ "2268": {
+  "ar": "ما هي التعبيرات الفولكلورية؟",
+  "dar": "شنو هما التعبيرات الفولكلورية؟",
+  "en": "What are expressions of folklore?"
+ },
+ "2269": {
+  "ar": "ما الذي لا يحميه حق المؤلف؟",
+  "dar": "شنو هو اللي ما كيحميهش حق المؤلف؟",
+  "en": "What is NOT protected by copyright?"
+ },
+ "2270": {
+  "ar": "ما هو المصنف السمعي البصري، ومن هو منتجه؟",
+  "dar": "شنو هو المصنف السمعي البصري، وشكون هو المنتج ديالو؟",
+  "en": "What is an audiovisual work, and who is its producer?"
+ },
+ "2271": {
+  "ar": "المصنف الجماعي، المصنف المشترك، المصنف المشتق، المصنف المركب: ما الفرق؟",
+  "dar": "المصنف الجماعي، المصنف المشترك، المصنف المشتق، المصنف المركب: شنو الفرق؟",
+  "en": "Collective work, joint work, derivative work, composite work: what is the difference?"
+ },
+ "2272": {
+  "ar": "هل الفنون التطبيقية والتصوير الفوتوغرافي والبرامج المعلوماتية محمية؟",
+  "dar": "واش الفنون التطبيقية والتصوير والبرامج المعلوماتية محميين؟",
+  "en": "Are applied arts, photography and software protected?"
+ },
+ "2273": {
+  "ar": "ما هو الحق المعنوي للمؤلف؟",
+  "dar": "شنو هو الحق المعنوي ديال المؤلف؟",
+  "en": "What is the author's moral right?"
+ },
+ "2274": {
+  "ar": "ما هي الحقوق المالية للمؤلف؟",
+  "dar": "شنو هما الحقوق المالية ديال المؤلف؟",
+  "en": "What are the author's economic rights?"
+ },
+ "2275": {
+  "ar": "من يمارس حقوق المؤلف بعد وفاته؟",
+  "dar": "شكون كيمارس الحقوق ديال المؤلف من بعد ما يموت؟",
+  "en": "Who exercises the author's rights after his death?"
+ },
+ "2276": {
+  "ar": "كم تدوم حماية المصنف؟",
+  "dar": "شحال كتدوم الحماية ديال المصنف؟",
+  "en": "How long does protection of a work last?"
+ },
+ "2277": {
+  "ar": "ما هي مدة حماية المصنف المشترك أو المصنف المجهول المؤلف؟",
+  "dar": "شحال هي مدة الحماية ديال المصنف المشترك ولا المصنف المجهول المؤلف؟",
+  "en": "What is the term for a joint work or an anonymous work?"
+ },
+ "2278": {
+  "ar": "ما هي مدة حماية المصنف الجماعي أو السمعي البصري أو الفن التطبيقي، وكيف تحسب الآجال؟",
+  "dar": "شحال هي مدة الحماية ديال المصنف الجماعي ولا السمعي البصري ولا الفن التطبيقي، وكيفاش كيتحسبو الآجال؟",
+  "en": "What is the term for a collective, audiovisual or applied-art work, and how are the periods calculated?"
+ },
+ "2279": {
+  "ar": "من هو صاحب الحقوق في المصنف المشترك؟",
+  "dar": "شكون هو صاحب الحقوق في المصنف المشترك؟",
+  "en": "Who owns the rights in a joint work?"
+ },
+ "2280": {
+  "ar": "من هو صاحب الحقوق في المصنف الجماعي أو المركب أو المصنف الذي أنجزه أجير؟",
+  "dar": "شكون هو صاحب الحقوق في المصنف الجماعي ولا المركب ولا المصنف اللي دارو أجير؟",
+  "en": "Who owns the rights in a collective or composite work, or a work created by an employee?"
+ },
+ "2281": {
+  "ar": "كيف نثبت أننا المؤلف أو صاحب الحق؟",
+  "dar": "كيفاش نثبت بلي أنا هو المؤلف ولا صاحب الحق؟",
+  "en": "How do you prove that you are the author or the rights holder?"
+ },
+ "2282": {
+  "ar": "هل يمكن الحجز على مصنف أو على حقوق مؤلف؟",
+  "dar": "واش يمكن يتحجز على مصنف ولا على الحقوق ديال المؤلف؟",
+  "en": "Can a work or an author's rights be seized?"
+ },
+ "2283": {
+  "ar": "متى يدخل المصنف إلى الملك العمومي؟",
+  "dar": "إمتى كيدخل المصنف للملك العمومي؟",
+  "en": "When does a work fall into the public domain?"
+ },
+ "2284": {
+  "ar": "هل يمكنني نسخ مصنف لاستعمالي الخاص؟",
+  "dar": "واش نقدر ننسخ مصنف للاستعمال الخاص ديالي؟",
+  "en": "Can I copy a work for my private use?"
+ },
+ "2285": {
+  "ar": "هل يمكنني الاستشهاد بمصنف في عملي الخاص؟",
+  "dar": "واش نقدر نستشهد بمصنف في الخدمة ديالي؟",
+  "en": "Can I quote a work in my own work?"
+ },
+ "2286": {
+  "ar": "هل يمكنني استعمال مصنف للتدريس أو لفائدة الأشخاص في وضعية إعاقة؟",
+  "dar": "واش نقدر نستعمل مصنف للتدريس ولا لفائدة الناس في وضعية إعاقة؟",
+  "en": "Can I use a work for teaching or for persons with disabilities?"
+ },
+ "2287": {
+  "ar": "ما الذي يمكن للمكتبات ومصالح الأرشيف نسخه؟",
+  "dar": "شنو اللي يقدرو المكتبات ومصالح الأرشيف ينسخوه؟",
+  "en": "What can libraries and archive services copy?"
+ },
+ "2288": {
+  "ar": "هل يمكنني استعمال مصنف من أجل دعوى قضائية أو للإخبار؟",
+  "dar": "واش نقدر نستعمل مصنف على قبل دعوى قضائية ولا للإخبار؟",
+  "en": "Can I use a work for legal proceedings or for news reporting?"
+ },
+ "2289": {
+  "ar": "هل يمكنني تصوير مصنف موجود في مكان عمومي؟",
+  "dar": "واش نقدر نصور مصنف كاين في بلاصة عمومية؟",
+  "en": "Can I photograph a work located in a public place?"
+ },
+ "2290": {
+  "ar": "هل يمكنني نسخ برنامج معلوماتي اشتريته، وما هو التسجيل الزائل؟",
+  "dar": "واش نقدر ننسخ برنامج معلوماتي شريتو، وشنو هو التسجيل الزائل؟",
+  "en": "Can I copy software I bought, and what is an ephemeral recording?"
+ },
+ "2291": {
+  "ar": "هل يمكنني أداء مصنف علنا دون ترخيص، واستيراد نسخة لنفسي؟",
+  "dar": "واش نقدر نأدي مصنف قدام الناس بلا ترخيص، ونجيب نسخة ليا من الخارج؟",
+  "en": "Can I perform a work in public without authorisation, and import a copy for myself?"
+ },
+ "2292": {
+  "ar": "ما هو الاستنساخ المؤقت لمصنف على الإنترنت؟",
+  "dar": "شنو هو الاستنساخ المؤقت ديال مصنف على الإنترنت؟",
+  "en": "What is temporary reproduction of a work online?"
+ },
+ "2293": {
+  "ar": "هل يمكنني استعمال تعبير فولكلوري، ومن يرخص بذلك؟",
+  "dar": "واش نقدر نستعمل تعبير فولكلوري، وشكون كيرخص بهادشي؟",
+  "en": "Can I use an expression of folklore, and who authorises it?"
+ },
+ "2294": {
+  "ar": "هل هناك حد عام للاستثناءات: الاختبار الثلاثي؟",
+  "dar": "واش كاين حد عام للاستثناءات: الاختبار الثلاثي؟",
+  "en": "Is there a general limit on exceptions: the three-step test?"
+ },
+ "2295": {
+  "ar": "هل يمكنني بيع حقوقي المالية؟ وحقي المعنوي؟",
+  "dar": "واش نقدر نبيع الحقوق المالية ديالي؟ والحق المعنوي ديالي؟",
+  "en": "Can I sell my economic rights? And my moral right?"
+ },
+ "2296": {
+  "ar": "ما هو الترخيص، الحصري أو غير الحصري؟",
+  "dar": "شنو هو الترخيص، الحصري ولا ماشي حصري؟",
+  "en": "What is a licence, exclusive or non-exclusive?"
+ },
+ "2297": {
+  "ar": "هل يجب أن يكون عقد التفويت أو الترخيص مكتوبا؟ وماذا يجب أن يحدد؟",
+  "dar": "واش خاص عقد التفويت ولا الترخيص يكون مكتوب؟ وشنو خاصو يحدد؟",
+  "en": "Must an assignment or licence contract be in writing? What must it specify?"
+ },
+ "2298": {
+  "ar": "بيع لوحة أو مخطوط، هل هو بيع لحقوقه؟",
+  "dar": "بيع لوحة ولا مخطوط، واش هو بيع للحقوق ديالو؟",
+  "en": "Does selling a painting or a manuscript mean selling its rights?"
+ },
+ "2299": {
+  "ar": "ما هو حق التتبع للفنان التشكيلي؟",
+  "dar": "شنو هو حق التتبع ديال الفنان التشكيلي؟",
+  "en": "What is the resale right of a visual artist?"
+ },
+ "2300": {
+  "ar": "ما هو عقد النشر، وهل يجب أن يكون مكتوبا؟",
+  "dar": "شنو هو عقد النشر، وواش خاصو يكون مكتوب؟",
+  "en": "What is a publishing contract, and must it be in writing?"
+ },
+ "2301": {
+  "ar": "ما الذي يجب على المؤلف والناشر فعله في عقد النشر؟",
+  "dar": "شنو خاص المؤلف والناشر يديرو في عقد النشر؟",
+  "en": "What must the author and the publisher do under a publishing contract?"
+ },
+ "2302": {
+  "ar": "كيف يتقاضى المؤلف أجره من ناشره؟",
+  "dar": "كيفاش كيخلص الناشر المؤلف؟",
+  "en": "How is the author paid by his publisher?"
+ },
+ "2303": {
+  "ar": "متى يمكن فسخ عقد النشر؟",
+  "dar": "إمتى يمكن يتفسخ عقد النشر؟",
+  "en": "When can a publishing contract be terminated?"
+ },
+ "2304": {
+  "ar": "من هو صاحب الحقوق في المصنف السمعي البصري؟",
+  "dar": "شكون هو صاحب الحقوق في المصنف السمعي البصري؟",
+  "en": "Who owns the rights in an audiovisual work?"
+ },
+ "2305": {
+  "ar": "هل يمكنني بيع مصنفي لمشغل أو لصاحب طلب دون أن أفقد جميع حقوقي؟",
+  "dar": "واش نقدر نبيع المصنف ديالي لمشغل ولا لصاحب طلب بلا ما نخسر الحقوق ديالي كاملة؟",
+  "en": "Can I sell my work to an employer or a commissioning party without losing all my rights?"
+ },
+ "2306": {
+  "ar": "ما هي حقوق فنان الأداء؟",
+  "dar": "شنو هما الحقوق ديال فنان الأداء؟",
+  "en": "What are the rights of a performing artist?"
+ },
+ "2307": {
+  "ar": "ما هي حقوق منتج التسجيلات الصوتية؟",
+  "dar": "شنو هما الحقوق ديال منتج التسجيلات الصوتية؟",
+  "en": "What are the rights of a producer of phonograms?"
+ },
+ "2308": {
+  "ar": "ما هي حقوق هيئة البث الإذاعي والتلفزي، وما هو التعويض العادل؟",
+  "dar": "شنو هما الحقوق ديال هيئة البث الإذاعي والتلفزي، وشنو هو التعويض العادل؟",
+  "en": "What are the rights of a broadcasting organisation, and what is equitable remuneration?"
+ },
+ "2309": {
+  "ar": "هل تطبق استثناءات حق المؤلف على الحقوق المجاورة؟",
+  "dar": "واش الاستثناءات ديال حق المؤلف كتطبق على الحقوق المجاورة؟",
+  "en": "Do copyright exceptions apply to neighbouring rights?"
+ },
+ "2310": {
+  "ar": "هل يمكنني إدماج أغنية في فيلمي دون ترخيص؟",
+  "dar": "واش نقدر ندخل أغنية في الفيلم ديالي بلا ترخيص؟",
+  "en": "Can I include a song in my film without authorisation?"
+ },
+ "2311": {
+  "ar": "كم تدوم الحقوق المجاورة؟",
+  "dar": "شحال كتدوم الحقوق المجاورة؟",
+  "en": "How long do neighbouring rights last?"
+ },
+ "2312": {
+  "ar": "هل لفنان الأداء حق معنوي؟ وبعد وفاته؟",
+  "dar": "واش فنان الأداء عندو حق معنوي؟ ومن بعد ما يموت؟",
+  "en": "Does a performing artist have a moral right? And after his death?"
+ },
+ "2313": {
+  "ar": "هل الأجنبي محمي في المغرب؟ والمغربي في الخارج؟",
+  "dar": "واش الأجنبي محمي في المغرب؟ والمغربي في الخارج؟",
+  "en": "Is a foreigner protected in Morocco? And a Moroccan abroad?"
+ },
+ "2314": {
+  "ar": "ما الفرق بين حق المؤلف وحق الفنان وحق المنتج؟",
+  "dar": "شنو الفرق بين الحق ديال المؤلف والحق ديال الفنان والحق ديال المنتج؟",
+  "en": "What is the difference between the author's right, the artist's right and the producer's right?"
+ },
+ "2315": {
+  "ar": "صور شخص حفلي الموسيقي: هل يمكنني منعه من بثه؟",
+  "dar": "صور شي واحد الحفل ديالي: واش نقدر نمنعو يبثو؟",
+  "en": "Someone filmed my concert: can I stop them from broadcasting it?"
+ },
+ "2316": {
+  "ar": "هل يمكن للفنان أن يكون أجيرا؟ وهل يمكن لطفل أن يمثل على الخشبة؟",
+  "dar": "واش الفنان يقدر يكون أجير؟ وواش طفل يقدر يمثل على الخشبة؟",
+  "en": "Can an artist be an employee? And can a child perform on stage?"
+ },
+ "2317": {
+  "ar": "ما هو المكتب المغربي لحقوق المؤلف والحقوق المجاورة (BMDAV)، وماذا يفعل من أجلي؟",
+  "dar": "شنو هو المكتب المغربي لحقوق المؤلف والحقوق المجاورة (BMDAV)، وشنو كيدير ليا؟",
+  "en": "What is the BMDAV, and what does it do for me?"
+ },
+ "2318": {
+  "ar": "ما هي إتاوة النسخ الخاص؟ ومن يدفعها؟",
+  "dar": "شنو هي الإتاوة ديال النسخ الخاص؟ وشكون كيخلصها؟",
+  "en": "What is the private copying levy? Who pays it?"
+ },
+ "2319": {
+  "ar": "كيف توزع أموال النسخ الخاص؟",
+  "dar": "كيفاش كتفرق الفلوس ديال النسخ الخاص؟",
+  "en": "How is private copying money distributed?"
+ },
+ "2320": {
+  "ar": "ما هي إتاوة الاستنساخ التصويري؟ ومن يدفعها؟",
+  "dar": "شنو هي الإتاوة ديال الاستنساخ التصويري؟ وشكون كيخلصها؟",
+  "en": "What is the reprography levy? Who pays it?"
+ },
+ "2321": {
+  "ar": "ما هي لجنة النسخ الخاص؟",
+  "dar": "شنو هي اللجنة ديال النسخ الخاص؟",
+  "en": "What is the private copying commission?"
+ },
+ "2322": {
+  "ar": "كيف يحصل المؤلف على حقوقه؟ المسار الكامل.",
+  "dar": "كيفاش كياخد المؤلف الحقوق ديالو؟ المسار الكامل.",
+  "en": "How does an author receive his rights? The complete process."
+ },
+ "2323": {
+  "ar": "ماذا يحصل عليه المؤلف المشارك في فيلم عند بث الفيلم؟",
+  "dar": "شنو كياخد المؤلف المشارك في فيلم ملي كيتبث الفيلم؟",
+  "en": "What does a co-author of a film receive when the film is broadcast?"
+ },
+ "2324": {
+  "ar": "ماذا يحدث إذا استغل مصنفي على الإنترنت دون ترخيصي؟",
+  "dar": "شنو كيوقع إلا تستغل المصنف ديالي على الإنترنت بلا الترخيص ديالي؟",
+  "en": "What happens if my work is exploited on the internet without my authorisation?"
+ },
+ "2325": {
+  "ar": "هل يمكن لهيئة أن تبث مصنفي دون أن تدفع لي، باسم المصلحة العامة؟",
+  "dar": "واش تقدر شي هيئة تبث المصنف ديالي بلا ما تخلصني، باسم المصلحة العامة؟",
+  "en": "Can an organisation broadcast my work without paying me, in the name of public interest?"
+ },
+ "2326": {
+  "ar": "من يدفع عندما يبث تسجيل صوتي في الإذاعة؟ وفي مقهى؟",
+  "dar": "شكون كيخلص ملي كيتبث تسجيل صوتي في الراديو؟ وفي قهوة؟",
+  "en": "Who pays when a phonogram is broadcast on the radio? And in a café?"
+ },
+ "2327": {
+  "ar": "ما هي العقوبات إذا لم ندفع إتاوة النسخ الخاص أو الاستنساخ التصويري؟",
+  "dar": "شنو هما العقوبات إلا ما خلصناش الإتاوة ديال النسخ الخاص ولا الاستنساخ التصويري؟",
+  "en": "What are the penalties if private copying or reprography levies are not paid?"
+ },
+ "2328": {
+  "ar": "ما هي التدابير التي يمكنني طلبها بصفة مستعجلة إذا قرصن مصنفي؟",
+  "dar": "شنو هما التدابير اللي نقدر نطلبهم بصفة مستعجلة إلا تقرصن المصنف ديالي؟",
+  "en": "What urgent measures can I request if my work is pirated?"
+ },
+ "2329": {
+  "ar": "كم يمكنني أن أطالب به كتعويض عن التقليد؟",
+  "dar": "شحال نقدر نطالب به كتعويض على التقليد؟",
+  "en": "How much can I claim in damages for infringement?"
+ },
+ "2330": {
+  "ar": "ما هي عقوبات التقليد؟",
+  "dar": "شنو هما العقوبات ديال التقليد؟",
+  "en": "What are the penalties for infringement?"
+ },
+ "2331": {
+  "ar": "ماذا يخاطر به من يستعمل الفولكلور دون ترخيص؟",
+  "dar": "شنو كيخاطر به اللي كيستعمل الفولكلور بلا ترخيص؟",
+  "en": "What does a person risk if they use folklore without authorisation?"
+ },
+ "2332": {
+  "ar": "هل يمكن التحايل على حماية تقنية (DRM) أو محو المعلومات عن المصنف؟",
+  "dar": "واش يمكن نتحايلو على حماية تقنية (DRM) ولا نمسحو المعلومات على المصنف؟",
+  "en": "Can technical protection (DRM) be circumvented or information about a work be erased?"
+ },
+ "2333": {
+  "ar": "ماذا يجب على منصة تستضيف محتوى مقلدا أن تفعل؟",
+  "dar": "شنو خاص منصة كتستضيف محتوى مقلد تدير؟",
+  "en": "What must a platform hosting infringing content do?"
+ },
+ "2334": {
+  "ar": "هل يمكن للجمارك حجز التقليد عند الحدود؟",
+  "dar": "واش تقدر الجمارك تحجز التقليد في الحدود؟",
+  "en": "Can customs block counterfeits at the border?"
+ },
+ "2335": {
+  "ar": "هل يغير القانون 13-26 حق المؤلف؟",
+  "dar": "واش القانون 13-26 كيبدل حق المؤلف؟",
+  "en": "Does Law 13-26 change copyright?"
+ },
+ "2336": {
+  "ar": "هل يحمي القانون 2-00 أيضا البرامج المعلوماتية وقواعد البيانات؟",
+  "dar": "واش القانون 2-00 كيحمي حتى البرامج المعلوماتية وقواعد البيانات؟",
+  "en": "Does Law 2-00 also protect software and databases?"
+ },
+ "2337": {
+  "ar": "سرق مصنفي: ما هو المسار الكامل، خطوة بخطوة؟",
+  "dar": "تسرق المصنف ديالي: شنو هو المسار الكامل، خطوة بخطوة؟",
+  "en": "My work was stolen: what is the complete process, step by step?"
+ },
+ "2338": {
+  "ar": "كيف أثبت أنني مؤلف مصنف؟",
+  "dar": "كيفاش نثبت بلي أنا هو المؤلف ديال مصنف؟",
+  "en": "How do I prove that I am the author of a work?"
+ },
+ "2339": {
+  "ar": "ما هي المعلمة التاريخية، وماذا يحمي القانون 22-80؟",
+  "dar": "شنو هي المعلمة التاريخية، وشنو كيحمي القانون 22-80؟",
+  "en": "What is a historic monument, and what does Law 22-80 protect?"
+ },
+ "2340": {
+  "ar": "ما هو تقييد معلمة؟ والترتيب؟",
+  "dar": "شنو هو التقييد ديال معلمة؟ والترتيب؟",
+  "en": "What is listing a monument? And classification?"
+ },
+ "2341": {
+  "ar": "ما الذي لا يمكنني فعله بعقار مرتب؟",
+  "dar": "شنو اللي ما نقدرش نديرو بعقار مرتب؟",
+  "en": "What can I not do with a classified building?"
+ },
+ "2342": {
+  "ar": "جاري مرتب: ماذا يغير ذلك بالنسبة لي؟",
+  "dar": "الجاري ديالي مرتب: شنو كيتبدل بالنسبة ليا؟",
+  "en": "My neighbour is classified: what does that change for me?"
+ },
+ "2343": {
+  "ar": "هل يمكن حماية منقول قديم (لوحة، مخطوط، حلي)؟",
+  "dar": "واش يقدر يتحمى منقول قديم (لوحة، مخطوط، حلي)؟",
+  "en": "Can an old movable item (painting, manuscript, jewellery) be protected?"
+ },
+ "2344": {
+  "ar": "هل يمكنني تصدير قطعة فنية أو أثرية من المغرب؟",
+  "dar": "واش نقدر نصدر قطعة فنية ولا أثرية من المغرب؟",
+  "en": "Can I export a work of art or an antiquity from Morocco?"
+ },
+ "2345": {
+  "ar": "هل يمكن إلغاء ترتيب معلمة؟ كيف؟",
+  "dar": "واش يمكن يتلغى الترتيب ديال معلمة؟ كيفاش؟",
+  "en": "Can a monument be declassified? How?"
+ },
+ "2346": {
+  "ar": "هل يمكن للدولة شراء ملكي قبلي؟ ما هي الشفعة؟",
+  "dar": "واش تقدر الدولة تشري الملك ديالي قبلي؟ شنو هي الشفعة؟",
+  "en": "Can the State buy my property before me? What is pre-emption?"
+ },
+ "2347": {
+  "ar": "أجد آثارا أثناء الحفر: ماذا يجب أن أفعل؟",
+  "dar": "كنلقى آثار ملي كنحفر: شنو خاصني ندير؟",
+  "en": "I find remains while digging: what must I do?"
+ },
+ "2348": {
+  "ar": "ما هي التعويضات المنصوص عليها في القانون 22-80؟",
+  "dar": "شنو هما التعويضات اللي كينص عليهم القانون 22-80؟",
+  "en": "What compensation is provided for by Law 22-80?"
+ },
+ "2349": {
+  "ar": "ما هي عقوبات المساس بالتراث؟",
+  "dar": "شنو هما العقوبات ديال المساس بالتراث؟",
+  "en": "What are the penalties for harming heritage?"
+ },
+ "2350": {
+  "ar": "ما هي الأرشيفات، ومن يجب أن يحفظها؟",
+  "dar": "شنو هما الأرشيفات، وشكون خاصو يحفظهم؟",
+  "en": "What are archives, and who must preserve them?"
+ },
+ "2351": {
+  "ar": "هل يمكنني الاطلاع على الأرشيفات العمومية؟ بعد كم من الوقت؟",
+  "dar": "واش نقدر نشوف الأرشيفات العمومية؟ من بعد شحال ديال الوقت؟",
+  "en": "Can I consult public archives? After how long?"
+ },
+ "2352": {
+  "ar": "ما هي أرشيف المغرب، وماذا تفعل بالأرشيفات الخاصة؟",
+  "dar": "شنو هي أرشيف المغرب، وشنو كتدير بالأرشيفات الخاصة؟",
+  "en": "What is Archives du Maroc, and what does it do with private archives?"
+ },
+ "2353": {
+  "ar": "ماذا يخاطر به من يتلف أرشيفات أو يسرقها؟",
+  "dar": "شنو كيخاطر به اللي كيتلف أرشيفات ولا كيسرقهم؟",
+  "en": "What does a person risk if they destroy or steal archives?"
+ },
+ "2354": {
+  "ar": "من يمكنه إنتاج فيلم في المغرب؟",
+  "dar": "شكون يقدر ينتج فيلم في المغرب؟",
+  "en": "Who can produce a film in Morocco?"
+ },
+ "2355": {
+  "ar": "هل يلزم ترخيص لتصوير فيلم؟ وتأشيرة لعرضه؟",
+  "dar": "واش خاص ترخيص باش نصور فيلم؟ وتأشيرة باش نعرضو؟",
+  "en": "Is authorisation needed to shoot a film? And a visa to show it?"
+ },
+ "2356": {
+  "ar": "ما هي العقوبات في السينما؟",
+  "dar": "شنو هما العقوبات في السينما؟",
+  "en": "What are the penalties in cinema?"
+ },
+ "2357": {
+  "ar": "هل الاتصال السمعي البصري حر في المغرب؟",
+  "dar": "واش الاتصال السمعي البصري حر في المغرب؟",
+  "en": "Is audiovisual communication free in Morocco?"
+ },
+ "2358": {
+  "ar": "ما هي الهيئة العليا للاتصال السمعي البصري (HACA)، وكيف نشتكي من برنامج؟",
+  "dar": "شنو هي الهيئة العليا للاتصال السمعي البصري (HACA)، وكيفاش نشتكيو من برنامج؟",
+  "en": "What is the HACA, and how do you complain about a programme?"
+ },
+ "2359": {
+  "ar": "ما هي البطاقة المهنية للفنان؟",
+  "dar": "شنو هي البطاقة المهنية ديال الفنان؟",
+  "en": "What is the artist's professional card?"
+ },
+ "2360": {
+  "ar": "كيف يتقاضى الفنان أجره ويحمى اجتماعيا؟ والإيداع القانوني؟",
+  "dar": "كيفاش كيتخلص الفنان وكيتحمى اجتماعيا؟ والإيداع القانوني؟",
+  "en": "How is the artist paid and socially protected? And legal deposit?"
+ },
+ "2361": {
+  "ar": "هل حق المؤلف المغربي حق طبيعي أم امتياز يمنحه القانون؟",
+  "dar": "واش حق المؤلف المغربي حق طبيعي ولا امتياز كيعطيه القانون؟",
+  "en": "Is Moroccan copyright a natural right or a concession of the law?"
+ },
+ "2362": {
+  "ar": "لماذا الحق المعنوي دائم بينما تدوم الحقوق المالية 70 سنة؟",
+  "dar": "علاش الحق المعنوي دائم بينما الحقوق المالية كتدوم 70 سنة؟",
+  "en": "Why is the moral right perpetual while economic rights last 70 years?"
+ },
+ "2363": {
+  "ar": "الاختبار الثلاثي: قاعدة تفسير أم حد مستقل؟",
+  "dar": "الاختبار الثلاثي: قاعدة ديال التفسير ولا حد مستقل؟",
+  "en": "The three-step test: a rule of interpretation or an autonomous limit?"
+ },
+ "2364": {
+  "ar": "هل التدبير الجماعي احتكار؟ هل يمكن للمكتب المغربي لحقوق المؤلف والحقوق المجاورة (BMDAV) رفض مؤلف؟",
+  "dar": "واش التدبير الجماعي احتكار؟ واش يقدر المكتب المغربي لحقوق المؤلف والحقوق المجاورة (BMDAV) يرفض مؤلف؟",
+  "en": "Is collective management a monopoly? Can the BMDAV refuse an author?"
+ },
+ "2365": {
+  "ar": "هل ينتمي الفولكلور إلى شخص ما؟ من يمكنه التصرف فيه؟",
+  "dar": "واش الفولكلور كينتمي لشي واحد؟ شكون يقدر يتصرف فيه؟",
+  "en": "Does folklore belong to someone? Who can dispose of it?"
+ },
+ "2366": {
+  "ar": "هل حرية الإبداع محدودة بحق المؤلف للآخرين؟",
+  "dar": "واش حرية الإبداع محدودة بحق المؤلف ديال الآخرين؟",
+  "en": "Is freedom of creation limited by other people's copyright?"
+ },
+ "2367": {
+  "ar": "هل التراث الثقافي حق أم واجب؟",
+  "dar": "واش التراث الثقافي حق ولا واجب؟",
+  "en": "Is cultural heritage a right or a duty?"
+ },
+ "2368": {
+  "ar": "هل الفنان عامل كباقي العمال؟",
+  "dar": "واش الفنان عامل بحال باقي العمال؟",
+  "en": "Is the artist a worker like others?"
+ }
+}

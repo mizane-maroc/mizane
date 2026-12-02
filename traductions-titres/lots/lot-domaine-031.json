@@ -1,0 +1,552 @@
+{
+ "2941": {
+  "ar": "من يعتبر أجنبيا بالمغرب؟",
+  "dar": "شكون كيتعتبر أجنبي فالمغرب؟",
+  "en": "Who is considered a foreigner in Morocco?"
+ },
+ "2942": {
+  "ar": "من يستثنى من القانون رقم 02-03: الدبلوماسيون وعائلاتهم؟",
+  "dar": "شكون ما كيطبقش عليه القانون رقم 02-03: الدبلوماسيين والعائلات ديالهم؟",
+  "en": "Who is exempt from Law 02-03: diplomats and their families?"
+ },
+ "2943": {
+  "ar": "هل يمكن لاتفاقية دولية أن تتقدم على القانون رقم 02-03؟",
+  "dar": "واش تقدر اتفاقية دولية تسبق القانون رقم 02-03؟",
+  "en": "Can an international convention take precedence over Law 02-03?"
+ },
+ "2944": {
+  "ar": "ما هي الحقوق الأساسية التي يمنحها الدستور للأجانب؟",
+  "dar": "شنو هي الحقوق الأساسية لي كيعطيها الدستور للأجانب؟",
+  "en": "What fundamental rights does the Constitution grant to foreigners?"
+ },
+ "2945": {
+  "ar": "هل يمكن للأجنبي أن يصوت أو ينتخب بالمغرب؟",
+  "dar": "واش يقدر الأجنبي يصوت ولا يترشح للانتخابات فالمغرب؟",
+  "en": "Can a foreigner vote or be elected in Morocco?"
+ },
+ "2946": {
+  "ar": "هل للأجنبي ضحية جريمة نفس حقوق المغربي؟",
+  "dar": "واش الأجنبي لي كان ضحية ديال جريمة عندو نفس الحقوق بحال المغربي؟",
+  "en": "Does a foreigner who is the victim of an offence have the same rights as a Moroccan?"
+ },
+ "2947": {
+  "ar": "ماذا يقول الدستور بشأن اللجوء وتسليم الأجانب؟",
+  "dar": "شنو كيقول الدستور على اللجوء وتسليم الأجانب؟",
+  "en": "What does the Constitution say about asylum and the extradition of foreigners?"
+ },
+ "2948": {
+  "ar": "ما هي القوانين التي تطبق على الأجنبي بالمغرب، وبأي ترتيب؟",
+  "dar": "شنو هي القوانين لي كتطبق على الأجنبي فالمغرب، وبأي ترتيب؟",
+  "en": "Which laws apply to a foreigner in Morocco, and in what order?"
+ },
+ "2949": {
+  "ar": "ما هي الوثائق اللازمة للدخول إلى المغرب؟",
+  "dar": "شنو هي الوثائق لي خاصها تكون عندك باش تدخل للمغرب؟",
+  "en": "What documents are required to enter Morocco?"
+ },
+ "2950": {
+  "ar": "ما الذي تراقبه مصالح الحدود زيادة على جواز السفر؟",
+  "dar": "شنو كتراقب مصالح الحدود من غير جواز السفر؟",
+  "en": "What does border control check, beyond the passport?"
+ },
+ "2951": {
+  "ar": "لأي أسباب يمكن رفض الدخول إلى المغرب؟",
+  "dar": "علاش يقدر يترفض الدخول للمغرب؟",
+  "en": "On what grounds can entry to Morocco be refused?"
+ },
+ "2952": {
+  "ar": "رفض دخولي: ما هي حقوقي الفورية؟",
+  "dar": "ترفض الدخول ديالي: شنو هي الحقوق ديالي مباشرة؟",
+  "en": "I am refused entry: what are my immediate rights?"
+ },
+ "2953": {
+  "ar": "ما هي منطقة الانتظار بالمطار أو بالميناء؟",
+  "dar": "شنو هي منطقة الانتظار فالمطار ولا فالميناء؟",
+  "en": "What is the waiting zone at the airport or port?"
+ },
+ "2954": {
+  "ar": "كم تدوم مدة البقاء بمنطقة الانتظار؟",
+  "dar": "شحال تقدر تبقى فمنطقة الانتظار؟",
+  "en": "How long can a person stay in the waiting zone?"
+ },
+ "2955": {
+  "ar": "ماذا يحدث إذا لم يتم تمديد منطقة الانتظار؟",
+  "dar": "شنو كيوقع إلا ما تمدداتش منطقة الانتظار؟",
+  "en": "What happens if the waiting zone is not extended?"
+ },
+ "2956": {
+  "ar": "من يتحمل مصاريف الإرجاع عند رفض الدخول: الناقل؟",
+  "dar": "شكون كيخلص الرجوع ملي كيترفض الدخول: الناقل؟",
+  "en": "Who pays for the return when entry is refused: the carrier?"
+ },
+ "2957": {
+  "ar": "ما هي سندات الإقامة بالمغرب؟",
+  "dar": "شنو هي سندات الإقامة فالمغرب؟",
+  "en": "What residence permits exist in Morocco?"
+ },
+ "2958": {
+  "ar": "من يجب عليه الحصول على بطاقة التسجيل؟",
+  "dar": "شكون خاص تكون عندو بطاقة التسجيل؟",
+  "en": "Who must hold a registration card?"
+ },
+ "2959": {
+  "ar": "من يعفى من بطاقة التسجيل؟",
+  "dar": "شكون معفي من بطاقة التسجيل؟",
+  "en": "Who is exempt from the registration card?"
+ },
+ "2960": {
+  "ar": "كيف تطلب بطاقة التسجيل، وما قيمة الوصل؟",
+  "dar": "كيفاش تطلب بطاقة التسجيل، وشنو كيسوى الوصل؟",
+  "en": "How do you apply for the registration card, and what is the receipt worth?"
+ },
+ "2961": {
+  "ar": "كم تدوم صلاحية بطاقة التسجيل؟",
+  "dar": "شحال كتدوم بطاقة التسجيل؟",
+  "en": "How long does the registration card last?"
+ },
+ "2962": {
+  "ar": "ماذا تعني عبارات زائر وطالب ونشاط على البطاقة؟",
+  "dar": "شنو كتعني كلمات زائر وطالب ونشاط لي فالبطاقة؟",
+  "en": "What do the visitor, student and activity mentions on the card mean?"
+ },
+ "2963": {
+  "ar": "هل يلزم تأشيرة تتجاوز 3 أشهر للحصول على بطاقة التسجيل؟",
+  "dar": "واش خاص تأشيرة ديال كتر من 3 شهور باش تاخد بطاقة التسجيل؟",
+  "en": "Is a visa of more than 3 months required to obtain the registration card?"
+ },
+ "2964": {
+  "ar": "أغير سكني بالمغرب: هل يجب التصريح بذلك، وما العقوبة عند عدم التصريح؟",
+  "dar": "بدلت السكنى فالمغرب: واش خاصني نصرح، وشنو غادي يوقع إلا ما صرحتش؟",
+  "en": "I move house in Morocco: must I declare it, and what happens if I do not?"
+ },
+ "2965": {
+  "ar": "ما هي بطاقة الإقامة، وكيف الحصول عليها؟",
+  "dar": "شنو هي بطاقة الإقامة، وكيفاش تاخدها؟",
+  "en": "What is the residence card, and how can it be obtained?"
+ },
+ "2966": {
+  "ar": "هل يحق للزوج الأجنبي للمغربي الحصول على بطاقة الإقامة؟",
+  "dar": "واش الزوج الأجنبي ديال مغربي عندو الحق فبطاقة الإقامة؟",
+  "en": "Is the foreign spouse of a Moroccan entitled to the residence card?"
+ },
+ "2967": {
+  "ar": "هل يحق للطفل الأجنبي لأم مغربية وللأصول المتكفل بهم الحصول على بطاقة الإقامة؟",
+  "dar": "واش الولد الأجنبي ديال أم مغربية والأصول لي متكفلين بيهم عندهم الحق فبطاقة الإقامة؟",
+  "en": "Are the foreign child of a Moroccan mother and dependent ascendants entitled to the residence card?"
+ },
+ "2968": {
+  "ar": "هل يحق للوالد الأجنبي لطفل أصبح مغربيا الحصول على بطاقة الإقامة؟",
+  "dar": "واش الوالد الأجنبي ديال ولد ولى مغربي عندو الحق فبطاقة الإقامة؟",
+  "en": "Is the foreign parent of a child who has become Moroccan entitled to the residence card?"
+ },
+ "2969": {
+  "ar": "هل تحصل عائلة صاحب بطاقة الإقامة أيضا على البطاقة؟",
+  "dar": "واش العائلة ديال صاحب بطاقة الإقامة كتاخد حتى هي البطاقة؟",
+  "en": "Does the family of a residence card holder also obtain the card?"
+ },
+ "2970": {
+  "ar": "هل يحصل اللاجئ المعترف به على بطاقة الإقامة؟",
+  "dar": "واش اللاجئ لي تعترف بيه كياخد بطاقة الإقامة؟",
+  "en": "Does a recognised refugee obtain the residence card?"
+ },
+ "2971": {
+  "ar": "هل تمنح الإقامة الطويلة الحق في بطاقة الإقامة؟",
+  "dar": "واش الإقامة الطويلة كتعطي الحق فبطاقة الإقامة؟",
+  "en": "Does long residence give the right to the residence card?"
+ },
+ "2972": {
+  "ar": "هل يمكن أن تنتهي بطاقة الإقامة عند مغادرة المغرب؟",
+  "dar": "واش تقدر تسالي بطاقة الإقامة إلا خرجتي من المغرب؟",
+  "en": "Can the residence card lapse if you leave Morocco?"
+ },
+ "2973": {
+  "ar": "ما هو التجمع العائلي في القانون رقم 02-03؟",
+  "dar": "شنو هو التجمع العائلي فالقانون رقم 02-03؟",
+  "en": "What is family reunification under Law 02-03?"
+ },
+ "2974": {
+  "ar": "الزوج الأجنبي للمغربي: أي سند إقامة، وفي أي أجل؟",
+  "dar": "الزوج الأجنبي ديال مغربي: شنو سند الإقامة، وفأي أجل؟",
+  "en": "The foreign spouse of a Moroccan: which permit, and within what time limit?"
+ },
+ "2975": {
+  "ar": "هل للأطفال الأجانب القاصرين سند إقامة؟",
+  "dar": "واش الدراري الأجانب القاصرين عندهم سند إقامة؟",
+  "en": "Do foreign minor children have a residence permit?"
+ },
+ "2976": {
+  "ar": "طفل ولد بالمغرب من والدين أجنبيين: ما هو وضعه؟",
+  "dar": "ولد تزاد فالمغرب من والدين أجانب: شنو هو الوضع ديالو؟",
+  "en": "A child born in Morocco to foreign parents: what is his status?"
+ },
+ "2977": {
+  "ar": "هل يحق للأصول الأجانب المتكفل بهم من طرف مغربي الحصول على سند إقامة؟",
+  "dar": "واش الأصول الأجانب لي متكفل بيهم مغربي عندهم الحق فسند إقامة؟",
+  "en": "Are foreign ascendants dependent on a Moroccan entitled to a permit?"
+ },
+ "2978": {
+  "ar": "هل يمنح الزواج المختلط تلقائيا سند إقامة؟",
+  "dar": "واش الزواج المختلط كيعطي سند إقامة بوحدو؟",
+  "en": "Does a mixed marriage automatically give a residence permit?"
+ },
+ "2979": {
+  "ar": "هل يمكن للأجنبي أن يتزوج بالمغرب؟",
+  "dar": "واش يقدر الأجنبي يتزوج فالمغرب؟",
+  "en": "Can a foreigner marry in Morocco?"
+ },
+ "2980": {
+  "ar": "هل تحمي العائلة من الطرد؟",
+  "dar": "واش العائلة كتحمي من الطرد؟",
+  "en": "Does family protect against expulsion?"
+ },
+ "2981": {
+  "ar": "متى يمكن رفض بطاقة التسجيل؟",
+  "dar": "إمتى تقدر تترفض بطاقة التسجيل؟",
+  "en": "When can the registration card be refused?"
+ },
+ "2982": {
+  "ar": "متى يمكن سحب سند الإقامة؟",
+  "dar": "إمتى يقدر يتسحب سند الإقامة؟",
+  "en": "When can the residence permit be withdrawn?"
+ },
+ "2983": {
+  "ar": "رفض البطاقة أو سحبها: كم الأجل لمغادرة المغرب؟",
+  "dar": "ترفضات البطاقة ولا تسحبات: شحال عندك باش تخرج من المغرب؟",
+  "en": "Refusal or withdrawal of the card: how long to leave Morocco?"
+ },
+ "2984": {
+  "ar": "ماذا يحدث عند انتهاء سند إقامتي دون تجديد؟",
+  "dar": "شنو كيوقع ملي كيسالي سند الإقامة ديالي بلا تجديد؟",
+  "en": "What happens when my residence permit expires without renewal?"
+ },
+ "2985": {
+  "ar": "كيف يمكن الطعن في رفض سند الإقامة أو سحبه؟",
+  "dar": "كيفاش تطعن فرفض سند الإقامة ولا فسحبو؟",
+  "en": "How can a refusal or withdrawal of a residence permit be challenged?"
+ },
+ "2986": {
+  "ar": "هل يوقف الطعن في رفض السند الإبعاد؟",
+  "dar": "واش الطعن فرفض السند كيوقف الإبعاد؟",
+  "en": "Does an appeal against a permit refusal block removal?"
+ },
+ "2987": {
+  "ar": "ما هو الطعن ضد رفض التأشيرة أو رفض الدخول؟",
+  "dar": "شنو هو الطعن ضد رفض التأشيرة ولا رفض الدخول؟",
+  "en": "What remedy exists against a visa refusal or an entry refusal?"
+ },
+ "2988": {
+  "ar": "فقدت سند إقامتي أو سرق مني: ماذا أفعل؟",
+  "dar": "ضاع ليا سند الإقامة ولا تسرق ليا: شنو ندير؟",
+  "en": "I have lost my residence permit or it was stolen: what should I do?"
+ },
+ "2989": {
+  "ar": "ما هو الاقتياد إلى الحدود؟",
+  "dar": "شنو هو الاقتياد إلى الحدود؟",
+  "en": "What is removal to the border?"
+ },
+ "2990": {
+  "ar": "ما هي الحالات 7 للاقتياد إلى الحدود؟",
+  "dar": "شنو هي الحالات 7 ديال الاقتياد إلى الحدود؟",
+  "en": "What are the 7 cases of removal to the border?"
+ },
+ "2991": {
+  "ar": "ما هو المنع من التراب، وكم تدوم مدته؟",
+  "dar": "شنو هو المنع من التراب، وشحال كيدوم؟",
+  "en": "What is a ban from the territory, and how long does it last?"
+ },
+ "2992": {
+  "ar": "كيف يمكن الطعن في الاقتياد إلى الحدود؟",
+  "dar": "كيفاش تطعن فالاقتياد إلى الحدود؟",
+  "en": "How can removal to the border be challenged?"
+ },
+ "2993": {
+  "ar": "هل يمكن تنفيذ الاقتياد أثناء الطعن؟",
+  "dar": "واش يقدر يتنفذ الاقتياد فوقت الطعن؟",
+  "en": "Can removal be enforced during the appeal?"
+ },
+ "2994": {
+  "ar": "هل يمكن طلب وقف تنفيذ الاقتياد؟",
+  "dar": "واش تقدر تطلب وقف تنفيذ الاقتياد؟",
+  "en": "Can a stay of enforcement of removal be requested?"
+ },
+ "2995": {
+  "ar": "إلى أي بلد يتم الاقتياد أو الطرد؟",
+  "dar": "لأي بلد كيتم الاقتياد ولا الطرد؟",
+  "en": "To which country is a person removed or expelled?"
+ },
+ "2996": {
+  "ar": "لا أستطيع مغادرة المغرب: ماذا يحدث؟",
+  "dar": "ما نقدرش نخرج من المغرب: شنو كيوقع؟",
+  "en": "I cannot leave Morocco: what happens?"
+ },
+ "2997": {
+  "ar": "ما هو الطرد من التراب المغربي؟",
+  "dar": "شنو هو الطرد من التراب المغربي؟",
+  "en": "What is expulsion from Moroccan territory?"
+ },
+ "2998": {
+  "ar": "من لا يمكن طرده: الحمايات 8 للمادة 26؟",
+  "dar": "شكون ما يقدرش يتطرد: الحمايات 8 ديال المادة 26؟",
+  "en": "Who cannot be expelled: the 8 protections of Article 26?"
+ },
+ "2999": {
+  "ar": "هل يمكن للطرد أن يتجاوز حمايات المادة 26؟",
+  "dar": "واش يقدر الطرد يتجاوز الحمايات ديال المادة 26؟",
+  "en": "Can expulsion override the protections of Article 26?"
+ },
+ "3000": {
+  "ar": "هل يمكن إبعاد امرأة حامل أو قاصر؟",
+  "dar": "واش تقدر تبعد مرا حاملة ولا قاصر؟",
+  "en": "Can a pregnant woman or a minor be removed?"
+ },
+ "3001": {
+  "ar": "هل يمكن الإرجاع إلى بلد حياتي فيه في خطر؟",
+  "dar": "واش يقدر يرجعوك لبلد حياتك فيه فخطر؟",
+  "en": "Can a person be sent back to a country where his life is in danger?"
+ },
+ "3002": {
+  "ar": "كيف يمكن الطعن في الطرد؟",
+  "dar": "كيفاش تطعن فالطرد؟",
+  "en": "How can expulsion be challenged?"
+ },
+ "3003": {
+  "ar": "هل يمكن الرجوع إلى المغرب بعد الطرد أو الاقتياد؟",
+  "dar": "واش تقدر ترجع للمغرب بعد الطرد ولا الاقتياد؟",
+  "en": "Can a person return to Morocco after expulsion or removal?"
+ },
+ "3004": {
+  "ar": "ما العقوبة عند التملص من الطرد أو الرجوع دون إذن؟",
+  "dar": "شنو العقوبة إلا هربتي من الطرد ولا رجعتي بلا إذن؟",
+  "en": "What is the penalty for evading expulsion or returning without authorisation?"
+ },
+ "3005": {
+  "ar": "ما هو الاحتجاز الإداري؟",
+  "dar": "شنو هو الاحتجاز الإداري؟",
+  "en": "What is administrative detention?"
+ },
+ "3006": {
+  "ar": "كم يمكن أن يدوم الاحتجاز الإداري؟",
+  "dar": "شحال يقدر يدوم الاحتجاز الإداري؟",
+  "en": "How long can administrative detention last?"
+ },
+ "3007": {
+  "ar": "من يراقب الاحتجاز، وهل يمكن الاستئناف؟",
+  "dar": "شكون كيراقب الاحتجاز، وواش تقدر تستأنف؟",
+  "en": "Who supervises detention, and can an appeal be lodged?"
+ },
+ "3008": {
+  "ar": "ما هي حقوقي أثناء الاحتجاز؟",
+  "dar": "شنو هي الحقوق ديالي فوقت الاحتجاز؟",
+  "en": "What are my rights during detention?"
+ },
+ "3009": {
+  "ar": "ما هي الإقامة الجبرية؟",
+  "dar": "شنو هي الإقامة الجبرية؟",
+  "en": "What is house arrest?"
+ },
+ "3010": {
+  "ar": "ما العقوبة عند عدم الالتحاق بالإقامة الجبرية؟",
+  "dar": "شنو العقوبة إلا ما مشيتيش للإقامة الجبرية؟",
+  "en": "What is the penalty for not going to the assigned residence?"
+ },
+ "3011": {
+  "ar": "هل يطبق الاحتجاز على طالبي اللجوء؟",
+  "dar": "واش كيطبق الاحتجاز على طالبي اللجوء؟",
+  "en": "Does detention apply to asylum seekers?"
+ },
+ "3012": {
+  "ar": "الاحتجاز ومنطقة الانتظار: ما الفرق؟",
+  "dar": "الاحتجاز ومنطقة الانتظار: شنو الفرق؟",
+  "en": "Detention and waiting zone: what is the difference?"
+ },
+ "3013": {
+  "ar": "هل يمكن للأجنبي أن يعمل بالمغرب؟",
+  "dar": "واش يقدر الأجنبي يخدم فالمغرب؟",
+  "en": "Can a foreigner work in Morocco?"
+ },
+ "3014": {
+  "ar": "من يطلب رخصة العمل، المشغل أم الأجير؟",
+  "dar": "شكون كيطلب رخصة العمل، المشغل ولا الأجير؟",
+  "en": "Who applies for the work authorisation, the employer or the employee?"
+ },
+ "3015": {
+  "ar": "عقد عمل الأجنبي: أي نموذج، وماذا يحدث عند رفض الرخصة؟",
+  "dar": "عقد العمل ديال الأجنبي: شنو النموذج، وشنو كيوقع إلا ترفضات الرخصة؟",
+  "en": "A foreigner's employment contract: which model, and what happens if authorisation is refused?"
+ },
+ "3016": {
+  "ar": "هل يمكن سحب رخصة العمل، وكم تدوم؟",
+  "dar": "واش تقدر تتسحب رخصة العمل، وشحال كتدوم؟",
+  "en": "Can the work authorisation be withdrawn, and how long does it last?"
+ },
+ "3017": {
+  "ar": "ما عقوبة المشغل الذي يوظف أجنبيا دون رخصة؟",
+  "dar": "شنو عقوبة المشغل لي كيوظف أجنبي بلا رخصة؟",
+  "en": "What does an employer who hires a foreigner without authorisation risk?"
+ },
+ "3018": {
+  "ar": "هل يمكن للأجنبي العمل دون رخصة، وما عقوبته؟",
+  "dar": "واش يقدر الأجنبي يخدم بلا رخصة، وشنو عقوبتو؟",
+  "en": "Can a foreigner work without authorisation, and what does he risk?"
+ },
+ "3019": {
+  "ar": "هل يمكن للاجئ أو للطالب الأجنبي العمل بالمغرب؟",
+  "dar": "واش يقدر اللاجئ ولا الطالب الأجنبي يخدم فالمغرب؟",
+  "en": "Can a refugee or a foreign student work in Morocco?"
+ },
+ "3020": {
+  "ar": "هل يمكن للأجنبي إنشاء مقاولة بالمغرب؟",
+  "dar": "واش يقدر الأجنبي يدير مقاولة فالمغرب؟",
+  "en": "Can a foreigner set up a business in Morocco?"
+ },
+ "3021": {
+  "ar": "الدخول غير القانوني أو تجاوز التأشيرة: ما العقوبة؟",
+  "dar": "الدخول بلا قانون ولا تجاوز التأشيرة: شنو العقوبة؟",
+  "en": "Irregular entry or overstaying a visa: what is the penalty?"
+ },
+ "3022": {
+  "ar": "الإقامة دون سند إقامة: ما العقوبة؟",
+  "dar": "الإقامة بلا سند إقامة: شنو العقوبة؟",
+  "en": "Staying without a residence permit: what is the penalty?"
+ },
+ "3023": {
+  "ar": "سند منتهي ولم يجدد: ما العقوبة؟",
+  "dar": "سند سالا وما تجددش: شنو العقوبة؟",
+  "en": "Expired permit not renewed: what is the penalty?"
+ },
+ "3024": {
+  "ar": "تغيير العنوان دون تصريح، أو الإقامة بمنطقة ممنوعة: ما العقوبة؟",
+  "dar": "تبديل العنوان بلا تصريح، ولا السكنى فمنطقة ممنوعة: شنو العقوبة؟",
+  "en": "Undeclared change of address, or residing in a prohibited zone: what is the penalty?"
+ },
+ "3025": {
+  "ar": "ما هو العود في القانون رقم 02-03؟",
+  "dar": "شنو هو العود فالقانون رقم 02-03؟",
+  "en": "What is recidivism under Law 02-03?"
+ },
+ "3026": {
+  "ar": "الناقل الذي ينزل مسافرا دون وثائق: ما الغرامة؟",
+  "dar": "الناقل لي كينزل مسافر بلا وثائق: شنو الغرامة؟",
+  "en": "The carrier who disembarks a passenger without papers: what fine?"
+ },
+ "3027": {
+  "ar": "من يعاين مخالفات الإقامة، ومن يحكم فيها؟",
+  "dar": "شكون كيعاين مخالفات الإقامة، وشكون كيحكم فيها؟",
+  "en": "Who records residence offences, and who judges them?"
+ },
+ "3028": {
+  "ar": "هل ما زالت تسوية وضعية الأجانب في وضعية غير قانونية موجودة؟",
+  "dar": "واش باقية تسوية الوضعية ديال الأجانب لي فوضعية غير قانونية؟",
+  "en": "Does regularisation of foreigners in an irregular situation still exist?"
+ },
+ "3029": {
+  "ar": "ما هي الهجرة السرية، وما عقوبتها؟",
+  "dar": "شنو هي الهجرة السرية، وشنو عقوبتها؟",
+  "en": "What is clandestine emigration, and what is the penalty?"
+ },
+ "3030": {
+  "ar": "من يعاقب بشدة أكبر: الموظف العمومي أم الناقل المتواطئ؟",
+  "dar": "شكون كيتعاقب بشدة كتر: الموظف العمومي ولا الناقل المتواطئ؟",
+  "en": "Who is punished more severely: the public official or the complicit carrier?"
+ },
+ "3031": {
+  "ar": "تنظيم الدخول أو الخروج السري أو تسهيله: ما العقوبة؟",
+  "dar": "تنظيم الدخول ولا الخروج السري ولا تسهيلو: شنو العقوبة؟",
+  "en": "Organising or facilitating clandestine entry or exit: what is the penalty?"
+ },
+ "3032": {
+  "ar": "العبور السري المعتاد أو ضمن عصابة منظمة: ما العقوبة؟",
+  "dar": "العبور السري المعتاد ولا فعصابة منظمة: شنو العقوبة؟",
+  "en": "Habitual clandestine passage or by an organised gang: what is the penalty?"
+ },
+ "3033": {
+  "ar": "الجروح أو الموت أثناء النقل السري: ما العقوبة؟",
+  "dar": "الجروح ولا الموت فوقت النقل السري: شنو العقوبة؟",
+  "en": "Injuries or death during clandestine transport: what is the penalty?"
+ },
+ "3034": {
+  "ar": "ماذا يحدث لقارب المهرب وسيارته وأمواله؟",
+  "dar": "شنو كيوقع للقارب والسيارة والفلوس ديال المهرب؟",
+  "en": "What happens to the smuggler's boat, vehicle and money?"
+ },
+ "3035": {
+  "ar": "هل تحكم المحاكم المغربية في الأفعال المرتكبة بالخارج، وماذا يقول الاتفاق مع إسبانيا؟",
+  "dar": "واش المحاكم المغربية كتحكم فالأفعال لي وقعات فالخارج، وشنو كيقول الاتفاق مع إسبانيا؟",
+  "en": "Do Moroccan courts judge acts committed abroad, and what does the agreement with Spain say?"
+ },
+ "3036": {
+  "ar": "الاتجار بالبشر أم العبور السري: ما الفرق؟",
+  "dar": "الاتجار بالبشر ولا العبور السري: شنو الفرق؟",
+  "en": "Human trafficking or clandestine passage: what is the difference?"
+ },
+ "3037": {
+  "ar": "هل يوجد قانون مغربي بشأن اللجوء؟",
+  "dar": "واش كاين قانون مغربي على اللجوء؟",
+  "en": "Is there a Moroccan law on asylum?"
+ },
+ "3038": {
+  "ar": "من هو اللاجئ بالمغرب، ومن يقرر؟",
+  "dar": "شكون هو اللاجئ فالمغرب، وشكون كيقرر؟",
+  "en": "Who is a refugee in Morocco, and who decides?"
+ },
+ "3039": {
+  "ar": "ماذا يقول القانون رقم 02-03 بشأن اللاجئين وطالبي اللجوء؟",
+  "dar": "شنو كيقول القانون رقم 02-03 على اللاجئين وطالبي اللجوء؟",
+  "en": "What does Law 02-03 say about refugees and asylum seekers?"
+ },
+ "3040": {
+  "ar": "ما هي حقوق طالب اللجوء في انتظار القرار؟",
+  "dar": "شنو هي الحقوق ديال طالب اللجوء وهو كيتسنى القرار؟",
+  "en": "What rights does an asylum seeker have while awaiting the decision?"
+ },
+ "3041": {
+  "ar": "هل يمكن إرجاع اللاجئ إلى بلده؟",
+  "dar": "واش يقدر يرجع اللاجئ لبلادو؟",
+  "en": "Can a refugee be sent back to his country?"
+ },
+ "3042": {
+  "ar": "هل يمكن للاجئ أن يعمل ويدرس ويتزوج بالمغرب؟",
+  "dar": "واش يقدر اللاجئ يخدم ويقرا ويتزوج فالمغرب؟",
+  "en": "Can a refugee work, study and marry in Morocco?"
+ },
+ "3043": {
+  "ar": "ما هو انعدام الجنسية، وماذا ينص عليه المغرب؟",
+  "dar": "شنو هو انعدام الجنسية، وشنو كينص عليه المغرب؟",
+  "en": "What is statelessness, and what does Morocco provide?"
+ },
+ "3044": {
+  "ar": "قاصر أجنبي وحيد: أي حماية بالمغرب؟",
+  "dar": "قاصر أجنبي بوحدو: شنو الحماية فالمغرب؟",
+  "en": "An unaccompanied foreign minor: what protection in Morocco?"
+ },
+ "3045": {
+  "ar": "هل يمكن للأجنبي التنقل بحرية بالمغرب؟",
+  "dar": "واش يقدر الأجنبي يتنقل بحرية فالمغرب؟",
+  "en": "Can a foreigner move freely in Morocco?"
+ },
+ "3046": {
+  "ar": "هل يمكن للأجنبي مغادرة المغرب بحرية؟",
+  "dar": "واش يقدر الأجنبي يخرج من المغرب بحرية؟",
+  "en": "Can a foreigner leave Morocco freely?"
+ },
+ "3047": {
+  "ar": "هل يمكن للطفل الأجنبي الذهاب إلى المدرسة بالمغرب؟",
+  "dar": "واش يقدر الولد الأجنبي يمشي للمدرسة فالمغرب؟",
+  "en": "Can a foreign child go to school in Morocco?"
+ },
+ "3048": {
+  "ar": "هل يمكن للأجنبي شراء عقار بالمغرب؟",
+  "dar": "واش يقدر الأجنبي يشري عقار فالمغرب؟",
+  "en": "Can a foreigner buy real estate in Morocco?"
+ },
+ "3049": {
+  "ar": "هل يمكن للأجنبي فتح حساب بنكي بالمغرب؟",
+  "dar": "واش يقدر الأجنبي يحل حساب بنكي فالمغرب؟",
+  "en": "Can a foreigner open a bank account in Morocco?"
+ },
+ "3050": {
+  "ar": "هل يمكن للأجنبي إنشاء جمعية أو الانخراط في نقابة بالمغرب؟",
+  "dar": "واش يقدر الأجنبي يدير جمعية ولا ينخرط فنقابة فالمغرب؟",
+  "en": "Can a foreigner create an association or join a trade union in Morocco?"
+ }
+}

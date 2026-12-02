@@ -1,0 +1,31 @@
+# Service systemd pour la plateforme Mizane (staging, Genious).
+# Installation :
+#   sudo cp deploy/mizane.service /etc/systemd/system/mizane.service
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now mizane
+#   sudo systemctl status mizane
+# Journaux : sudo journalctl -u mizane -f
+#
+# Le fichier /srv/mizane/.env contient les secrets (copie de
+# deploy/.env.staging.example, remplie). Il ne doit jamais etre
+# versionne ni copie dans le depot de code.
+
+[Unit]
+Description=Mizane (Django, staging)
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=simple
+User=mizane
+Group=mizane
+WorkingDirectory=/srv/mizane/plateforme
+EnvironmentFile=/srv/mizane/.env
+Environment="DJANGO_SETTINGS_MODULE=config.settings_prod"
+Environment="PATH=/srv/mizane/venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/srv/mizane/venv/bin/gunicorn -c /srv/mizane/plateforme/deploy/gunicorn.conf.py config.wsgi:application
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

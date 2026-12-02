@@ -1,0 +1,8 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Inviter mon avocat : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card"><h1>Inviter mon avocat sur Mizane</h1>
+<p>Prépare le message à donner à ton avocat. Mizane ne l'envoie pas à ta place.</p>
+<form method="post">{% csrf_token %}<label>Nom de l'avocat<input name="nom_avocat"></label><button type="submit">Préparer le message</button></form>
+{% if texte %}<textarea readonly rows="5">{{ texte }}</textarea>{% endif %}
+</section>{% endblock %}

@@ -1,0 +1,21 @@
+{% if langue == "ar" or langue == "dar" %}
+<section class="miroir-card" dir="rtl" lang="ar">
+{% else %}
+<section class="miroir-card" lang="{{ langue }}">
+{% endif %}
+<h2>{% if langue == "ar" %}6. كيف يمكن للطرف الآخر (المشغّل، مالك العقار، البنك) أن يدافع عن نفسه{% elif langue == "dar" %}6. Kifach l-khasm dyalek (l-mocharril, moul ddar, l-banka) yqder ydafe3 3la rasso{% elif langue == "en" %}6. How the other party (employer, landlord, bank) can defend itself{% else %}6. Comment ton adversaire (employeur, propriétaire, banque) peut se défendre{% endif %}</h2>
+<p>{% if langue == "ar" %}وصفي فقط: هذه الحجج تصف كيف يمكن للطرف الآخر أن يدافع عن نفسه. وهي لا تقول كيف ستنتهي القضية.{% elif langue == "dar" %}Ghir wasf: had l-hojaj katwessef kifach l-khasm yqder ydafe3 3la rasso. Ma katgoulch kifach ghadi tsali l-qadiya.{% elif langue == "en" %}Descriptive only: these arguments describe how the other party can defend itself. They do not say how the case will end.{% else %}Descriptif seulement : ces arguments décrivent comment l'autre partie peut se défendre. Ils ne disent pas comment l'affaire va se terminer.{% endif %}</p>
+{% if miroir %}
+{% for item in miroir %}
+<h3>{% if langue == "ar" %}الحجة {{ item.ordre }}{% elif langue == "dar" %}L-hojja {{ item.ordre }}{% elif langue == "en" %}Argument {{ item.ordre }}{% else %}Argument {{ item.ordre }}{% endif %}</h3>
+<p>{{ item.argument }}</p>
+<p>{% if langue == "ar" %}الأساس القانوني{% elif langue == "dar" %}L-asas l-qanouni{% elif langue == "en" %}Legal basis{% else %}Base légale{% endif %} : Loi {{ item.article.loi_numero }}, art. {{ item.article.article_numero }}{% if item.article.bo_numero %} (BO n° {{ item.article.bo_numero }}){% endif %}.</p>
+<p>{% if langue == "ar" %}الدليل الذي يجب جمعه من اليوم{% elif langue == "dar" %}D-dalil li khassek tjem3o men l-youm{% elif langue == "en" %}Evidence to gather from today{% else %}Preuve à réunir dès aujourd'hui{% endif %} : {{ item.preuve }}</p>
+{% endfor %}
+{% if parcours %}
+<p><a href="{% url 'dossiers:fiche_pacte' question_id=question.id %}">{% if langue == "ar" %}حلّ المسألة بالتراضي أولا؟ أنشئ بطاقة تذكير قانوني{% elif langue == "dar" %}Hall l-mochkil b t-taradi l-owwel? Khrej fiche tadkir qanouni{% elif langue == "en" %}Settle amicably first? Generate a legal reminder sheet{% else %}Régler à l'amiable d'abord ? Générer une fiche de rappel légal{% endif %}</a></p>
+{% endif %}
+{% else %}
+<p>{% if langue == "ar" %}هذه البطاقة غير موجودة بعد.{% elif langue == "dar" %}Had l-fiche Miroir ma zal ma kayna.{% elif langue == "en" %}This Mirror sheet does not exist yet.{% else %}Cette fiche Miroir n'existe pas encore.{% endif %}</p>
+{% endif %}
+</section>

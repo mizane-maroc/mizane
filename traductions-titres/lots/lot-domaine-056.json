@@ -1,0 +1,562 @@
+{
+ "5585": {
+  "ar": "ما هو سوق الرساميل في المغرب؟",
+  "dar": "شنو هو سوق الرساميل فالمغرب؟",
+  "en": "What is the capital market in Morocco?"
+ },
+ "5586": {
+  "ar": "ما هي الأدوات المالية التي يمكن شراؤها وبيعها؟",
+  "dar": "شنو هي الأدوات المالية اللي نقدرو نشريو ونبيعو؟",
+  "en": "What financial instruments can be bought and sold?"
+ },
+ "5587": {
+  "ar": "من أين جاء الإطار الحالي؟ وما هي القوانين المطبقة اليوم؟",
+  "dar": "منين جا الإطار الحالي؟ وشنو هي القوانين اللي كتطبق اليوم؟",
+  "en": "Where does the current framework come from? Which laws apply today?"
+ },
+ "5588": {
+  "ar": "ما هي الهيئة المغربية لسوق الرساميل (AMMC)؟ وهل هي نفس مجلس القيم المنقولة (CDVM)؟",
+  "dar": "شنو هي الهيئة المغربية لسوق الرساميل (AMMC)؟ واش هي نفسها مجلس القيم المنقولة (CDVM)؟",
+  "en": "What is the AMMC? Is it the same thing as the CDVM?"
+ },
+ "5589": {
+  "ar": "من هم فاعلو سوق الرساميل؟",
+  "dar": "شكون هما الفاعلين ف سوق الرساميل؟",
+  "en": "Who are the players in the capital market?"
+ },
+ "5590": {
+  "ar": "هل القانون 17-99 هو مدونة القيم المنقولة؟",
+  "dar": "واش القانون 17-99 هو مدونة القيم المنقولة؟",
+  "en": "Is Law 17-99 the Securities Code?"
+ },
+ "5591": {
+  "ar": "أين يمكن العثور على النصوص الرسمية لسوق الرساميل؟",
+  "dar": "فين نلقى النصوص الرسمية ديال سوق الرساميل؟",
+  "en": "Where can the official capital market texts be found?"
+ },
+ "5592": {
+  "ar": "مسار سوق الرساميل في 5 مراحل: ما الذي يجب أن أتوقعه؟",
+  "dar": "المسار ديال سوق الرساميل ف 5 مراحل: شنو خاصني نتوقع؟",
+  "en": "The capital market journey in 5 steps: what should I expect?"
+ },
+ "5593": {
+  "ar": "ما هي مهام الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "dar": "شنو هي المهام ديال الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "en": "What are the missions of the AMMC?"
+ },
+ "5594": {
+  "ar": "من تراقب الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "dar": "شكون كتراقب الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "en": "Who does the AMMC supervise?"
+ },
+ "5595": {
+  "ar": "ما هو منشور الهيئة المغربية لسوق الرساميل (AMMC)؟ وهل يلزمني؟",
+  "dar": "شنو هو المنشور ديال الهيئة المغربية لسوق الرساميل (AMMC)؟ واش كيلزمني؟",
+  "en": "What is an AMMC circular? Does it bind me?"
+ },
+ "5596": {
+  "ar": "هل يمكن للهيئة المغربية لسوق الرساميل (AMMC) أن تحقق لدى وسيط؟ وماذا يمكنها أن تطلب؟",
+  "dar": "واش تقدر الهيئة المغربية لسوق الرساميل (AMMC) تحقق عند وسيط؟ وشنو تقدر تطلب؟",
+  "en": "Can the AMMC investigate an intermediary? What can it require?"
+ },
+ "5597": {
+  "ar": "ما هي العقوبات التي يمكن للهيئة المغربية لسوق الرساميل (AMMC) أن تصدرها؟",
+  "dar": "شنو هي العقوبات اللي تقدر الهيئة المغربية لسوق الرساميل (AMMC) تصدرها؟",
+  "en": "What sanctions can the AMMC impose?"
+ },
+ "5598": {
+  "ar": "هل يمكن للهيئة المغربية لسوق الرساميل (AMMC) أن تحيل ملفا إلى وكيل الملك؟",
+  "dar": "واش تقدر الهيئة المغربية لسوق الرساميل (AMMC) تحيل ملف لوكيل الملك؟",
+  "en": "Can the AMMC refer a case to the public prosecutor?"
+ },
+ "5599": {
+  "ar": "ما هو تأهيل الهيئة المغربية لسوق الرساميل (AMMC) والبطاقة المهنية؟",
+  "dar": "شنو هو التأهيل ديال الهيئة المغربية لسوق الرساميل (AMMC) والبطاقة المهنية؟",
+  "en": "What is AMMC qualification and the professional card?"
+ },
+ "5600": {
+  "ar": "كم يكلف اعتماد أو تأشيرة الهيئة المغربية لسوق الرساميل (AMMC)؟ ومن يدفع؟",
+  "dar": "شحال كيكلف الاعتماد ولا التأشيرة ديال الهيئة المغربية لسوق الرساميل (AMMC)؟ وشكون كيخلص؟",
+  "en": "How much does an AMMC approval or visa cost? Who pays?"
+ },
+ "5601": {
+  "ar": "ما معنى الدعوة العمومية إلى الادخار (APE)؟",
+  "dar": "شنو كتعني الدعوة العمومية للادخار (APE)؟",
+  "en": "What does making a public offering of securities (APE) mean?"
+ },
+ "5602": {
+  "ar": "ما الذي لا يعد دعوة عمومية إلى الادخار؟",
+  "dar": "شنو هو اللي ما كيتعتبرش دعوة عمومية للادخار؟",
+  "en": "What is NOT a public offering of securities?"
+ },
+ "5603": {
+  "ar": "ما هي وثيقة المعلومات (بيان العملية)؟ ومن يؤشر عليها؟",
+  "dar": "شنو هي وثيقة المعلومات (بيان العملية)؟ وشكون كيأشر عليها؟",
+  "en": "What is the information document (prospectus)? Who approves it?"
+ },
+ "5604": {
+  "ar": "هل توجد دعوات عمومية إلى الادخار بدون وثيقة معلومات؟",
+  "dar": "واش كاينين دعوات عمومية للادخار بلا وثيقة معلومات؟",
+  "en": "Are there public offerings without an information document?"
+ },
+ "5605": {
+  "ar": "ما هي المعلومات التي يجب على شركة مدرجة أن تنشرها، ومتى؟",
+  "dar": "شنو هي المعلومات اللي خاص شركة مدرجة تنشرها، وإمتى؟",
+  "en": "What information must a listed company publish, and when?"
+ },
+ "5606": {
+  "ar": "هل يمكن لشركة أجنبية أن تقوم بدعوة عمومية إلى الادخار في المغرب؟",
+  "dar": "واش تقدر شركة أجنبية تدير دعوة عمومية للادخار فالمغرب؟",
+  "en": "Can a foreign company make a public offering in Morocco?"
+ },
+ "5607": {
+  "ar": "ما هو الخطر إذا قمنا بدعوة عمومية إلى الادخار بدون بيان عملية، أو ببيان عملية مزور؟",
+  "dar": "شنو الخطر إلا درنا دعوة عمومية للادخار بلا بيان عملية، ولا ببيان عملية مزور؟",
+  "en": "What is the risk if a public offering is made without a prospectus, or with a false prospectus?"
+ },
+ "5608": {
+  "ar": "ما هو التسويق المالي بالاتصال المباشر؟ ومن يمكنه القيام به؟",
+  "dar": "شنو هو التسويق المالي بالاتصال المباشر؟ وشكون يقدر يديرو؟",
+  "en": "What is financial canvassing? Who can do it?"
+ },
+ "5609": {
+  "ar": "ما هو السهم؟ وما هي الحقوق التي يمنحها؟",
+  "dar": "شنو هو السهم؟ وشنو هي الحقوق اللي كيعطي؟",
+  "en": "What is a share? What rights does it give?"
+ },
+ "5610": {
+  "ar": "ما هو السند؟ وبماذا يختلف عن السهم؟",
+  "dar": "شنو هو السند؟ وشنو الفرق بينو وبين السهم؟",
+  "en": "What is a bond? How is it different from a share?"
+ },
+ "5611": {
+  "ar": "ما هو سند الدين القابل للتداول (TCN)؟",
+  "dar": "شنو هو سند الدين القابل للتداول (TCN)؟",
+  "en": "What is a negotiable debt security (TCN)?"
+ },
+ "5612": {
+  "ar": "ما هي شهادة الصكوك؟",
+  "dar": "شنو هي شهادة الصكوك؟",
+  "en": "What is a sukuk certificate?"
+ },
+ "5613": {
+  "ar": "ما هي الأداة المالية الآجلة؟ وهل يمكن شراؤها؟",
+  "dar": "شنو هي الأداة المالية الآجلة؟ واش نقدرو نشريوها؟",
+  "en": "What is a futures financial instrument? Can we buy one?"
+ },
+ "5614": {
+  "ar": "ما هو السند الأجنبي المعترف بمعادلته من طرف الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "dar": "شنو هو السند الأجنبي اللي معترف بالمعادلة ديالو من طرف الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "en": "What is a foreign security recognised as equivalent by the AMMC?"
+ },
+ "5615": {
+  "ar": "ما هو السوق المنظم؟ وما هو السوق المهيكل؟",
+  "dar": "شنو هو السوق المنظم؟ وشنو هو السوق المهيكل؟",
+  "en": "What is the regulated market? And the organised market?"
+ },
+ "5616": {
+  "ar": "ما هو الفرق بين سند مدرج وسند غير مدرج؟",
+  "dar": "شنو الفرق بين سند مدرج وسند ماشي مدرج؟",
+  "en": "What is the difference between a listed security and an unlisted security?"
+ },
+ "5617": {
+  "ar": "ما هي بورصة القيم بالدار البيضاء؟",
+  "dar": "شنو هي بورصة القيم ديال الدار البيضاء؟",
+  "en": "What is the Casablanca Stock Exchange?"
+ },
+ "5618": {
+  "ar": "ما هي أسواق البورصة وأقسامها؟",
+  "dar": "شنو هما الأسواق والأقسام ديال البورصة؟",
+  "en": "What are the markets and compartments of the Stock Exchange?"
+ },
+ "5619": {
+  "ar": "ما هي الشروط لكي تدرج شركة في السوق الرئيسي؟",
+  "dar": "شنو هي الشروط باش تتدرج شركة فالسوق الرئيسي؟",
+  "en": "What are the conditions for a company to be listed on the main market?"
+ },
+ "5620": {
+  "ar": "كيف تحمي البورصة السوق عندما تضطرب الأسعار؟",
+  "dar": "كيفاش كتحمي البورصة السوق ملي كتضطرب الأسعار؟",
+  "en": "How does the Stock Exchange protect the market when prices go wild?"
+ },
+ "5621": {
+  "ar": "ما هو الشطب من البورصة؟ ومتى يخرج سند من البورصة؟",
+  "dar": "شنو هو الشطب من البورصة؟ وإمتى كيخرج سند من البورصة؟",
+  "en": "What is delisting? When does a security leave the Stock Exchange?"
+ },
+ "5622": {
+  "ar": "من يدير البورصة؟ وماذا تفعل الشركة المسيرة؟",
+  "dar": "شكون كيسير البورصة؟ وشنو كتدير الشركة المسيرة؟",
+  "en": "Who manages the Stock Exchange? What does the managing company do?"
+ },
+ "5623": {
+  "ar": "ما هو الوديع المركزي؟ وما هي فائدته؟",
+  "dar": "شنو هو الوديع المركزي؟ وشنو الفايدة ديالو؟",
+  "en": "What is the central depository? What is it for?"
+ },
+ "5624": {
+  "ar": "ما هو التحويل المباشر للسندات؟ ومتى يكون ممكنا؟",
+  "dar": "شنو هو التحويل المباشر ديال السندات؟ وإمتى يقدر يكون؟",
+  "en": "What is a direct transfer of securities? When is it possible?"
+ },
+ "5625": {
+  "ar": "ما هو الإدراج في البورصة (IPO)؟",
+  "dar": "شنو هو الإدراج فالبورصة (IPO)؟",
+  "en": "What is a stock market listing (IPO)?"
+ },
+ "5626": {
+  "ar": "ما هي الميزة الجبائية لشركة تدرج في البورصة؟",
+  "dar": "شنو هي الميزة الجبائية لشركة كتدرج فالبورصة؟",
+  "en": "What tax advantage is there for a company that lists on the stock exchange?"
+ },
+ "5627": {
+  "ar": "ما هو السوق البديل؟ ولمن هو موجه؟",
+  "dar": "شنو هو السوق البديل؟ ولمن هو موجه؟",
+  "en": "What is the alternative market? Who is it for?"
+ },
+ "5628": {
+  "ar": "هل يمكن لشركة أن تعيد شراء أسهمها الخاصة في البورصة؟",
+  "dar": "واش تقدر شركة تعاود تشري الأسهم ديالها فالبورصة؟",
+  "en": "Can a company buy back its own shares on the stock exchange?"
+ },
+ "5629": {
+  "ar": "هل يمكن لشركة أجنبية أن تدرج في الدار البيضاء؟",
+  "dar": "واش تقدر شركة أجنبية تتدرج فالدار البيضاء؟",
+  "en": "Can a foreign company be listed in Casablanca?"
+ },
+ "5630": {
+  "ar": "ما هي مجموعة التوظيف في إدراج في البورصة؟",
+  "dar": "شنو هي مجموعة التوظيف فإدراج فالبورصة؟",
+  "en": "What is the placement syndicate in a stock market listing?"
+ },
+ "5631": {
+  "ar": "ماذا يحدث إذا فشل إدراج في البورصة؟",
+  "dar": "شنو كيوقع إلا فشل إدراج فالبورصة؟",
+  "en": "What happens if a stock market listing fails?"
+ },
+ "5632": {
+  "ar": "هل يجب أن تكون الشركة شركة مساهمة لكي تدرج؟",
+  "dar": "واش خاص الشركة تكون شركة مساهمة باش تتدرج؟",
+  "en": "Must a company be a public limited company to be listed?"
+ },
+ "5633": {
+  "ar": "ما هي شركة البورصة؟ وماذا يمكنها أن تفعل لي؟",
+  "dar": "شنو هي شركة البورصة؟ وشنو تقدر تدير ليا؟",
+  "en": "What is a brokerage firm? What can it do for me?"
+ },
+ "5634": {
+  "ar": "كيف تعتمد شركة بورصة؟ وما هي الضمانات التي يجب أن تقدمها؟",
+  "dar": "كيفاش كتعتمد شركة بورصة؟ وشنو هي الضمانات اللي خاصها تقدم؟",
+  "en": "How is a brokerage firm approved? What guarantees must it provide?"
+ },
+ "5635": {
+  "ar": "من لا يمكنه أن يدير شركة بورصة؟",
+  "dar": "شكون ما يقدرش يدير شركة بورصة؟",
+  "en": "Who cannot run a brokerage firm?"
+ },
+ "5636": {
+  "ar": "ما هي القواعد الاحترازية لشركة بورصة؟",
+  "dar": "شنو هي القواعد الاحترازية ديال شركة بورصة؟",
+  "en": "What are the prudential rules of a brokerage firm?"
+ },
+ "5637": {
+  "ar": "هل يمكن لمستخدم في شركة بورصة أن يشتري أسهما لحسابه الخاص؟",
+  "dar": "واش يقدر مستخدم فشركة بورصة يشري أسهم لحسابو الخاص؟",
+  "en": "Can an employee of a brokerage firm buy shares for his own account?"
+ },
+ "5638": {
+  "ar": "ماذا يحدث إذا أفلست شركة البورصة الخاصة بي؟ وهل سأسترد أموالي؟",
+  "dar": "شنو كيوقع إلا فلست شركة البورصة ديالي؟ واش غادي نسترجع فلوسي؟",
+  "en": "What happens if my brokerage firm goes bankrupt? Will I be reimbursed?"
+ },
+ "5639": {
+  "ar": "ما هو مستشار الاستثمار المالي؟ وهل يمكنه أخذ مالي؟",
+  "dar": "شنو هو مستشار الاستثمار المالي؟ واش يقدر ياخد فلوسي؟",
+  "en": "What is a financial investment adviser? Can he take my money?"
+ },
+ "5640": {
+  "ar": "ما هو خطر شركة بورصة لا تحترم شروط اعتمادها؟",
+  "dar": "شنو الخطر على شركة بورصة ما كتحترمش شروط الاعتماد ديالها؟",
+  "en": "What does a brokerage firm risk if it does not respect its approval conditions?"
+ },
+ "5641": {
+  "ar": "كيف أفتح حساب سندات؟ وما هو المطلوب؟",
+  "dar": "كيفاش نفتح حساب سندات؟ وشنو خاص؟",
+  "en": "How do I open a securities account? What is needed?"
+ },
+ "5642": {
+  "ar": "ما هو أمر البورصة؟ وما هي المعلومات التي يجب أن يحتوي عليها؟",
+  "dar": "شنو هو أمر البورصة؟ وشنو هي المعلومات اللي خاصو يحتوي عليها؟",
+  "en": "What is a stock market order? What information must it contain?"
+ },
+ "5643": {
+  "ar": "كيف أشتري سهما مدرجا، مرحلة بمرحلة؟",
+  "dar": "كيفاش نشري سهم مدرج، مرحلة بمرحلة؟",
+  "en": "How do I buy a listed share, step by step?"
+ },
+ "5644": {
+  "ar": "كم تكلف معاملة في البورصة؟ ومن يحدد العمولات؟",
+  "dar": "شحال كتكلف معاملة فالبورصة؟ وشكون كيحدد العمولات؟",
+  "en": "How much does a stock market transaction cost? Who sets the commissions?"
+ },
+ "5645": {
+  "ar": "ما هو مخطط الادخار في الأسهم (PEA)؟ وما هي ميزته الجبائية؟",
+  "dar": "شنو هو مخطط الادخار فالأسهم (PEA)؟ وشنو هي الميزة الجبائية ديالو؟",
+  "en": "What is the share savings plan (PEA)? What is its tax advantage?"
+ },
+ "5646": {
+  "ar": "هل يجب أن أصرح للهيئة المغربية لسوق الرساميل (AMMC) عندما أتجاوز عتبة مساهمة في شركة مدرجة؟",
+  "dar": "واش خاصني نصرح للهيئة المغربية لسوق الرساميل (AMMC) ملي كنتجاوز عتبة مساهمة فشركة مدرجة؟",
+  "en": "Must I declare to the AMMC when I exceed a holding threshold in a listed company?"
+ },
+ "5647": {
+  "ar": "هل يحميني قانون المستهلك عندما أستثمر في البورصة؟",
+  "dar": "واش قانون المستهلك كيحميني ملي كنستثمر فالبورصة؟",
+  "en": "Does consumer law protect me when I invest on the stock exchange?"
+ },
+ "5648": {
+  "ar": "ماذا أفعل إذا اشتبهت في عملية نصب في الاستثمار؟",
+  "dar": "شنو ندير إلا شكيت فعملية نصب فالاستثمار؟",
+  "en": "What should I do if I suspect an investment scam?"
+ },
+ "5649": {
+  "ar": "ما هي هيئة التوظيف الجماعي للقيم المنقولة (OPCVM)؟ وما هو الفرق بين صندوق التوظيف المشترك (FCP) وشركة الاستثمار ذات الرأسمال المتغير (SICAV)؟",
+  "dar": "شنو هي هيئة التوظيف الجماعي للقيم المنقولة (OPCVM)؟ وشنو الفرق بين صندوق التوظيف المشترك (FCP) وشركة الاستثمار ذات الرأسمال المتغير (SICAV)؟",
+  "en": "What is a UCITS (OPCVM)? What is the difference between an FCP and a SICAV?"
+ },
+ "5650": {
+  "ar": "كيف تنشأ هيئة التوظيف الجماعي للقيم المنقولة (OPCVM) وتعتمد؟",
+  "dar": "كيفاش كتنشأ هيئة التوظيف الجماعي للقيم المنقولة (OPCVM) وكتعتمد؟",
+  "en": "How is a UCITS (OPCVM) created and approved?"
+ },
+ "5651": {
+  "ar": "ما هي وثيقة معلومات هيئة التوظيف الجماعي للقيم المنقولة (OPCVM)؟ ومن يؤشر عليها؟",
+  "dar": "شنو هي وثيقة معلومات هيئة التوظيف الجماعي للقيم المنقولة (OPCVM)؟ وشكون كيأشر عليها؟",
+  "en": "What is the information document of a UCITS (OPCVM)? Who approves it?"
+ },
+ "5652": {
+  "ar": "ما هي فئات هيئات التوظيف الجماعي للقيم المنقولة (OPCVM)؟ وكيف أختار؟",
+  "dar": "شنو هي فئات هيئات التوظيف الجماعي للقيم المنقولة (OPCVM)؟ وكيفاش نختار؟",
+  "en": "What are the categories of UCITS (OPCVM)? How do I choose?"
+ },
+ "5653": {
+  "ar": "ما هي المصاريف التي تدفع في هيئة توظيف جماعي للقيم المنقولة (OPCVM)؟",
+  "dar": "شنو هي المصاريف اللي كتخلص فهيئة توظيف جماعي للقيم المنقولة (OPCVM)؟",
+  "en": "What fees are paid in a UCITS (OPCVM)?"
+ },
+ "5654": {
+  "ar": "ما هي القيمة التصفوية لهيئة توظيف جماعي للقيم المنقولة (OPCVM)؟ وكيف تحسب؟",
+  "dar": "شنو هي القيمة التصفوية ديال هيئة توظيف جماعي للقيم المنقولة (OPCVM)؟ وكيفاش كتحسب؟",
+  "en": "What is the net asset value of a UCITS (OPCVM)? How is it calculated?"
+ },
+ "5655": {
+  "ar": "من يراقب هيئة توظيف جماعي للقيم المنقولة (OPCVM)؟ وما هو دور مراقب الحسابات والوديع؟",
+  "dar": "شكون كيراقب هيئة توظيف جماعي للقيم المنقولة (OPCVM)؟ وشنو هو الدور ديال مراقب الحسابات والوديع؟",
+  "en": "Who supervises a UCITS (OPCVM)? What is the role of the statutory auditor and the depository?"
+ },
+ "5656": {
+  "ar": "ما هو خطر شركة تسيير هيئة توظيف جماعي للقيم المنقولة (OPCVM) لا تحترم القانون؟",
+  "dar": "شنو الخطر على شركة تسيير هيئة توظيف جماعي للقيم المنقولة (OPCVM) ما كتحترمش القانون؟",
+  "en": "What does a UCITS (OPCVM) management company risk if it does not respect the law?"
+ },
+ "5657": {
+  "ar": "كيف تصدر شركة سندات؟",
+  "dar": "كيفاش كتصدر شركة سندات؟",
+  "en": "How does a company issue bonds?"
+ },
+ "5658": {
+  "ar": "ما هو التسنيد؟ وما هو صندوق التوظيف الجماعي للتسنيد (FPCT)؟",
+  "dar": "شنو هو التسنيد؟ وشنو هو صندوق التوظيف الجماعي للتسنيد (FPCT)؟",
+  "en": "What is securitisation? What is an FPCT?"
+ },
+ "5659": {
+  "ar": "ما هو السند المضمون (covered bond)؟",
+  "dar": "شنو هو السند المضمون (covered bond)؟",
+  "en": "What is a secured bond (covered bond)?"
+ },
+ "5660": {
+  "ar": "ما هي هيئة التوظيف الجماعي العقاري (OPCI)؟ وهل يمكن الاستثمار فيها؟",
+  "dar": "شنو هي هيئة التوظيف الجماعي العقاري (OPCI)؟ واش نقدرو نستثمرو فيها؟",
+  "en": "What is an OPCI? Can we invest in it?"
+ },
+ "5661": {
+  "ar": "ما هي هيئة التوظيف الجماعي في الرأسمال (OPCC) (رأسمال المخاطرة)؟ ومن يمكنه الاستثمار فيها؟",
+  "dar": "شنو هي هيئة التوظيف الجماعي فالرأسمال (OPCC) (رأسمال المخاطرة)؟ وشكون يقدر يستثمر فيها؟",
+  "en": "What is an OPCC (venture capital)? Who can invest in it?"
+ },
+ "5662": {
+  "ar": "ما هو إقراض السندات؟ ومن يمكنه الإقراض والاقتراض؟",
+  "dar": "شنو هو إقراض السندات؟ وشكون يقدر يقرض ويقترض؟",
+  "en": "What is securities lending? Who can lend and borrow?"
+ },
+ "5663": {
+  "ar": "ما هي عملية البيع مع الالتزام بإعادة الشراء (repo)؟",
+  "dar": "شنو هي عملية البيع مع الالتزام بإعادة الشراء (repo)؟",
+  "en": "What is a repurchase transaction (repo)?"
+ },
+ "5664": {
+  "ar": "ما هو السوق الآجل؟ وما هي الأدوات المتداولة فيه؟",
+  "dar": "شنو هو السوق الآجل؟ وشنو هي الأدوات اللي كتتداول فيه؟",
+  "en": "What is the futures market? What instruments are traded there?"
+ },
+ "5665": {
+  "ar": "ما هو العرض العمومي؟ العرض العمومي للشراء (OPA)، والعرض العمومي للمبادلة (OPE)، والعرض العمومي للسحب (OPR)، والعرض العمومي للبيع (OPV): ما هو الفرق؟",
+  "dar": "شنو هو العرض العمومي؟ العرض العمومي للشراء (OPA)، والعرض العمومي للمبادلة (OPE)، والعرض العمومي للسحب (OPR)، والعرض العمومي للبيع (OPV): شنو الفرق؟",
+  "en": "What is a public offer? OPA, OPE, OPR, OPV: what is the difference?"
+ },
+ "5666": {
+  "ar": "متى يكون العرض العمومي للشراء (OPA) إجباريا؟",
+  "dar": "إمتى كيكون العرض العمومي للشراء (OPA) إجباري؟",
+  "en": "When is a takeover bid (OPA) mandatory?"
+ },
+ "5667": {
+  "ar": "ما معنى التصرف بالاتفاق؟ ولماذا يهم في عرض عمومي للشراء (OPA)؟",
+  "dar": "شنو كيعني التصرف بالاتفاق؟ وعلاش كيهم فعرض عمومي للشراء (OPA)؟",
+  "en": "What does acting in concert mean? Why does it matter in a takeover bid (OPA)?"
+ },
+ "5668": {
+  "ar": "ما هو العرض العمومي للسحب (OPR)؟ ومتى يكون إجباريا؟",
+  "dar": "شنو هو العرض العمومي للسحب (OPR)؟ وإمتى كيكون إجباري؟",
+  "en": "What is a public withdrawal offer (OPR)? When is it mandatory?"
+ },
+ "5669": {
+  "ar": "كيف يجري عرض عمومي؟ وما هو دور الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "dar": "كيفاش كيدوز عرض عمومي؟ وشنو هو الدور ديال الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "en": "How does a public offer proceed? What is the role of the AMMC?"
+ },
+ "5670": {
+  "ar": "ما هو العرض المنافس والمزايدة؟",
+  "dar": "شنو هو العرض المنافس والمزايدة؟",
+  "en": "What is a competing offer and an improved bid?"
+ },
+ "5671": {
+  "ar": "ما الذي لا يمكن فعله أثناء عرض عمومي؟",
+  "dar": "شنو اللي ما نقدروش نديروه أثناء عرض عمومي؟",
+  "en": "What must not be done during a public offer?"
+ },
+ "5672": {
+  "ar": "ما هو الخطر إذا لم نحترم قواعد عرض عمومي؟",
+  "dar": "شنو الخطر إلا ما احترمناش قواعد عرض عمومي؟",
+  "en": "What is the risk if the rules of a public offer are not respected?"
+ },
+ "5673": {
+  "ar": "ما هي جنحة المطلع؟",
+  "dar": "شنو هي جنحة المطلع؟",
+  "en": "What is insider dealing?"
+ },
+ "5674": {
+  "ar": "ما هو الخطر إذا أفشينا معلومة مميزة أو نشرنا معلومة خاطئة؟",
+  "dar": "شنو الخطر إلا أفشينا معلومة مميزة ولا نشرنا معلومة خاطئة؟",
+  "en": "What is the risk if we disclose privileged information or spread false information?"
+ },
+ "5675": {
+  "ar": "ما هو الخطر إذا مارسنا نشاطا بدون اعتماد في السوق؟",
+  "dar": "شنو الخطر إلا مارسنا نشاط بلا اعتماد فالسوق؟",
+  "en": "What is the risk if we operate without approval on the market?"
+ },
+ "5676": {
+  "ar": "هل معاملة على سند مدرج تمت خارج البورصة صالحة؟",
+  "dar": "واش معاملة على سند مدرج تمات خارج البورصة صالحة؟",
+  "en": "Is a transaction on a listed security made outside the Stock Exchange valid?"
+ },
+ "5677": {
+  "ar": "ما هو خطر مسير هيئة توظيف جماعي للقيم المنقولة (OPCVM) يسير الصندوق لمصلحته الخاصة؟",
+  "dar": "شنو الخطر على مسير هيئة توظيف جماعي للقيم المنقولة (OPCVM) كيسير الصندوق لمصلحتو الخاصة؟",
+  "en": "What does a UCITS (OPCVM) manager risk if he manages the fund in his own interest?"
+ },
+ "5678": {
+  "ar": "ما هو الخطر إذا أقرضنا سندات بدون وسيط مؤهل؟",
+  "dar": "شنو الخطر إلا أقرضنا سندات بلا وسيط مؤهل؟",
+  "en": "What is the risk if we lend securities without a qualified intermediary?"
+ },
+ "5679": {
+  "ar": "ما هو خطر شركة تمويل تعاوني تمارس نشاطها بدون اعتماد؟",
+  "dar": "شنو الخطر على شركة تمويل تعاوني كتمارس النشاط ديالها بلا اعتماد؟",
+  "en": "What does a crowdfunding company risk if it operates without approval?"
+ },
+ "5680": {
+  "ar": "هل أعوان الهيئة المغربية لسوق الرساميل (AMMC) ومسيري شركات البورصة ملزمون بالسر المهني؟",
+  "dar": "واش أعوان الهيئة المغربية لسوق الرساميل (AMMC) ومسيري شركات البورصة ملزمين بالسر المهني؟",
+  "en": "Are AMMC agents and brokerage firm managers bound by professional secrecy?"
+ },
+ "5681": {
+  "ar": "أين أجد المعلومات عن شركة مدرجة؟",
+  "dar": "فين نلقى المعلومات على شركة مدرجة؟",
+  "en": "Where can I find information on a listed company?"
+ },
+ "5682": {
+  "ar": "ما هي المعلومة المميزة؟ ومتى يجب نشرها؟",
+  "dar": "شنو هي المعلومة المميزة؟ وإمتى خاصها تنشر؟",
+  "en": "What is privileged information? When must it be published?"
+ },
+ "5683": {
+  "ar": "ماذا تفعل الهيئة المغربية لسوق الرساميل (AMMC) إذا كانت المعلومات المنشورة خاطئة أو ناقصة؟",
+  "dar": "شنو كتدير الهيئة المغربية لسوق الرساميل (AMMC) إلا كانت المعلومات المنشورة خاطئة ولا ناقصة؟",
+  "en": "What does the AMMC do if the published information is false or incomplete?"
+ },
+ "5684": {
+  "ar": "هل يجب على شركة مدرجة أن تنشر حسابات مجمعة؟",
+  "dar": "واش خاص شركة مدرجة تنشر حسابات مجمعة؟",
+  "en": "Must a listed company publish consolidated accounts?"
+ },
+ "5685": {
+  "ar": "ما هي قائمة جرائد الإعلانات القانونية؟ ولماذا تهم؟",
+  "dar": "شنو هي قائمة جرائد الإعلانات القانونية؟ وعلاش كتهم؟",
+  "en": "What is the list of legal announcement newspapers? Why does it matter?"
+ },
+ "5686": {
+  "ar": "هل تنشر الهيئة المغربية لسوق الرساميل (AMMC) تقريرا سنويا عن السوق؟",
+  "dar": "واش كتنشر الهيئة المغربية لسوق الرساميل (AMMC) تقرير سنوي على السوق؟",
+  "en": "Does the AMMC publish an annual report on the market?"
+ },
+ "5687": {
+  "ar": "كيف أعرف إذا كان وسيط قد عوقب من طرف الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "dar": "كيفاش نعرف إلا كان وسيط تعاقب من طرف الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "en": "How can I know if an intermediary has been sanctioned by the AMMC?"
+ },
+ "5688": {
+  "ar": "هل تتعاون الهيئة المغربية لسوق الرساميل (AMMC) مع المنظمين الأجانب؟",
+  "dar": "واش كتتعاون الهيئة المغربية لسوق الرساميل (AMMC) مع المنظمين الأجانب؟",
+  "en": "Does the AMMC cooperate with foreign regulators?"
+ },
+ "5689": {
+  "ar": "كيف أرفع شكاية إلى الهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "dar": "كيفاش نرفع شكاية للهيئة المغربية لسوق الرساميل (AMMC)؟",
+  "en": "How do I file a complaint with the AMMC?"
+ },
+ "5690": {
+  "ar": "كيف أطعن في قرار للهيئة المغربية لسوق الرساميل (AMMC)؟ وكيف أحصل على تعويض عن ضرري؟",
+  "dar": "كيفاش نطعن فقرار ديال الهيئة المغربية لسوق الرساميل (AMMC)؟ وكيفاش نحصل على تعويض على الضرر ديالي؟",
+  "en": "How do I challenge an AMMC decision? And how do I obtain compensation for my loss?"
+ },
+ "5691": {
+  "ar": "كيف تفرض الضريبة على الأرباح الموزعة التي أتلقاها؟",
+  "dar": "كيفاش كتفرض الضريبة على الأرباح الموزعة اللي كنتوصل بيها؟",
+  "en": "How are the dividends I receive taxed?"
+ },
+ "5692": {
+  "ar": "كيف تفرض الضريبة على فوائض القيمة الخاصة بي في البورصة؟",
+  "dar": "كيفاش كتفرض الضريبة على فوائض القيمة ديالي فالبورصة؟",
+  "en": "How are my capital gains on the stock exchange taxed?"
+ },
+ "5693": {
+  "ar": "كيف أصرح بأرباحي في البورصة؟ وماذا عن الاقتطاع من المنبع؟",
+  "dar": "كيفاش نصرح بالأرباح ديالي فالبورصة؟ وشنو على الاقتطاع من المنبع؟",
+  "en": "How do I declare my stock market profits? And what about withholding tax?"
+ },
+ "5694": {
+  "ar": "هل تفرض الضريبة على مداخيل التوظيفات ذات الدخل الثابت والصكوك بشكل مختلف؟",
+  "dar": "واش كتفرض الضريبة على مداخيل التوظيفات ذات الدخل الثابت والصكوك بشكل مختلف؟",
+  "en": "Are income from fixed-income investments and sukuk taxed differently?"
+ },
+ "5695": {
+  "ar": "ما هو التمويل التعاوني (crowdfunding)؟ وكيف يعمل في المغرب؟",
+  "dar": "شنو هو التمويل التعاوني (crowdfunding)؟ وكيفاش كيخدم فالمغرب؟",
+  "en": "What is crowdfunding? How does it work in Morocco?"
+ },
+ "5696": {
+  "ar": "أنا مغربي مقيم بالخارج (MRE): هل يمكنني الاستثمار في بورصة الدار البيضاء؟",
+  "dar": "أنا مغربي مقيم بالخارج (MRE): واش نقدر نستثمر فبورصة الدار البيضاء؟",
+  "en": "I am a Moroccan living abroad (MRE): can I invest on the Casablanca Stock Exchange?"
+ }
+}

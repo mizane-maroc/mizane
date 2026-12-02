@@ -1,0 +1,27 @@
+{% extends "recherche/base.html" %}
+{% block contenu %}
+<section class="page-hero">
+<p class="section-kicker">Mizane</p>
+<h1>{{ t.mes_reponses }}</h1>
+</section>
+<div class="content-card hors-ligne">
+<h2>{{ t.hors_ligne_titre }}</h2>
+<p>{{ t.hors_ligne_exact }}</p>
+<p>{{ t.hors_ligne_detail }}</p>
+</div>
+{% if utilisateur_connecte %}
+<p>{{ t.avec_compte_note }}</p>
+{% else %}
+<p>{{ t.sans_compte_note }}</p>
+{% endif %}
+{% if lignes %}
+<div class="question-cards">
+{% for ligne in lignes %}
+<article class="question-card"><span><a href="{% url 'recherche:detail_question' ligne.question_selectionnee.id %}?langue={{ langue }}">{{ ligne.question_selectionnee.intitule }}</a><br>{{ t.question }} : {{ ligne.question_texte }}<br>{{ t.consultee_le }} {{ ligne.cree_le|date:"d/m/Y H:i" }}</span></article>
+{% endfor %}
+</div>
+{% else %}
+<p class="content-card">{{ t.mes_reponses_vide }}</p>
+{% endif %}
+<p><a href="{% url 'recherche:page_recherche' %}?langue={{ langue }}">{{ t.retour_recherche }}</a></p>
+{% endblock %}

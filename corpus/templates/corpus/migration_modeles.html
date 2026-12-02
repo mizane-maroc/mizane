@@ -1,0 +1,29 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Migration de mes modèles : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card"><h1>Migration assistée de mes modèles</h1>
+<p>Importe ton en-tête et tes modèles personnels. Chaque modèle importé reste à contrôler avant activation dans le rédacteur.</p>
+{% if message %}<p role="status">{{ message }}</p>{% endif %}
+<p>En-tête du cabinet : {% if en_tete_present %}déposé{% else %}à déposer{% endif %}</p>
+<h2>Importer un modèle</h2>
+<form method="post" enctype="multipart/form-data">{% csrf_token %}
+<label>Titre<input name="titre" required></label>
+<label>Type<select name="type_acte">{% for valeur, libelle in types_acte %}<option value="{{ valeur }}">{{ libelle }}</option>{% endfor %}</select></label>
+<label>Texte du modèle<textarea name="texte" rows="8"></textarea></label>
+<label>Fichier texte du modèle<input type="file" name="fichier_modele" accept=".txt,.md"></label>
+<label>En-tête du cabinet<input type="file" name="en_tete_cabinet" accept=".pdf,.png,.jpg,.jpeg"></label>
+<label><input type="checkbox" name="assistance" value="oui"> Demander une configuration assistée</label>
+<button type="submit">Importer pour contrôle</button></form>
+<h2>Contrôle avant activation</h2>
+{% for item in modeles_controles %}
+<article>
+<h3>{{ item.modele.titre }}</h3>
+<p>Statut : {{ item.modele.get_statut_activation_display }}. Source : {{ item.modele.get_source_migration_display }}.</p>
+<ul>{% for controle in item.controles %}<li>{{ controle.libelle }} : {% if controle.ok %}OK{% else %}à compléter{% endif %}{% if controle.detail %} ({{ controle.detail }}){% endif %}</li>{% endfor %}</ul>
+{% if item.modele.statut_activation != "actif" %}
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="activer"><input type="hidden" name="modele_id" value="{{ item.modele.id }}"><button type="submit">J'ai contrôlé, activer dans le rédacteur</button></form>
+{% endif %}
+</article>
+{% empty %}<p>Aucun modèle personnel pour le moment.</p>{% endfor %}
+<p><a href="{% url 'page_mes_modeles' %}">Retour à ma bibliothèque</a></p>
+</section>{% endblock %}

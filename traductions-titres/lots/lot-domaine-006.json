@@ -1,0 +1,592 @@
+{
+ "515": {
+  "ar": "ما هو الصانع بمفهوم القانون 50-17؟",
+  "dar": "شنو هو الصانع كيف ما كيعرّفو القانون 50-17؟",
+  "en": "What is an artisan under Law 50-17?"
+ },
+ "516": {
+  "ar": "ما هي الأنشطة الحرفية (القائمة والحرف)؟",
+  "dar": "شنو هي الأنشطة الحرفية (اللائحة والحرف)؟",
+  "en": "Which activities are artisanal (list and trades)?"
+ },
+ "517": {
+  "ar": "ما الفرق بين الصانع والمقاول الذاتي؟",
+  "dar": "شنو هو الفرق بين الصانع والمقاول الذاتي؟",
+  "en": "What is the difference between an artisan and a self-employed entrepreneur?"
+ },
+ "518": {
+  "ar": "ما هو السجل الوطني للصناعة التقليدية؟",
+  "dar": "شنو هو السجل الوطني للصناعة التقليدية؟",
+  "en": "What is the National Register of Handicrafts?"
+ },
+ "519": {
+  "ar": "كيف يتم التسجيل في السجل وما هي الشروط؟",
+  "dar": "كيفاش كيكون التسجيل في السجل وشنو هي الشروط؟",
+  "en": "How to register in the register and what are the conditions?"
+ },
+ "520": {
+  "ar": "ما هي بطاقة الصانع وكيف يمكن الحصول عليها؟",
+  "dar": "شنو هي بطاقة الصانع وكيفاش تقدر تاخدها؟",
+  "en": "What is the artisan card and how can it be obtained?"
+ },
+ "521": {
+  "ar": "ما هي مزايا التسجيل (المساعدات والأسواق والتغطية الاجتماعية)؟",
+  "dar": "شنو هي المزايا ديال التسجيل (المساعدات والأسواق والتغطية الاجتماعية)؟",
+  "en": "What benefits does registration provide (aid, markets, social coverage)?"
+ },
+ "522": {
+  "ar": "ما هي الهيئة المهنية للصناع؟",
+  "dar": "شنو هي الهيئة المهنية ديال الصناع؟",
+  "en": "What is a professional corporation of artisans?"
+ },
+ "523": {
+  "ar": "هل التسجيل إجباري أم اختياري؟",
+  "dar": "واش التسجيل ضروري ولا اختياري؟",
+  "en": "Is registration mandatory or voluntary?"
+ },
+ "524": {
+  "ar": "ماذا يحدث إذا مارس الشخص النشاط دون تسجيل؟",
+  "dar": "شنو كيوقع إلا خدمتي بلا ما تكون مسجل؟",
+  "en": "What happens if you practise without being registered?"
+ },
+ "525": {
+  "ar": "كيف يتم تجديد التسجيل أو شطبه؟",
+  "dar": "كيفاش تجدد التسجيل ديالك ولا تشطبو؟",
+  "en": "How to renew or cancel your registration?"
+ },
+ "526": {
+  "ar": "ما هي إجراءات إنشاء ورشة حرفية؟",
+  "dar": "شنو هي الإجراءات باش تحل ورشة حرفية؟",
+  "en": "What are the steps to set up an artisanal workshop?"
+ },
+ "527": {
+  "ar": "هل يلزم محل تجاري وما هي التراخيص المطلوبة؟",
+  "dar": "واش خاصك محل تجاري وشنو هي التراخيص؟",
+  "en": "Is commercial premises required and what authorizations are needed?"
+ },
+ "528": {
+  "ar": "الصانع كشخص طبيعي أم كشركة، ما الشكل الذي يجب اختياره؟",
+  "dar": "الصانع كشخص طبيعي ولا كشركة، شنو هو الشكل اللي خاصك تختار؟",
+  "en": "Artisan as a natural person or as a company, which form should be chosen?"
+ },
+ "529": {
+  "ar": "ما هي الرسوم والضرائب المفروضة على الصانع؟",
+  "dar": "شنو هي الرسوم والضرائب اللي كيخلص الصانع؟",
+  "en": "What taxes and duties apply to an artisan?"
+ },
+ "530": {
+  "ar": "هل يجب على الصانع مسك محاسبة؟",
+  "dar": "واش الصانع خاصو يدير المحاسبة؟",
+  "en": "Must an artisan keep accounts?"
+ },
+ "531": {
+  "ar": "هل يمكن ممارسة الصناعة التقليدية في المنزل؟",
+  "dar": "واش تقدر تخدم الصناعة التقليدية في الدار؟",
+  "en": "Can handicrafts be practised at home?"
+ },
+ "532": {
+  "ar": "ما هي التراخيص اللازمة لورشة بها آلات أو أفران؟",
+  "dar": "شنو هي التراخيص لورشة فيها الماكينات ولا الفران؟",
+  "en": "What authorizations are needed for a workshop with machines or ovens?"
+ },
+ "533": {
+  "ar": "هل يمكن للصانع البيع عبر الإنترنت وما هي القواعد؟",
+  "dar": "واش الصانع يقدر يبيع في الإنترنت وشنو هي القواعد؟",
+  "en": "Can an artisan sell online and what are the rules?"
+ },
+ "534": {
+  "ar": "كيف يمكن حماية اسم الورشة؟",
+  "dar": "كيفاش تحمي الاسم ديال الورشة ديالك؟",
+  "en": "How to protect the name of your workshop?"
+ },
+ "535": {
+  "ar": "هل يمكن للصانع الأجنبي الاستقرار في المغرب؟",
+  "dar": "واش الصانع الأجنبي يقدر يستقر في المغرب؟",
+  "en": "Can a foreign artisan settle in Morocco?"
+ },
+ "536": {
+  "ar": "ماذا يجب فعله عند رفض التسجيل في السجل؟",
+  "dar": "شنو خاصك تدير إلا ترفض ليك التسجيل في السجل؟",
+  "en": "What to do if registration in the register is refused?"
+ },
+ "537": {
+  "ar": "ما هي التعاونية الحرفية؟",
+  "dar": "شنو هي التعاونية الحرفية؟",
+  "en": "What is an artisanal cooperative?"
+ },
+ "538": {
+  "ar": "كيف يتم إنشاء تعاونية للصناع (العدد الأدنى ورأس المال)؟",
+  "dar": "كيفاش تأسس تعاونية ديال الصناع (العدد الأدنى ورأس المال)؟",
+  "en": "How to create an artisans' cooperative (minimum number and capital)?"
+ },
+ "539": {
+  "ar": "ما هي حقوق عضو التعاونية؟",
+  "dar": "شنو هي الحقوق ديال العضو في التعاونية؟",
+  "en": "What are the rights of a cooperative member?"
+ },
+ "540": {
+  "ar": "كيف يعمل الجمع العام للتعاونية؟",
+  "dar": "كيفاش كيخدم الجمع العام ديال التعاونية؟",
+  "en": "How does a cooperative's general meeting work?"
+ },
+ "541": {
+  "ar": "ما هي المزايا الجبائية والمساعدات للتعاونيات الحرفية؟",
+  "dar": "شنو هي المزايا الجبائية والمساعدات للتعاونيات الحرفية؟",
+  "en": "What tax benefits and aid are available to artisanal cooperatives?"
+ },
+ "542": {
+  "ar": "هل يمكن للتعاونية البيع للتصدير؟",
+  "dar": "واش التعاونية تقدر تبيع للتصدير؟",
+  "en": "Can a cooperative sell for export?"
+ },
+ "543": {
+  "ar": "كيف يمكن مغادرة التعاونية وماذا يحدث لحصته؟",
+  "dar": "كيفاش تخرج من التعاونية وشنو كيوقع للحصة ديالك؟",
+  "en": "How to leave a cooperative and what happens to your share?"
+ },
+ "544": {
+  "ar": "من يراقب التعاونية وماذا يجب فعله عند سوء التسيير؟",
+  "dar": "شكون كيراقب التعاونية وشنو تدير إلا كان سوء التسيير؟",
+  "en": "Who supervises a cooperative and what to do in case of mismanagement?"
+ },
+ "545": {
+  "ar": "هل يمكن للتعاونية توظيف أجراء؟",
+  "dar": "واش التعاونية تقدر تخدم الأجراء؟",
+  "en": "Can a cooperative hire employees?"
+ },
+ "546": {
+  "ar": "ما الفرق بين التعاونية وجمعية الصناع؟",
+  "dar": "شنو هو الفرق بين التعاونية وجمعية الصناع؟",
+  "en": "What is the difference between a cooperative and an artisans' association?"
+ },
+ "547": {
+  "ar": "كيف يتم حل تعاونية؟",
+  "dar": "كيفاش كتحل التعاونية؟",
+  "en": "How to dissolve a cooperative?"
+ },
+ "548": {
+  "ar": "أين يمكن للصانع بيع منتجاته (سوق، متجر، معرض، عبر الإنترنت)؟",
+  "dar": "فين يقدر الصانع يبيع المنتوجات ديالو (سوق، محل، معرض، في الإنترنت)؟",
+  "en": "Where can an artisan sell his products (souk, shop, fair, online)?"
+ },
+ "549": {
+  "ar": "ما هي قواعد البيع في السوق أو السويقة؟",
+  "dar": "شنو هي القواعد ديال البيع في السوق ولا السويقة؟",
+  "en": "What are the rules for selling in a market or souk?"
+ },
+ "550": {
+  "ar": "هل يمكن للصانع العرض في معرض وما هي الإجراءات؟",
+  "dar": "واش الصانع يقدر يعرض في معرض وشنو هي الإجراءات؟",
+  "en": "Can an artisan exhibit at a fair and what are the steps?"
+ },
+ "551": {
+  "ar": "كيف يتم تصدير المنتجات الحرفية وما هي الإجراءات؟",
+  "dar": "كيفاش تصدر المنتوجات الحرفية وشنو هي الإجراءات؟",
+  "en": "How to export artisanal products and what are the formalities?"
+ },
+ "552": {
+  "ar": "ما هي قواعد الوسم والأسعار للمنتجات الحرفية؟",
+  "dar": "شنو هي قواعد الوسم والثمن للمنتوجات الحرفية؟",
+  "en": "What are the labelling and pricing rules for artisanal products?"
+ },
+ "553": {
+  "ar": "هل يمكن للزبون إرجاع منتج حرفي وما هي حقوقه؟",
+  "dar": "واش الزبون يقدر يرجع منتوج حرفي وشنو هي الحقوق ديالو؟",
+  "en": "Can a customer return an artisanal product and what are his rights?"
+ },
+ "554": {
+  "ar": "ماذا يجب فعله إذا قلد منافس إبداعاته (التقليد)؟",
+  "dar": "شنو خاصك تدير إلا قلد ليك منافس الإبداعات ديالك (التقليد)؟",
+  "en": "What to do if a competitor copies your creations (counterfeiting)?"
+ },
+ "555": {
+  "ar": "كيف يمكن حماية الزخارف والنماذج؟",
+  "dar": "كيفاش تحمي الزخارف والنماذج ديالك؟",
+  "en": "How to protect your patterns and models?"
+ },
+ "556": {
+  "ar": "هل يجب على الصانع تقديم فاتورة أو وصل؟",
+  "dar": "واش الصانع خاصو يعطي فاتورة ولا وصل؟",
+  "en": "Must an artisan provide an invoice or receipt?"
+ },
+ "557": {
+  "ar": "ما هي الرسوم على البيع (الضريبة على القيمة المضافة، الباتنتا)؟",
+  "dar": "شنو هي الرسوم على البيع (الضريبة على القيمة المضافة، الباتنتا)؟",
+  "en": "What taxes apply to sales (VAT, business tax)?"
+ },
+ "558": {
+  "ar": "هل يمكن بيع المنتجات لوسيط أو مصدر وما هي الاحتياطات؟",
+  "dar": "واش تقدر تبيع المنتوجات لوسيط ولا مصدر وشنو هي الاحتياطات؟",
+  "en": "Can you sell your products to an intermediary or exporter and what precautions should be taken?"
+ },
+ "559": {
+  "ar": "ما هي علامة الجودة الحرفية في المغرب؟",
+  "dar": "شنو هي علامة الجودة الحرفية في المغرب؟",
+  "en": "What is an artisanal label in Morocco?"
+ },
+ "560": {
+  "ar": "كيف يمكن الحصول على علامة الجودة للمنتجات؟",
+  "dar": "كيفاش تاخد علامة الجودة للمنتوجات ديالك؟",
+  "en": "How to obtain the label for your products?"
+ },
+ "561": {
+  "ar": "ما هي تسمية المنشأ أو البيان الجغرافي؟",
+  "dar": "شنو هي تسمية المنشأ ولا البيان الجغرافي؟",
+  "en": "What is an appellation of origin or a geographical indication?"
+ },
+ "562": {
+  "ar": "ما هي المنتجات الحرفية المغربية المحمية ببيان جغرافي؟",
+  "dar": "شنو هي المنتوجات الحرفية المغربية المحمية ببيان جغرافي؟",
+  "en": "Which Moroccan artisanal products are protected by a geographical indication?"
+ },
+ "563": {
+  "ar": "كيف يمكن إثبات أصالة المنتجات (زربية، خزف، جلد، مجوهرات)؟",
+  "dar": "كيفاش تثبت الأصالة ديال المنتوجات (زربية، خزف، جلد، مجوهرات)؟",
+  "en": "How to prove the authenticity of your products (carpets, pottery, leather, jewellery)?"
+ },
+ "564": {
+  "ar": "ماذا يجب فعله إذا تظاهر منتج صناعي بأنه حرفي؟",
+  "dar": "شنو خاصك تدير إلا منتوج صناعي كيدعي أنه حرفي؟",
+  "en": "What to do if an industrial product passes itself off as artisanal?"
+ },
+ "565": {
+  "ar": "من يراقب جودة المنتجات الحرفية؟",
+  "dar": "شكون كيراقب الجودة ديال المنتوجات الحرفية؟",
+  "en": "Who controls the quality of artisanal products?"
+ },
+ "566": {
+  "ar": "هل يجب على الصانع احترام معايير السلامة لمنتجاته؟",
+  "dar": "واش الصانع خاصو يحترم معايير السلامة للمنتوجات ديالو؟",
+  "en": "Must an artisan comply with safety standards for his products?"
+ },
+ "567": {
+  "ar": "كيف يتم إيداع علامة تجارية للورشة؟",
+  "dar": "كيفاش تودع علامة تجارية للورشة ديالك؟",
+  "en": "How to register a trademark for your workshop?"
+ },
+ "568": {
+  "ar": "ما الفرق بين علامة الجودة والعلامة التجارية والبيان الجغرافي؟",
+  "dar": "شنو هو الفرق بين علامة الجودة والعلامة التجارية والبيان الجغرافي؟",
+  "en": "What is the difference between a label, a trademark and a geographical indication?"
+ },
+ "569": {
+  "ar": "ما هي المخاطر عند استعمال علامة جودة دون حق؟",
+  "dar": "شنو هي المخاطر إلا استعملتي علامة جودة بلا حق؟",
+  "en": "What are the risks of using a label without entitlement?"
+ },
+ "570": {
+  "ar": "هل يمكن للصانع توظيف أجراء وما هي القواعد؟",
+  "dar": "واش الصانع يقدر يخدم الأجراء وشنو هي القواعد؟",
+  "en": "Can an artisan hire employees and what are the rules?"
+ },
+ "571": {
+  "ar": "ما هو التدرج المهني الحرفي وكيف يتم توقيع عقد التدرج؟",
+  "dar": "شنو هو التدرج المهني الحرفي وكيفاش كيتوقع عقد التدرج؟",
+  "en": "What is artisanal apprenticeship and how to sign an apprenticeship contract?"
+ },
+ "572": {
+  "ar": "ما هي حقوق المتدرج الحرفي (الأجر والتكوين والحماية)؟",
+  "dar": "شنو هي الحقوق ديال المتدرج الحرفي (الأجر والتكوين والحماية)؟",
+  "en": "What rights does an artisanal apprentice have (pay, training, protection)?"
+ },
+ "573": {
+  "ar": "ما هو الحد الأدنى للأجر للعامل الحرفي؟",
+  "dar": "شنو هو الحد الأدنى للأجر للعامل الحرفي؟",
+  "en": "What is the minimum wage for an artisanal worker?"
+ },
+ "574": {
+  "ar": "هل يجب على الصانع التصريح بعماله لدى الصندوق الوطني للضمان الاجتماعي؟",
+  "dar": "واش الصانع خاصو يصرح بالعمال ديالو عند الصندوق الوطني للضمان الاجتماعي؟",
+  "en": "Must an artisan declare his workers to the CNSS?"
+ },
+ "575": {
+  "ar": "ماذا يجب فعله عند وقوع حادث شغل في ورشة؟",
+  "dar": "شنو خاصك تدير إلا وقعات حادثة شغل في الورشة؟",
+  "en": "What to do in case of a work accident in a workshop?"
+ },
+ "576": {
+  "ar": "هل يمكن للصانع تشغيل فرد من عائلته وما هي القواعد؟",
+  "dar": "واش الصانع يقدر يخدم واحد من العائلة ديالو وشنو هي القواعد؟",
+  "en": "Can an artisan employ a family member and what are the rules?"
+ },
+ "577": {
+  "ar": "هل عمل القاصرين مسموح به في الصناعة التقليدية؟",
+  "dar": "واش خدمة القاصرين مسموح بيها في الصناعة التقليدية؟",
+  "en": "Is child labour allowed in handicrafts?"
+ },
+ "578": {
+  "ar": "ما هي التغطية الاجتماعية للصانع نفسه (التأمين الإجباري عن المرض والتقاعد)؟",
+  "dar": "شنو هي التغطية الاجتماعية للصانع نفسه (التأمين الإجباري عن المرض والتقاعد)؟",
+  "en": "What social coverage does the artisan himself have (AMO, retirement)?"
+ },
+ "579": {
+  "ar": "هل يمكن للصانع أخذ عطل وتقاعد؟",
+  "dar": "واش الصانع يقدر ياخد عطل وتقاعد؟",
+  "en": "Can an artisan take leave and retire?"
+ },
+ "580": {
+  "ar": "ماذا يجب فعله عند نزاع مع عامل أو متدرج؟",
+  "dar": "شنو خاصك تدير إلا كان نزاع مع عامل ولا متدرج؟",
+  "en": "What to do in case of a dispute with a worker or apprentice?"
+ },
+ "581": {
+  "ar": "ما هي المساعدات الموجودة للصناع (صناديق وإعانات وقروض)؟",
+  "dar": "شنو هي المساعدات اللي كاينة للصناع (صناديق وإعانات وقروض)؟",
+  "en": "What aid exists for artisans (funds, grants, loans)?"
+ },
+ "582": {
+  "ar": "كيف يتم طلب مساعدة من وزارة الصناعة التقليدية؟",
+  "dar": "كيفاش تطلب مساعدة من وزارة الصناعة التقليدية؟",
+  "en": "How to request aid from the Ministry of Handicrafts?"
+ },
+ "583": {
+  "ar": "ما هي التكوينات المجانية للصناع؟",
+  "dar": "شنو هي التكوينات المجانية للصناع؟",
+  "en": "What free training is available for artisans?"
+ },
+ "584": {
+  "ar": "كيف يمكن المشاركة في معرض أو تظاهرة بمساعدة؟",
+  "dar": "كيفاش تشارك في معرض ولا تظاهرة بمساعدة؟",
+  "en": "How to take part in a fair or exhibition with support?"
+ },
+ "585": {
+  "ar": "ما هي المساعدات لشراء المعدات أو تجديد الورشة؟",
+  "dar": "شنو هي المساعدات باش تشري المعدات ولا تجدد الورشة؟",
+  "en": "What aid is available to buy equipment or renovate your workshop?"
+ },
+ "586": {
+  "ar": "ما هي المساعدات لتصدير المنتجات؟",
+  "dar": "شنو هي المساعدات باش تصدر المنتوجات؟",
+  "en": "What aid is available to export your products?"
+ },
+ "587": {
+  "ar": "ماذا يجب فعله إذا لم تصل مساعدة موعودة؟",
+  "dar": "شنو خاصك تدير إلا المساعدة الموعودة ما وصلاتش؟",
+  "en": "What to do if promised aid does not arrive?"
+ },
+ "588": {
+  "ar": "هل يمكن للصناع الاستفادة من برامج دعم المقاولات الصغيرة جدا؟",
+  "dar": "واش الصناع يقدرو يستافدو من برامج دعم المقاولات الصغيرة جدا؟",
+  "en": "Can artisans benefit from support programmes for very small enterprises?"
+ },
+ "589": {
+  "ar": "كيف يمكن الحصول على محل في قرية حرفية أو مركب حرفي؟",
+  "dar": "كيفاش تاخد محل في قرية حرفية ولا مركب حرفي؟",
+  "en": "How to obtain premises in an artisanal village or complex?"
+ },
+ "590": {
+  "ar": "ما هي المساعدات للصناع في صعوبة (أزمة أو كارثة)؟",
+  "dar": "شنو هي المساعدات للصناع في صعوبة (أزمة ولا كارثة)؟",
+  "en": "What aid is available for artisans in difficulty (crisis, disaster)?"
+ },
+ "591": {
+  "ar": "كيف يتم تتبع طلب المساعدة وما هي الآجال؟",
+  "dar": "كيفاش تتبع طلب المساعدة وشنو هي الآجال؟",
+  "en": "How to track your aid application and what are the deadlines?"
+ },
+ "592": {
+  "ar": "زبون يرفض الأداء، ماذا يجب فعله؟",
+  "dar": "زبون رفض يخلص، شنو خاصك تدير؟",
+  "en": "A customer refuses to pay, what should be done?"
+ },
+ "593": {
+  "ar": "زبون يشتكي من منتج معيب، ما هي حقوقه وحقوقي؟",
+  "dar": "زبون كيتشكى من منتوج معيب، شنو هي الحقوق ديالو والحقوق ديالي؟",
+  "en": "A customer complains about a defective product, what are his rights and mine?"
+ },
+ "594": {
+  "ar": "مورد لا يسلم أو يسلم مادة أولية رديئة، ماذا يجب فعله؟",
+  "dar": "مورد ما سلمش ولا سلم مادة أولية خايبة، شنو خاصك تدير؟",
+  "en": "A supplier does not deliver or delivers poor raw material, what should be done?"
+ },
+ "595": {
+  "ar": "ماذا يجب فعله عند المنافسة غير المشروعة من صانع أو تاجر آخر؟",
+  "dar": "شنو خاصك تدير إلا كانت منافسة غير مشروعة من صانع ولا تاجر آخر؟",
+  "en": "What to do in case of unfair competition from another artisan or trader?"
+ },
+ "596": {
+  "ar": "كيف يتم تسوية نزاع بالتراضي (الوساطة والصلح)؟",
+  "dar": "كيفاش تسوي نزاع بالتراضي (الوساطة والصلح)؟",
+  "en": "How to settle a dispute amicably (mediation, conciliation)?"
+ },
+ "597": {
+  "ar": "أمام أي محكمة يجب رفع نزاع حرفي؟",
+  "dar": "قدام أي محكمة خاصك ترفع نزاع حرفي؟",
+  "en": "Before which court should an artisanal dispute be brought?"
+ },
+ "598": {
+  "ar": "ما هي آجال اللجوء إلى القضاء وما هي مخاطر الانتظار؟",
+  "dar": "شنو هي آجال اللجوء للقضاء وشنو هي مخاطر الانتظار؟",
+  "en": "What are the deadlines for legal action and what are the risks of waiting?"
+ },
+ "599": {
+  "ar": "كم تكلف الدعوى وهل يلزم محام؟",
+  "dar": "شحال كتكلف الدعوى وواش خاصك محامي؟",
+  "en": "How much does a lawsuit cost and is a lawyer necessary?"
+ },
+ "600": {
+  "ar": "هل يمكن متابعة صانع بسبب منتج خطير؟",
+  "dar": "واش يقدر يتعاقب صانع على منتوج خطير؟",
+  "en": "Can an artisan be prosecuted for a dangerous product?"
+ },
+ "601": {
+  "ar": "ماذا يجب فعله إذا أغلقت الجماعة أو الإدارة الورشة؟",
+  "dar": "شنو خاصك تدير إلا سكرات الجماعة ولا الإدارة الورشة؟",
+  "en": "What to do if the municipality or administration closes your workshop?"
+ },
+ "602": {
+  "ar": "كيف يمكن إثبات اتفاق شفوي مع زبون أو مورد؟",
+  "dar": "كيفاش تثبت اتفاق شفوي مع زبون ولا مورد؟",
+  "en": "How to prove a verbal agreement with a customer or supplier?"
+ },
+ "603": {
+  "ar": "كيف يتم بيع المنتجات للسياح وما هي القواعد؟",
+  "dar": "كيفاش تبيع المنتوجات للسياح وشنو هي القواعد؟",
+  "en": "How to sell your products to tourists and what are the rules?"
+ },
+ "604": {
+  "ar": "هل يمكن للصانع فتح ورشته للزيارات وما هي التراخيص؟",
+  "dar": "واش الصانع يقدر يحل الورشة ديالو للزيارات وشنو هي التراخيص؟",
+  "en": "Can an artisan open his workshop to visits and what authorizations are needed?"
+ },
+ "605": {
+  "ar": "ما هي قواعد البيع في فندق أو رياض أو بازار؟",
+  "dar": "شنو هي قواعد البيع في فندق ولا رياض ولا بازار؟",
+  "en": "What are the rules for selling in a hotel, riad or bazaar?"
+ },
+ "606": {
+  "ar": "هل يمكن لمرشد أن يأخذ عمولة على المبيعات للسياح؟",
+  "dar": "واش المرشد يقدر ياخد عمولة على المبيعات للسياح؟",
+  "en": "Can a guide receive a commission on sales to tourists?"
+ },
+ "607": {
+  "ar": "كيف يتم تحديد الأسعار أمام السياح دون اتهام بالاحتيال؟",
+  "dar": "كيفاش تحدد الأثمنة قدام السياح بلا ما تتتهم بالاحتيال؟",
+  "en": "How to set your prices for tourists without being accused of scamming?"
+ },
+ "608": {
+  "ar": "ماذا يجب فعله إذا اشتكى سائح بعد عودته إلى بلده؟",
+  "dar": "شنو خاصك تدير إلا تشكى سائح من بعد ما رجع لبلادو؟",
+  "en": "What to do if a tourist complains after returning to his country?"
+ },
+ "609": {
+  "ar": "هل يمكن للصانع المشاركة في المسارات السياحية الرسمية؟",
+  "dar": "واش الصانع يقدر يشارك في المسارات السياحية الرسمية؟",
+  "en": "Can an artisan take part in official tourist circuits?"
+ },
+ "610": {
+  "ar": "ما هي قواعد عروض الصناعة التقليدية أمام الجمهور؟",
+  "dar": "شنو هي قواعد عروض الصناعة التقليدية قدام الجمهور؟",
+  "en": "What are the rules for public handicraft demonstrations?"
+ },
+ "611": {
+  "ar": "كيف يتم البيع على المنصات الإلكترونية للزبائن الأجانب؟",
+  "dar": "كيفاش تبيع في المنصات الإلكترونية للزبائن الأجانب؟",
+  "en": "How to sell on online platforms to foreign customers?"
+ },
+ "612": {
+  "ar": "ما هي الإجراءات الجمركية لسائح اشترى غرضا كبيرا؟",
+  "dar": "شنو هي الإجراءات الجمركية لسائح شرى غرض كبير؟",
+  "en": "What customs formalities apply to a tourist who buys a large object?"
+ },
+ "613": {
+  "ar": "هل يمكن للصانع العمل لفائدة فندق أو مطعم (طلبيات)؟",
+  "dar": "واش الصانع يقدر يخدم لفائدة فندق ولا مطعم (طلبيات)؟",
+  "en": "Can an artisan work for a hotel or restaurant (orders)?"
+ },
+ "614": {
+  "ar": "ما هي القواعد الخاصة بالصانعات (مساعدات خاصة وحماية)؟",
+  "dar": "شنو هي القواعد الخاصة بالصانعات (مساعدات خاصة وحماية)؟",
+  "en": "What rules apply to women artisans (specific aid and protection)?"
+ },
+ "615": {
+  "ar": "ما هي المساعدات للصناع الشباب الذين يبدؤون؟",
+  "dar": "شنو هي المساعدات للصناع الشباب اللي كيبداو؟",
+  "en": "What aid is available for young artisans starting out?"
+ },
+ "616": {
+  "ar": "كيف يتم بيع المنتجات على الإنترنت وشبكات التواصل الاجتماعي؟",
+  "dar": "كيفاش تبيع المنتوجات في الإنترنت وشبكات التواصل الاجتماعي؟",
+  "en": "How to sell your products on the internet and social media?"
+ },
+ "617": {
+  "ar": "ما هي قواعد الأداء الإلكتروني والأداء عند التسليم؟",
+  "dar": "شنو هي قواعد الأداء الإلكتروني والأداء عند التسليم؟",
+  "en": "What are the rules for online payments and cash on delivery?"
+ },
+ "618": {
+  "ar": "كيف يتم نقل المهارة والورشة إلى الأبناء؟",
+  "dar": "كيفاش تنقل المهارة والورشة للوليدات ديالك؟",
+  "en": "How to pass on your know-how and workshop to your children?"
+ },
+ "619": {
+  "ar": "هل يمكن لصانع متقاعد مواصلة الممارسة؟",
+  "dar": "واش صانع متقاعد يقدر يبقى يخدم؟",
+  "en": "Can a retired artisan continue to practise?"
+ },
+ "620": {
+  "ar": "ما هي قواعد الصناعة التقليدية في المنزل والعمل الحرفي عن بعد؟",
+  "dar": "شنو هي قواعد الصناعة التقليدية في الدار والخدمة الحرفية عن بعد؟",
+  "en": "What are the rules for home-based handicrafts and artisanal teleworking?"
+ },
+ "621": {
+  "ar": "هل يمكن للصانع ممارسة عدة حرف في وقت واحد؟",
+  "dar": "واش الصانع يقدر يخدم بزاف ديال الحرف في نفس الوقت؟",
+  "en": "Can an artisan practise several trades at the same time?"
+ },
+ "622": {
+  "ar": "ماذا يجب فعله إذا اختفت الحرفة (لا زبائن ولا مادة أولية)؟",
+  "dar": "شنو خاصك تدير إلا اختفات الحرفة (ما بقاو زبائن ولا مادة أولية)؟",
+  "en": "What to do if your artisanal trade disappears (no more customers or raw material)?"
+ },
+ "623": {
+  "ar": "كيف يتم تغيير المهنة عندما يكون الشخص صانعا؟",
+  "dar": "كيفاش تبدل المهنة إلا كنتي صانع؟",
+  "en": "How to retrain when you are an artisan?"
+ },
+ "624": {
+  "ar": "أين يمكن إيجاد كل المعلومات الرسمية عن الصناعة التقليدية (الشباك الوحيد والوزارة والغرفة)؟",
+  "dar": "فين تقدر تلقى كل المعلومات الرسمية على الصناعة التقليدية (الشباك الوحيد والوزارة والغرفة)؟",
+  "en": "Where to find all official information on handicrafts (one-stop shop, ministry, chamber)?"
+ },
+ "625": {
+  "ar": "هل يجب أن يكون وضع الصانع إجباريا للممارسة أم يبقى اختياريا؟",
+  "dar": "واش وضع الصانع خاصو يكون ضروري للخدمة ولا يبقى اختياري؟",
+  "en": "Should artisan status be mandatory to practise, or remain voluntary?"
+ },
+ "626": {
+  "ar": "هل تحمي بطاقة الصانع الصانع حقا أم تخلق عبئا إضافيا؟",
+  "dar": "واش بطاقة الصانع كتحمي الصانع بالصح ولا كتزيد عليه عبء آخر؟",
+  "en": "Does the artisan card really protect the artisan, or does it create an extra burden?"
+ },
+ "627": {
+  "ar": "هل التعاونيات الحرفية هي الشكل المناسب للصناع الصغار؟",
+  "dar": "واش التعاونيات الحرفية هي الشكل المناسب للصناع الصغار؟",
+  "en": "Are artisanal cooperatives the right form for small artisans?"
+ },
+ "628": {
+  "ar": "هل يلزم علامة جودة حرفية عامة لكل الحرف أم علامات لكل حرفة؟",
+  "dar": "واش خاص علامة جودة حرفية عامة لكل الحرف ولا علامات لكل حرفة؟",
+  "en": "Is a general artisanal label needed for all trades, or labels by trade?"
+ },
+ "629": {
+  "ar": "هل يجب أن يدفع التدرج الحرفي كأجر أم يبقى تكوينا؟",
+  "dar": "واش التدرج الحرفي خاصو يتخلص كأجر ولا يبقى تكوين؟",
+  "en": "Should artisanal apprenticeship be paid like a wage, or remain training?"
+ },
+ "630": {
+  "ar": "هل تذهب مساعدات الصناع إلى الأصغر أم إلى الأكبر؟",
+  "dar": "واش مساعدات الصناع كتمشي للصغار ولا للكبار؟",
+  "en": "Does aid for artisans go to the smallest or to the largest?"
+ },
+ "631": {
+  "ar": "هل البيع للسياح يغني الصانع أم الوسيط؟",
+  "dar": "واش البيع للسياح كيغني الصانع ولا الوسيط؟",
+  "en": "Does selling to tourists enrich the artisan or the intermediary?"
+ },
+ "632": {
+  "ar": "هل يجب أن تباع الصناعة التقليدية عبر الإنترنت أم تبقى في البيع المباشر في السوق؟",
+  "dar": "واش الصناعة التقليدية خاصها تتباع في الإنترنت ولا تبقى في البيع المباشر في السوق؟",
+  "en": "Should handicrafts be sold online, or keep direct selling in the souk?"
+ }
+}

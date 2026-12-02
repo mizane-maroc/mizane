@@ -1,0 +1,592 @@
+{
+ "4857": {
+  "ar": "ما هي بطاقة الشخص في وضعية إعاقة، ومن يمكنه الحصول عليها؟",
+  "dar": "شنو هي بطاقة الشخص في وضعية إعاقة، وشكون يقدر ياخذها؟",
+  "en": "What is the card for persons with disabilities, and who can obtain it?"
+ },
+ "4858": {
+  "ar": "كيف يمكن طلب بطاقة الشخص في وضعية إعاقة؟",
+  "dar": "كيفاش نطلب بطاقة الشخص في وضعية إعاقة؟",
+  "en": "How do I apply for the card for persons with disabilities?"
+ },
+ "4859": {
+  "ar": "ما هي الوثائق المطلوبة لطلب البطاقة؟",
+  "dar": "شنو هي الوثائق اللي خاصني نقدم باش نطلب البطاقة؟",
+  "en": "What documents must be provided to apply for the card?"
+ },
+ "4860": {
+  "ar": "كيف يتم تقييم إعاقتي للحصول على البطاقة؟",
+  "dar": "كيفاش كيتم تقييم الإعاقة ديالي باش ناخذ البطاقة؟",
+  "en": "How is my disability assessed to obtain the card?"
+ },
+ "4861": {
+  "ar": "كم من الوقت يستغرق الحصول على البطاقة؟",
+  "dar": "شحال خاصني نتسنى باش ناخذ البطاقة؟",
+  "en": "How long does it take to obtain the card?"
+ },
+ "4862": {
+  "ar": "هل البطاقة مجانية، وكم تدوم صلاحيتها؟",
+  "dar": "واش البطاقة فابور، وشحال كتبقى صالحة؟",
+  "en": "Is the card free of charge, and how long is it valid?"
+ },
+ "4863": {
+  "ar": "ماذا أفعل إذا رفض طلب البطاقة الذي قدمته؟",
+  "dar": "شنو ندير إلا ترفض الطلب ديالي ديال البطاقة؟",
+  "en": "What should I do if my card application is refused?"
+ },
+ "4864": {
+  "ar": "كيف أجدد بطاقتي قبل انتهاء صلاحيتها؟",
+  "dar": "كيفاش نجدد البطاقة ديالي قبل ما تسالي الصلاحية ديالها؟",
+  "en": "How do I renew my card before it expires?"
+ },
+ "4865": {
+  "ar": "ماذا أفعل إذا فقدت بطاقتي أو سرقت مني أو تلفت؟",
+  "dar": "شنو ندير إلا ضاعت ليا البطاقة ولا تسرقت ولا تخسرات؟",
+  "en": "What should I do if I lose my card, if it is stolen, or if it is damaged?"
+ },
+ "4866": {
+  "ar": "ما هي الحقوق التي تمنحني إياها البطاقة بصفة عامة؟",
+  "dar": "شنو هي الحقوق اللي كتعطيني البطاقة بصفة عامة؟",
+  "en": "What rights does the card give me in general?"
+ },
+ "4867": {
+  "ar": "هل تمنح البطاقة تخفيضات في وسائل النقل ومزايا ملموسة أخرى؟",
+  "dar": "واش البطاقة كتعطي تخفيضات في النقل ومزايا أخرى ملموسة؟",
+  "en": "Does the card give transport discounts and other concrete benefits?"
+ },
+ "4868": {
+  "ar": "ما هي الولوجيات، ومن يجب عليه احترامها؟",
+  "dar": "شنو هي الولوجيات، وشكون خاصو يحترمها؟",
+  "en": "What is accessibility, and who must comply with it?"
+ },
+ "4869": {
+  "ar": "ما هي البنايات التي يجب أن تكون ميسرة الولوج؟",
+  "dar": "شنو هي البنايات اللي خاصها تكون ميسرة الولوج؟",
+  "en": "Which buildings must be accessible?"
+ },
+ "4870": {
+  "ar": "ما هي المعايير الملموسة لبناية ميسرة الولوج؟",
+  "dar": "شنو هي المعايير الملموسة باش تكون البناية ميسرة الولوج؟",
+  "en": "What are the concrete standards for an accessible building?"
+ },
+ "4871": {
+  "ar": "هل يجب تأهيل البنايات القديمة وفق المعايير، وفي أي أجل؟",
+  "dar": "واش البنايات القديمة خاصها تتأهل على حساب المعايير، وفي شحال ديال الوقت؟",
+  "en": "Must old buildings be brought up to standard, and within what timeframe?"
+ },
+ "4872": {
+  "ar": "هل يجب أن تكون وسائل النقل العمومي ميسرة الولوج؟",
+  "dar": "واش وسائل النقل العمومي خاصها تكون ميسرة الولوج؟",
+  "en": "Must public transport be accessible?"
+ },
+ "4873": {
+  "ar": "هل يجب أن تكون الشوارع والأرصفة والفضاءات العمومية ميسرة الولوج؟",
+  "dar": "واش الشوارع والأرصفة والفضاءات العمومية خاصها تكون ميسرة الولوج؟",
+  "en": "Must streets, pavements and public spaces be accessible?"
+ },
+ "4874": {
+  "ar": "ماذا أفعل إذا كانت بناية عمومية أو وسيلة نقل غير ميسرة الولوج؟",
+  "dar": "شنو ندير إلا كانت شي بناية عمومية ولا وسيلة نقل ما ميسراش الولوج؟",
+  "en": "What should I do if a public building or a means of transport is inaccessible?"
+ },
+ "4875": {
+  "ar": "هل توجد الولوجيات الرقمية في المغرب بالنسبة للمواقع الإلكترونية والتطبيقات؟",
+  "dar": "واش كاينة الولوجيات الرقمية في المغرب بالنسبة للمواقع الإلكترونية والتطبيقات؟",
+  "en": "Does digital accessibility exist in Morocco for websites and applications?"
+ },
+ "4876": {
+  "ar": "من يمكنه استعمال مكان وقوف مخصص، وما هي العقوبة التي يتعرض لها من يشغله دون حق؟",
+  "dar": "شكون يقدر يستعمل بلاصة وقوف مخصصة، وشنو هي العقوبة اللي يقدر يتعرض ليها اللي كيحتلها بلا حق؟",
+  "en": "Who may use a reserved parking space, and what does a person who occupies it without entitlement risk?"
+ },
+ "4877": {
+  "ar": "ما هي العقوبات في حالة عدم احترام قواعد الولوجيات؟",
+  "dar": "شنو هي العقوبات إلا ما تحترماتش قواعد الولوجيات؟",
+  "en": "What are the penalties for failure to comply with accessibility rules?"
+ },
+ "4878": {
+  "ar": "ماذا أفعل إذا رفض ولوجي إلى مكان أو خدمة أو عمل بسبب إعاقتي؟",
+  "dar": "شنو ندير إلا ترفض ليا الدخول لشي مكان ولا خدمة ولا عمل بسبب الإعاقة ديالي؟",
+  "en": "What should I do if I am refused access to a place, a service or a job because of my disability?"
+ },
+ "4879": {
+  "ar": "ما هي صيغ الاستقبال الموجودة لطفل في وضعية إعاقة في المدرسة؟",
+  "dar": "شنو هي صيغ الاستقبال اللي كاينة لطفل في وضعية إعاقة في المدرسة؟",
+  "en": "What reception arrangements exist for a child with a disability at school?"
+ },
+ "4880": {
+  "ar": "كيف تعمل اللجنة الجهوية التي توجه طفلي، وكيف يمكن مراجعتها؟",
+  "dar": "كيفاش كتخدم اللجنة الجهوية اللي كتوجه ولدي، وكيفاش نقدر نراجعها؟",
+  "en": "How does the regional commission that guides my child work, and how can I refer a case to it?"
+ },
+ "4881": {
+  "ar": "هل يحق لطفلي الاستفادة من مرافق مدرسي فردي، ومن يؤدي أجرته؟",
+  "dar": "واش ولدي عندو الحق في مرافق مدرسي فردي، وشكون كيخلصو؟",
+  "en": "Is my child entitled to an individual school support assistant, and who pays for it?"
+ },
+ "4882": {
+  "ar": "ما هي الترتيبات البيداغوجية التي يمكنني طلبها في القسم لطفلي؟",
+  "dar": "شنو هي الترتيبات البيداغوجية اللي نقدر نطلب في القسم لولدي؟",
+  "en": "What educational adjustments can I request in class for my child?"
+ },
+ "4883": {
+  "ar": "كيف يمكن الحصول على ترتيب خاص لامتحان وطني، للبكالوريا أو الإعدادي أو الابتدائي؟",
+  "dar": "كيفاش نقدر ناخذ ترتيب خاص لامتحان وطني، للبكالوريا ولا الإعدادي ولا الابتدائي؟",
+  "en": "How can I obtain an adjustment for a national examination, baccalaureate, middle school or primary school?"
+ },
+ "4884": {
+  "ar": "هل يحق لطفلي الاستفادة من نقل مدرسي ملائم؟",
+  "dar": "واش ولدي عندو الحق في نقل مدرسي ملائم؟",
+  "en": "Is my child entitled to adapted school transport?"
+ },
+ "4885": {
+  "ar": "ماذا أفعل إذا رفضت مدرسة تسجيل طفلي في وضعية إعاقة؟",
+  "dar": "شنو ندير إلا رفضات شي مدرسة تسجل ولدي اللي في وضعية إعاقة؟",
+  "en": "What should I do if a school refuses to enrol my child with a disability?"
+ },
+ "4886": {
+  "ar": "مؤسسة متخصصة أم مدرسة عادية: كيف يتم الاختيار، وهل يمكن التراجع عنه؟",
+  "dar": "مؤسسة متخصصة ولا مدرسة عادية: كيفاش نختار، وواش نقدر نرجع للوراء؟",
+  "en": "Specialised institution or ordinary school: how to choose, and can the choice be reversed?"
+ },
+ "4887": {
+  "ar": "بعد المدرسة، ما هي التكوينات المتاحة لشاب في وضعية إعاقة: مكتب التكوين المهني وإنعاش الشغل (OFPPT)، التربية غير النظامية، الجامعة؟",
+  "dar": "من بعد المدرسة، شنو هي التكوينات اللي كاينة لشاب في وضعية إعاقة: مكتب التكوين المهني وإنعاش الشغل (OFPPT)، التربية غير النظامية، الجامعة؟",
+  "en": "After school, what training is available for a young person with a disability: OFPPT, non-formal education, university?"
+ },
+ "4888": {
+  "ar": "طفلي يدرس في مدرسة خصوصية: هل يمكنها رفض الترتيبات أو طرده بسبب إعاقته؟",
+  "dar": "ولدي كيقرا في مدرسة خصوصية: واش تقدر ترفض الترتيبات ولا تطردو بسبب الإعاقة ديالو؟",
+  "en": "My child is in a private school: can it refuse adaptations or expel him because of his disability?"
+ },
+ "4889": {
+  "ar": "ماذا أفعل إذا لم تطبق المدرسة توجيه اللجنة أو الترتيبات الممنوحة؟",
+  "dar": "شنو ندير إلا المدرسة ما طبقاتش توجيه اللجنة ولا الترتيبات اللي تعطات؟",
+  "en": "What should I do if the school does not implement the commission's guidance or the adjustments granted?"
+ },
+ "4890": {
+  "ar": "هل لي الحق في العمل، وهل يمكنني الولوج إلى منصب مسؤولية؟",
+  "dar": "واش عندي الحق نخدم، وواش نقدر نوصل لمنصب مسؤولية؟",
+  "en": "Do I have the right to work, and can I access a position of responsibility?"
+ },
+ "4891": {
+  "ar": "كيف تعمل حصة 7 في المائة في الوظيفة العمومية، وكيف يمكن الاستفادة منها؟",
+  "dar": "كيفاش كتخدم حصة 7 في المائة في الوظيفة العمومية، وكيفاش نقدر نستافد منها؟",
+  "en": "How does the 7 percent quota in the civil service work, and how can I benefit from it?"
+ },
+ "4892": {
+  "ar": "هل توجد حصة مخصصة في القطاع الخاص؟",
+  "dar": "واش كاينة حصة مخصصة في القطاع الخاص؟",
+  "en": "Is there a quota in the private sector?"
+ },
+ "4893": {
+  "ar": "هل يمكن لمشغل أن يرفض تشغيلي بسبب إعاقتي؟",
+  "dar": "واش يقدر شي مشغل يرفض يخدمني بسبب الإعاقة ديالي؟",
+  "en": "Can an employer refuse to hire me because of my disability?"
+ },
+ "4894": {
+  "ar": "هل يمكنني طلب ترتيب معقول لمنصب عملي؟",
+  "dar": "واش نقدر نطلب ترتيب معقول لمنصب الخدمة ديالي؟",
+  "en": "Can I request a reasonable adjustment to my workstation?"
+ },
+ "4895": {
+  "ar": "أصبحت في وضعية إعاقة أثناء العمل: هل يجب على مشغلي إعادة تعييني أو تكويني لمنصب آخر؟",
+  "dar": "وليت في وضعية إعاقة وأنا خدام: واش خاص المشغل ديالي يعاود يعيني في منصب آخر ولا يكوني ليه؟",
+  "en": "I became disabled during my employment: must my employer reassign me or train me for another post?"
+ },
+ "4896": {
+  "ar": "هل يمكن فصلي من العمل بسبب إعاقتي؟",
+  "dar": "واش يقدرو يفصلوني من الخدمة بسبب الإعاقة ديالي؟",
+  "en": "Can I be dismissed because of my disability?"
+ },
+ "4897": {
+  "ar": "كيف يمكن اجتياز مباراة في الوظيفة العمومية عند التواجد في وضعية إعاقة؟",
+  "dar": "كيفاش نقدر ندوز مباراة في الوظيفة العمومية وأنا في وضعية إعاقة؟",
+  "en": "How can I sit a civil service competitive examination when I have a disability?"
+ },
+ "4898": {
+  "ar": "في القطاع الخاص، هل لي نفس حقوق الأجراء الآخرين: الأجر، الترقية، التكوين؟",
+  "dar": "في القطاع الخاص، واش عندي نفس الحقوق بحال الأجراء الآخرين: الأجر، الترقية، التكوين؟",
+  "en": "In the private sector, do I have the same rights as other employees: pay, promotion, training?"
+ },
+ "4899": {
+  "ar": "التدريب والتكوين المهني والوكالة الوطنية لإنعاش التشغيل والكفاءات (ANAPEC): ما هي الأبواب للدخول إلى العمل؟",
+  "dar": "التدريب والتكوين المهني والوكالة الوطنية لإنعاش التشغيل والكفاءات (ANAPEC): شنو هي الأبواب باش ندخل للخدمة؟",
+  "en": "Internships, vocational training and ANAPEC: what routes are there into employment?"
+ },
+ "4900": {
+  "ar": "أريد إحداث نشاطي الخاص، وما هي سبل الانتصاف إذا تعرضت للتمييز في العمل؟",
+  "dar": "بغيت ندير النشاط ديالي، وشنو هي سبل الانتصاف إلا تعرضت للتمييز في الخدمة؟",
+  "en": "I want to set up my own activity, and what remedies are there if I am discriminated against at work?"
+ },
+ "4901": {
+  "ar": "هل يوجد تعويض شهري خاص بالأشخاص في وضعية إعاقة؟",
+  "dar": "واش كاين تعويض شهري خاص بالناس اللي في وضعية إعاقة؟",
+  "en": "Is there a monthly allowance specific to persons with disabilities?"
+ },
+ "4902": {
+  "ar": "ما هو الدعم الاجتماعي المباشر، وكيف يستفيد منه طفل في وضعية إعاقة؟",
+  "dar": "شنو هو الدعم الاجتماعي المباشر، وكيفاش كيستافد منو طفل في وضعية إعاقة؟",
+  "en": "What is direct social support, and how does a child with a disability access it?"
+ },
+ "4903": {
+  "ar": "ما هو المبلغ التكميلي الذي يحصل عليه الطفل في وضعية إعاقة في إطار الدعم الاجتماعي المباشر؟",
+  "dar": "شنو هو المبلغ التكميلي اللي كياخذو الطفل في وضعية إعاقة في الدعم الاجتماعي المباشر؟",
+  "en": "What supplement does a child with a disability receive under direct social support?"
+ },
+ "4904": {
+  "ar": "هل تستمر التعويضات العائلية للصندوق الوطني للضمان الاجتماعي (CNSS) دون حد للسن بالنسبة لطفل في وضعية إعاقة؟",
+  "dar": "واش التعويضات العائلية ديال الصندوق الوطني للضمان الاجتماعي (CNSS) كتبقى بلا حد ديال السن بالنسبة لطفل في وضعية إعاقة؟",
+  "en": "Do CNSS family allowances continue without an age limit for a child with a disability?"
+ },
+ "4905": {
+  "ar": "ما هو صندوق دعم الحماية الاجتماعية والتماسك الاجتماعي فيما يخص الإعاقة؟",
+  "dar": "شنو هو صندوق دعم الحماية الاجتماعية والتماسك الاجتماعي فيما يخص الإعاقة؟",
+  "en": "What is the Fund to Support Social Protection and Social Cohesion for disability?"
+ },
+ "4906": {
+  "ar": "كيف يمكن الحصول على مساعدة تقنية أو تجهيز، كرسي متحرك، طرف اصطناعي، مقوم؟",
+  "dar": "كيفاش نقدر ناخذ مساعدة تقنية ولا تجهيز، كرسي متحرك، طرف اصطناعي، مقوم؟",
+  "en": "How can I obtain a technical aid or equipment, wheelchair, prosthesis, orthosis?"
+ },
+ "4907": {
+  "ar": "ما هي الإعفاءات الضريبية بالنسبة لمركبة ملائمة لشخص في وضعية إعاقة؟",
+  "dar": "شنو هي الإعفاءات الضريبية بالنسبة لطوموبيل ملائمة لشخص في وضعية إعاقة؟",
+  "en": "What tax exemptions are there for a vehicle adapted for a person with a disability?"
+ },
+ "4908": {
+  "ar": "ما هي الإعفاءات من الضريبة على القيمة المضافة بالنسبة للتجهيزات والمساعدات التقنية؟",
+  "dar": "شنو هي الإعفاءات من الضريبة على القيمة المضافة بالنسبة للتجهيزات والمساعدات التقنية؟",
+  "en": "What VAT exemptions apply to equipment and technical aids?"
+ },
+ "4909": {
+  "ar": "هل تمنح بطاقة الشخص في وضعية إعاقة الحق في تخفيضات النقل؟",
+  "dar": "واش بطاقة الشخص في وضعية إعاقة كتعطي الحق في تخفيضات النقل؟",
+  "en": "Does the card for persons with disabilities entitle holders to transport discounts?"
+ },
+ "4910": {
+  "ar": "ما هي المساعدات المتاحة لإحداث مشروع أو نشاط مدر للدخل؟",
+  "dar": "شنو هي المساعدات اللي كاينة باش ندير مشروع ولا نشاط مدر للدخل؟",
+  "en": "What assistance is available to set up a project or an income-generating activity?"
+ },
+ "4911": {
+  "ar": "ماذا يقدم التعاون الوطني والجمعيات ومراكز توجيه ومساعدة الأشخاص في وضعية إعاقة (COAPH) للأشخاص في وضعية إعاقة؟",
+  "dar": "شنو كيقدم التعاون الوطني والجمعيات ومراكز توجيه ومساعدة الأشخاص في وضعية إعاقة (COAPH) للناس في وضعية إعاقة؟",
+  "en": "What do National Mutual Aid, associations and COAPH centres do for persons with disabilities?"
+ },
+ "4912": {
+  "ar": "ما هو التأمين الإجباري الأساسي عن المرض (AMO)، ومن هم المستفيدون منه؟",
+  "dar": "شنو هو التأمين الإجباري الأساسي عن المرض (AMO)، وشكون هما المستفيدين منو؟",
+  "en": "What is AMO, and who is covered?"
+ },
+ "4913": {
+  "ar": "ما هو التأمين الإجباري الأساسي عن المرض تضامن، وكيف يمكن الاستفادة منه؟",
+  "dar": "شنو هو التأمين الإجباري الأساسي عن المرض تضامن، وكيفاش نقدر نستافد منو؟",
+  "en": "What is AMO TADAMON, and how can I access it?"
+ },
+ "4914": {
+  "ar": "ما هو التأمين الإجباري الأساسي عن المرض الشامل، بالنسبة لمن ليسوا أجراء ولا مستفيدين من تضامن؟",
+  "dar": "شنو هو التأمين الإجباري الأساسي عن المرض الشامل، بالنسبة للي ماشي أجراء وماشي مستفيدين من تضامن؟",
+  "en": "What is AMO ACHAMIL, for those who are neither employees nor TADAMON beneficiaries?"
+ },
+ "4915": {
+  "ar": "ماذا يغطي التأمين الإجباري الأساسي عن المرض عمليا، وبأي نسبة؟",
+  "dar": "شنو كيغطي التأمين الإجباري الأساسي عن المرض عمليا، وبشحال في المائة؟",
+  "en": "What does AMO cover in practice, and at what rate?"
+ },
+ "4916": {
+  "ar": "ما هي الأمراض طويلة الأمد (ALD) والتكفل بنسبة 100 في المائة؟",
+  "dar": "شنو هي الأمراض طويلة الأمد (ALD) والتكفل بنسبة 100 في المائة؟",
+  "en": "What are long-term conditions (ALD) and 100 percent coverage?"
+ },
+ "4917": {
+  "ar": "ما هي قائمة الأمراض طويلة الأمد الـ41 المعترف بها في المغرب؟",
+  "dar": "شنو هي قائمة الأمراض طويلة الأمد الـ41 المعترف بها في المغرب؟",
+  "en": "What is the list of the 41 long-term conditions recognised in Morocco?"
+ },
+ "4918": {
+  "ar": "كيف يمكن الاعتراف بمرض طويل الأمد والحصول على الإعفاء من الجزء المتبقي على عاتق المؤمن له؟",
+  "dar": "كيفاش نقدر نخلي مرض طويل الأمد يتعرف بيه وناخذ الإعفاء من الجزء اللي كيبقى عليا؟",
+  "en": "How can I have a long-term condition recognised and obtain exemption from the co-payment?"
+ },
+ "4919": {
+  "ar": "هل يتم التكفل بالترويض وإعادة التأهيل؟",
+  "dar": "واش كيتم التكفل بالترويض وإعادة التأهيل؟",
+  "en": "Are rehabilitation and readaptation covered?"
+ },
+ "4920": {
+  "ar": "هل يعوض التأمين الإجباري الأساسي عن المرض عن التجهيزات الطبية؟",
+  "dar": "واش التأمين الإجباري الأساسي عن المرض كيعوض على التجهيزات الطبية؟",
+  "en": "Is medical equipment reimbursed by AMO?"
+ },
+ "4921": {
+  "ar": "هل توجد العلاجات في المنزل والعلاجات طويلة الأمد؟",
+  "dar": "واش كاينين العلاجات في الدار والعلاجات طويلة الأمد؟",
+  "en": "Do home care and long-term care exist?"
+ },
+ "4922": {
+  "ar": "ماذا أفعل في حالة مستعجلة طبية عندما لا أتوفر على المال أو على تغطية؟",
+  "dar": "شنو ندير في حالة مستعجلة طبية ملي ما عنديش الفلوس ولا التغطية؟",
+  "en": "What should I do in a medical emergency when I have no money or no coverage?"
+ },
+ "4923": {
+  "ar": "ما هي الولاية القانونية على طفل في وضعية إعاقة؟",
+  "dar": "شنو هي الولاية القانونية على طفل في وضعية إعاقة؟",
+  "en": "What is legal guardianship of a child with a disability?"
+ },
+ "4924": {
+  "ar": "من يمكنه أن يصبح وصيا أو مقدما؟",
+  "dar": "شكون يقدر يولي وصي ولا مقدم؟",
+  "en": "Who can become a testamentary guardian or a court-appointed guardian?"
+ },
+ "4925": {
+  "ar": "ما الذي يمكن للنائب الشرعي فعله وما الذي لا يمكنه فعله بمال الشخص المحمي؟",
+  "dar": "شنو يقدر يدير النائب الشرعي وشنو ما يقدرش يدير بفلوس الشخص المحمي؟",
+  "en": "What may and may not a guardian do with the protected person's money?"
+ },
+ "4926": {
+  "ar": "ما هو الحجر ومن يمكنه طلبه؟",
+  "dar": "شنو هو الحجر وشكون يقدر يطلبو؟",
+  "en": "What is interdiction (hajr) and who can request it?"
+ },
+ "4927": {
+  "ar": "هل يحتفظ شخص في وضعية إعاقة ذهنية بأهليته القانونية؟",
+  "dar": "واش شخص في وضعية إعاقة ذهنية كيبقى عندو الأهلية القانونية ديالو؟",
+  "en": "Does a person with an intellectual disability retain their legal capacity?"
+ },
+ "4928": {
+  "ar": "كيف يمكن رفع الحجر عندما تتحسن حالة الشخص؟",
+  "dar": "كيفاش يقدر يترفع الحجر ملي كتحسن حالة الشخص؟",
+  "en": "How can interdiction be lifted when the person improves?"
+ },
+ "4929": {
+  "ar": "ماذا أفعل في مواجهة التمييز بسبب الإعاقة؟",
+  "dar": "شنو ندير قدام التمييز بسبب الإعاقة؟",
+  "en": "What should I do when faced with discrimination because of disability?"
+ },
+ "4930": {
+  "ar": "كيف يمكن تقديم شكاية أو مراجعة المحكمة؟",
+  "dar": "كيفاش نقدر نقدم شكاية ولا نراجع المحكمة؟",
+  "en": "How can I file a complaint or refer a case to the court?"
+ },
+ "4931": {
+  "ar": "كيف يمكن الحصول على المساعدة القضائية المجانية؟",
+  "dar": "كيفاش نقدر ناخذ المساعدة القضائية المجانية؟",
+  "en": "How can I obtain free legal aid?"
+ },
+ "4932": {
+  "ar": "كيف يمكن التبليغ عن سوء معاملة؟",
+  "dar": "كيفاش نقدر نبلغ على سوء معاملة؟",
+  "en": "How can I report abuse?"
+ },
+ "4933": {
+  "ar": "كيف يمكن حماية النفس من الاستغلال المالي والاستغلال؟",
+  "dar": "كيفاش نقدر نحمي راسي من الاستغلال المالي والاستغلال؟",
+  "en": "How can I protect myself against financial abuse and exploitation?"
+ },
+ "4934": {
+  "ar": "هل لي الحق في سكن اجتماعي بالأولوية؟",
+  "dar": "واش عندي الحق في سكن اجتماعي بالأولوية؟",
+  "en": "Am I entitled to social housing as a priority?"
+ },
+ "4935": {
+  "ar": "كيف يمكن جعل مسكني ميسر الولوج ومن يؤدي تكاليف الأشغال؟",
+  "dar": "كيفاش نقدر نخلي السكن ديالي ميسر الولوج وشكون كيخلص الأشغال؟",
+  "en": "How can I make my home accessible and who pays for the work?"
+ },
+ "4936": {
+  "ar": "ما هي حقوقي في وسائل النقل العمومي؟",
+  "dar": "شنو هي الحقوق ديالي في وسائل النقل العمومي؟",
+  "en": "What are my rights on public transport?"
+ },
+ "4937": {
+  "ar": "كيف يمكن الحصول على بطاقة المكتب الوطني للسكك الحديدية (ONCF) بنصف الثمن وبطاقة الشخص في وضعية إعاقة؟",
+  "dar": "كيفاش نقدر ناخذ بطاقة المكتب الوطني للسكك الحديدية (ONCF) بنصف الثمن وبطاقة الشخص في وضعية إعاقة؟",
+  "en": "How can I obtain the ONCF half-price card and the card for persons with disabilities?"
+ },
+ "4938": {
+  "ar": "هل يمكنني الحصول على رخصة السياقة بمركبة ملائمة؟",
+  "dar": "واش نقدر ناخذ رخصة السياقة بطوموبيل ملائمة؟",
+  "en": "Can I obtain a driving licence with an adapted vehicle?"
+ },
+ "4939": {
+  "ar": "هل لي الحق في الترفيه والثقافة والخروج مثل الجميع؟",
+  "dar": "واش عندي الحق في الترفيه والثقافة والخروج بحال كلشي؟",
+  "en": "Am I entitled to leisure, culture and outings like everyone else?"
+ },
+ "4940": {
+  "ar": "هل يمكنني ممارسة الرياضة، بما في ذلك رياضة الأشخاص في وضعية إعاقة؟",
+  "dar": "واش نقدر ندير الرياضة، بما فيها رياضة الأشخاص في وضعية إعاقة؟",
+  "en": "Can I practise sport, including disability sport?"
+ },
+ "4941": {
+  "ar": "كيف يمكن المشاركة في الحياة الاجتماعية والجمعوية؟",
+  "dar": "كيفاش نقدر نشارك في الحياة الاجتماعية والجمعوية؟",
+  "en": "How can I take part in social and associative life?"
+ },
+ "4942": {
+  "ar": "هل يمكنني الزواج إذا كنت في وضعية إعاقة؟",
+  "dar": "واش نقدر نتزوج إلا كنت في وضعية إعاقة؟",
+  "en": "Can I get married if I have a disability?"
+ },
+ "4943": {
+  "ar": "ما هي حقوقي في حياتي العائلية وكأب أو أم؟",
+  "dar": "شنو هي الحقوق ديالي في الحياة العائلية ديالي وكأب ولا أم؟",
+  "en": "What are my rights in my family life and as a parent?"
+ },
+ "4944": {
+  "ar": "ماذا أفعل إذا رفض مكان عمومي أو خدمة ولوجي؟",
+  "dar": "شنو ندير إلا شي مكان عمومي ولا خدمة رفضات ليا الدخول؟",
+  "en": "What should I do if a public place or a service refuses me access?"
+ },
+ "4945": {
+  "ar": "كيف يمكن الكشف المبكر عن إعاقة لدى طفلي، ولمن أتحدث أولا؟",
+  "dar": "كيفاش نقدر نكشف بكري على إعاقة عند ولدي، وشكون أول واحد نهضر معاه؟",
+  "en": "How can I detect a disability in my child early, and who should I talk to first?"
+ },
+ "4946": {
+  "ar": "طفلي يحتاج إلى تقويم النطق أو الترويض النفسي الحركي أو تجهيز: من يؤدي التكاليف، وكيف يمكن الحصول على التكفل؟",
+  "dar": "ولدي محتاج لتقويم النطق ولا الترويض النفسي الحركي ولا تجهيز: شكون كيخلص، وكيفاش نقدر ناخذ التكفل؟",
+  "en": "My child needs speech therapy, psychomotor therapy or equipment: who pays, and how can I obtain coverage?"
+ },
+ "4947": {
+  "ar": "هل يمكن لطفلي في وضعية إعاقة الذهاب إلى المدرسة العادية، ومن يقرر توجيهه؟",
+  "dar": "واش ولدي اللي في وضعية إعاقة يقدر يمشي للمدرسة العادية، وشكون كيقرر التوجيه ديالو؟",
+  "en": "Can my child with a disability attend an ordinary school, and who decides on their guidance?"
+ },
+ "4948": {
+  "ar": "ما هو القسم المدمج، وهل سيكون لطفلي مرافق في المدرسة؟",
+  "dar": "شنو هو القسم المدمج، وواش غادي يكون لولدي مرافق في المدرسة؟",
+  "en": "What is an integrated class, and will my child have a support assistant at school?"
+ },
+ "4949": {
+  "ar": "ما هو المركز المتخصص في التربية، وكيف يمكن تسجيل طفلي فيه؟",
+  "dar": "شنو هو المركز المتخصص في التربية، وكيفاش نقدر نسجل ولدي فيه؟",
+  "en": "What is a specialised education centre, and how can I enrol my child there?"
+ },
+ "4950": {
+  "ar": "هل سيستفيد طفلي من ترتيبات خاصة في الامتحانات والمباريات؟",
+  "dar": "واش ولدي غادي يستافد من ترتيبات خاصة في الامتحانات والمباريات؟",
+  "en": "Will my child receive adjustments for examinations and competitive examinations?"
+ },
+ "4951": {
+  "ar": "كيف يمكن الحصول على بطاقة الشخص في وضعية إعاقة، وما هي فائدتها؟",
+  "dar": "كيفاش نقدر ناخذ بطاقة الشخص في وضعية إعاقة، وشنو هي الفايدة ديالها؟",
+  "en": "How can I obtain the card for persons with disabilities, and what is it for?"
+ },
+ "4952": {
+  "ar": "ما هي المساعدات المالية الموجودة لعائلة لديها طفل في وضعية إعاقة؟",
+  "dar": "شنو هي المساعدات المالية اللي كاينة لعائلة عندها طفل في وضعية إعاقة؟",
+  "en": "What financial assistance exists for a family with a child with a disability?"
+ },
+ "4953": {
+  "ar": "طفلي يحتاج إلى كرسي متحرك أو طرف اصطناعي أو مساعدة تقنية: كيف يمكن الحصول عليها؟",
+  "dar": "ولدي محتاج لكرسي متحرك ولا طرف اصطناعي ولا مساعدة تقنية: كيفاش نقدر ناخذها؟",
+  "en": "My child needs a wheelchair, a prosthesis or a technical aid: how can I obtain it?"
+ },
+ "4954": {
+  "ar": "كيف يذهب طفلي في وضعية إعاقة إلى المدرسة: النقل المدرسي الملائم وولوجيات البنايات؟",
+  "dar": "كيفاش كيمشي ولدي اللي في وضعية إعاقة للمدرسة: النقل المدرسي الملائم وولوجيات البنايات؟",
+  "en": "How does my child with a disability get to school: adapted school transport and building accessibility?"
+ },
+ "4955": {
+  "ar": "رفضت مدرسة طفلي بسبب إعاقته: ماذا أفعل؟",
+  "dar": "شي مدرسة رفضات ولدي بسبب الإعاقة ديالو: شنو ندير؟",
+  "en": "A school refused my child because of his disability: what should I do?"
+ },
+ "4956": {
+  "ar": "أتقدم في السن مع إعاقة، أو تظهر إعاقتي مع السن: ما هي الحقوق التي تجتمع؟",
+  "dar": "كنكبر في السن مع إعاقة، ولا الإعاقة ديالي كتبان مع السن: شنو هي الحقوق اللي كتجمع؟",
+  "en": "I am ageing with a disability, or my disability appears with age: which rights accumulate?"
+ },
+ "4957": {
+  "ar": "هل يمكن لشخص في وضعية إعاقة أن يعمل، وماذا يجب على المشغل أن يفعل؟",
+  "dar": "واش شخص في وضعية إعاقة يقدر يخدم، وشنو خاص المشغل يدير؟",
+  "en": "Can a person with a disability work, and what must the employer do?"
+ },
+ "4958": {
+  "ar": "هل يمكن لأجنبي في وضعية إعاقة أن يعيش ويتلقى العلاج ويدرس أبناءه في المغرب؟",
+  "dar": "واش أجنبي في وضعية إعاقة يقدر يعيش ويتعالج ويقري ولادو في المغرب؟",
+  "en": "Can a foreigner with a disability live, receive care and school his children in Morocco?"
+ },
+ "4959": {
+  "ar": "هل يمكن لشخص في وضعية إعاقة ممارسة الرياضة، وما هي رياضة الأشخاص في وضعية إعاقة؟",
+  "dar": "واش شخص في وضعية إعاقة يقدر يدير الرياضة، وشنو هي رياضة الأشخاص في وضعية إعاقة؟",
+  "en": "Can a person with a disability practise sport, and what is disability sport?"
+ },
+ "4960": {
+  "ar": "الإعاقة والتكنولوجيات الجديدة: هل يجب أن يكون موقع أو تطبيق أو خدمة عبر الإنترنت ميسر الولوج؟",
+  "dar": "الإعاقة والتكنولوجيات الجديدة: واش خاص موقع ولا تطبيق ولا خدمة عبر الإنترنت يكون ميسر الولوج؟",
+  "en": "Disability and new technologies: must a website, application or online service be accessible?"
+ },
+ "4961": {
+  "ar": "ماذا يحدث لشخص في وضعية إعاقة في حالة طارئة أو كارثة أو إخلاء؟",
+  "dar": "شنو كيوقع لشخص في وضعية إعاقة في حالة طارئة ولا كارثة ولا إخلاء؟",
+  "en": "What happens to a person with a disability in an emergency, disaster or evacuation?"
+ },
+ "4962": {
+  "ar": "العيش مع إعاقة في الوسط القروي: ما هي العراقيل الإضافية، وما هي الحلول؟",
+  "dar": "العيش مع إعاقة في الوسط القروي: شنو هي العراقيل الزايدة، وشنو هي الحلول؟",
+  "en": "Living with a disability in a rural area: what additional obstacles are there, and what solutions?"
+ },
+ "4963": {
+  "ar": "هل تتعرض امرأة في وضعية إعاقة لتمييز مزدوج، وكيف يمكنها حماية نفسها؟",
+  "dar": "واش مرا في وضعية إعاقة كتعرض لتمييز مزدوج، وكيفاش تقدر تحمي راسها؟",
+  "en": "Does a woman with a disability suffer double discrimination, and how can she protect herself?"
+ },
+ "4964": {
+  "ar": "ما هي الإعاقة النفسية، وماذا يحدث بالنسبة للأهلية القانونية والولاية؟",
+  "dar": "شنو هي الإعاقة النفسية، وشنو كيوقع بالنسبة للأهلية القانونية والولاية؟",
+  "en": "What is psychosocial disability, and what happens regarding legal capacity and guardianship?"
+ },
+ "4965": {
+  "ar": "هل يمكن لشخص في وضعية إعاقة اللجوء إلى القضاء، وكيف يمكن الحصول على المساعدة القضائية؟",
+  "dar": "واش شخص في وضعية إعاقة يقدر يمشي للقضاء، وكيفاش يقدر ياخذ المساعدة القضائية؟",
+  "en": "Can a person with a disability go to court, and how can they obtain legal aid?"
+ },
+ "4966": {
+  "ar": "ماذا أفعل في حالة التمييز القائم على الإعاقة: الشكاية، سبل الانتصاف، والأدلة؟",
+  "dar": "شنو ندير في حالة التمييز القائم على الإعاقة: الشكاية، سبل الانتصاف، والأدلة؟",
+  "en": "What should I do in case of discrimination based on disability: complaint, remedies, and evidence?"
+ },
+ "4967": {
+  "ar": "هل يجب تعويض الولاية والحجر بمواكبة في اتخاذ القرار؟",
+  "dar": "واش خاص تعويض الولاية والحجر بمواكبة في اتخاذ القرار؟",
+  "en": "Should guardianship and interdiction be replaced by support for decision-making?"
+ },
+ "4968": {
+  "ar": "حصة التشغيل: التزام أم تمييز إيجابي قابل للاعتراض؟",
+  "dar": "حصة التشغيل: التزام ولا تمييز إيجابي يقدر يتعترض عليه؟",
+  "en": "The employment quota: obligation or contestable positive discrimination?"
+ },
+ "4969": {
+  "ar": "الولوجيات الشاملة: تكلفة أم استثمار؟",
+  "dar": "الولوجيات الشاملة: تكلفة ولا استثمار؟",
+  "en": "Universal accessibility: a cost or an investment?"
+ },
+ "4970": {
+  "ar": "التعويض الشامل للأشخاص في وضعية إعاقة: هل يلزم دخل أساسي؟",
+  "dar": "التعويض الشامل للناس في وضعية إعاقة: واش خاص دخل أساسي؟",
+  "en": "A universal allowance for persons with disabilities: is a basic income needed?"
+ },
+ "4971": {
+  "ar": "المدرسة الدامجة: هل يجب إغلاق المراكز المتخصصة؟",
+  "dar": "المدرسة الدامجة: واش خاص تسد المراكز المتخصصة؟",
+  "en": "Inclusive schooling: should specialised centres be closed?"
+ },
+ "4972": {
+  "ar": "بطاقة الإعاقة: أداة للحقوق أم وصم؟",
+  "dar": "بطاقة الإعاقة: أداة للحقوق ولا وصم؟",
+  "en": "The disability card: a tool for rights or a label?"
+ },
+ "4973": {
+  "ar": "الأهلية القانونية للأشخاص في وضعية إعاقة نفسية أو ذهنية",
+  "dar": "الأهلية القانونية ديال الناس في وضعية إعاقة نفسية ولا ذهنية",
+  "en": "The legal capacity of persons with psychosocial or intellectual disabilities"
+ },
+ "4974": {
+  "ar": "النموذج الاجتماعي للإعاقة مقابل النموذج الطبي",
+  "dar": "النموذج الاجتماعي ديال الإعاقة مقابل النموذج الطبي",
+  "en": "The social model of disability versus the medical model"
+ }
+}

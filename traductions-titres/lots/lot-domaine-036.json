@@ -1,0 +1,592 @@
+{
+ "3499": {
+  "ar": "من يوزع الماء الصالح للشرب في بيتي وكيف أطلب الربط؟",
+  "dar": "شكون كيوزع ليا الما الصالح للشرب فالدار وكيفاش نطلب الربط؟",
+  "en": "Who distributes drinking water at my home and how do I request a connection?"
+ },
+ "3500": {
+  "ar": "ماذا يتضمن عقد الاشتراك في الماء، وكيف أغير صاحب العقد؟",
+  "dar": "شنو فيه عقد الاشتراك فالما، وكيفاش نبدل صاحب العقد؟",
+  "en": "What does the water subscription contract contain, and how do I change the account holder?"
+ },
+ "3501": {
+  "ar": "عداد الماء: التركيب، القراءة، العداد المعيب، التحقق",
+  "dar": "عداد الما: التركيب، القراءة، العداد الخاسر، التحقق",
+  "en": "The water meter: installation, reading, faulty meter, verification"
+ },
+ "3502": {
+  "ar": "جودة الماء الصالح للشرب: المعايير، المراقبة، ماذا أفعل إذا كان الماء عكرا أو له طعم؟",
+  "dar": "جودة الما الصالح للشرب: المعايير، المراقبة، شنو ندير إلا كان الما عكر ولا عندو طعم؟",
+  "en": "Drinking water quality: standards, checks, what to do if the water is cloudy or has a taste?"
+ },
+ "3503": {
+  "ar": "هل يمكن قطع الماء عني بسبب عدم الأداء، وبأي شروط؟",
+  "dar": "واش يقدرو يقطعو عليا الما حيت ما خلصتش، وبأي شروط؟",
+  "en": "Can my water be cut off for non-payment, and under what conditions?"
+ },
+ "3504": {
+  "ar": "تسرب قبل العداد أو بعده: من يؤدي، وماذا أفعل؟",
+  "dar": "تسرب قبل العداد ولا بعدو: شكون كيخلص، وشنو ندير؟",
+  "en": "A leak before or after the meter: who pays, what should I do?"
+ },
+ "3505": {
+  "ar": "الماء في العمارات الخاضعة للملكية المشتركة: العداد الجماعي، التوزيع",
+  "dar": "الما فالعمارات ديال الملكية المشتركة: العداد الجماعي، التوزيع",
+  "en": "Water in co-owned buildings: collective meter, allocation"
+ },
+ "3506": {
+  "ar": "الربط في المنطقة القروية وماء الآبار والثقوب: الترخيص، القانون 36-15",
+  "dar": "الربط فالمنطقة القروية والما ديال الآبار والحفر: الترخيص، القانون 36-15",
+  "en": "Connection in rural areas and water from wells and boreholes: authorisation, Law 36-15"
+ },
+ "3507": {
+  "ar": "الفوترة التقديرية والتسوية: كيف تعمل؟",
+  "dar": "الفاتورة التقديرية والتسوية: كيفاش كتخدم؟",
+  "en": "Estimated billing and adjustment: how does it work?"
+ },
+ "3508": {
+  "ar": "هل توجد تعريفات اجتماعية ومساعدات لأداء الماء؟",
+  "dar": "واش كاينين تعريفات اجتماعية ومساعدات باش نخلص الما؟",
+  "en": "Are there social tariffs and assistance to pay for water?"
+ },
+ "3509": {
+  "ar": "كيف أعترض على فاتورة الماء؟",
+  "dar": "كيفاش نعترض على فاتورة الما؟",
+  "en": "How do I dispute a water bill?"
+ },
+ "3510": {
+  "ar": "كيف أقرأ فاتورة الماء والكهرباء؟",
+  "dar": "كيفاش نقرا فاتورة الما والضو؟",
+  "en": "How do I read a water and electricity bill?"
+ },
+ "3511": {
+  "ar": "تعريفات الماء الصالح للشرب: الأشطر التصاعدية، من يحدد التعريفات؟",
+  "dar": "تعريفات الما الصالح للشرب: الأشطر التصاعدية، شكون كيحدد التعريفات؟",
+  "en": "Drinking water tariffs: progressive tranches, who sets the tariffs?"
+ },
+ "3512": {
+  "ar": "تعريفات الكهرباء: الأشطر، ساعات الذروة والساعات المنخفضة، من يحدد التعريفات، دور ANRE",
+  "dar": "تعريفات الضو: الأشطر، الساعات المعمورة والساعات الخاوية، شكون كيحدد التعريفات، دور ANRE",
+  "en": "Electricity tariffs: tranches, peak and off-peak hours, who sets the tariffs, role of ANRE"
+ },
+ "3513": {
+  "ar": "كيف أعترض على فاتورة الماء أو الكهرباء؟",
+  "dar": "كيفاش نعترض على فاتورة الما ولا الضو؟",
+  "en": "How do I dispute a water or electricity bill?"
+ },
+ "3514": {
+  "ar": "الفاتورة التقديرية وفاتورة التسوية: الاستهلاك الزائد، التقسيط",
+  "dar": "الفاتورة التقديرية وفاتورة التسوية: الاستهلاك الزايد، التقسيط",
+  "en": "The estimated bill and the adjustment bill: overconsumption, payment in instalments"
+ },
+ "3515": {
+  "ar": "عدم الأداء: التذكيرات، الغرامات، جدول الأداء، ماذا أفعل إذا لم أستطع الأداء؟",
+  "dar": "ما خلصتش: التذكيرات، الغرامات، التقسيط، شنو ندير إلا ما قدرتش نخلص؟",
+  "en": "Non-payment: reminders, penalties, payment plan, what to do if I cannot pay?"
+ },
+ "3516": {
+  "ar": "القطع بسبب عدم الأداء: هل يوجد أجل قانوني للإشعار المسبق؟",
+  "dar": "القطع حيت ما خلصتش: واش كاين أجل قانوني للإشعار قبل القطع؟",
+  "en": "Disconnection for non-payment: is there a legal notice period?"
+ },
+ "3517": {
+  "ar": "إعادة التزويد بعد الأداء: الأجل، المصاريف",
+  "dar": "رجوع الما ولا الضو بعد الخلاص: الأجل، المصاريف",
+  "en": "Restoration after payment: timeframe, fees"
+ },
+ "3518": {
+  "ar": "تقادم الفواتير: ما هو الأجل، وما هو النص؟",
+  "dar": "تقادم الفواتير: شنو هو الأجل، وشنو هو النص؟",
+  "en": "Limitation period for bills: what timeframe, what text?"
+ },
+ "3519": {
+  "ar": "العداد الذكي والقراءة عن بعد",
+  "dar": "العداد الذكي والقراءة عن بعد",
+  "en": "The smart meter and remote reading"
+ },
+ "3520": {
+  "ar": "تغيير الموزع أو صاحب العقد: الانتقال، الوفاة",
+  "dar": "تبدال الموزع ولا صاحب العقد: الرحيل، الوفاة",
+  "en": "Changing distributor or account holder: moving house, death"
+ },
+ "3521": {
+  "ar": "هل يجب أن أربط بيتي بشبكة الصرف الصحي، من يؤدي، وفي أي أجل؟",
+  "dar": "واش خاصني نربط داري بالواد الحار، شكون كيخلص، وفأي أجل؟",
+  "en": "Must I connect my house to the sewer, who pays, and within what timeframe?"
+ },
+ "3522": {
+  "ar": "رسم التطهير السائل: من يؤديه، كيف يحسب، وأين يظهر؟",
+  "dar": "رسم التطهير السائل: شكون كيخلصو، كيفاش كيتحسب، وفين كيبان؟",
+  "en": "The sanitation charge: who pays it, how is it calculated, where does it appear?"
+ },
+ "3523": {
+  "ar": "الحفرة الصحية: هل هي إجبارية، من يعتني بها، من يفرغها، من يراقبها؟",
+  "dar": "الحفرة الصحية: واش هي ضرورية، شكون كيعتني بيها، شكون كيفرغها، شكون كيراقبها؟",
+  "en": "The septic tank: is it compulsory, who maintains it, who empties it, who inspects it?"
+ },
+ "3524": {
+  "ar": "هل يمكنني تصريف المياه العادمة في الطبيعة، في واد أو في بئر؟",
+  "dar": "واش نقدر نلوح الما الخانز فالطبيعة، فواد ولا فبير؟",
+  "en": "Can I discharge my wastewater into nature, into a wadi or into a well?"
+ },
+ "3525": {
+  "ar": "جار أو مصنع يلوث مجرى ماء أو فرشة مائية: ماذا أفعل، من المسؤول؟",
+  "dar": "جار ولا معمل كيلوث واد ولا فرشة مائية: شنو ندير، شكون المسؤول؟",
+  "en": "A neighbour or a factory pollutes a watercourse or an aquifer: what to do, who is responsible?"
+ },
+ "3526": {
+  "ar": "مياه الأمطار والفيضانات: من المسؤول، الجماعة أم المجزئ أم المالك؟",
+  "dar": "ما الشتا والفيضانات: شكون المسؤول، الجماعة ولا المجزئ ولا المالك؟",
+  "en": "Rainwater and flooding: who is responsible, the commune, the developer or the owner?"
+ },
+ "3527": {
+  "ar": "التطهير السائل في المنطقة القروية: لا شبكة، ما الحلول، ما المساعدات؟",
+  "dar": "التطهير السائل فالمنطقة القروية: ما كايناش الشبكة، شنو الحلول، شنو المساعدات؟",
+  "en": "Sanitation in rural areas: no network, what solutions, what assistance?"
+ },
+ "3528": {
+  "ar": "مراقبة المقذوفات الصناعية: الترخيص، من يراقب، ما العقوبات؟",
+  "dar": "مراقبة المقذوفات الصناعية: الترخيص، شكون كيراقب، شنو العقوبات؟",
+  "en": "Control of industrial discharges: authorisation, who controls, what sanctions?"
+ },
+ "3529": {
+  "ar": "هل يمكنني إعادة استعمال المياه العادمة المعالجة، للسقي، للفلاحة، للبيت؟",
+  "dar": "واش نقدر نعاود نستعمل الما الخانز المعالج، للسقي، للفلاحة، للدار؟",
+  "en": "Can I reuse treated wastewater, for watering, for agriculture, for the home?"
+ },
+ "3530": {
+  "ar": "التفريغ والتنظيف: من يؤدي، وكيف يتم ذلك في الملكية المشتركة؟",
+  "dar": "التفريغ والتنظيف: شكون كيخلص، وكيفاش كيتم هادشي فالملكية المشتركة؟",
+  "en": "Emptying and cleaning: who pays, and how does it work in co-ownership?"
+ },
+ "3531": {
+  "ar": "أعترض على رسم التطهير السائل: كيف أقدم طعنا؟",
+  "dar": "كنعترض على رسم التطهير السائل: كيفاش ندير طعن؟",
+  "en": "I dispute my sanitation charge: how do I lodge an appeal?"
+ },
+ "3532": {
+  "ar": "كيف أربط مسكني بالكهرباء، ما الأجل، ما التكلفة، من هو الموزع؟",
+  "dar": "كيفاش نربط داري بالضو، شنو الأجل، شنو التكلفة، شكون هو الموزع؟",
+  "en": "How do I connect my home to electricity, what timeframe, what cost, who is the distributor?"
+ },
+ "3533": {
+  "ar": "عقد الاشتراك في الكهرباء: ماذا يتضمن، هل يوجد ضمان، كيف أغير صاحب العقد؟",
+  "dar": "عقد الاشتراك فالضو: شنو فيه، واش كاين ضمان، كيفاش نبدل صاحب العقد؟",
+  "en": "The electricity subscription contract: what does it contain, is there a deposit, how do I change the account holder?"
+ },
+ "3534": {
+  "ar": "عداد الكهرباء: التركيب، القراءة، العداد المعيب، التحقق، والعداد الذكي؟",
+  "dar": "عداد الضو: التركيب، القراءة، العداد الخاسر، التحقق، والعداد الذكي؟",
+  "en": "The electricity meter: installation, reading, faulty meter, verification, and the smart meter?"
+ },
+ "3535": {
+  "ar": "تعريفات الكهرباء: الأشطر، ساعات الذروة والساعات المنخفضة، التعريفة الاجتماعية، من يحدد التعريفات، ما هو دور ANRE؟",
+  "dar": "تعريفات الضو: الأشطر، الساعات المعمورة والساعات الخاوية، التعريفة الاجتماعية، شكون كيحدد التعريفات، شنو هو دور ANRE؟",
+  "en": "Electricity tariffs: tranches, peak and off-peak hours, social tariff, who sets the tariffs, what is the role of ANRE?"
+ },
+ "3536": {
+  "ar": "القدرة المكتتبة: كيف أختارها، كيف أغيرها، ماذا يحدث في حالة التجاوز؟",
+  "dar": "القدرة المكتتبة: كيفاش نختارها، كيفاش نبدلها، شنو كيوقع إلا تجاوزتها؟",
+  "en": "Contracted capacity: how to choose it, how to change it, what happens if it is exceeded?"
+ },
+ "3537": {
+  "ar": "هل يمكن قطع الكهرباء عني بسبب عدم الأداء، وبأي شروط، وبأي إشعار مسبق؟",
+  "dar": "واش يقدرو يقطعو عليا الضو حيت ما خلصتش، وبأي شروط، وبأي إشعار قبل؟",
+  "en": "Can my electricity be cut off for non-payment, and under what conditions, with what notice?"
+ },
+ "3538": {
+  "ar": "كيف أعيد الكهرباء بعد قطع بسبب عدم الأداء، ما الأجل، ما المصاريف؟",
+  "dar": "كيفاش نرجع الضو بعد القطع حيت ما خلصتش، شنو الأجل، شنو المصاريف؟",
+  "en": "How do I have electricity restored after a cut for non-payment, what timeframe, what fees?"
+ },
+ "3539": {
+  "ar": "الغش وسرقة الكهرباء: ماذا يقول القانون، ما العقوبات، من يراقب؟",
+  "dar": "الغش وسرقة الضو: شنو كيقول القانون، شنو العقوبات، شكون كيراقب؟",
+  "en": "Fraud and electricity theft: what does the law say, what sanctions, who controls?"
+ },
+ "3540": {
+  "ar": "الأشغال وسلامة تركيبي الكهربائي: من المسؤول، المالك أم المكتري، ما المعايير؟",
+  "dar": "الأشغال وسلامة التركيب الكهربائي ديالي: شكون المسؤول، المالك ولا الكاري، شنو المعايير؟",
+  "en": "Work and safety of my electrical installation: who is responsible, the owner or the tenant, what standards?"
+ },
+ "3541": {
+  "ar": "الكهرباء في الملكية المشتركة: الأجزاء المشتركة، العداد الجماعي، كيف توزع المصاريف؟",
+  "dar": "الضو فالملكية المشتركة: الأجزاء المشتركة، العداد الجماعي، كيفاش كتوزع المصاريف؟",
+  "en": "Electricity in co-ownership: common parts, collective meter, how are charges allocated?"
+ },
+ "3542": {
+  "ar": "الاستهلاك الذاتي والألواح الشمسية: هل يمكنني إنتاج كهربائي، استهلاكها، بيع الفائض؟",
+  "dar": "الاستهلاك الذاتي والألواح الشمسية: واش نقدر ننتج الضو ديالي، نستهلكو، نبيع الفائض؟",
+  "en": "Self-consumption and solar panels: can I produce my electricity, consume it, sell the surplus?"
+ },
+ "3543": {
+  "ar": "ما هو عقد الاشتراك في الهاتف المحمول أو الأنترنت، وماذا يجب أن يتضمن؟",
+  "dar": "شنو هو عقد الاشتراك فالهاتف المحمول ولا الأنترنت، وشنو خاصو يتضمن؟",
+  "en": "What is a mobile or internet subscription contract, and what must it contain?"
+ },
+ "3544": {
+  "ar": "لماذا يجب تقديم بطاقة الهوية للحصول على بطاقة SIM، وما الوثائق المطلوبة؟",
+  "dar": "علاش خاص تعطي بطاقة الهوية باش تاخد بطاقة SIM، وشنو الوثائق المطلوبة؟",
+  "en": "Why must I provide identity documents for a SIM card, and what documents are required?"
+ },
+ "3545": {
+  "ar": "كيف أفسخ اشتراكا، وماذا أفعل إذا رفض المشغل؟",
+  "dar": "كيفاش نفسخ اشتراك، وشنو ندير إلا رفض المشغل؟",
+  "en": "How do I cancel a subscription, and what to do if the operator refuses?"
+ },
+ "3546": {
+  "ar": "هل يمكنني الاحتفاظ برقمي عند تغيير المشغل، وكم يستغرق ذلك؟",
+  "dar": "واش نقدر نخلي الرقم ديالي ملي نبدل المشغل، وشحال كياخد هادشي؟",
+  "en": "Can I keep my number when changing operator, and how long does it take?"
+ },
+ "3547": {
+  "ar": "الصبيب الموعود ليس الصبيب الحقيقي، أو الأنترنت ينقطع كثيرا، ماذا أفعل؟",
+  "dar": "الصبيب الموعود ماشي هو الصبيب الحقيقي، ولا الأنترنت كيقطع بزاف، شنو ندير؟",
+  "en": "The promised speed is not the real speed, or the internet cuts out often, what should I do?"
+ },
+ "3548": {
+  "ar": "كيف أقرأ فاتورة الاتصالات، وكيف أعترض على فاتورة خاطئة؟",
+  "dar": "كيفاش نقرا فاتورة الاتصالات، وكيفاش نعترض على فاتورة غالطة؟",
+  "en": "How do I read a telecoms bill, and how do I dispute an incorrect bill?"
+ },
+ "3549": {
+  "ar": "ما هو التجوال والمكالمات الدولية، وكيف أتجنب فاتورة ضخمة؟",
+  "dar": "شنو هو التجوال والمكالمات الدولية، وكيفاش نتجنب فاتورة كبيرة؟",
+  "en": "What are roaming and international calls, and how do I avoid a huge bill?"
+ },
+ "3550": {
+  "ar": "الألياف البصرية: كيف يتم الربط، وماذا أفعل إذا رفض السنديك؟",
+  "dar": "الألياف البصرية: كيفاش كيتم الربط، وشنو ندير إلا رفض السنديك؟",
+  "en": "Fibre optics: how is the connection done, and what to do if the syndic refuses?"
+ },
+ "3551": {
+  "ar": "أسكن في منطقة قروية وليس لدي أنترنت، ماذا يمكنني أن أفعل؟",
+  "dar": "ساكن فمنطقة قروية وما عنديش الأنترنت، شنو نقدر ندير؟",
+  "en": "I live in a rural area and I have no internet, what can I do?"
+ },
+ "3552": {
+  "ar": "ما هو الهاتف الثابت والخدمة الشاملة؟",
+  "dar": "شنو هو الهاتف الثابت والخدمة الشاملة؟",
+  "en": "What are landline telephones and universal service?"
+ },
+ "3553": {
+  "ar": "عرض ترويجي كاذب، ماذا يقول القانون 31-08؟",
+  "dar": "عرض ترويجي كاذب، شنو كيقول القانون 31-08؟",
+  "en": "A misleading promotional offer, what does Law 31-08 say?"
+ },
+ "3554": {
+  "ar": "كيف أقدم شكاية لدى مشغلي، وماذا يجب أن يجيبني؟",
+  "dar": "كيفاش نقدم شكاية عند المشغل ديالي، وشنو خاصو يجاوبني؟",
+  "en": "How do I lodge a complaint with my operator, and what must it reply to me?"
+ },
+ "3555": {
+  "ar": "كيف ألجأ إلى ANRT، وماذا يمكنها أن تفعل من أجلي؟",
+  "dar": "كيفاش نمشي عند ANRT، وشنو تقدر تدير ليا؟",
+  "en": "How do I refer a matter to ANRT, and what can it do for me?"
+ },
+ "3556": {
+  "ar": "هل يوجد وسيط للاتصالات في المغرب؟",
+  "dar": "واش كاين وسيط ديال الاتصالات فالمغرب؟",
+  "en": "Is there a telecoms mediator in Morocco?"
+ },
+ "3557": {
+  "ar": "أعترض على فاتورة: هل يجب أن أؤدي أثناء النزاع، وماذا يحدث؟",
+  "dar": "كنعترض على فاتورة: واش خاصني نخلص وقت النزاع، وشنو كيوقع؟",
+  "en": "I dispute a bill: must I pay during the dispute, and what happens?"
+ },
+ "3558": {
+  "ar": "هل يمكن للمشغل قطع خطي بسبب عدم الأداء، وكيف أعيده؟",
+  "dar": "واش يقدر المشغل يقطع الخط ديالي حيت ما خلصتش، وكيفاش نرجعو؟",
+  "en": "Can the operator cut my line for non-payment, and how do I have it restored?"
+ },
+ "3559": {
+  "ar": "فسخ المشغل اشتراكي دون إشعاري، ماذا أفعل؟",
+  "dar": "المشغل فسخ الاشتراك ديالي بلا ما يعلمني، شنو ندير؟",
+  "en": "The operator cancelled my subscription without notifying me, what should I do?"
+ },
+ "3560": {
+  "ar": "ماذا يفعل المشغل بمعطياتي الشخصية، وما هي حقوقي؟",
+  "dar": "شنو كيدير المشغل بالمعطيات الشخصية ديالي، وشنو هي الحقوق ديالي؟",
+  "en": "What does the operator do with my personal data, and what are my rights?"
+ },
+ "3561": {
+  "ar": "التحرش، الرسائل المزعجة والمكالمات غير المرغوب فيها: ماذا أفعل؟",
+  "dar": "التحرش، الرسائل المزعجة والمكالمات لي ما بغيتهاش: شنو ندير؟",
+  "en": "Harassment, spam and unwanted calls: what should I do?"
+ },
+ "3562": {
+  "ar": "سرق هاتفي: كيف أوقف بطاقة SIM والهاتف؟",
+  "dar": "تسرق ليا الهاتف: كيفاش نوقف بطاقة SIM والهاتف؟",
+  "en": "My phone was stolen: how do I block the SIM and the phone?"
+ },
+ "3563": {
+  "ar": "أريد الذهاب إلى المحكمة ضد مشغلي: أي محكمة، كم يكلف، وكيف أفعل؟",
+  "dar": "بغيت نمشي للمحكمة ضد المشغل ديالي: أي محكمة، شحال كيكلف، وكيفاش ندير؟",
+  "en": "I want to go to court against my operator: which court, how much does it cost, and how do I proceed?"
+ },
+ "3564": {
+  "ar": "لا مال لدي لمحام: المساعدة القضائية وجمعيات المستهلكين، ما فائدتها؟",
+  "dar": "ما عنديش فلوس لمحامي: المساعدة القضائية وجمعيات المستهلكين، شنو فايدتها؟",
+  "en": "No money for a lawyer: legal aid and consumer associations, what are they for?"
+ },
+ "3565": {
+  "ar": "ماذا يحمي القانون 09-08، وعلى من ينطبق؟",
+  "dar": "شنو كيحمي القانون 09-08، وعلى شكون كينطبق؟",
+  "en": "What does Law 09-08 protect, and to whom does it apply?"
+ },
+ "3566": {
+  "ar": "ما هي CNDP، وماذا يمكنها أن تفعل من أجلي؟",
+  "dar": "شنو هي CNDP، وشنو تقدر تدير ليا؟",
+  "en": "What is the CNDP, and what can it do for me?"
+ },
+ "3567": {
+  "ar": "متى يلزم موافقتي لاستعمال معطياتي، وكيف أسحبها؟",
+  "dar": "إمتى خاص الموافقة ديالي باش يستعملو المعطيات ديالي، وكيفاش نسحبها؟",
+  "en": "When is my consent required to use my data, and how do I withdraw it?"
+ },
+ "3568": {
+  "ar": "كيف أمارس حقي في الولوج والتصحيح والاعتراض على معطياتي؟",
+  "dar": "كيفاش نمارس الحق ديالي فالولوج والتصحيح والاعتراض على المعطيات ديالي؟",
+  "en": "How do I exercise my right of access, rectification and objection to my data?"
+ },
+ "3569": {
+  "ar": "هل يمكن تصويري بكاميرات في عمارتي أو متجري أو مكان عملي؟",
+  "dar": "واش يقدرو يصوروني بكاميرات فالعمارة ديالي ولا المحل ديالي ولا بلاصة الخدمة؟",
+  "en": "Can I be filmed by cameras in my building, my business or my workplace?"
+ },
+ "3570": {
+  "ar": "ما هي القواعد الخاصة بمعطياتي الصحية ومعطياتي الحساسة؟",
+  "dar": "شنو هي القواعد الخاصة بالمعطيات الصحية والمعطيات الحساسة ديالي؟",
+  "en": "What are the special rules for my health data and my sensitive data?"
+ },
+ "3571": {
+  "ar": "تمت قرصنة معطياتي أو تسربت. ماذا يجب أن أفعل، ومن المسؤول؟",
+  "dar": "المعطيات ديالي تقرصنات ولا تسربات. شنو خاصني ندير، وشكون المسؤول؟",
+  "en": "My data was hacked or leaked. What must I do, and who is responsible?"
+ },
+ "3572": {
+  "ar": "نشر شخص صورتي على شبكات التواصل الاجتماعي دون موافقتي. ما هي وسائل الانتصاف لدي؟",
+  "dar": "شي واحد نشر التصويرة ديالي فشبكات التواصل الاجتماعي بلا الموافقة ديالي. شنو هي وسائل الانتصاف عندي؟",
+  "en": "Someone published my photo on social networks without my consent. What are my remedies?"
+ },
+ "3573": {
+  "ar": "ملفات تعريف الارتباط والتتبع على الأنترنت: ماذا يجب أن تشرح لي المواقع، وهل يمكنني الرفض؟",
+  "dar": "ملفات تعريف الارتباط والتتبع فالأنترنت: شنو خاص المواقع تشرح ليا، وواش نقدر نرفض؟",
+  "en": "Cookies and online tracking: what must websites explain to me, and can I refuse?"
+ },
+ "3574": {
+  "ar": "هل يمكن إرسال معطياتي الشخصية إلى الخارج؟",
+  "dar": "واش يقدرو يصيفطو المعطيات الشخصية ديالي للخارج؟",
+  "en": "Can my personal data be sent abroad?"
+ },
+ "3575": {
+  "ar": "كيف أقدم شكاية إلى CNDP، خطوة بخطوة؟",
+  "dar": "كيفاش نقدم شكاية عند CNDP، خطوة بخطوة؟",
+  "en": "How do I lodge a complaint with the CNDP, step by step?"
+ },
+ "3576": {
+  "ar": "ماذا يغير القانون 55-19 بالنسبة لي عندما أطلب وثيقة من الإدارة؟",
+  "dar": "شنو كيبدل القانون 55-19 بالنسبة ليا ملي كنطلب وثيقة من الإدارة؟",
+  "en": "What does Law 55-19 change for me when I request a document from the administration?"
+ },
+ "3577": {
+  "ar": "ما هي CNIE، وكيف أحصل عليها؟",
+  "dar": "شنو هي CNIE، وكيفاش ناخدها؟",
+  "en": "What is the CNIE, and how do I obtain it?"
+ },
+ "3578": {
+  "ar": "ما هو التوقيع الإلكتروني، وما هي قيمته القانونية؟",
+  "dar": "شنو هو التوقيع الإلكتروني، وشنو هي القيمة القانونية ديالو؟",
+  "en": "What is an electronic signature, and what is its legal value?"
+ },
+ "3579": {
+  "ar": "كيف أقوم بإجراء على الأنترنت، وماذا أفعل إذا لم تعمل الخدمة على الأنترنت؟",
+  "dar": "كيفاش ندير إجراء فالأنترنت، وشنو ندير إلا ما خدمتش الخدمة فالأنترنت؟",
+  "en": "How do I complete a procedure online, and what to do if the online service does not work?"
+ },
+ "3580": {
+  "ar": "كيف أدفع خدمة عمومية على الأنترنت بأمان، وكيف أثبت أدائي؟",
+  "dar": "كيفاش نخلص خدمة عمومية فالأنترنت بأمان، وكيفاش نثبت الخلاص ديالي؟",
+  "en": "How do I pay for a public service online securely, and how do I prove my payment?"
+ },
+ "3581": {
+  "ar": "هل للبريد الإلكتروني أو لقطة الشاشة قيمة إثبات أمام القضاء؟",
+  "dar": "واش البريد الإلكتروني ولا لقطة الشاشة عندهم قيمة إثبات قدام القضاء؟",
+  "en": "Do an email or a screenshot have evidential value in court?"
+ },
+ "3582": {
+  "ar": "أنا ضحية تصيد احتيالي أو نصب على الأنترنت. أين أقدم شكاية؟",
+  "dar": "أنا ضحية تصيد احتيالي ولا نصب فالأنترنت. فين نقدم شكاية؟",
+  "en": "I am a victim of phishing or an online scam. Where do I lodge a complaint?"
+ },
+ "3583": {
+  "ar": "ما هي حقوقي عندما أشتري على الأنترنت، وهل يمكنني التراجع؟",
+  "dar": "شنو هي الحقوق ديالي ملي كنشري فالأنترنت، وواش نقدر نتراجع؟",
+  "en": "What are my rights when I buy online, and can I withdraw?"
+ },
+ "3584": {
+  "ar": "يشهر بي شخص على شبكات التواصل الاجتماعي. ما هي وسائل الانتصاف لدي؟",
+  "dar": "شي واحد كيشهر بيا فشبكات التواصل الاجتماعي. شنو هي وسائل الانتصاف عندي؟",
+  "en": "Someone is defaming me on social networks. What are my remedies?"
+ },
+ "3585": {
+  "ar": "أنا مغربي مقيم بالخارج. ما الإجراءات التي يمكنني القيام بها على الأنترنت؟",
+  "dar": "أنا مغربي مقيم بالخارج. شنو الإجراءات لي نقدر ندير فالأنترنت؟",
+  "en": "I am a Moroccan residing abroad. What procedures can I complete online?"
+ },
+ "3586": {
+  "ar": "هل الولوج إلى الأنترنت حق، وماذا أفعل إذا لم يكن دواري مغطى؟",
+  "dar": "واش الولوج للأنترنت حق، وشنو ندير إلا كان الدوار ديالي ما مغطيش؟",
+  "en": "Is internet access a right, and what to do if my village is not covered?"
+ },
+ "3587": {
+  "ar": "قطع الماء أو الكهرباء بسبب الأشغال: هل يجب الإشعار، كم من الوقت، ماذا أفعل؟",
+  "dar": "قطع الما ولا الضو بسباب الأشغال: واش خاص الإشعار، شحال ديال الوقت، شنو ندير؟",
+  "en": "Water or electricity cut for works: must notice be given, how long, what to do?"
+ },
+ "3588": {
+  "ar": "انقطاع التيار في الحي: من أتصل به، متى يعود التيار، من المسؤول؟",
+  "dar": "انقطاع الضو فالحي: بشكون نعيط، إمتى كيرجع الضو، شكون المسؤول؟",
+  "en": "Power outage in the neighbourhood: who to call, when does power return, who is responsible?"
+ },
+ "3589": {
+  "ar": "الأضرار بعد قطع أو ارتفاع الجهد: أجهزة محترقة، مواد غذائية ضائعة، من يؤدي؟",
+  "dar": "الأضرار بعد القطع ولا ارتفاع الجهد: أجهزة محروقة، مواد غذائية ضايعة، شكون كيخلص؟",
+  "en": "Damage after a cut or a surge: burnt appliances, lost food, who pays?"
+ },
+ "3590": {
+  "ar": "القطع بسبب عدم الأداء: ما هي القواعد؟",
+  "dar": "القطع حيت ما خلصتش: شنو هي القواعد؟",
+  "en": "Disconnection for non-payment: what are the rules?"
+ },
+ "3591": {
+  "ar": "إعادة التزويد بعد قطع: الأجل، المصاريف، ماذا أفعل إذا تأخر ذلك؟",
+  "dar": "رجوع الخدمة بعد القطع: الأجل، المصاريف، شنو ندير إلا تأخر هادشي؟",
+  "en": "Restoration after a cut: timeframe, fees, what to do if it takes too long?"
+ },
+ "3592": {
+  "ar": "عطل الأنترنت أو الهاتف: أجل إعادة التزويد، التعويض، الفسخ؟",
+  "dar": "عطل الأنترنت ولا الهاتف: أجل رجوع الخدمة، التعويض، الفسخ؟",
+  "en": "Internet or telephone outage: restoration timeframe, compensation, cancellation?"
+ },
+ "3593": {
+  "ar": "قطع الماء في الصيف والقيود في فترة الجفاف: ماذا يمكن فرضه، ماذا أفعل؟",
+  "dar": "قطع الما فالصيف والقيود فوقت الجفاف: شنو يقدرو يفرضو، شنو ندير؟",
+  "en": "Summer water cuts and restrictions during drought: what can be imposed, what to do?"
+ },
+ "3594": {
+  "ar": "مسؤولية الموزع في حالة الضرر: الخطأ، الإثبات، الطعن؟",
+  "dar": "مسؤولية الموزع فحالة الضرر: الخطأ، الإثبات، الطعن؟",
+  "en": "The distributor's liability in case of damage: fault, proof, remedy?"
+ },
+ "3595": {
+  "ar": "تأمين السكن وأضرار الماء أو الكهرباء: ما المشمول، كيف أصرح؟",
+  "dar": "تأمين السكن وأضرار الما ولا الضو: شنو مشمول، كيفاش نصرح؟",
+  "en": "Home insurance and water or electricity damage: what is covered, how do I declare it?"
+ },
+ "3596": {
+  "ar": "الوساطة والطعن في حالة نزاع حول قطع: ANRE، ANRT، المحكمة، ماذا أفعل أولا؟",
+  "dar": "الوساطة والطعن فحالة نزاع على القطع: ANRE، ANRT، المحكمة، شنو ندير أولا؟",
+  "en": "Mediation and remedies in a dispute over a cut: ANRE, ANRT, court, what to do first?"
+ },
+ "3597": {
+  "ar": "تقادم دعاوى التعويض: كم من الوقت لديك للتصرف؟",
+  "dar": "تقادم دعاوى التعويض: شحال ديال الوقت عندك باش تتصرف؟",
+  "en": "Limitation period for compensation actions: how much time do you have to act?"
+ },
+ "3598": {
+  "ar": "الماء والكهرباء في المنطقة القروية: الربط، التكلفة، الآجال، ماذا أفعل دون شبكة؟",
+  "dar": "الما والضو فالمنطقة القروية: الربط، التكلفة، الآجال، شنو ندير بلا شبكة؟",
+  "en": "Water and electricity in rural areas: connection, cost, timeframes, what to do without a network?"
+ },
+ "3599": {
+  "ar": "الماء والكهرباء في الملكية المشتركة: العدادات الجماعية، توزيع المصاريف، قرار الجمع العام؟",
+  "dar": "الما والضو فالملكية المشتركة: العدادات الجماعية، توزيع المصاريف، قرار الجمع العام؟",
+  "en": "Water and electricity in co-ownership: collective meters, allocation of charges, general meeting decision?"
+ },
+ "3600": {
+  "ar": "الشركات والمهنيون: العقود، التعريفات، القطع، عدم الأداء، النزاعات؟",
+  "dar": "الشركات والمهنيين: العقود، التعريفات، القطع، ما خلصوش، النزاعات؟",
+  "en": "Businesses and professionals: contracts, tariffs, cuts, non-payments, disputes?"
+ },
+ "3601": {
+  "ar": "الأشخاص في وضعية إعاقة: الولوجية، التعريفات، المواكبة؟",
+  "dar": "الأشخاص فوضعية إعاقة: الولوجية، التعريفات، المواكبة؟",
+  "en": "Persons with disabilities: accessibility, tariffs, support?"
+ },
+ "3602": {
+  "ar": "المسنون والأسر الهشة: المساعدات، التعريفات الاجتماعية، الحماية من القطع؟",
+  "dar": "المسنين والأسر الهشة: المساعدات، التعريفات الاجتماعية، الحماية من القطع؟",
+  "en": "Elderly persons and vulnerable households: assistance, social tariffs, protection against disconnection?"
+ },
+ "3603": {
+  "ar": "المكترون: من يؤدي الماء والكهرباء، نقل العداد، الضمان؟",
+  "dar": "الكاريين: شكون كيخلص الما والضو، نقل العداد، الضمان؟",
+  "en": "Tenants: who pays for water and electricity, meter transfer, deposit?"
+ },
+ "3604": {
+  "ar": "الطلبة والمساكن المؤقتة: اشتراك قصير، سكن مشترك؟",
+  "dar": "الطلبة والسكن المؤقت: اشتراك قصير، سكن مشترك؟",
+  "en": "Students and temporary housing: short subscription, shared housing?"
+ },
+ "3605": {
+  "ar": "المغاربة المقيمون بالخارج: فواتير مسكن فارغ، الوكالة، الأداء عن بعد؟",
+  "dar": "المغاربة المقيمين بالخارج: فواتير سكن خاوي، الوكالة، الخلاص عن بعد؟",
+  "en": "Moroccans residing abroad: bills for an empty home, power of attorney, remote payment?"
+ },
+ "3606": {
+  "ar": "محطات شحن المركبات الكهربائية في الملكية المشتركة: هل يوجد حق في المقبس في المغرب؟",
+  "dar": "محطات شحن الطوموبيلات الكهربائية فالملكية المشتركة: واش كاين حق فالمقبس فالمغرب؟",
+  "en": "Charging points for electric vehicles in co-ownership: is there a right to a socket in Morocco?"
+ },
+ "3607": {
+  "ar": "عدادات الماء والكهرباء في البنايات غير المرخصة: الربط، التسوية؟",
+  "dar": "عدادات الما والضو فالبنايات لي ما مرخصاش: الربط، التسوية؟",
+  "en": "Water and electricity meters in unauthorised constructions: connection, regularisation?"
+ },
+ "3608": {
+  "ar": "الطوارئ: ما الأرقام التي أتصل بها، تسرب الماء، خطر كهربائي، من أتصل به أولا؟",
+  "dar": "الطوارئ: شنو الأرقام لي نعيط ليها، تسرب الما، خطر كهربائي، بشكون نعيط أولا؟",
+  "en": "Emergencies: what numbers to call, water leak, electrical danger, who to call first?"
+ },
+ "3609": {
+  "ar": "هل يجب أن يكون الماء والكهرباء حقا شاملا مضمونا، أم خدمة مؤدى عنها كغيرها؟",
+  "dar": "واش خاص الما والضو يكونو حق شامل مضمون، ولا خدمة كتخلص بحال غيرها؟",
+  "en": "Should water and electricity be a guaranteed universal right, or a paid service like any other?"
+ },
+ "3610": {
+  "ar": "هل يجب منع القطع بسبب عدم الأداء للأسر الهشة؟",
+  "dar": "واش خاص يمنع القطع حيت ما خلصوش للأسر الهشة؟",
+  "en": "Should disconnection for non-payment be prohibited for vulnerable households?"
+ },
+ "3611": {
+  "ar": "العدادات الذكية: تقدم أم مراقبة؟",
+  "dar": "العدادات الذكية: تقدم ولا مراقبة؟",
+  "en": "Smart meters: progress or surveillance?"
+ },
+ "3612": {
+  "ar": "هل يجب أن يعوض الرقمي الشباك، أم يبقى خيارا؟",
+  "dar": "واش خاص الرقمي يعوض الشباك، ولا يبقى خيار؟",
+  "en": "Should digital replace the counter, or remain an option?"
+ },
+ "3613": {
+  "ar": "المعطيات الشخصية: هل تكفي الحماية المغربية أمام العمالقة الأجانب؟",
+  "dar": "المعطيات الشخصية: واش الحماية المغربية كافية قدام العمالقة الأجانب؟",
+  "en": "Personal data: is Moroccan protection sufficient against foreign giants?"
+ },
+ "3614": {
+  "ar": "هل تخدم المنافسة في الاتصالات المستهلك حقا؟",
+  "dar": "واش المنافسة فالاتصالات كتخدم المستهلك بصح؟",
+  "en": "Does competition in telecoms really serve the consumer?"
+ },
+ "3615": {
+  "ar": "من يجب أن يؤدي التطهير السائل وإزالة التلوث: الملوث أم المستعمل أم الدولة؟",
+  "dar": "شكون خاصو يخلص التطهير السائل وإزالة التلوث: الملوث ولا المستعمل ولا الدولة؟",
+  "en": "Who should pay for sanitation and decontamination: the polluter, the user or the State?"
+ },
+ "3616": {
+  "ar": "هل الولوج إلى الأنترنت حق أساسي في المغرب؟",
+  "dar": "واش الولوج للأنترنت حق أساسي فالمغرب؟",
+  "en": "Is internet access a fundamental right in Morocco?"
+ }
+}

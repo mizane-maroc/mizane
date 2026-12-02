@@ -1,0 +1,23 @@
+{% extends "recherche/base.html" %}
+
+{% block contenu %}
+<main class="container">
+    <h1>Brouillons BO en attente de validation</h1>
+
+    {% if brouillons %}
+        <ul>
+            {% for item in brouillons %}
+                <li>
+                    <a href="{% url 'page_validation_bo_detail' item.id %}">
+                        Loi {{ item.loi_numero }} - Art. {{ item.article_numero }}
+                        (BO {{ item.bo_numero_detecte }}) - {{ item.nature }}
+                    </a>
+                    <span>({{ item.statut }})</span>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Aucun brouillon BO en attente de validation.</p>
+    {% endif %}
+</main>
+{% endblock %}

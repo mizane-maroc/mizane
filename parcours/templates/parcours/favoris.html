@@ -1,0 +1,27 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Mes favoris | Mizane{% endblock %}
+{% block contenu %}
+<h1>Mes favoris</h1>
+<p>Questions que tu as marquées en favori.</p>
+<ul>
+{% for favori in page.object_list %}
+<li>
+<a href="{% url 'parcours:detail_parcours' question_id=favori.question.id %}">{{ favori.question.intitule }}</a> ({{ favori.question.domaine.nom }}, Q{{ favori.question.numero }})
+<form method="post" action="{% url 'parcours:basculer_favori' question_id=favori.question.id %}">
+{% csrf_token %}
+<input type="hidden" name="suivant" value="{% url 'parcours:mes_favoris' %}">
+<button type="submit">Retirer</button>
+</form>
+</li>
+{% empty %}
+<li>Aucun favori pour le moment.</li>
+{% endfor %}
+</ul>
+{% if page.has_previous or page.has_next %}
+<p>
+{% if page.has_previous %}<a href="?page={{ page.previous_page_number }}">Page précédente</a>{% endif %}
+Page {{ page.number }} sur {{ page.paginator.num_pages }}
+{% if page.has_next %}<a href="?page={{ page.next_page_number }}">Page suivante</a>{% endif %}
+</p>
+{% endif %}
+{% endblock %}

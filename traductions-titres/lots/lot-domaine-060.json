@@ -1,0 +1,552 @@
+{
+ "6043": {
+  "ar": "من هو المغربي المقيم بالخارج بالضبط؟",
+  "dar": "شكون هو المغربي المقيم بالخارج بالضبط؟",
+  "en": "Who exactly is a Moroccan residing abroad (MRE)?"
+ },
+ "6044": {
+  "ar": "هل يجب التسجيل في القنصلية؟ وما هي البطاقة القنصلية؟",
+  "dar": "واش خاصني نتسجل في القنصلية؟ وشنو هي البطاقة القنصلية؟",
+  "en": "Do I need to register with the consulate? What is the consular card?"
+ },
+ "6045": {
+  "ar": "أعيش في الخارج منذ سنوات دون أن أسجل نفسي أبدا: ما هي المخاطر؟",
+  "dar": "كنعيش في الخارج من سنين بلا ما نتسجل أبدا: شنو هي المخاطر؟",
+  "en": "I have lived abroad for years without ever registering: what are the risks?"
+ },
+ "6046": {
+  "ar": "وُلد أطفالي في الخارج: هل هم مغاربة؟",
+  "dar": "ولادي تزادو في الخارج: واش هما مغاربة؟",
+  "en": "My children were born abroad: are they Moroccan?"
+ },
+ "6047": {
+  "ar": "كيف يتم التصريح بولادة في الخارج لدى المغرب؟",
+  "dar": "كيفاش نصرح بولادة في الخارج عند المغرب؟",
+  "en": "How do I declare a birth abroad to Morocco?"
+ },
+ "6048": {
+  "ar": "البطاقة الوطنية للتعريف الإلكترونية من الخارج: كيف يتم الحصول عليها أو تجديدها؟",
+  "dar": "البطاقة الوطنية للتعريف الإلكترونية من الخارج: كيفاش ناخدها ولا نجددها؟",
+  "en": "The CNIE from abroad: how do I obtain or renew it?"
+ },
+ "6049": {
+  "ar": "جواز سفري المغربي تنتهي صلاحيته في الخارج: ماذا أفعل؟",
+  "dar": "جواز السفر المغربي ديالي غادي يسالي في الخارج: شنو ندير؟",
+  "en": "My Moroccan passport is expiring abroad: what should I do?"
+ },
+ "6050": {
+  "ar": "لم يسبق أن كانت لدي وثائق مغربية: هل يمكنني طلبها من الخارج؟",
+  "dar": "عمري ما كان عندي وراق مغربية: واش نقدر نطلبهم من الخارج؟",
+  "en": "I have never had Moroccan papers: can I apply for them from abroad?"
+ },
+ "6051": {
+  "ar": "ما هي مؤسسة الحسن الثاني للمغاربة المقيمين بالخارج، وما هو دورها؟",
+  "dar": "شنو هي مؤسسة الحسن الثاني للمغاربة المقيمين بالخارج، وشنو هو الدور ديالها؟",
+  "en": "What is the Hassan II Foundation for Moroccans Residing Abroad, and what is it for?"
+ },
+ "6052": {
+  "ar": "ما هو مجلس الجالية المغربية بالخارج (CCME)؟",
+  "dar": "شنو هو مجلس الجالية المغربية بالخارج (CCME)؟",
+  "en": "What is the Council of the Moroccan Community Abroad (CCME)?"
+ },
+ "6053": {
+  "ar": "ما الذي يمكن أن تفعله القنصلية المغربية من أجلي، وما الذي لا يمكنها فعله؟",
+  "dar": "شنو تقدر تدير ليا القنصلية المغربية، وشنو ما تقدرش تدير؟",
+  "en": "What can a Moroccan consulate do for me, and what can it not do?"
+ },
+ "6054": {
+  "ar": "المصادقة على الوثائق والتصديق عليها في القنصلية: كيف يتم ذلك؟",
+  "dar": "المصادقة على الوثائق والتصديق عليها في القنصلية: كيفاش كتخدم؟",
+  "en": "Legalization and certification of documents at the consulate: how does it work?"
+ },
+ "6055": {
+  "ar": "الوكالة المنجزة في القنصلية: هل هي صالحة في المغرب؟",
+  "dar": "الوكالة اللي تدارت في القنصلية: واش صالحة في المغرب؟",
+  "en": "A power of attorney made at the consulate: is it valid in Morocco?"
+ },
+ "6056": {
+  "ar": "الزواج المبرم في الخارج: كيف يتم الاعتراف به في المغرب؟",
+  "dar": "الزواج اللي تدار في الخارج: كيفاش نعترفو بيه في المغرب؟",
+  "en": "Marriage celebrated abroad: how can it be recognized in Morocco?"
+ },
+ "6057": {
+  "ar": "وفاة قريب في الخارج: ما هي الإجراءات لدى القنصلية؟",
+  "dar": "وفاة شي قريب في الخارج: شنو هي الإجراءات عند القنصلية؟",
+  "en": "Death of a relative abroad: what steps must be taken at the consulate?"
+ },
+ "6058": {
+  "ar": "السجل العدلي من الخارج: كيف يتم الحصول عليه؟",
+  "dar": "السجل العدلي من الخارج: كيفاش ناخدو؟",
+  "en": "Criminal record from abroad: how do I obtain it?"
+ },
+ "6059": {
+  "ar": "شهادة الحياة وشهادة العزوبة: أين يتم طلبهما؟",
+  "dar": "شهادة الحياة وشهادة العزوبة: فين نطلبهم؟",
+  "en": "Life certificate and certificate of celibacy: where should I apply for them?"
+ },
+ "6060": {
+  "ar": "ترجمة الوثائق: هل تترجم القنصلية أوراقي؟",
+  "dar": "ترجمة الوثائق: واش القنصلية كتترجم الوراق ديالي؟",
+  "en": "Translation of documents: does the consulate translate my papers?"
+ },
+ "6061": {
+  "ar": "أنا في صعوبة مالية في الخارج: هل يمكن للقنصلية مساعدتي؟",
+  "dar": "أنا في صعوبة مالية في الخارج: واش القنصلية تقدر تعاوني؟",
+  "en": "I am in financial difficulty abroad: can the consulate help me?"
+ },
+ "6062": {
+  "ar": "الإرجاع المستعجل: في أي حالات تنظم القنصلية العودة؟",
+  "dar": "الإرجاع المستعجل: في أي حالات القنصلية كتنظم الرجوع؟",
+  "en": "Emergency repatriation: in which cases does the consulate organize the return?"
+ },
+ "6063": {
+  "ar": "ضياع أو سرقة جواز السفر في الخارج: ماذا أفعل، وبأي ترتيب؟",
+  "dar": "ضياع ولا سرقة جواز السفر في الخارج: شنو ندير، وبأي ترتيب؟",
+  "en": "Loss or theft of a passport abroad: what should I do, and in what order?"
+ },
+ "6064": {
+  "ar": "المواعيد والأوقات والآجال في القنصلية: ما الذي يجب توقعه؟",
+  "dar": "المواعيد والأوقات والآجال في القنصلية: شنو خاصني نتوقع؟",
+  "en": "Opening hours, appointments and processing times at the consulate: what should I expect?"
+ },
+ "6065": {
+  "ar": "هل يمكن للمغربي المقيم بالخارج التصويت في الانتخابات المغربية؟",
+  "dar": "واش المغربي المقيم بالخارج يقدر يصوت في الانتخابات المغربية؟",
+  "en": "Can a Moroccan residing abroad vote in Moroccan elections?"
+ },
+ "6066": {
+  "ar": "كيف يتم التسجيل في اللوائح الانتخابية من الخارج؟",
+  "dar": "كيفاش نتسجل في اللوائح الانتخابية من الخارج؟",
+  "en": "How do I register on the electoral lists from abroad?"
+ },
+ "6067": {
+  "ar": "هل يتم التصويت في القنصلية أم بالمراسلة؟",
+  "dar": "واش كنصوتو في القنصلية ولا بالمراسلة؟",
+  "en": "Do we vote at the consulate or by mail?"
+ },
+ "6068": {
+  "ar": "الوكالة في التصويت: كيف تتم بالنسبة للمغربي المقيم بالخارج؟",
+  "dar": "الوكالة في التصويت: كيفاش كتخدم بالنسبة للمغربي المقيم بالخارج؟",
+  "en": "Proxy voting: how does it work for a Moroccan residing abroad?"
+ },
+ "6069": {
+  "ar": "هل يمكن للمغربي المقيم بالخارج أن يكون مرشحا في الانتخابات بالمغرب؟",
+  "dar": "واش المغربي المقيم بالخارج يقدر يكون مرشح في الانتخابات في المغرب؟",
+  "en": "Can a Moroccan residing abroad be a candidate in elections in Morocco?"
+ },
+ "6070": {
+  "ar": "التصويت بالوسائل الإلكترونية: هل هو ممكن؟",
+  "dar": "التصويت بالوسائل الإلكترونية: واش ممكن؟",
+  "en": "Electronic voting: is it possible?"
+ },
+ "6071": {
+  "ar": "الاستفتاء: هل يصوت المغاربة المقيمون بالخارج؟",
+  "dar": "الاستفتاء: واش المغاربة المقيمين بالخارج كيصوتو؟",
+  "en": "Referendum: do Moroccans residing abroad vote?"
+ },
+ "6072": {
+  "ar": "ماذا يقول الدستور عن المغاربة المقيمين بالخارج (الفصول 16، 17، 18، 163)؟",
+  "dar": "شنو كيقول الدستور على المغاربة المقيمين بالخارج (الفصول 16، 17، 18، 163)؟",
+  "en": "What does the Constitution say about Moroccans residing abroad (Articles 16, 17, 18, 163)?"
+ },
+ "6073": {
+  "ar": "هل يمكن للمغاربة المقيمين بالخارج تقديم عريضة أو ملتمس؟",
+  "dar": "واش المغاربة المقيمين بالخارج يقدرو يقدمو عريضة ولا ملتمس؟",
+  "en": "Can Moroccans residing abroad present a petition or a motion?"
+ },
+ "6074": {
+  "ar": "لم أصوت منذ سنوات: هل تم شطبي من اللوائح؟",
+  "dar": "ما صوتش من سنين: واش تشطبت من اللوائح؟",
+  "en": "I have not voted for years: have I been removed from the lists?"
+ },
+ "6075": {
+  "ar": "شراء عقار في المغرب من الخارج: من أين أبدأ؟",
+  "dar": "شراء عقار في المغرب من الخارج: منين نبدا؟",
+  "en": "Buying property in Morocco from abroad: where should I start?"
+ },
+ "6076": {
+  "ar": "الوكالة من أجل الشراء: كيف يتم إنجازها، ولمن تعطى؟",
+  "dar": "الوكالة باش نشري: كيفاش نديرها، ولمن نعطيها؟",
+  "en": "Power of attorney to buy: how do I make it, and to whom should I give it?"
+ },
+ "6077": {
+  "ar": "الرسم العقاري والتحفيظ: كيف يتم التحقق من أن العقار سليم؟",
+  "dar": "الرسم العقاري والتحفيظ: كيفاش نتأكد بلي العقار سليم؟",
+  "en": "Land title and registration: how do I check that a property is clear?"
+ },
+ "6078": {
+  "ar": "أدفع ثمن عقار على دفعات من الخارج: ما هي المخاطر؟",
+  "dar": "كنخلص عقار على دفعات من الخارج: شنو هي المخاطر؟",
+  "en": "I am paying for a property in instalments from abroad: what are the pitfalls?"
+ },
+ "6079": {
+  "ar": "الشراء في إطار البيع على التصميم (VEFA) من الخارج: ما هي الحمايات؟",
+  "dar": "الشراء في إطار البيع على التصميم (VEFA) من الخارج: شنو هي الحمايات؟",
+  "en": "Buying off-plan (VEFA) from abroad: what protections are there?"
+ },
+ "6080": {
+  "ar": "أريد بيع عقاري في المغرب دون العودة: كيف أفعل ذلك؟",
+  "dar": "بغيت نبيع العقار ديالي في المغرب بلا ما نرجع: كيفاش ندير؟",
+  "en": "I want to sell my property in Morocco without returning: how can I do it?"
+ },
+ "6081": {
+  "ar": "كراء عقاري في المغرب أثناء إقامتي في الخارج: ما الذي يجب التحضير له؟",
+  "dar": "كراء العقار ديالي في المغرب وأنا ساكن في الخارج: شنو خاصني نحضر؟",
+  "en": "Renting out my property in Morocco while I live abroad: what should I plan for?"
+ },
+ "6082": {
+  "ar": "أحد أفراد عائلتي يحتل عقاري دون حق: ماذا أفعل؟",
+  "dar": "شي واحد من العائلة ديالي ساكن في العقار ديالي بلا حق: شنو ندير؟",
+  "en": "A member of my family is occupying my property without any right: what should I do?"
+ },
+ "6083": {
+  "ar": "الملكية المشتركة والمصاريف: من يدفع عندما أعيش في الخارج؟",
+  "dar": "الملكية المشتركة والمصاريف: شكون كيخلص ملي كنعيش في الخارج؟",
+  "en": "Co-ownership and charges: who pays when I live abroad?"
+ },
+ "6084": {
+  "ar": "أرض غير محفظة (ملك): ما هي المخاطر بالنسبة للمغربي المقيم بالخارج؟",
+  "dar": "أرض غير محفظة (ملك): شنو هي المخاطر بالنسبة للمغربي المقيم بالخارج؟",
+  "en": "Unregistered land (melk): what are the risks for a Moroccan residing abroad?"
+ },
+ "6085": {
+  "ar": "واجبات التسجيل والضرائب على شراء عقار؟",
+  "dar": "شنو هما واجبات التسجيل والضرائب على شراء عقار؟",
+  "en": "Registration duties and taxes on a property purchase?"
+ },
+ "6086": {
+  "ar": "نزاع عقاري عن بعد: كيف يتم الدفاع دون العودة؟",
+  "dar": "نزاع عقاري عن بعد: كيفاش ندافع على راسي بلا ما نرجع؟",
+  "en": "Property dispute from a distance: how can I defend myself without returning?"
+ },
+ "6087": {
+  "ar": "الزواج المبرم في الخارج: النسخ في المغرب، ما هي الطريقة؟",
+  "dar": "الزواج اللي تدار في الخارج: النسخ في المغرب، شنو هي الطريقة؟",
+  "en": "Marriage celebrated abroad: transcription in Morocco, how does it work?"
+ },
+ "6088": {
+  "ar": "الطلاق الصادر في الخارج: هل يتم الاعتراف به في المغرب؟",
+  "dar": "الطلاق اللي تصدر في الخارج: واش كيعترفو بيه في المغرب؟",
+  "en": "Divorce granted abroad: is it recognized in Morocco?"
+ },
+ "6089": {
+  "ar": "الصيغة التنفيذية: كيف يتم الاعتراف بحكم أجنبي في المغرب؟",
+  "dar": "الصيغة التنفيذية: كيفاش نعترفو بحكم أجنبي في المغرب؟",
+  "en": "Exequatur: how to have a foreign judgment recognized in Morocco?"
+ },
+ "6090": {
+  "ar": "حضانة الأطفال عندما يعيش أحد الوالدين في الخارج؟",
+  "dar": "حضانة الدراري ملي شي واحد من الوالدين ساكن في الخارج؟",
+  "en": "Child custody when one parent lives abroad?"
+ },
+ "6091": {
+  "ar": "النفقة: كيف يتم تحصيلها من الخارج؟",
+  "dar": "النفقة: كيفاش نخلصها من الخارج؟",
+  "en": "Maintenance allowance: how can it be enforced from abroad?"
+ },
+ "6092": {
+  "ar": "الإرث: هل يرث المغربي المقيم بالخارج مثل المقيم في المغرب؟",
+  "dar": "الإرث: واش المغربي المقيم بالخارج كيورث بحال المقيم في المغرب؟",
+  "en": "Succession: does a Moroccan residing abroad inherit like a resident in Morocco?"
+ },
+ "6093": {
+  "ar": "أموال في المغرب وأموال في الخارج: تركة واحدة أم تركتان؟",
+  "dar": "أموال في المغرب وأموال في الخارج: تركة وحدة ولا جوج؟",
+  "en": "Assets in Morocco and assets abroad: one succession or two?"
+ },
+ "6094": {
+  "ar": "الوصية المنجزة في الخارج: هل هي صالحة في المغرب؟",
+  "dar": "الوصية اللي تدارت في الخارج: واش صالحة في المغرب؟",
+  "en": "Will made abroad: is it valid in Morocco?"
+ },
+ "6095": {
+  "ar": "الكفالة من الخارج: هل هي ممكنة؟",
+  "dar": "الكفالة من الخارج: واش ممكنة؟",
+  "en": "Kafala from abroad: is it possible?"
+ },
+ "6096": {
+  "ar": "الاختطاف الدولي لطفل: ماذا يجب فعله؟",
+  "dar": "الاختطاف الدولي ديال شي دري: شنو خاص يدار؟",
+  "en": "International child abduction: what should be done?"
+ },
+ "6097": {
+  "ar": "الاعتراف بالأبوة عندما يعيش الأب في الخارج؟",
+  "dar": "الاعتراف بالأبوة ملي الأب ساكن في الخارج؟",
+  "en": "Acknowledgement of paternity when the father lives abroad?"
+ },
+ "6098": {
+  "ar": "زواج المغربي المقيم بالخارج من أجنبي: ما هي الإجراءات؟",
+  "dar": "زواج المغربي المقيم بالخارج من أجنبي: شنو هي الإجراءات؟",
+  "en": "Marriage of a Moroccan residing abroad to a foreigner: what steps are required?"
+ },
+ "6099": {
+  "ar": "الحساب بالدراهم القابلة للتحويل: ما هو، وكيف يتم فتحه؟",
+  "dar": "الحساب بالدراهم القابلة للتحويل: شنو هو، وكيفاش نفتحو؟",
+  "en": "Convertible dirham account: what is it, and how do I open one?"
+ },
+ "6100": {
+  "ar": "تحويل الأموال إلى المغرب: ما هي الطرق، وما هي المصاريف؟",
+  "dar": "تحويل الفلوس للمغرب: شنو هي الطرق، وشنو هي المصاريف؟",
+  "en": "Transferring money to Morocco: what methods and what fees?"
+ },
+ "6101": {
+  "ar": "هل يمكنني تحويل أموالي من المغرب إلى بلد إقامتي؟",
+  "dar": "واش نقدر نحول الفلوس ديالي من المغرب لبلد الإقامة ديالي؟",
+  "en": "Can I repatriate my money from Morocco to my country of residence?"
+ },
+ "6102": {
+  "ar": "شباك المغاربة المقيمين بالخارج: ما هو؟",
+  "dar": "شباك المغاربة المقيمين بالخارج: شنو هو؟",
+  "en": "The MRE desk: what is it?"
+ },
+ "6103": {
+  "ar": "الاستثمار في المغرب بصفتي مغربيا مقيما بالخارج: هل توجد مزايا؟",
+  "dar": "الاستثمار في المغرب بصفتي مغربي مقيم بالخارج: واش كاينين مزايا؟",
+  "en": "Investing in Morocco as a Moroccan residing abroad: are there any advantages?"
+ },
+ "6104": {
+  "ar": "إنشاء مقاولة في المغرب من الخارج: من أين أبدأ؟",
+  "dar": "إنشاء مقاولة في المغرب من الخارج: منين نبدا؟",
+  "en": "Setting up a business in Morocco from abroad: where should I start?"
+ },
+ "6105": {
+  "ar": "شراء العملات وقواعد الصرف بالنسبة للمغربي المقيم بالخارج؟",
+  "dar": "شنو هما قواعد شراء العملات والصرف بالنسبة للمغربي المقيم بالخارج؟",
+  "en": "Buying foreign currency and exchange rules for a Moroccan residing abroad?"
+ },
+ "6106": {
+  "ar": "الإعفاءات الضريبية لاستثمار المغاربة المقيمين بالخارج؟",
+  "dar": "شنو هما الإعفاءات الضريبية لاستثمار المغاربة المقيمين بالخارج؟",
+  "en": "Tax exemptions for investment by Moroccans residing abroad?"
+ },
+ "6107": {
+  "ar": "إرسال الأموال إلى عائلتي: هل توجد حدود؟",
+  "dar": "صيفط الفلوس للعائلة ديالي: واش كاينين حدود؟",
+  "en": "Sending money to my family: are there limits?"
+ },
+ "6108": {
+  "ar": "عمليات النصب التي تستهدف المغاربة المقيمين بالخارج: كيف تتم الحماية منها؟",
+  "dar": "عمليات النصب اللي كتستهدف المغاربة المقيمين بالخارج: كيفاش نحمي راسي؟",
+  "en": "Scams targeting Moroccans residing abroad: how can I protect myself?"
+ },
+ "6109": {
+  "ar": "العودة للعيش في المغرب: ما هي الإجراءات قبل المغادرة؟",
+  "dar": "الرجوع باش نعيش في المغرب: شنو هي الإجراءات قبل ما نمشي؟",
+  "en": "Returning to live in Morocco: what steps should be taken before leaving?"
+ },
+ "6110": {
+  "ar": "تعشير الأمتعة الشخصية: ما الذي يمكنني إحضاره دون أداء؟",
+  "dar": "تعشير الأمتعة الشخصية: شنو نقدر نجيب بلا ما نخلص؟",
+  "en": "Customs clearance of personal effects: what can I bring back without paying?"
+ },
+ "6111": {
+  "ar": "إحضار سيارتي إلى المغرب: القبول المؤقت أم الاستيراد؟",
+  "dar": "نجيب الطوموبيل ديالي للمغرب: القبول المؤقت ولا الاستيراد؟",
+  "en": "Bringing my car to Morocco: temporary admission or importation?"
+ },
+ "6112": {
+  "ar": "الاستيراد النهائي لمركبة: ما هي الضرائب؟",
+  "dar": "الاستيراد النهائي ديال شي مركبة: شنو هي الضرائب؟",
+  "en": "Definitive importation of a vehicle: what taxes apply?"
+ },
+ "6113": {
+  "ar": "التغطية الصحية عند العودة: AMO، CNSS، كيف يتم الفهم؟",
+  "dar": "التغطية الصحية عند الرجوع: AMO، CNSS، كيفاش نفهم؟",
+  "en": "Health coverage on return: AMO, CNSS, how do I navigate it?"
+ },
+ "6114": {
+  "ar": "تقاعدي المكتسب في الخارج: هل يمكنني تقاضيه في المغرب؟",
+  "dar": "التقاعد ديالي اللي خديتو في الخارج: واش نقدر ناخدو في المغرب؟",
+  "en": "My pension earned abroad: can I receive it in Morocco?"
+ },
+ "6115": {
+  "ar": "تمدرس أطفالي عند العودة: ما هي الإجراءات؟",
+  "dar": "تمدرس ولادي عند الرجوع: شنو هي الإجراءات؟",
+  "en": "Enrolling my children in school on return: what steps are required?"
+ },
+ "6116": {
+  "ar": "رخصة السياقة الأجنبية: هل يجب تبديلها في المغرب؟",
+  "dar": "رخصة السياقة الأجنبية: واش خاصني نبدلها في المغرب؟",
+  "en": "Foreign driving licence: must it be exchanged in Morocco?"
+ },
+ "6117": {
+  "ar": "إعادة الاستقرار: هل توجد مساعدات أو تدابير للمغاربة المقيمين بالخارج العائدين؟",
+  "dar": "إعادة الاستقرار: واش كاينين مساعدات ولا تدابير للمغاربة المقيمين بالخارج اللي راجعين؟",
+  "en": "Resettlement: are there aid schemes or measures for returning Moroccans residing abroad?"
+ },
+ "6118": {
+  "ar": "أعود بعد سنوات: هل ضاعت حقوقي لدى الصندوق الوطني للضمان الاجتماعي (CNSS)؟",
+  "dar": "راجع من بعد سنين: واش ضاعو الحقوق ديالي عند الصندوق الوطني للضمان الاجتماعي (CNSS)؟",
+  "en": "I am returning after years: have my CNSS rights been lost?"
+ },
+ "6119": {
+  "ar": "العودة النهائية والجمارك: ما هي الأخطاء التي يجب تجنبها؟",
+  "dar": "الرجوع النهائي والجمارك: شنو هي الأخطاء اللي خاصني نتجنب؟",
+  "en": "Definitive return and customs: what pitfalls should be avoided?"
+ },
+ "6120": {
+  "ar": "أريد العودة ثم المغادرة من جديد: كيف أحافظ على حقوقي من الجانبين؟",
+  "dar": "بغيت نرجع ومن بعد نمشي من جديد: كيفاش نحافظ على الحقوق ديالي من الجوج جهات؟",
+  "en": "I want to return and then leave again: how can I keep my rights on both sides?"
+ },
+ "6121": {
+  "ar": "الاعتقال في الخارج: ماذا تفعل القنصلية؟",
+  "dar": "الاعتقال في الخارج: شنو كتدير القنصلية؟",
+  "en": "Arrest abroad: what does the consulate do?"
+ },
+ "6122": {
+  "ar": "الاحتجاز في الخارج: ما هي الحقوق، وما هي المساعدة؟",
+  "dar": "الاحتجاز في الخارج: شنو هي الحقوق، وشنو هي المساعدة؟",
+  "en": "Detention abroad: what rights and what help?"
+ },
+ "6123": {
+  "ar": "الطرد من بلد الإقامة: هل يمكن للقنصلية التدخل؟",
+  "dar": "الطرد من بلد الإقامة: واش القنصلية تقدر تدخل؟",
+  "en": "Expulsion from the country of residence: can the consulate intervene?"
+ },
+ "6124": {
+  "ar": "ضحية جريمة في الخارج: من يساعدني؟",
+  "dar": "ضحية جريمة في الخارج: شكون يعاوني؟",
+  "en": "Victim of an offence abroad: who helps me?"
+ },
+ "6125": {
+  "ar": "نزاع مع المشغل في الخارج: ما هي وسائل الطعن؟",
+  "dar": "نزاع مع المشغل في الخارج: شنو هي وسائل الطعن؟",
+  "en": "Dispute with my employer abroad: what remedies are available?"
+ },
+ "6126": {
+  "ar": "وفاة مغربي مقيم بالخارج في الخارج: ترحيل الجثمان، ما هي الإجراءات؟",
+  "dar": "وفاة مغربي مقيم بالخارج في الخارج: ترحيل الجثمان، شنو هي الإجراءات؟",
+  "en": "Death of a Moroccan residing abroad while abroad: repatriation of the body, what steps?"
+ },
+ "6127": {
+  "ar": "أنا بدون وثائق في بلد إقامتي: هل يمكن للقنصلية مساعدتي؟",
+  "dar": "أنا بلا وراق في بلد الإقامة ديالي: واش القنصلية تقدر تعاوني؟",
+  "en": "I am undocumented in my country of residence: can the consulate help me?"
+ },
+ "6128": {
+  "ar": "تم حجز جواز سفري في الخارج: ماذا أفعل؟",
+  "dar": "تحجز جواز السفر ديالي في الخارج: شنو ندير؟",
+  "en": "My passport has been confiscated abroad: what should I do?"
+ },
+ "6129": {
+  "ar": "كارثة طبيعية أو حرب: إجلاء المغاربة المقيمين بالخارج؟",
+  "dar": "كارثة طبيعية ولا حرب: إجلاء المغاربة المقيمين بالخارج؟",
+  "en": "Natural disaster or war: evacuation of Moroccans residing abroad?"
+ },
+ "6130": {
+  "ar": "المساعدة القانونية في الخارج: هل توفر القنصلية محاميا؟",
+  "dar": "المساعدة القانونية في الخارج: واش القنصلية كتوفر محامي؟",
+  "en": "Legal aid abroad: does the consulate provide a lawyer?"
+ },
+ "6131": {
+  "ar": "الجنسية المزدوجة: هل يسمح بها المغرب؟",
+  "dar": "الجنسية المزدوجة: واش المغرب كيسمح بيها؟",
+  "en": "Dual nationality: does Morocco allow it?"
+ },
+ "6132": {
+  "ar": "طفلي المولود في الخارج له جنسيتان: ما هي الآثار؟",
+  "dar": "ولدي اللي تزاد في الخارج عندو جوج جنسيات: شنو هي الآثار؟",
+  "en": "My child born abroad has two nationalities: what are the effects?"
+ },
+ "6133": {
+  "ar": "اكتساب جنسية بلد الإقامة: هل أفقد الجنسية المغربية؟",
+  "dar": "ناخد جنسية بلد الإقامة: واش غادي نفقد الجنسية المغربية؟",
+  "en": "Acquiring the nationality of the country of residence: do I lose Moroccan nationality?"
+ },
+ "6134": {
+  "ar": "التخلي عن الجنسية المغربية: هل هو ممكن، وكيف؟",
+  "dar": "التخلي على الجنسية المغربية: واش ممكن، وكيفاش؟",
+  "en": "Renouncing Moroccan nationality: is it possible, and how?"
+ },
+ "6135": {
+  "ar": "الخدمة العسكرية: هل يجب على المغربي المقيم بالخارج أداؤها؟",
+  "dar": "الخدمة العسكرية: واش المغربي المقيم بالخارج خاصو يديرها؟",
+  "en": "Military service: must a Moroccan residing abroad do it?"
+ },
+ "6136": {
+  "ar": "تم استدعائي للخدمة العسكرية وأنا أعيش في الخارج؟",
+  "dar": "تعيط عليا للخدمة العسكرية وأنا ساكن في الخارج؟",
+  "en": "I have been called up for military service while living abroad?"
+ },
+ "6137": {
+  "ar": "الإحصاء العسكري من الخارج؟",
+  "dar": "شنو هو الإحصاء العسكري من الخارج؟",
+  "en": "Military census from abroad?"
+ },
+ "6138": {
+  "ar": "الجنسية المغربية عن طريق الزواج، من الخارج؟",
+  "dar": "شنو هي الجنسية المغربية عن طريق الزواج، من الخارج؟",
+  "en": "Moroccan nationality through marriage, from abroad?"
+ },
+ "6139": {
+  "ar": "انعدام الجنسية: هل طفلي معرض لأن لا تكون له أي جنسية؟",
+  "dar": "انعدام الجنسية: واش ولدي مهدد بلي ما تكون عندو حتى جنسية؟",
+  "en": "Statelessness: is my child at risk of having no nationality?"
+ },
+ "6140": {
+  "ar": "السفر بجوازي سفر: ما هي القواعد؟",
+  "dar": "السفر بجوج جوازات سفر: شنو هي القواعد؟",
+  "en": "Travelling with two passports: what are the rules?"
+ },
+ "6141": {
+  "ar": "الإقامة الجبائية: هل أنا مقيم جبائيا في المغرب أم في الخارج؟",
+  "dar": "الإقامة الجبائية: واش أنا مقيم جبائيا في المغرب ولا في الخارج؟",
+  "en": "Tax residence: am I a Moroccan or foreign tax resident?"
+ },
+ "6142": {
+  "ar": "اتفاقيات تفادي الازدواج الضريبي: كيف تحميني؟",
+  "dar": "اتفاقيات تفادي الازدواج الضريبي: كيفاش كتحميني؟",
+  "en": "Double taxation conventions: how do they protect me?"
+ },
+ "6143": {
+  "ar": "هل دخلي المكتسب في الخارج خاضع للضريبة في المغرب؟",
+  "dar": "واش الدخل ديالي اللي كسبتو في الخارج خاضع للضريبة في المغرب؟",
+  "en": "Is my income earned abroad taxable in Morocco?"
+ },
+ "6144": {
+  "ar": "الدخل ذو المصدر المغربي (الكراء، الفوائد) عندما نعيش في الخارج؟",
+  "dar": "الدخل اللي مصدرو مغربي (الكراء، الفوائد) ملي كنعيشو في الخارج؟",
+  "en": "Moroccan-source income (rent, interest) when living abroad?"
+ },
+ "6145": {
+  "ar": "هل يجب التصريح بالدخل في المغرب عندما نكون مغاربة مقيمين بالخارج؟",
+  "dar": "واش خاص التصريح بالدخل في المغرب ملي كنكونو مغاربة مقيمين بالخارج؟",
+  "en": "Must income be declared in Morocco when one is a Moroccan residing abroad?"
+ },
+ "6146": {
+  "ar": "الاقتطاع من المنبع على الأرباح والفوائد؟",
+  "dar": "شنو هو الاقتطاع من المنبع على الأرباح والفوائد؟",
+  "en": "Withholding tax on dividends and interest?"
+ },
+ "6147": {
+  "ar": "الإرث والجبايات بالنسبة للمغربي المقيم بالخارج؟",
+  "dar": "شنو هو الإرث والجبايات بالنسبة للمغربي المقيم بالخارج؟",
+  "en": "Succession and taxation for a Moroccan residing abroad?"
+ },
+ "6148": {
+  "ar": "الهبة لقريب في المغرب: ما هي الضرائب؟",
+  "dar": "الهبة لشي قريب في المغرب: شنو هي الضرائب؟",
+  "en": "Gift to a relative in Morocco: what taxes apply?"
+ },
+ "6149": {
+  "ar": "حساب بنكي في الخارج: هل يجب التصريح به في المغرب؟",
+  "dar": "حساب بنكي في الخارج: واش خاص التصريح بيه في المغرب؟",
+  "en": "Bank account abroad: must it be declared in Morocco?"
+ },
+ "6150": {
+  "ar": "التبادل التلقائي للمعلومات الجبائية: ما الذي يتغير؟",
+  "dar": "التبادل التلقائي للمعلومات الجبائية: شنو اللي كيتبدل؟",
+  "en": "Automatic exchange of tax information: what changes?"
+ },
+ "6151": {
+  "ar": "أعود إلى المغرب: متى تتغير وضعيتي الجبائية؟",
+  "dar": "راجع للمغرب: إمتى كتتبدل الوضعية الجبائية ديالي؟",
+  "en": "I am returning to Morocco: when does my tax situation change?"
+ },
+ "6152": {
+  "ar": "الأخطاء الجبائية الأكثر شيوعا لدى المغاربة المقيمين بالخارج؟",
+  "dar": "الأخطاء الجبائية اللي كتوقع بزاف عند المغاربة المقيمين بالخارج؟",
+  "en": "The most common tax pitfalls for Moroccans residing abroad?"
+ }
+}

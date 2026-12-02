@@ -1,0 +1,34 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Vérificateur : {{ question.intitule|truncatechars:60 }} | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero">
+<p class="section-kicker">Vérificateur de textes</p>
+<h1>Vérificateur de document avant signature</h1>
+<p>Le vérificateur ne donne ni pièce ni conclusion.</p>
+<p>Sujet : {{ question.intitule }} ({{ question.domaine.nom }}, Q{{ question.numero }}).</p>
+</section>
+<section class="content-card">
+<p>Pour chaque point de contrôle, dis s'il est contrôlé, à contrôler, ou sans objet pour ton dossier. Les points viennent de la réponse vérifiée du corpus, ils ne sont pas inventés. Le résultat sera la liste des points à contrôler.</p>
+{% if controles %}
+<form method="post" action="{% url 'parcours:detail_verificateur' question_id=question.id %}">
+{% csrf_token %}
+<ol class="checklist">
+{% for point in controles %}
+<li>
+<p>{{ point.texte }}</p>
+<p>
+<label><input type="radio" name="point_{{ point.cle }}" value="controle"> Contrôlé</label>
+<label><input type="radio" name="point_{{ point.cle }}" value="a_controler" checked> À contrôler</label>
+<label><input type="radio" name="point_{{ point.cle }}" value="sans_objet"> Sans objet</label>
+</p>
+</li>
+{% endfor %}
+</ol>
+<p><button type="submit">Voir mes points à contrôler</button></p>
+</form>
+{% else %}
+<p>Aucun point de contrôle dans la réponse vérifiée pour ce sujet.</p>
+{% endif %}
+<p>Fais vérifier par un avocat avant de signer.</p>
+</section>
+{% endblock %}

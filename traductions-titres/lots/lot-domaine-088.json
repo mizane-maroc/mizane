@@ -1,0 +1,592 @@
+{
+ "8853": {
+  "ar": "ما هي الأرض السلالية؟",
+  "dar": "شنو هي الأرض السلالية؟",
+  "en": "What is collective land (soulaliyate land)?"
+ },
+ "8854": {
+  "ar": "ما هو القانون 62-17 المتعلق بالأراضي السلالية؟",
+  "dar": "شنو هو القانون 62-17 ديال الأراضي السلالية؟",
+  "en": "What is Law 62-17 on collective lands?"
+ },
+ "8855": {
+  "ar": "من هو ذو الحق (ذوو الحقوق، اللوائح، التسجيل)؟",
+  "dar": "شكون هو ذو الحق (ذوي الحقوق، اللوائح، التسجيل)؟",
+  "en": "Who is a right holder (right holders, lists, registration)?"
+ },
+ "8856": {
+  "ar": "الوصي ومجلس الوصاية (الدور، القرارات)",
+  "dar": "الوصي ومجلس الوصاية (الدور والقرارات)",
+  "en": "The guardian and the guardianship council (role, decisions)"
+ },
+ "8857": {
+  "ar": "قسمة الأراضي السلالية (الشروط، المسطرة)",
+  "dar": "تقسيم الأراضي السلالية (الشروط والمسطرة)",
+  "en": "Sharing collective lands (conditions, procedure)"
+ },
+ "8858": {
+  "ar": "تفويت الأراضي السلالية وكراؤها",
+  "dar": "تفويت وكراء الأراضي السلالية",
+  "en": "Transfer and leasing of collective lands"
+ },
+ "8859": {
+  "ar": "النساء السلاليات والمساواة",
+  "dar": "العيالات السلاليات والمساواة",
+  "en": "Soulaliyate women and equality"
+ },
+ "8860": {
+  "ar": "الأراضي السلالية والتحفيظ",
+  "dar": "الأراضي السلالية والتحفيظ العقاري",
+  "en": "Collective lands and land registration"
+ },
+ "8861": {
+  "ar": "النزاعات بين ذوي الحقوق",
+  "dar": "النزاعات بين ذوي الحقوق",
+  "en": "Disputes between right holders"
+ },
+ "8862": {
+  "ar": "تسوية الوضعيات القديمة",
+  "dar": "تسوية الوضعيات القديمة",
+  "en": "Regularizing old situations"
+ },
+ "8863": {
+  "ar": "ماذا تفعل إذا أُقصيت من لائحة ذوي الحقوق؟",
+  "dar": "شنو تدير إلا تقصيتي من لائحة ذوي الحقوق؟",
+  "en": "What to do if you are excluded from the list of right holders?"
+ },
+ "8864": {
+  "ar": "ما هو الملك (الملكية الخاصة)؟",
+  "dar": "شنو هو الملك (الملكية الخاصة)؟",
+  "en": "What is melk (private property)?"
+ },
+ "8865": {
+  "ar": "ظهير 12 غشت 1913 المتعلق بالتحفيظ العقاري",
+  "dar": "ظهير 12 غشت 1913 ديال التحفيظ العقاري",
+  "en": "The Dahir of 12 August 1913 on land registration"
+ },
+ "8866": {
+  "ar": "القانون 39-08 (مدونة الحقوق العينية)",
+  "dar": "القانون 39-08 (مدونة الحقوق العينية)",
+  "en": "Law 39-08 (Code of Real Rights)"
+ },
+ "8867": {
+  "ar": "الرسم العقاري (كيفية الحصول عليه، مضمونه، قوته الإثباتية)",
+  "dar": "الرسم العقاري (كيفاش تاخدو، شنو فيه، وقوتو في الإثبات)",
+  "en": "The land title (how to obtain it, content, evidential force)"
+ },
+ "8868": {
+  "ar": "المحافظة العقارية (الدور، الإجراءات، شهادة الملكية)",
+  "dar": "المحافظة العقارية (الدور، الإجراءات وشهادة الملكية)",
+  "en": "The land registry (role, procedures, ownership certificate)"
+ },
+ "8869": {
+  "ar": "مطلب التحفيظ (المراحل، الآجال، التعرض)",
+  "dar": "مطلب التحفيظ (المراحل، الآجال والتعرض)",
+  "en": "The registration application (steps, time limits, opposition)"
+ },
+ "8870": {
+  "ar": "أجل 4 سنوات للطعن في رسم عقاري (المادة 2 من القانون 39-08)",
+  "dar": "أجل 4 سنين باش تطعن في رسم عقاري (المادة 2 من القانون 39-08)",
+  "en": "The 4 year time limit to challenge a title (Article 2 of Law 39-08)"
+ },
+ "8871": {
+  "ar": "إثبات الملكية بدون رسم عقاري (الشهود، العدول، الحيازة)",
+  "dar": "إثبات الملكية بلا رسم عقاري (الشهود، العدول والحيازة)",
+  "en": "Proving ownership without a title (witnesses, adouls, possession)"
+ },
+ "8872": {
+  "ar": "التحديد",
+  "dar": "التحديد ديال الحدود",
+  "en": "Boundary demarcation"
+ },
+ "8873": {
+  "ar": "الملكية المشتركة والشياع في الملك",
+  "dar": "الملكية المشتركة والشياع في الملك",
+  "en": "Co-ownership and indivision of melk property"
+ },
+ "8874": {
+  "ar": "ماذا تفعل عند ضياع الرسم العقاري؟",
+  "dar": "شنو تدير إلا ضاع ليك الرسم العقاري؟",
+  "en": "What to do if the land title is lost?"
+ },
+ "8875": {
+  "ar": "ما هو الحبس (الوقف)؟",
+  "dar": "شنو هو الحبس (الوقف)؟",
+  "en": "What is a habous (waqf)?"
+ },
+ "8876": {
+  "ar": "هل يوجد فعلا قانون 124-06 متعلق بالأحباس؟",
+  "dar": "واش كاين بالصح قانون 124-06 ديال الأحباس؟",
+  "en": "Does Law 124-06 on habous really exist?"
+ },
+ "8877": {
+  "ar": "من يدبر الأحباس: الوزارة، الناظر والنظارة؟",
+  "dar": "شكون كيدبر الأحباس: الوزارة، الناظر والنظارة؟",
+  "en": "Who administers habous: the ministry, the nadir and the nidara?"
+ },
+ "8878": {
+  "ar": "ما هي الأموال التي يمكن تحبيسها؟",
+  "dar": "شنو هي الأموال اللي يمكن تحبيسها؟",
+  "en": "What property can be made habous?"
+ },
+ "8879": {
+  "ar": "كيف تدبر أموال الأحباس: الكراء، الصيانة والمداخيل؟",
+  "dar": "كيفاش كتدبر أموال الأحباس: الكراء، الصيانة والمداخيل؟",
+  "en": "How are habous assets managed: leasing, maintenance and income?"
+ },
+ "8880": {
+  "ar": "هل يمكن شراء أو بيع مال حبسي؟",
+  "dar": "واش يمكن تشري ولا تبيع مال حبسي؟",
+  "en": "Can habous property be bought or sold?"
+ },
+ "8881": {
+  "ar": "ما الفرق بين الحبس العائلي والحبس العام والحبس المشترك؟",
+  "dar": "شنو الفرق بين الحبس العائلي والحبس العام والحبس المشترك؟",
+  "en": "What is the difference between family habous, public habous and mixed habous?"
+ },
+ "8882": {
+  "ar": "كيف ينتهي الحبس؟",
+  "dar": "كيفاش كيسالي الحبس؟",
+  "en": "How does a habous end?"
+ },
+ "8883": {
+  "ar": "في حالة نزاع حول مال حبسي، ما هي المحكمة المختصة؟",
+  "dar": "إلا كان نزاع على مال حبسي، شنو هي المحكمة المختصة؟",
+  "en": "In a dispute over habous property, which court has jurisdiction?"
+ },
+ "8884": {
+  "ar": "الأحباس والتركة: ماذا يحصل عليه الورثة؟",
+  "dar": "الأحباس والتركة: شنو كياخدو الورثة؟",
+  "en": "Habous and inheritance: what do the heirs receive?"
+ },
+ "8885": {
+  "ar": "ماذا تفعل إذا صُرح بأن مالا عائليا حبس؟",
+  "dar": "شنو تدير إلا تصرح بلي مال عائلي حبس؟",
+  "en": "What to do if family property is declared habous?"
+ },
+ "8886": {
+  "ar": "ما هو الملك الخاص للدولة (الأراضي المخزنية)؟",
+  "dar": "شنو هو الملك الخاص للدولة (الأراضي المخزنية)؟",
+  "en": "What is the State private domain (State lands)?"
+ },
+ "8887": {
+  "ar": "ما هو الملك العام؟",
+  "dar": "شنو هو الملك العام؟",
+  "en": "What is the public domain?"
+ },
+ "8888": {
+  "ar": "كيف تشتري أرضا مخزنية: التفويت، الشروط، المسطرة والثمن؟",
+  "dar": "كيفاش تشري أرض مخزنية: التفويت، الشروط، المسطرة والثمن؟",
+  "en": "How to buy State land: transfer, conditions, procedure and price?"
+ },
+ "8889": {
+  "ar": "كيف تكري أرضا مخزنية: العقد، المدة والإتاوة؟",
+  "dar": "كيفاش تكري أرض مخزنية: العقد، المدة والإتاوة؟",
+  "en": "How to lease State land: lease, duration and fee?"
+ },
+ "8890": {
+  "ar": "كيف تشغل الملك العام: الترخيص، الإتاوة والاحتلال بدون سند؟",
+  "dar": "كيفاش تشغل الملك العام: الترخيص، الإتاوة والاحتلال بلا سند؟",
+  "en": "How to occupy the public domain: authorization, fee and occupation without title?"
+ },
+ "8891": {
+  "ar": "الأراضي المخزنية الفلاحية: الاستصلاح، صوديا، صوجيطا والإصلاح؟",
+  "dar": "الأراضي المخزنية الفلاحية: الاستصلاح، صوديا، صوجيطا والإصلاح؟",
+  "en": "Agricultural State lands: development, SODEA, SOGETA and reform?"
+ },
+ "8892": {
+  "ar": "هل يمكن تسوية احتلال قديم للملك المخزني؟",
+  "dar": "واش يمكن تسوية احتلال قديم ديال الملك المخزني؟",
+  "en": "Can an old occupation of State land be regularized?"
+ },
+ "8893": {
+  "ar": "الغابة المخزنية: ما هو الممنوع وما هي حقوق الاستعمال؟",
+  "dar": "الغابة المخزنية: شنو الممنوع وشنو هي حقوق الاستعمال؟",
+  "en": "State forest: what is prohibited and what are the use rights?"
+ },
+ "8894": {
+  "ar": "الساحل والشواطئ: ماذا يقول الملك العام البحري؟",
+  "dar": "الساحل والشواطئ: شنو كيقول الملك العام البحري؟",
+  "en": "The coast and beaches: what does the maritime public domain say?"
+ },
+ "8895": {
+  "ar": "الأراضي المخزنية والجماعات الترابية: التحويل والتدبير؟",
+  "dar": "الأراضي المخزنية والجماعات الترابية: التحويل والتدبير؟",
+  "en": "State lands and local authorities: transfer and management?"
+ },
+ "8896": {
+  "ar": "ماذا تفعل في حالة الإفراغ من أرض مخزنية؟",
+  "dar": "شنو تدير إلا تعرضتي للإفراغ من أرض مخزنية؟",
+  "en": "What to do if evicted from State land?"
+ },
+ "8897": {
+  "ar": "ما هي المحكمة التي ترفع إليها الدعوى في نزاع عقاري؟",
+  "dar": "شنو هي المحكمة اللي ترفع ليها الدعوى في نزاع عقاري؟",
+  "en": "Which court should hear a land dispute?"
+ },
+ "8898": {
+  "ar": "كيف تثبت حقك في المادة العقارية؟",
+  "dar": "كيفاش تثبت حقك في المادة العقارية؟",
+  "en": "How to prove your right in land matters?"
+ },
+ "8899": {
+  "ar": "ما هو التقادم في المادة العقارية؟",
+  "dar": "شنو هو التقادم في المادة العقارية؟",
+  "en": "What is prescription in land matters?"
+ },
+ "8900": {
+  "ar": "كيف يجري التحديد وكيف تطعن في الحدود؟",
+  "dar": "كيفاش كيدار التحديد وكيفاش تطعن في الحدود؟",
+  "en": "How does boundary demarcation work and how can boundaries be challenged?"
+ },
+ "8901": {
+  "ar": "ماذا تفعل في حالة التعدي أو الاحتلال بدون حق؟",
+  "dar": "شنو تدير في حالة التعدي ولا الاحتلال بلا حق؟",
+  "en": "What to do in case of encroachment or occupation without right?"
+ },
+ "8902": {
+  "ar": "كيف تطالب بملكية أرض؟",
+  "dar": "كيفاش تطالب بملكية أرض؟",
+  "en": "How to claim ownership of land?"
+ },
+ "8903": {
+  "ar": "ماذا تفعل أمام رسم مزور أو تدليس عقاري؟",
+  "dar": "شنو تدير قدام رسم مزور ولا تدليس عقاري؟",
+  "en": "What to do faced with a false title or land fraud?"
+ },
+ "8904": {
+  "ar": "هل يمكن للوساطة والصلح حل نزاع عقاري؟",
+  "dar": "واش الوساطة والصلح يقدرو يحلو نزاع عقاري؟",
+  "en": "Can mediation and conciliation settle a land dispute?"
+ },
+ "8905": {
+  "ar": "كم تكلف دعوى عقارية وهل يمكن الحصول على المساعدة القضائية؟",
+  "dar": "شحال كتكلف دعوى عقارية وواش يمكن تاخد المساعدة القضائية؟",
+  "en": "How much does a land lawsuit cost and can legal aid be obtained?"
+ },
+ "8906": {
+  "ar": "كم تدوم دعوى عقارية؟",
+  "dar": "شحال كتدوم دعوى عقارية؟",
+  "en": "How long does a land lawsuit last?"
+ },
+ "8907": {
+  "ar": "كيف تنفذ حكما عقاريا؟",
+  "dar": "كيفاش تنفذ حكم عقاري؟",
+  "en": "How to enforce a land judgment?"
+ },
+ "8908": {
+  "ar": "ما هو نزع الملكية من أجل المنفعة العامة؟",
+  "dar": "شنو هو نزع الملكية على قبل المنفعة العامة؟",
+  "en": "What is expropriation for public utility?"
+ },
+ "8909": {
+  "ar": "ماذا يقول القانون 7-81 حول نزع الملكية؟",
+  "dar": "شنو كيقول القانون 7-81 على نزع الملكية؟",
+  "en": "What does Law 7-81 say about expropriation?"
+ },
+ "8910": {
+  "ar": "كيف تجري مسطرة نزع الملكية؟",
+  "dar": "كيفاش كتدوز مسطرة نزع الملكية؟",
+  "en": "How does the expropriation procedure work?"
+ },
+ "8911": {
+  "ar": "كيف يحسب التعويض في حالة نزع الملكية؟",
+  "dar": "كيفاش كيتحسب التعويض في حالة نزع الملكية؟",
+  "en": "How is compensation calculated in case of expropriation?"
+ },
+ "8912": {
+  "ar": "كيف تطعن في نزع الملكية؟",
+  "dar": "كيفاش تطعن في نزع الملكية؟",
+  "en": "How to challenge an expropriation?"
+ },
+ "8913": {
+  "ar": "ما هو نزع الملكية الجزئي والتجريد المؤقت من الحيازة؟",
+  "dar": "شنو هو نزع الملكية الجزئي والتجريد المؤقت من الحيازة؟",
+  "en": "What are partial expropriation and temporary dispossession?"
+ },
+ "8914": {
+  "ar": "ما هو الارتفاق؟",
+  "dar": "شنو هو الارتفاق؟",
+  "en": "What is an easement?"
+ },
+ "8915": {
+  "ar": "ما هو ارتفاق المرور؟",
+  "dar": "شنو هو ارتفاق المرور؟",
+  "en": "What is a right of way easement?"
+ },
+ "8916": {
+  "ar": "ما هو الاحتلال المؤقت من أجل الأشغال العمومية؟",
+  "dar": "شنو هو الاحتلال المؤقت على قبل الأشغال العمومية؟",
+  "en": "What is temporary occupation for public works?"
+ },
+ "8917": {
+  "ar": "ماذا يقع عندما تنزع مشاريع كبرى ملكية أراض سلالية؟",
+  "dar": "شنو كيوقع ملي مشاريع كبرى كتنزع ملكية أراضي سلالية؟",
+  "en": "What happens when major projects expropriate collective lands?"
+ },
+ "8918": {
+  "ar": "ماذا تفعل إذا لم يؤد تعويض نزع الملكية؟",
+  "dar": "شنو تدير إلا ما تخلصش تعويض نزع الملكية؟",
+  "en": "What to do if expropriation compensation is not paid?"
+ },
+ "8919": {
+  "ar": "كيف يتم إرث أرض في المغرب؟",
+  "dar": "كيفاش كيدوز إرث أرض في المغرب؟",
+  "en": "How does inheriting land work in Morocco?"
+ },
+ "8920": {
+  "ar": "ما هو الشياع في أرض، وما هي حقوق كل مالك على الشياع؟",
+  "dar": "شنو هو الشياع في أرض، وشنو هي حقوق كل مالك على الشياع؟",
+  "en": "What is indivision of land, and what are the rights of each co-owner?"
+ },
+ "8921": {
+  "ar": "كيف تخرج من الشياع في أرض: قسمة رضائية أو قسمة قضائية؟",
+  "dar": "كيفاش تخرج من الشياع في أرض: قسمة رضائية ولا قسمة قضائية؟",
+  "en": "How to end indivision of land: amicable or judicial partition?"
+ },
+ "8922": {
+  "ar": "كيف تقسم أرض فلاحية بين الورثة؟",
+  "dar": "كيفاش كتقسم أرض فلاحية بين الورثة؟",
+  "en": "How is agricultural land shared among heirs?"
+ },
+ "8923": {
+  "ar": "كيف تقسم أرض سلالية بين ورثة ذي حق؟",
+  "dar": "كيفاش كتقسم أرض سلالية بين ورثة ذو الحق؟",
+  "en": "How is collective land shared among the heirs of a right holder?"
+ },
+ "8924": {
+  "ar": "هل يمكن بيع الحصة المشاعة في أرض؟ ما قيمة حق الشفعة للشركاء على الشياع؟",
+  "dar": "واش يمكن تبيع حصتك المشاعة في أرض؟ شنو قيمة حق الشفعة ديال الشركاء على الشياع؟",
+  "en": "Can you sell your undivided share in land? What is the co-owners right of preemption worth?"
+ },
+ "8925": {
+  "ar": "ما هو حق الانتفاع وملكية الرقبة في أرض؟",
+  "dar": "شنو هو حق الانتفاع وملكية الرقبة في أرض؟",
+  "en": "What are usufruct and bare ownership of land?"
+ },
+ "8926": {
+  "ar": "الوصية والأرض: ماذا يمكن الإيصاء به، وما هي الحدود؟",
+  "dar": "الوصية والأرض: شنو يمكن توصي بيه، وشنو هي الحدود؟",
+  "en": "Wills and land: what can be bequeathed, and what are the limits?"
+ },
+ "8927": {
+  "ar": "كيف تسوى تركة مغربي مقيم بالخارج (MRE) بخصوص أرض في المغرب؟",
+  "dar": "كيفاش كتسوى تركة مغربي مقيم بالخارج (MRE) على أرض في المغرب؟",
+  "en": "How is the estate of a Moroccan living abroad (MRE) settled for land in Morocco?"
+ },
+ "8928": {
+  "ar": "ما هي المصاريف والرسوم المؤداة عن تركة عقارية في المغرب؟",
+  "dar": "شنو هي المصاريف والرسوم اللي كتخلص على تركة عقارية في المغرب؟",
+  "en": "What fees and duties are paid on a land inheritance in Morocco?"
+ },
+ "8929": {
+  "ar": "ماذا تفعل إذا رفض وارث قسمة أرض؟",
+  "dar": "شنو تدير إلا رفض وارث قسمة أرض؟",
+  "en": "What to do if an heir refuses partition of land?"
+ },
+ "8930": {
+  "ar": "ماذا يجب أن يتضمن عقد بيع أرض، وما هو الشكل الواجب له؟",
+  "dar": "شنو خاص يكون في عقد بيع أرض، وشنو هو الشكل اللي خاصو يكون بيه؟",
+  "en": "What must a land sale contract contain, and what form must it take?"
+ },
+ "8931": {
+  "ar": "الموثق أو العدول: من تختار لشراء أرض، وكم يكلف ذلك؟",
+  "dar": "الموثق ولا العدول: شكون تختار باش تشري أرض، وشحال كيكلف؟",
+  "en": "Notary or adoul: who to choose to buy land, and how much does it cost?"
+ },
+ "8932": {
+  "ar": "كيف تسجل بيع أرض، وماذا تفعل المحافظة العقارية؟",
+  "dar": "كيفاش تسجل بيع أرض، وشنو كتدير المحافظة العقارية؟",
+  "en": "How to register a land sale, and what does the land registry do?"
+ },
+ "8933": {
+  "ar": "ما هي الرسوم والضرائب المؤداة عن بيع أرض؟",
+  "dar": "شنو هي الرسوم والضرائب اللي كتخلص على بيع أرض؟",
+  "en": "What duties and taxes are paid on a land sale?"
+ },
+ "8934": {
+  "ar": "ما هي التحقيقات الواجب القيام بها قبل شراء أرض؟",
+  "dar": "شنو هي التحقيقات اللي خاص تدير قبل ما تشري أرض؟",
+  "en": "What checks should be made before buying land?"
+ },
+ "8935": {
+  "ar": "هل يمكن بيع أرض سلالية أو أرض حبسية؟",
+  "dar": "واش يمكن تبيع أرض سلالية ولا أرض حبسية؟",
+  "en": "Can collective land or habous land be sold?"
+ },
+ "8936": {
+  "ar": "هل يمكن لأجنبي شراء أرض فلاحية في المغرب؟",
+  "dar": "واش يقدر أجنبي يشري أرض فلاحية في المغرب؟",
+  "en": "Can a foreigner buy agricultural land in Morocco?"
+ },
+ "8937": {
+  "ar": "الوعد بالبيع والعربون: ماذا يقع إذا تراجع أحدهما؟",
+  "dar": "الوعد بالبيع والعربون: شنو كيوقع إلا تراجع واحد منهم؟",
+  "en": "Promise of sale and earnest money: what happens if one party withdraws?"
+ },
+ "8938": {
+  "ar": "هل يمكن إبطال بيع أرض بسبب عيب أو تدليس أو غبن؟",
+  "dar": "واش يمكن تبطل بيع أرض بسبب عيب ولا تدليس ولا غبن؟",
+  "en": "Can a land sale be annulled for defect, fraud or lesion?"
+ },
+ "8939": {
+  "ar": "كيف يتم البيع بالمزاد العلني لأرض؟",
+  "dar": "كيفاش كيدوز البيع بالمزاد العلني ديال أرض؟",
+  "en": "How does an auction sale of land work?"
+ },
+ "8940": {
+  "ar": "ماذا تفعل إذا لم يسلم البائع الأرض بعد البيع؟",
+  "dar": "شنو تدير إلا ما سلمش البائع الأرض بعد البيع؟",
+  "en": "What to do if the seller does not deliver the land after the sale?"
+ },
+ "8941": {
+  "ar": "ما هي التجزئة العقارية وكيف تحصل على رخصة التجزئة؟",
+  "dar": "شنو هي التجزئة العقارية وكيفاش تاخد رخصة التجزئة؟",
+  "en": "What is a subdivision and how to obtain a subdivision permit?"
+ },
+ "8942": {
+  "ar": "كيف تحصل على رخصة البناء على أرض؟",
+  "dar": "كيفاش تاخد رخصة البناء على أرض؟",
+  "en": "How to obtain a building permit on land?"
+ },
+ "8943": {
+  "ar": "كيف تغير تخصيص أرض فلاحية إلى حضري؟",
+  "dar": "كيفاش تبدل تخصيص أرض فلاحية لحضري؟",
+  "en": "How to change the designation of agricultural land to urban?"
+ },
+ "8944": {
+  "ar": "ما هو تصميم التهيئة والتقسيم إلى مناطق، وأين تطلع عليهما؟",
+  "dar": "شنو هو تصميم التهيئة والتقسيم لمناطق، وفين تطلع عليهم؟",
+  "en": "What are the development plan and zoning, and where can they be consulted?"
+ },
+ "8945": {
+  "ar": "ما هي المخاطر إذا بنيت بدون رخصة؟",
+  "dar": "شنو هي المخاطر إلا بنيتي بلا رخصة؟",
+  "en": "What are the risks of building without a permit?"
+ },
+ "8946": {
+  "ar": "ماذا يقول القانون 12-90 المتعلق بالتعمير والقانون 25-90 المتعلق بالتجزئات العقارية؟",
+  "dar": "شنو كيقول القانون 12-90 ديال التعمير والقانون 25-90 ديال التجزئات العقارية؟",
+  "en": "What do Law 12-90 on urban planning and Law 25-90 on subdivisions say?"
+ },
+ "8947": {
+  "ar": "كيف يتم هدم بناء غير قانوني، وما هي الطعون؟",
+  "dar": "كيفاش كيدوز هدم بناء غير قانوني، وشنو هي الطعون؟",
+  "en": "How does demolition of an illegal construction work, and what remedies exist?"
+ },
+ "8948": {
+  "ar": "ماذا يجب معرفته بخصوص أرض في منطقة شبه حضرية؟",
+  "dar": "شنو خاص تعرف على أرض في منطقة شبه حضرية؟",
+  "en": "What should you know about land in a peri-urban area?"
+ },
+ "8949": {
+  "ar": "ماذا تفعل بخصوص حي صفيحي وتسوية الوضعية العقارية لسكن هش؟",
+  "dar": "شنو تدير على قبل حي صفيحي وتسوية الوضعية العقارية ديال سكن هش؟",
+  "en": "What to do about a shantytown and land regularization of precarious housing?"
+ },
+ "8950": {
+  "ar": "ما هي رسوم التعمير الواجب أداؤها؟",
+  "dar": "شنو هي رسوم التعمير اللي خاص تخلص؟",
+  "en": "What urban planning taxes must be paid?"
+ },
+ "8951": {
+  "ar": "ماذا تفعل إذا رفضت الجماعة رخصة بناء؟",
+  "dar": "شنو تدير إلا رفضات الجماعة رخصة بناء؟",
+  "en": "What to do if the municipality refuses a building permit?"
+ },
+ "8952": {
+  "ar": "ما هو وضع أرض فلاحية، وكيف تستصلح أو تكرى؟",
+  "dar": "شنو هو وضع أرض فلاحية، وكيفاش تستصلح ولا تكرى؟",
+  "en": "What is the status of agricultural land, and how can it be developed or leased?"
+ },
+ "8953": {
+  "ar": "ماذا يمكن فعله بغابة خاصة، وما هي حقوق الاستعمال؟",
+  "dar": "شنو يمكن تدير بغابة خاصة، وشنو هي حقوق الاستعمال؟",
+  "en": "What can be done with a private forest, and what are the use rights?"
+ },
+ "8954": {
+  "ar": "ماذا يجب معرفته بخصوص أراضي المناطق القروية والدواوير؟",
+  "dar": "شنو خاص تعرف على أراضي المناطق القروية والدواوير؟",
+  "en": "What should you know about land in rural areas and douars?"
+ },
+ "8955": {
+  "ar": "ما هي حقوق النساء السلاليات في الأراضي السلالية؟",
+  "dar": "شنو هي حقوق العيالات السلاليات في الأراضي السلالية؟",
+  "en": "What are the rights of soulaliyate women to collective lands?"
+ },
+ "8956": {
+  "ar": "ماذا تفعل بخصوص أراضي قاصر أو شخص عديم الأهلية؟",
+  "dar": "شنو تدير على قبل أراضي قاصر ولا شخص عديم الأهلية؟",
+  "en": "What to do about land belonging to a minor or a person lacking capacity?"
+ },
+ "8957": {
+  "ar": "ماذا يمكن لجمعية أو تعاونية فلاحية أن تفعل بالأراضي؟",
+  "dar": "شنو تقدر تدير جمعية ولا تعاونية فلاحية بالأراضي؟",
+  "en": "What can an association or agricultural cooperative do with land?"
+ },
+ "8958": {
+  "ar": "هل يمكن رهن أرض للحصول على قرض، وماذا يقع في حالة الحجز؟",
+  "dar": "واش يمكن ترهن أرض باش تاخد قرض، وشنو كيوقع في حالة الحجز؟",
+  "en": "Can land be mortgaged to obtain credit, and what happens in case of seizure?"
+ },
+ "8959": {
+  "ar": "ماذا يقول قانون البيئة بخصوص أرض: المناطق المحمية والمقالع؟",
+  "dar": "شنو كيقول قانون البيئة على أرض: المناطق المحمية والمقالع؟",
+  "en": "What does environmental law say about land: protected areas and quarries?"
+ },
+ "8960": {
+  "ar": "ماذا يقع لأرض متأثرة بمشروع كبير: شمسي، ريحي، طريق سيار؟",
+  "dar": "شنو كيوقع لأرض متأثرة بمشروع كبير: شمسي، ريحي، أوتوروت؟",
+  "en": "What happens to land affected by a major project: solar, wind, motorway?"
+ },
+ "8961": {
+  "ar": "كيف يمكن لمغربي مقيم بالخارج تدبير أراضيه في المغرب عن بعد؟",
+  "dar": "كيفاش يقدر مغربي مقيم بالخارج يدبر أراضيه في المغرب عن بعد؟",
+  "en": "How can an MRE manage their land in Morocco remotely?"
+ },
+ "8962": {
+  "ar": "شراء أرض للاستثمار: ما هي المخاطر والنصائح العملية؟",
+  "dar": "شراء أرض للاستثمار: شنو هي المخاطر والنصائح العملية؟",
+  "en": "Buying land to invest: what are the risks and practical advice?"
+ },
+ "8963": {
+  "ar": "هل يجب أن تصبح الأرض السلالية ملكية خاصة فردية؟",
+  "dar": "واش خاص الأرض السلالية تولي ملكية خاصة فردية؟",
+  "en": "Should collective land become individual private property?"
+ },
+ "8964": {
+  "ar": "هل يجب أن تتقاسم النساء السلاليات بالتساوي مع الرجال؟",
+  "dar": "واش خاص العيالات السلاليات يتقاسمو بالتساوي مع الرجال؟",
+  "en": "Should soulaliyate women share equally with men?"
+ },
+ "8965": {
+  "ar": "هل يجب أن يبقى الحبس غير قابل للتفويت إلى الأبد؟",
+  "dar": "واش خاص الحبس يبقى غير قابل للتفويت للأبد؟",
+  "en": "Should habous remain inalienable forever?"
+ },
+ "8966": {
+  "ar": "هل يحمي التحفيظ العقاري المالك فعلا؟",
+  "dar": "واش التحفيظ العقاري كيحمي المالك بالصح؟",
+  "en": "Does land registration really protect the owner?"
+ },
+ "8967": {
+  "ar": "هل يعوض نزع الملكية تعويضا عادلا؟",
+  "dar": "واش نزع الملكية كيعوض تعويض عادل؟",
+  "en": "Does expropriation compensate fairly?"
+ },
+ "8968": {
+  "ar": "هل يجب منع الأجانب من شراء الأراضي الفلاحية؟",
+  "dar": "واش خاص منع الأجانب من شراء الأراضي الفلاحية؟",
+  "en": "Should foreigners be banned from buying agricultural land?"
+ },
+ "8969": {
+  "ar": "هل يجب تحرير البناء في المنطقة القروية؟",
+  "dar": "واش خاص تحرير البناء في المنطقة القروية؟",
+  "en": "Should building in rural areas be liberalized?"
+ },
+ "8970": {
+  "ar": "هل يجب أن تدبر الجماعات العقار أم الدولة؟",
+  "dar": "واش خاص الجماعات تدبر العقار ولا الدولة؟",
+  "en": "Should land be managed by municipalities or by the State?"
+ }
+}

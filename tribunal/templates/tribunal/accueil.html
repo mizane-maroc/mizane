@@ -1,0 +1,34 @@
+{% extends "parcours/base.html" %}
+{% block titre %}GPS tribunal - Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>GPS tribunal</h1></section>
+<p>Pour une situation donnee, le tribunal competent et son adresse.</p>
+<form method="get" action="{% url 'tribunal:resultat' %}">
+  <label for="nature">Nature du litige :</label>
+  <select id="nature" name="nature" required>
+    {% for code, libelle in natures %}
+    <option value="{{ code }}">{{ libelle }}</option>
+    {% endfor %}
+  </select>
+  <br>
+  <label for="montant">Montant du litige en DH (si pertinent) :</label>
+  <input id="montant" name="montant" type="number" min="0" step="1">
+  <br>
+  <label for="ville">Ville :</label>
+  <input id="ville" name="ville" type="text">
+  <br>
+  <button type="submit">Trouver le tribunal competent</button>
+</form>
+<h2>Tribunaux enregistres</h2>
+{% if tribunaux %}
+<ul>
+  {% for tribunal in tribunaux %}
+  <li>{{ tribunal }} : {{ tribunal.adresse_affichee }}</li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>Aucun tribunal enregistre pour le moment. Les adresses des tribunaux doivent etre fournies et verifiees avant le lancement.</p>
+{% endif %}
+<p><a href="{% url 'tribunal:liste_tribunaux' %}">Voir la liste des tribunaux enregistres</a></p>
+<p>{{ avertissement }}</p>
+{% endblock %}

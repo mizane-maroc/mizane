@@ -1,0 +1,592 @@
+{
+ "7669": {
+  "ar": "ما هو الطفل في وضعية خطر، ومن يمكنه التبليغ عنه؟",
+  "dar": "شنو هو الطفل اللي في خطر، وشكون يقدر يبلغ عليه؟",
+  "en": "What is a child in danger, and who can report it?"
+ },
+ "7670": {
+  "ar": "كيف يمكن التبليغ عن طفل في وضعية خطر (وكيل الملك، الشرطة، الجمعيات)؟",
+  "dar": "كيفاش يمكن التبليغ على طفل في خطر (وكيل الملك، الشرطة، الجمعيات)؟",
+  "en": "How can a child in danger be reported (King's prosecutor, police, associations)?"
+ },
+ "7671": {
+  "ar": "ماذا يفعل وكيل الملك عندما يتلقى تبليغا؟",
+  "dar": "شنو كيدير وكيل الملك ملي كيوصلو تبليغ؟",
+  "en": "What does the King's prosecutor do when he receives a report?"
+ },
+ "7672": {
+  "ar": "ما الذي يمكن أن يقرره قاضي الأحداث لحماية طفل؟",
+  "dar": "شنو يقدر يقرر قاضي الأحداث باش يحمي طفل؟",
+  "en": "What can the juvenile judge decide to protect a child?"
+ },
+ "7673": {
+  "ar": "إيداع الطفل: من يقرر، ولأي مدة، وأين؟",
+  "dar": "إيداع الطفل: شكون كيقرر، شحال المدة، وفين؟",
+  "en": "Placement of a child: who decides, for how long, and where?"
+ },
+ "7674": {
+  "ar": "هل يمكن الطعن في إيداع أو في تدبير للحماية؟",
+  "dar": "واش يمكن الطعن في الإيداع أو في تدبير ديال الحماية؟",
+  "en": "Can a placement or a protection measure be challenged?"
+ },
+ "7675": {
+  "ar": "هل يمكن الاستماع إلى الطفل من طرف القاضي؟ ومن أي سن؟",
+  "dar": "واش يقدر القاضي يسمع للطفل؟ ومن شحال من عمر؟",
+  "en": "Can the child be heard by the judge? From what age?"
+ },
+ "7676": {
+  "ar": "هل يمكن أن يفقد الوالدان حضانة طفلهما؟",
+  "dar": "واش يقدرو الوالدين يفقدو حضانة ولدهم؟",
+  "en": "Can parents lose custody of their child?"
+ },
+ "7677": {
+  "ar": "ماذا يحدث عندما يوجد طفل وحيدا في الشارع؟",
+  "dar": "شنو كيوقع ملي كيتلقى طفل بوحدو في الشارع؟",
+  "en": "What happens when a child is found alone in the street?"
+ },
+ "7678": {
+  "ar": "خلايا ووحدات حماية الطفولة: ما هي مهامها؟",
+  "dar": "خلايا ووحدات حماية الطفولة: شنو كيديرو؟",
+  "en": "Child protection cells and units: what do they do?"
+ },
+ "7679": {
+  "ar": "هل للطفل في وضعية خطر الحق في محام مجاني؟",
+  "dar": "واش الطفل اللي في خطر عندو الحق في محامي مجاني؟",
+  "en": "Does a child in danger have the right to a free lawyer?"
+ },
+ "7680": {
+  "ar": "ما هي إساءة معاملة الطفل، وما هي أشكالها؟",
+  "dar": "شنو هي إساءة معاملة الطفل، وشنو هي الأشكال ديالها؟",
+  "en": "What is child maltreatment, and what forms does it take?"
+ },
+ "7681": {
+  "ar": "العنف الجسدي ضد طفل: ما هي العقوبات؟",
+  "dar": "العنف الجسدي على طفل: شنو هي العقوبات؟",
+  "en": "Physical violence against a child: what are the penalties?"
+ },
+ "7682": {
+  "ar": "العنف الجنسي ضد قاصر: ما هي العقوبات؟",
+  "dar": "العنف الجنسي على قاصر: شنو هي العقوبات؟",
+  "en": "Sexual violence against a minor: what are the penalties?"
+ },
+ "7683": {
+  "ar": "التحرش والتحرش عبر الإنترنت ضد طفل: ماذا يقول القانون؟",
+  "dar": "التحرش والتحرش عبر الإنترنت على طفل: شنو كيقول القانون؟",
+  "en": "Harassment and cyberharassment of a child: what does the law say?"
+ },
+ "7684": {
+  "ar": "زنا المحارم: ماذا يقول القانون؟",
+  "dar": "زنا المحارم: شنو كيقول القانون؟",
+  "en": "Incest: what does the law say?"
+ },
+ "7685": {
+  "ar": "إهمال الطفل والتخلي عنه: ما هي العقوبات؟",
+  "dar": "إهمال الطفل والتخلي عليه: شنو هي العقوبات؟",
+  "en": "Neglect and abandonment of a child: what are the sanctions?"
+ },
+ "7686": {
+  "ar": "الاستغلال الجنسي للقاصرين ودعارة القاصرين: ما هي العقوبات؟",
+  "dar": "الاستغلال الجنسي للقاصرين ودعارة القاصرين: شنو هي العقوبات؟",
+  "en": "Sexual exploitation and prostitution of minors: what are the penalties?"
+ },
+ "7687": {
+  "ar": "الاتجار بالأطفال: ماذا يقول القانون 27-14؟",
+  "dar": "الاتجار بالأطفال: شنو كيقول القانون 27-14؟",
+  "en": "Trafficking in children: what does Law 27-14 say?"
+ },
+ "7688": {
+  "ar": "عدم التبليغ عن إساءة معاملة: هل يجب التبليغ؟",
+  "dar": "عدم التبليغ على إساءة معاملة: واش ضروري التبليغ؟",
+  "en": "Failure to report maltreatment: is reporting mandatory?"
+ },
+ "7689": {
+  "ar": "كيف يمكن حماية طفل ضحية أثناء المسطرة (الشهادة، إخفاء الهوية)؟",
+  "dar": "كيفاش يمكن حماية طفل ضحية أثناء المسطرة (الشهادة، إخفاء الهوية)؟",
+  "en": "How can a child victim be protected during the proceedings (testimony, anonymity)?"
+ },
+ "7690": {
+  "ar": "هل يمكن تعويض الطفل الضحية؟ وكيف؟",
+  "dar": "واش يمكن تعويض الطفل الضحية؟ وكيفاش؟",
+  "en": "Can a child victim receive compensation? How?"
+ },
+ "7691": {
+  "ar": "ما هي الكفالة، وما الفرق بينها وبين التبني؟",
+  "dar": "شنو هي الكفالة، وشنو الفرق بينها وبين التبني؟",
+  "en": "What is kafala, and how does it differ from adoption?"
+ },
+ "7692": {
+  "ar": "من يعتبر طفلا مهملا؟",
+  "dar": "شكون كيتعتبر طفل مهمل؟",
+  "en": "Who is considered an abandoned child?"
+ },
+ "7693": {
+  "ar": "كيف يصرح بأن طفل مهمل؟",
+  "dar": "كيفاش كيتصرح بأن طفل مهمل؟",
+  "en": "How is a child declared abandoned?"
+ },
+ "7694": {
+  "ar": "من يمكنه طلب كفالة طفل مهمل؟",
+  "dar": "شكون يقدر يطلب كفالة طفل مهمل؟",
+  "en": "Who can apply for kafala of an abandoned child?"
+ },
+ "7695": {
+  "ar": "ما هي شروط الحصول على الكفالة؟",
+  "dar": "شنو هي الشروط باش تاخد الكفالة؟",
+  "en": "What are the conditions for obtaining kafala?"
+ },
+ "7696": {
+  "ar": "ما هي مسطرة الحصول على الكفالة؟",
+  "dar": "شنو هي المسطرة باش تاخد الكفالة؟",
+  "en": "What is the procedure for obtaining kafala?"
+ },
+ "7697": {
+  "ar": "ما هي آثار الكفالة (الاسم، الحقوق، الإرث)؟",
+  "dar": "شنو هي آثار الكفالة (الاسم، الحقوق، الإرث)؟",
+  "en": "What are the effects of kafala (name, rights, succession)?"
+ },
+ "7698": {
+  "ar": "هل يمكن إلغاء الكفالة؟ وفي أي حالات؟",
+  "dar": "واش يمكن إلغاء الكفالة؟ وفي أي حالات؟",
+  "en": "Can kafala be revoked? In which cases?"
+ },
+ "7699": {
+  "ar": "الكفالة من طرف مغاربة مقيمين بالخارج: هل هي ممكنة؟",
+  "dar": "الكفالة من طرف مغاربة عايشين برا: واش ممكنة؟",
+  "en": "Kafala by Moroccans residing abroad: is it possible?"
+ },
+ "7700": {
+  "ar": "الكفالة من طرف هيئة أو جمعية: كيف تتم؟",
+  "dar": "الكفالة من طرف هيئة أو جمعية: كيفاش كتكون؟",
+  "en": "Kafala by an organization or association: how does it work?"
+ },
+ "7701": {
+  "ar": "ماذا يصبح الطفل المكفول عند بلوغه سن الرشد؟",
+  "dar": "شنو كيولي الطفل المكفول ملي كيوصل لسن الرشد؟",
+  "en": "What happens to a child in kafala when he reaches majority?"
+ },
+ "7702": {
+  "ar": "هل التبني مسموح به في المغرب؟",
+  "dar": "واش التبني مسموح بيه في المغرب؟",
+  "en": "Is adoption authorized in Morocco?"
+ },
+ "7703": {
+  "ar": "كيف يثبت النسب من جهة الأب؟",
+  "dar": "كيفاش كيثبت النسب من جهة الأب؟",
+  "en": "How is paternal filiation established?"
+ },
+ "7704": {
+  "ar": "النسب من جهة الأم: كيف يثبت؟",
+  "dar": "النسب من جهة الأم: كيفاش كيثبت؟",
+  "en": "Maternal filiation: how is it established?"
+ },
+ "7705": {
+  "ar": "الطفل المولود خارج الزواج: ما هي حقوقه (الاسم، الحالة المدنية، النسب)؟",
+  "dar": "الطفل اللي تزاد خارج الزواج: شنو هي حقوقو (الاسم، الحالة المدنية، النسب)؟",
+  "en": "A child born outside marriage: what rights (name, civil status, filiation)?"
+ },
+ "7706": {
+  "ar": "الاعتراف بطفل: كيف يتم؟",
+  "dar": "الاعتراف بطفل: كيفاش كيكون؟",
+  "en": "Recognition of a child: how does it work?"
+ },
+ "7707": {
+  "ar": "هل يمكن الطعن في النسب؟ وكيف؟",
+  "dar": "واش يمكن الطعن في النسب؟ وكيفاش؟",
+  "en": "Can filiation be contested? How?"
+ },
+ "7708": {
+  "ar": "الخبرة الجينية (ADN): متى يمكن طلبها؟",
+  "dar": "الخبرة الجينية (ADN): إمتى يمكن طلبها؟",
+  "en": "Genetic testing (DNA): when can it be requested?"
+ },
+ "7709": {
+  "ar": "التصريح بالولادة: الأجل، الوثائق، وماذا يجب فعله عند التأخر؟",
+  "dar": "التصريح بالولادة: الأجل، الوثائق، وشنو خاص يدير الواحد إلا تأخر؟",
+  "en": "Birth declaration: deadline, documents, and what to do in case of delay?"
+ },
+ "7710": {
+  "ar": "الطفل بدون وثائق الحالة المدنية: كيف يمكن تسوية وضعيته؟",
+  "dar": "الطفل اللي ما عندوش وثائق الحالة المدنية: كيفاش يمكن تسوية وضعيتو؟",
+  "en": "A child without civil status documents: how can his situation be regularized?"
+ },
+ "7711": {
+  "ar": "تغيير اسم الطفل أو اسمه الشخصي: هل هو ممكن؟",
+  "dar": "تغيير اسم الطفل أو الاسم الشخصي ديالو: واش ممكن؟",
+  "en": "Changing a child's surname or first name: is it possible?"
+ },
+ "7712": {
+  "ar": "الطفل المولود بالخارج من أبوين مغربيين: ما هو نسبه وحالته المدنية؟",
+  "dar": "الطفل اللي تزاد برا من والدين مغاربة: شنو هو نسبو وحالتو المدنية؟",
+  "en": "A child born abroad to Moroccan parents: what filiation and civil status?"
+ },
+ "7713": {
+  "ar": "من أي سن يمكن للطفل أن يعمل في المغرب؟",
+  "dar": "من شحال من عمر يقدر الطفل يخدم في المغرب؟",
+  "en": "From what age can a child work in Morocco?"
+ },
+ "7714": {
+  "ar": "ما هي الأعمال الممنوعة على القاصرين؟",
+  "dar": "شنو هي الخدمات الممنوعة على القاصرين؟",
+  "en": "Which work is prohibited for minors?"
+ },
+ "7715": {
+  "ar": "العمل الليلي للقاصرين: هل هو ممنوع؟",
+  "dar": "الخدمة بالليل للقاصرين: واش ممنوعة؟",
+  "en": "Night work for minors: is it prohibited?"
+ },
+ "7716": {
+  "ar": "العمل المنزلي للقاصرين: ماذا يقول القانون 19-12؟",
+  "dar": "الخدمة المنزلية للقاصرين: شنو كيقول القانون 19-12؟",
+  "en": "Domestic work by minors: what does Law 19-12 say?"
+ },
+ "7717": {
+  "ar": "عمل الأطفال في الفلاحة والصناعة التقليدية: ما هي القواعد؟",
+  "dar": "خدمة الأطفال في الفلاحة والصناعة التقليدية: شنو هي القواعد؟",
+  "en": "Child labor in agriculture and crafts: what are the rules?"
+ },
+ "7718": {
+  "ar": "الطفل الممثل أو العارض أو الفنان: ما هي التراخيص المطلوبة؟",
+  "dar": "الطفل الممثل أو العارض أو الفنان: شنو هي التراخيص المطلوبة؟",
+  "en": "A child actor, model or artist: what authorizations are required?"
+ },
+ "7719": {
+  "ar": "التدرج المهني للقاصرين: ما هي القواعد؟",
+  "dar": "التدرج المهني للقاصرين: شنو هي القواعد؟",
+  "en": "Apprenticeship for minors: what are the rules?"
+ },
+ "7720": {
+  "ar": "ما هي العقوبات ضد المشغل الذي يشغل طفلا بطريقة غير قانونية؟",
+  "dar": "شنو هي العقوبات ضد المشغل اللي كيخدم طفل بطريقة غير قانونية؟",
+  "en": "What are the sanctions against an employer who illegally employs a child?"
+ },
+ "7721": {
+  "ar": "كيف يمكن التبليغ عن حالة عمل غير قانوني لطفل؟",
+  "dar": "كيفاش يمكن التبليغ على حالة خدمة غير قانونية ديال طفل؟",
+  "en": "How can a case of illegal child labor be reported?"
+ },
+ "7722": {
+  "ar": "هل للطفل الذي يعمل الحق في أجر وفي حماية اجتماعية؟",
+  "dar": "واش الطفل اللي كيخدم عندو الحق في أجر وفي حماية اجتماعية؟",
+  "en": "Does a working child have the right to pay and social protection?"
+ },
+ "7723": {
+  "ar": "عمل الأطفال في الشارع (التسول، البيع): ماذا يقول القانون؟",
+  "dar": "خدمة الأطفال في الشارع (التسول، البيع): شنو كيقول القانون؟",
+  "en": "Child labor in the street (begging, selling): what does the law say?"
+ },
+ "7724": {
+  "ar": "هل المدرسة إجبارية في المغرب؟ ومن أي سن إلى أي سن؟",
+  "dar": "واش المدرسة إجبارية في المغرب؟ ومن شحال لشحال من عمر؟",
+  "en": "Is school compulsory in Morocco? From what age to what age?"
+ },
+ "7725": {
+  "ar": "ما هي مخاطر عدم تمدرس طفل على الوالد؟",
+  "dar": "شنو يقدر يوقع للوالد إلا ما دخلش ولدو للمدرسة؟",
+  "en": "What does a parent risk if he does not send his child to school?"
+ },
+ "7726": {
+  "ar": "كيف يمكن تسجيل طفل في المدرسة العمومية؟",
+  "dar": "كيفاش يمكن تسجيل طفل في المدرسة العمومية؟",
+  "en": "How can a child be enrolled in a public school?"
+ },
+ "7727": {
+  "ar": "ماذا يجب فعله إذا رفضت المدرسة تسجيل طفل؟",
+  "dar": "شنو خاص يدير الواحد إلا رفضات المدرسة تسجل طفل؟",
+  "en": "What should be done if the school refuses to enroll a child?"
+ },
+ "7728": {
+  "ar": "الهدر المدرسي: ما هي المساعدات والمساطر؟",
+  "dar": "الهدر المدرسي: شنو هي المساعدات والمساطر؟",
+  "en": "School dropout: what support and procedures are available?"
+ },
+ "7729": {
+  "ar": "هل يمكن طرد طفل من المدرسة؟ وفي أي حالات؟",
+  "dar": "واش يمكن طرد طفل من المدرسة؟ وفي أي حالات؟",
+  "en": "Can a child be expelled from school? In which cases?"
+ },
+ "7730": {
+  "ar": "التكرار والانتقال: ما هي القواعد؟",
+  "dar": "التكرار والانتقال: شنو هي القواعد؟",
+  "en": "Repeating a year and moving up: what are the rules?"
+ },
+ "7731": {
+  "ar": "مصاريف التمدرس في القطاع الخاص: ما هي القواعد؟",
+  "dar": "مصاريف التمدرس في القطاع الخاص: شنو هي القواعد؟",
+  "en": "School fees in the private sector: what are the rules?"
+ },
+ "7732": {
+  "ar": "المنح والمساعدات على التمدرس: من له الحق فيها؟",
+  "dar": "المنح والمساعدات على التمدرس: شكون عندو الحق فيها؟",
+  "en": "Scholarships and schooling support: who is entitled to them?"
+ },
+ "7733": {
+  "ar": "التعليم المنزلي: هل هو مسموح به؟",
+  "dar": "التعليم في الدار: واش مسموح بيه؟",
+  "en": "Home schooling: is it authorized?"
+ },
+ "7734": {
+  "ar": "هل يمكن للطفل بدون وثائق الذهاب إلى المدرسة؟",
+  "dar": "واش الطفل اللي ما عندوش الوثائق يقدر يمشي للمدرسة؟",
+  "en": "Can a child without documents go to school?"
+ },
+ "7735": {
+  "ar": "تلقيح الأطفال: هل هو إجباري؟",
+  "dar": "تلقيح الأطفال: واش إجباري؟",
+  "en": "Child vaccination: is it compulsory?"
+ },
+ "7736": {
+  "ar": "العلاج المجاني للأطفال: من له الحق فيه؟",
+  "dar": "العلاج المجاني للأطفال: شكون عندو الحق فيه؟",
+  "en": "Free healthcare for children: who is entitled to it?"
+ },
+ "7737": {
+  "ar": "التغطية الصحية للأطفال (AMO، AMO TADAMON): كيف تعمل؟",
+  "dar": "التغطية الصحية للأطفال (AMO، AMO TADAMON): كيفاش كتخدم؟",
+  "en": "Health coverage for children (AMO, AMO TADAMON): how does it work?"
+ },
+ "7738": {
+  "ar": "من يقرر علاج الطفل (موافقة الوالدين)؟",
+  "dar": "شكون كيقرر علاج الطفل (موافقة الوالدين)؟",
+  "en": "Who decides on a child's healthcare (parental consent)?"
+ },
+ "7739": {
+  "ar": "هل يمكن للطفل استشارة طبيب وحده؟",
+  "dar": "واش يقدر الطفل يمشي عند الطبيب بوحدو؟",
+  "en": "Can a child see a doctor alone?"
+ },
+ "7740": {
+  "ar": "الصحة النفسية للأطفال: ما هي الحقوق والخدمات؟",
+  "dar": "الصحة النفسية للأطفال: شنو هي الحقوق والخدمات؟",
+  "en": "Children's mental health: what rights and services are there?"
+ },
+ "7741": {
+  "ar": "الطفل المريض في المدرسة: ما هي الحقوق (الغياب، التكييفات)؟",
+  "dar": "الطفل المريض في المدرسة: شنو هي الحقوق (الغياب، التكييفات)؟",
+  "en": "A sick child at school: what rights (absence, adjustments)?"
+ },
+ "7742": {
+  "ar": "حماية الطفل من المخدرات والكحول: ماذا يقول القانون؟",
+  "dar": "حماية الطفل من المخدرات والكحول: شنو كيقول القانون؟",
+  "en": "Protection of children against drugs and alcohol: what does the law say?"
+ },
+ "7743": {
+  "ar": "الطفل ضحية حادثة: من يدفع مصاريف العلاج؟",
+  "dar": "الطفل ضحية حادثة: شكون كيخلص مصاريف العلاج؟",
+  "en": "A child victim of an accident: who pays for healthcare?"
+ },
+ "7744": {
+  "ar": "الشهادة الطبية لطفل ضحية عنف: كيف يمكن الحصول عليها؟",
+  "dar": "الشهادة الطبية لطفل ضحية عنف: كيفاش يمكن تاخدها؟",
+  "en": "Medical certificate for a child victim of violence: how can it be obtained?"
+ },
+ "7745": {
+  "ar": "الطفل في وضعية إعاقة والصحة: ما هي الحقوق الخاصة؟",
+  "dar": "الطفل في وضعية إعاقة والصحة: شنو هي الحقوق الخاصة؟",
+  "en": "A child with a disability and health: what specific rights?"
+ },
+ "7746": {
+  "ar": "ما هي حقوق طفل في وضعية إعاقة؟",
+  "dar": "شنو هي حقوق طفل في وضعية إعاقة؟",
+  "en": "What are the rights of a child with a disability?"
+ },
+ "7747": {
+  "ar": "بطاقة الشخص في وضعية إعاقة للطفل: كيف يمكن الحصول عليها؟",
+  "dar": "بطاقة الشخص في وضعية إعاقة للطفل: كيفاش يمكن تاخدها؟",
+  "en": "Disability card for a child: how can it be obtained?"
+ },
+ "7748": {
+  "ar": "تمدرس طفل في وضعية إعاقة: ما هي الحقوق؟",
+  "dar": "تمدرس طفل في وضعية إعاقة: شنو هي الحقوق؟",
+  "en": "Schooling of a child with a disability: what are the rights?"
+ },
+ "7749": {
+  "ar": "المرافق المدرسي: هل يوجد نظام خاص به؟",
+  "dar": "المرافق المدرسي: واش كاين نظام خاص بيه؟",
+  "en": "School support assistant: does a status exist?"
+ },
+ "7750": {
+  "ar": "تكييفات الامتحانات لطفل في وضعية إعاقة: كيف يمكن الحصول عليها؟",
+  "dar": "تكييفات الامتحانات لطفل في وضعية إعاقة: كيفاش يمكن تاخدها؟",
+  "en": "Exam adjustments for a child with a disability: how can they be obtained?"
+ },
+ "7751": {
+  "ar": "المساعدات المالية لطفل في وضعية إعاقة: ما هي؟",
+  "dar": "المساعدات المالية لطفل في وضعية إعاقة: شنو هي؟",
+  "en": "Financial support for a child with a disability: what is available?"
+ },
+ "7752": {
+  "ar": "المؤسسات المتخصصة للأطفال في وضعية إعاقة: كيف يمكن الولوج إليها؟",
+  "dar": "المؤسسات المتخصصة للأطفال في وضعية إعاقة: كيفاش يمكن الدخول ليها؟",
+  "en": "Specialized institutions for children with disabilities: how can they be accessed?"
+ },
+ "7753": {
+  "ar": "الطفل في وضعية إعاقة والتكوين المهني: ما هي الحقوق؟",
+  "dar": "الطفل في وضعية إعاقة والتكوين المهني: شنو هي الحقوق؟",
+  "en": "A child with a disability and vocational training: what are the rights?"
+ },
+ "7754": {
+  "ar": "حماية الطفل في وضعية إعاقة من إساءة المعاملة: ما هي التدابير؟",
+  "dar": "حماية الطفل في وضعية إعاقة من إساءة المعاملة: شنو هي التدابير؟",
+  "en": "Protection of a child with a disability against maltreatment: what measures?"
+ },
+ "7755": {
+  "ar": "الطفل في وضعية إعاقة الذي أصبح راشدا: ماذا تصبح حقوقه؟",
+  "dar": "الطفل في وضعية إعاقة اللي ولى راشد: شنو كتولي حقوقو؟",
+  "en": "A child with a disability who becomes an adult: what happens to his rights?"
+ },
+ "7756": {
+  "ar": "جمعيات آباء الأطفال في وضعية إعاقة: ما هو دورها؟",
+  "dar": "جمعيات آباء الأطفال في وضعية إعاقة: شنو هو الدور ديالها؟",
+  "en": "Associations of parents of children with disabilities: what is their role?"
+ },
+ "7757": {
+  "ar": "هل يمكن لطفل أجنبي الذهاب إلى المدرسة في المغرب؟",
+  "dar": "واش يقدر طفل أجنبي يمشي للمدرسة في المغرب؟",
+  "en": "Can a foreign child go to school in Morocco?"
+ },
+ "7758": {
+  "ar": "الطفل المولود في المغرب من أبوين أجنبيين: ما هي وضعيته؟",
+  "dar": "الطفل اللي تزاد في المغرب من والدين أجانب: شنو هي وضعيتو؟",
+  "en": "A child born in Morocco to foreign parents: what is his status?"
+ },
+ "7759": {
+  "ar": "الطفل الأجنبي في وضعية غير قانونية: ما هي حقوقه؟",
+  "dar": "الطفل الأجنبي في وضعية غير قانونية: شنو هي حقوقو؟",
+  "en": "A foreign child in an irregular situation: what are his rights?"
+ },
+ "7760": {
+  "ar": "الطفل اللاجئ أو طالب اللجوء: ما هي الحماية؟",
+  "dar": "الطفل اللاجئ أو طالب اللجوء: شنو هي الحماية؟",
+  "en": "A refugee child or asylum seeker: what protection applies?"
+ },
+ "7761": {
+  "ar": "الطفل الأجنبي غير المرافق: من يتكفل به؟",
+  "dar": "الطفل الأجنبي اللي بوحدو: شكون كيتكفل بيه؟",
+  "en": "An unaccompanied foreign child: who takes care of him?"
+ },
+ "7762": {
+  "ar": "هل يمكن للطفل الأجنبي الحصول على سند إقامة؟",
+  "dar": "واش يقدر الطفل الأجنبي ياخد سند إقامة؟",
+  "en": "Can a foreign child obtain a residence permit?"
+ },
+ "7763": {
+  "ar": "طرد طفل أجنبي: هل هو ممكن؟",
+  "dar": "طرد طفل أجنبي: واش ممكن؟",
+  "en": "Expulsion of a foreign child: is it possible?"
+ },
+ "7764": {
+  "ar": "طفل الزوجين المختلطين: ما هي جنسيته؟",
+  "dar": "طفل الزوجين المختلطين: شنو هي جنسيتو؟",
+  "en": "Child of a mixed couple: what nationality?"
+ },
+ "7765": {
+  "ar": "الطفل المغربي المولود بالخارج الذي يعود إلى المغرب: ما هي حقوقه؟",
+  "dar": "الطفل المغربي اللي تزاد برا ورجع للمغرب: شنو هي حقوقو؟",
+  "en": "A Moroccan child born abroad who returns to Morocco: what are his rights?"
+ },
+ "7766": {
+  "ar": "الطفل الأجنبي ضحية عنف في المغرب: ما هي الحماية؟",
+  "dar": "الطفل الأجنبي ضحية عنف في المغرب: شنو هي الحماية؟",
+  "en": "A foreign child victim of violence in Morocco: what protection applies?"
+ },
+ "7767": {
+  "ar": "التبني الدولي والكفالة عبر الحدود: ماذا يقول القانون المغربي؟",
+  "dar": "التبني الدولي والكفالة عبر الحدود: شنو كيقول القانون المغربي؟",
+  "en": "International adoption and cross-border kafala: what does Moroccan law say?"
+ },
+ "7768": {
+  "ar": "أطفال الشارع: ما هي الرعاية؟",
+  "dar": "أطفال الشارع: شنو هي الرعاية؟",
+  "en": "Street children: what care is provided?"
+ },
+ "7769": {
+  "ar": "الأطفال المودعون في مؤسسة: ما هي الحقوق والمراقبة؟",
+  "dar": "الأطفال اللي محطوطين في مؤسسة: شنو هي الحقوق والمراقبة؟",
+  "en": "Children placed in an institution: what rights and controls apply?"
+ },
+ "7770": {
+  "ar": "الطفل والعدالة الجنائية: ماذا يحدث عندما يرتكب قاصر جريمة؟",
+  "dar": "الطفل والعدالة الجنائية: شنو كيوقع ملي كيدير قاصر جريمة؟",
+  "en": "Children and criminal justice: what happens when a minor commits an offense?"
+ },
+ "7771": {
+  "ar": "الطفل الشاهد على جريمة: كيف يتم الاستماع إليه؟",
+  "dar": "الطفل الشاهد على جريمة: كيفاش كيتم الاستماع ليه؟",
+  "en": "A child witness to an offense: how is he heard?"
+ },
+ "7772": {
+  "ar": "الأطفال في وسائل الإعلام: ما هي الحمايات (الصورة، الحياة الخاصة)؟",
+  "dar": "الأطفال في وسائل الإعلام: شنو هي الحمايات (الصورة، الحياة الخاصة)؟",
+  "en": "Children in the media: what protections apply (image, privacy)?"
+ },
+ "7773": {
+  "ar": "الأطفال ومواقع التواصل الاجتماعي: ما هي القواعد؟",
+  "dar": "الأطفال ومواقع التواصل الاجتماعي: شنو هي القواعد؟",
+  "en": "Children and social media: what are the rules?"
+ },
+ "7774": {
+  "ar": "زواج القاصرين: هل ما زال ممكنا؟",
+  "dar": "زواج القاصرين: واش مازال ممكن؟",
+  "en": "Marriage of minors: is it still possible?"
+ },
+ "7775": {
+  "ar": "الطفل والدين: ما هي الحقوق (الاختيار، الإعفاء من الدروس)؟",
+  "dar": "الطفل والدين: شنو هي الحقوق (الاختيار، الإعفاء من الدروس)؟",
+  "en": "Children and religion: what rights apply (choice, exemption from classes)?"
+ },
+ "7776": {
+  "ar": "الطفل اليتيم: من يعتني به (الوصاية، الكفالة، المساعدة)؟",
+  "dar": "الطفل اليتيم: شكون كيعتني بيه (الوصاية، الكفالة، المساعدة)؟",
+  "en": "An orphan child: who cares for him (guardianship, kafala, support)?"
+ },
+ "7777": {
+  "ar": "الطفل والإرث: ما هي الحقوق؟",
+  "dar": "الطفل والإرث: شنو هي الحقوق؟",
+  "en": "Children and inheritance: what are the rights?"
+ },
+ "7778": {
+  "ar": "أين يمكن إيجاد مساعدة لطفل في وضعية خطر (الأرقام، الجمعيات، الإدارات)؟",
+  "dar": "فين يمكن تلقى مساعدة لطفل في خطر (الأرقام، الجمعيات، الإدارات)؟",
+  "en": "Where can help be found for a child in danger (numbers, associations, administrations)?"
+ },
+ "7779": {
+  "ar": "هل يجب منع كل عقاب جسدي، حتى في المنزل؟",
+  "dar": "واش خاص يتمنع كل عقاب جسدي، حتى في الدار؟",
+  "en": "Should all corporal punishment be banned, including at home?"
+ },
+ "7780": {
+  "ar": "هل يجب أن تعطي الكفالة حقوقا في الإرث؟",
+  "dar": "واش خاص الكفالة تعطي حقوق في الإرث؟",
+  "en": "Should kafala give succession rights?"
+ },
+ "7781": {
+  "ar": "هل يجب رفع منع التبني؟",
+  "dar": "واش خاص يترفع منع التبني؟",
+  "en": "Should the ban on adoption be lifted?"
+ },
+ "7782": {
+  "ar": "سن زواج القاصرين: هل يجب حذف كل استثناء؟",
+  "dar": "سن زواج القاصرين: واش خاص يتحذف كل استثناء؟",
+  "en": "Age of marriage for minors: should every exemption be removed?"
+ },
+ "7783": {
+  "ar": "هل يجب الاستماع إلى الطفل في كل القرارات التي تخصه؟",
+  "dar": "واش خاص يتسمع للطفل في كل القرارات اللي كتخصو؟",
+  "en": "Should the child be heard in all decisions concerning him?"
+ },
+ "7784": {
+  "ar": "هل يجب وضع قانون إطار موحد لحماية الطفولة؟",
+  "dar": "واش خاص قانون إطار موحد لحماية الطفولة؟",
+  "en": "Is a single framework law on child protection needed?"
+ },
+ "7785": {
+  "ar": "عمل الأطفال: هل يجب منع كل عمل قبل 18 سنة؟",
+  "dar": "خدمة الأطفال: واش خاص يتمنع كل خدمة قبل 18 سنة؟",
+  "en": "Child labor: should all work before age 18 be banned?"
+ },
+ "7786": {
+  "ar": "هل يجب إحداث مدافع عن الأطفال في المغرب؟",
+  "dar": "واش خاص مدافع عن الأطفال في المغرب؟",
+  "en": "Is a Children's Defender needed in Morocco?"
+ }
+}

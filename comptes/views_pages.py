@@ -1,0 +1,391 @@
+"""Pages HTML des comptes : inscription, connexion, profil."""
+import json
+
+from django.contrib import messages
+from django.contrib.auth import login, logout
+from django.shortcuts import redirect, render
+from django.urls import reverse
+
+from communs.constantes import SPECIALITES
+from comptes import views as vues_api
+
+
+def _appeler_api(request, fonction, donnees):
+    ancien_body = getattr(request, "_body", None)
+    ancien_content_type = request.content_type
+    request._body = json.dumps(donnees).encode("utf-8")
+    request.content_type = "application/json"
+    try:
+        reponse = fonction(request)
+    finally:
+        request._body = ancien_body
+        request.content_type = ancien_content_type
+    try:
+        contenu = json.loads(reponse.content.decode("utf-8"))
+    except (ValueError, UnicodeDecodeError):
+        contenu = {}
+    return reponse, contenu
+
+
+def _erreurs_texte(contenu):
+    erreurs = contenu.get("erreurs") or {}
+    lignes = []
+    for champ, message in erreurs.items():
+        if isinstance(message, list):
+            message = " ".join(str(item) for item in message)
+        lignes.append(f"{champ} : {message}")
+    if contenu.get("detail"):
+        lignes.append(str(contenu["detail"]))
+    return lignes
+
+
+def page_inscription(request):
+    erreurs = []
+    valeurs = {}
+    if request.method == "POST":
+        valeurs = request.POST
+        donnees = {
+            "email": request.POST.get("email") or "",
+            "mot_de_passe": request.POST.get("mot_de_passe") or "",
+            "role": request.POST.get("role") or "citoyen",
+            "nom_complet": request.POST.get("nom_complet") or "",
+            "telephone": request.POST.get("telephone") or "",
+            "ville": request.POST.get("ville") or "",
+            "pays_residence": request.POST.get("pays_residence") or "Maroc",
+            "est_mre": request.POST.get("est_mre") == "1",
+            "barreau": request.POST.get("barreau") or "",
+            "annees_barreau": request.POST.get("annees_barreau") or "",
+            "taille_cabinet": request.POST.get("taille_cabinet") or "",
+            "palier": request.POST.get("palier") or "1",
+            "specialites": request.POST.getlist("specialites"),
+            "langue_preferee": request.POST.get("langue_preferee") or "fr",
+        }
+        reponse, contenu = _appeler_api(request, vues_api.inscription, donnees)
+        if reponse.status_code == 201:
+            from comptes.models import Utilisateur
+
+            utilisateur = Utilisateur.objects.filter(
+                email=donnees["email"]
+            ).first()
+            if utilisateur is not None:
+                from django.conf import settings
+
+                login(
+                    request,
+                    utilisateur,
+                    backend=settings.AUTHENTICATION_BACKENDS[0],
+                )
+                messages.success(
+                    request,
+                    "Compte créé. Tu es connecté, bienvenue sur Mizane.",
+                )
+                return redirect("comptes:page_profil")
+            messages.success(
+                request,
+                "Compte créé. Connecte-toi avec ton courriel et ton mot de passe.",
+            )
+            return redirect("comptes:page_connexion")
+        erreurs = _erreurs_texte(contenu)
+    valeurs = dict(valeurs)
+    if request.method != "POST":
+        if request.GET.get("role") in ("avocat", "citoyen"):
+            valeurs["role"] = request.GET["role"]
+        if request.GET.get("palier") in ("1", "2", "3"):
+            valeurs["palier"] = request.GET["palier"]
+        if request.GET.get("mre") == "1":
+            valeurs["est_mre"] = "1"
+    return render(
+        request,
+        "comptes/inscription.html",
+        {"erreurs": erreurs, "valeurs": valeurs, "specialites": SPECIALITES},
+    )
+
+
+def page_connexion(request):
+    erreurs = []
+    if request.method == "POST":
+        donnees = {
+            "identifiant": request.POST.get("identifiant") or "",
+            "mot_de_passe": request.POST.get("mot_de_passe") or "",
+        }
+        reponse, contenu = _appeler_api(request, vues_api.connexion, donnees)
+        if reponse.status_code == 200:
+            suivant = request.POST.get("next") or request.GET.get("next") or ""
+            if suivant.startswith("/"):
+                return redirect(suivant)
+            return redirect("comptes:page_profil")
+        if reponse.status_code == 202:
+            if contenu.get("configuration_requise"):
+                return redirect("comptes:double_authentification_configurer")
+            erreurs = ["Code de double authentification requis. Configure ou vérifie ton code pour terminer."]
+        else:
+            erreurs = _erreurs_texte(contenu)
+    return render(
+        request,
+        "comptes/connexion.html",
+        {"erreurs": erreurs, "next": request.GET.get("next") or ""},
+    )
+
+
+def _espace_avocat(utilisateur):
+    avocat = getattr(utilisateur, "profil_avocat", None)
+    if avocat is None:
+        return None
+    palier = avocat.palier or 1
+    credits_bourse = {1: 10, 2: 30, 3: 100}.get(palier, 10)
+    fonctionnalites = [
+        {
+            "titre": "Tableau de bord avocat",
+            "description": "Délais, alertes et dossiers selon ton palier.",
+            "url": reverse("dossiers:page_cockpit_avocat_f3"),
+            "palier_min": 1,
+        },
+        {
+            "titre": "Fiche vérifiée et annuaire",
+            "description": "Présence vérifiée dans la recherche d'avocats.",
+            "url": reverse("comptes:page_profil"),
+            "palier_min": 1,
+        },
+        {
+            "titre": "Bibliothèque des textes",
+            "description": "Textes vérifiés au Bulletin officiel.",
+            "url": reverse("page_bibliotheque"),
+            "palier_min": 1,
+        },
+        {
+            "titre": "Calculateur de délais",
+            "description": "Délais calculés avec date et règle vérifiées.",
+            "url": reverse("delais"),
+            "palier_min": 1,
+        },
+        {
+            "titre": "Bourse aux jurisprudences",
+            "description": f"{credits_bourse} crédits inclus par mois. Répondre reste gratuit.",
+            "url": reverse("communaute:page_bourse"),
+            "palier_min": 1,
+        },
+        {
+            "titre": "Modèles d'actes Mizane",
+            "description": "Modèles actifs, y compris les modèles bilingues.",
+            "url": reverse("page_modeles"),
+            "palier_min": 1,
+        },
+        {
+            "titre": "Réception des dossiers F8",
+            "description": "Dossiers citoyens prêts, avec consentement explicite.",
+            "url": reverse("dossiers:page_cockpit_avocat_f3"),
+            "palier_min": 2,
+        },
+        {
+            "titre": "Réception des dossiers MRE",
+            "description": "Dossiers MRE préparés et checklist consulat.",
+            "url": reverse("dossiers:page_reception_mre"),
+            "palier_min": 2,
+        },
+        {
+            "titre": "Rédacteur d'actes",
+            "description": "Actes préparés, texte modifiable avant de terminer.",
+            "url": reverse("page_redacteur"),
+            "palier_min": 2,
+        },
+        {
+            "titre": "Mes modèles personnels",
+            "description": "Tes modèles réutilisables, isolés dans ton compte.",
+            "url": reverse("page_mes_modeles"),
+            "palier_min": 2,
+        },
+        {
+            "titre": "Contrôleur de clauses",
+            "description": "Contrôle de document avec confirmation du texte lu.",
+            "url": reverse("dossiers:page_controleur_avocat"),
+            "palier_min": 2,
+        },
+        {
+            "titre": "Calculateur d'indemnité",
+            "description": "Estimation d'indemnité avec les règles vérifiées.",
+            "url": reverse("indemnite"),
+            "palier_min": 2,
+        },
+        {
+            "titre": "Analytics marché anonymisées",
+            "description": "Groupes anonymisés par ville et spécialité.",
+            "url": reverse("dossiers:page_cockpit_avocat_f3"),
+            "palier_min": 3,
+        },
+        {
+            "titre": "Exporter mes dossiers en CSV",
+            "description": "Export de tes dossiers pour ton suivi.",
+            "url": reverse("dossiers:export_dossiers_palier3"),
+            "palier_min": 3,
+        },
+        {
+            "titre": "Exporter mon calendrier en ICS",
+            "description": "Export calendrier de tes échéances.",
+            "url": reverse("dossiers:export_calendrier_palier3"),
+            "palier_min": 3,
+        },
+    ]
+    for fonctionnalite in fonctionnalites:
+        fonctionnalite["accessible"] = palier >= fonctionnalite["palier_min"]
+    from dossiers.models import DossierF8
+
+    return {
+        "palier": palier,
+        "credits_bourse": credits_bourse,
+        "justificatif_verifie": avocat.justificatif_barreau_verifie,
+        "est_pilote": avocat.est_pilote,
+        "dossiers_total": DossierF8.objects.filter(avocat=avocat).count(),
+        "fonctionnalites": fonctionnalites,
+    }
+
+
+def _espace_citoyen(profil):
+    citoyen = profil.get("profil") or {}
+    est_mre = bool(citoyen.get("est_mre"))
+    categories = []
+    if est_mre:
+        categories.append(
+            {
+                "titre": "Depuis l'étranger",
+                "fonctionnalites": [
+                    {
+                        "titre": "Parcours MRE",
+                        "description": "Préparer ton dossier depuis ton pays de résidence.",
+                        "url": reverse("mre:accueil"),
+                    },
+                    {
+                        "titre": "Checklist MRE",
+                        "description": "Consulat, procuration et papiers à vérifier.",
+                        "url": reverse("parcours:page_checklist_mre"),
+                    },
+                ],
+            }
+        )
+    categories.extend(
+        [
+            {
+                "titre": "Comprendre",
+                "fonctionnalites": [
+                    {
+                        "titre": "Rechercher une réponse",
+                        "description": "Questions juridiques par domaine, avec sources.",
+                        "url": reverse("parcours:accueil"),
+                    },
+                    {
+                        "titre": "Bibliothèque des textes",
+                        "description": "Textes vérifiés au Bulletin officiel.",
+                        "url": reverse("page_bibliotheque"),
+                    },
+                    {
+                        "titre": "Calculateur de délais",
+                        "description": "Délais calculés avec date et règle vérifiées.",
+                        "url": reverse("delais"),
+                    },
+                    {
+                        "titre": "Calculateur d'indemnité",
+                        "description": "Estimation d'indemnité avec les règles vérifiées.",
+                        "url": reverse("indemnite"),
+                    },
+                ],
+            },
+            {
+                "titre": "Préparer",
+                "fonctionnalites": [
+                    {
+                        "titre": "Dépôt de document",
+                        "description": "Dépose un fichier, une photo ou un scan.",
+                        "url": reverse("dossiers:page_depot_f0"),
+                    },
+                    {
+                        "titre": "Note vocale en darija",
+                        "description": "Dicte ta situation, confirme le texte, puis prépare.",
+                        "url": reverse("dossiers:page_intake_vocal"),
+                    },
+                    {
+                        "titre": "Contrôleur de document",
+                        "description": "Vérifie un document avant de signer.",
+                        "url": reverse("dossiers:page_controleur_citoyen"),
+                    },
+                    {
+                        "titre": "Passeport familial",
+                        "description": "Dossier familial préparé et suivi.",
+                        "url": reverse("dossiers:page_passeport"),
+                    },
+                    {
+                        "titre": "Passeport de preuves",
+                        "description": "Preuves classées et exportables.",
+                        "url": reverse("dossiers:page_passeport_preuves"),
+                    },
+                    {
+                        "titre": "Pack héritier",
+                        "description": "Transmission préparée pour les héritiers.",
+                        "url": reverse("dossiers:page_pack_heritier"),
+                    },
+                ],
+            },
+            {
+                "titre": "Suivre",
+                "fonctionnalites": [
+                    {
+                        "titre": "Radar des délais",
+                        "description": "Échéances importantes à surveiller.",
+                        "url": reverse("parcours:page_radar_delais"),
+                    },
+                    {
+                        "titre": "Mon historique",
+                        "description": "Tes parcours et réponses déjà consultés.",
+                        "url": reverse("parcours:mon_historique"),
+                    },
+                    {
+                        "titre": "Mes favoris",
+                        "description": "Réponses gardées pour y revenir.",
+                        "url": reverse("parcours:mes_favoris"),
+                    },
+                ],
+            },
+            {
+                "titre": "Avocat et abonnement",
+                "fonctionnalites": [
+                    {
+                        "titre": "Rechercher un avocat",
+                        "description": "Avocats vérifiés, sans classement payant.",
+                        "url": reverse("avocats:page_avocats"),
+                    },
+                    {
+                        "titre": "Mes abonnements",
+                        "description": "Ton abonnement citoyen et ses accès.",
+                        "url": reverse("parcours:abonnement"),
+                    },
+                ],
+            },
+        ]
+    )
+    return {"est_mre": est_mre, "categories": categories}
+
+
+def page_profil(request):
+    if not request.user.is_authenticated:
+        return redirect(f"{reverse('comptes:page_connexion')}?next={reverse('comptes:page_profil')}")
+    profil = vues_api.serialiser_utilisateur(request.user)
+    espace_avocat = None
+    espace_citoyen = None
+    if profil.get("role") == "avocat":
+        espace_avocat = _espace_avocat(request.user)
+    elif profil.get("role") == "citoyen":
+        espace_citoyen = _espace_citoyen(profil)
+    return render(
+        request,
+        "comptes/profil.html",
+        {
+            "profil": profil,
+            "espace_avocat": espace_avocat,
+            "espace_citoyen": espace_citoyen,
+        },
+    )
+
+
+def page_deconnexion(request):
+    if request.method == "POST":
+        logout(request)
+        return redirect("parcours:accueil")
+    return render(request, "comptes/deconnexion.html")

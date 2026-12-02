@@ -1,0 +1,592 @@
+{
+ "633": {
+  "ar": "ما هي الجمعية؟",
+  "dar": "شنو هي الجمعية؟",
+  "en": "What is an association?"
+ },
+ "634": {
+  "ar": "من يمكنه تأسيس جمعية؟",
+  "dar": "شكون يقدر يأسس جمعية؟",
+  "en": "Who can create an association?"
+ },
+ "635": {
+  "ar": "ماذا يجب أن يتضمن النظام الأساسي للجمعية؟",
+  "dar": "شنو خاص يكون في القانون الأساسي ديال الجمعية؟",
+  "en": "What must an association's articles of association contain?"
+ },
+ "636": {
+  "ar": "كيف يتم التصريح بالجمعية لدى السلطة المحلية؟",
+  "dar": "كيفاش نصرح بالجمعية عند السلطة المحلية؟",
+  "en": "How do you declare an association to the local authority?"
+ },
+ "637": {
+  "ar": "ما هو الوصل المؤقت والوصل النهائي؟",
+  "dar": "شنو هو الوصل المؤقت والوصل النهائي؟",
+  "en": "What are the provisional receipt and the final receipt?"
+ },
+ "638": {
+  "ar": "ما هي الآجال التي يجب معرفتها لتأسيس جمعية؟",
+  "dar": "شنو هما الآجال اللي خاص تعرفهم باش تأسس جمعية؟",
+  "en": "What deadlines should you know to create an association?"
+ },
+ "639": {
+  "ar": "ماذا تفعل إذا رفضت السلطة تسليم الوصل؟",
+  "dar": "شنو تدير إلا السلطة رفضات تعطيك الوصل؟",
+  "en": "What should you do if the authority refuses to issue the receipt?"
+ },
+ "640": {
+  "ar": "هل يجب على الجمعية أن تتسجل وتحصل على رقم؟",
+  "dar": "واش الجمعية خاصها تتسجل وتاخد رقم؟",
+  "en": "Must an association register and obtain a number?"
+ },
+ "641": {
+  "ar": "كيف يتم اختيار المقر الاجتماعي للجمعية والتصريح به؟",
+  "dar": "كيفاش تختار المقر ديال الجمعية وتصرح بيه؟",
+  "en": "How do you choose and declare an association's registered office?"
+ },
+ "642": {
+  "ar": "كيف يتم اختيار اسم الجمعية؟",
+  "dar": "كيفاش تختار اسم الجمعية؟",
+  "en": "How do you choose an association's name?"
+ },
+ "643": {
+  "ar": "هل يمكن لقاصر أو أجنبي تأسيس جمعية؟",
+  "dar": "واش قاصر ولا أجنبي يقدر يأسس جمعية؟",
+  "en": "Can a minor or a foreigner found an association?"
+ },
+ "644": {
+  "ar": "ما هو الجمع العام العادي، وماذا يفعل؟",
+  "dar": "شنو هو الجمع العام العادي، وشنو كيدير؟",
+  "en": "What is the ordinary general meeting, and what does it do?"
+ },
+ "645": {
+  "ar": "ما هو الجمع العام الاستثنائي، ومتى يتم استدعاؤه؟",
+  "dar": "شنو هو الجمع العام الاستثنائي، ووقتاش كنعيطو ليه؟",
+  "en": "What is the extraordinary general meeting, and when should it be convened?"
+ },
+ "646": {
+  "ar": "ما هو المكتب والمجلس الإداري؟",
+  "dar": "شنو هو المكتب والمجلس الإداري؟",
+  "en": "What are the executive board and the board of directors?"
+ },
+ "647": {
+  "ar": "كيف يتم انتخاب المسيرين، وكم تدوم مدة ولايتهم، وكيف يتم عزلهم؟",
+  "dar": "كيفاش كيتنتاخبو المسيرين، وشحال كتدوم الولاية ديالهم، وكيفاش كنحيدوهم؟",
+  "en": "How are officers elected, how long does their term last, and how can they be removed?"
+ },
+ "648": {
+  "ar": "ما هي صلاحيات رئيس الجمعية؟",
+  "dar": "شنو هما الصلاحيات ديال رئيس الجمعية؟",
+  "en": "What are the powers of an association's president?"
+ },
+ "649": {
+  "ar": "ماذا يفعل الكاتب وأمين المال؟",
+  "dar": "شنو كيدير الكاتب وأمين المال؟",
+  "en": "What do the secretary and the treasurer do?"
+ },
+ "650": {
+  "ar": "ما هي المحاضر، وكيف يتم حفظها؟",
+  "dar": "شنو هما المحاضر، وكيفاش كنحتافظو بيهم؟",
+  "en": "What are minutes, and how should they be kept?"
+ },
+ "651": {
+  "ar": "كيف يتم تعديل النظام الأساسي للجمعية؟",
+  "dar": "كيفاش نبدلو القانون الأساسي ديال الجمعية؟",
+  "en": "How do you amend an association's articles of association?"
+ },
+ "652": {
+  "ar": "ما هو النظام الداخلي، وما فائدته؟",
+  "dar": "شنو هو النظام الداخلي، وعلاش كينفع؟",
+  "en": "What are the internal regulations, and what are they for?"
+ },
+ "653": {
+  "ar": "كيف يتم حل نزاع داخلي في جمعية؟",
+  "dar": "كيفاش نحلو مشكل داخلي في جمعية؟",
+  "en": "How do you resolve an internal conflict in an association?"
+ },
+ "654": {
+  "ar": "ما هي مسؤولية مسيري الجمعية؟",
+  "dar": "شنو هي المسؤولية ديال مسيري الجمعية؟",
+  "en": "What is the liability of an association's officers?"
+ },
+ "655": {
+  "ar": "من يمكنه الانخراط في جمعية؟",
+  "dar": "شكون يقدر ينخرط في جمعية؟",
+  "en": "Who can join an association?"
+ },
+ "656": {
+  "ar": "ما هي شروط الانخراط التي يمكن اشتراطها؟",
+  "dar": "شنو هما شروط الانخراط اللي نقدرو نطلبو؟",
+  "en": "What membership conditions can be required?"
+ },
+ "657": {
+  "ar": "واجبات الانخراط: من يحدد المبلغ، وكيف يتم الأداء، وماذا يحدث في حالة عدم الأداء؟",
+  "dar": "الواجبات: شكون كيحدد المبلغ، وكيفاش كنخلصو، وشنو كيوقع إلا ما تخلصش؟",
+  "en": "Membership fees: who sets the amount, how are they paid, and what happens in case of non-payment?"
+ },
+ "658": {
+  "ar": "ما هي حقوق العضو: التصويت، المعلومة، الاطلاع على الحسابات؟",
+  "dar": "شنو هما حقوق العضو: التصويت، المعلومة، يشوف الحسابات؟",
+  "en": "What rights does a member have: voting, information, access to the accounts?"
+ },
+ "659": {
+  "ar": "ما هي واجبات العضو؟",
+  "dar": "شنو هما الواجبات ديال العضو؟",
+  "en": "What duties does a member have?"
+ },
+ "660": {
+  "ar": "هل يمكن طرد عضو؟ الأسباب، المسطرة، الطعن؟",
+  "dar": "واش نقدرو نطردو عضو؟ الأسباب، المسطرة، الطعن؟",
+  "en": "Can a member be expelled? Grounds, procedure, appeal?"
+ },
+ "661": {
+  "ar": "كيف يتم تقديم الاستقالة من جمعية؟",
+  "dar": "كيفاش تستاقل من جمعية؟",
+  "en": "How do you resign from an association?"
+ },
+ "662": {
+  "ar": "ماذا يحدث عند وفاة عضو؟",
+  "dar": "شنو كيوقع ملي كيموت عضو؟",
+  "en": "What happens when a member dies?"
+ },
+ "663": {
+  "ar": "هل يمكن لقاصر أن يكون عضوا في جمعية؟",
+  "dar": "واش قاصر يقدر يكون عضو في جمعية؟",
+  "en": "Can a minor be a member of an association?"
+ },
+ "664": {
+  "ar": "هل يمكن لأجنبي أن يكون عضوا في جمعية مغربية؟",
+  "dar": "واش أجنبي يقدر يكون عضو في جمعية مغربية؟",
+  "en": "Can a foreigner be a member of a Moroccan association?"
+ },
+ "665": {
+  "ar": "المتطوعون: ما هو وضعهم، وما هو التأمين، وكيف يتم تعويض المصاريف؟",
+  "dar": "المتطوعين: شنو الوضعية ديالهم، شنو التأمين، وكيفاش كنعوضو المصاريف؟",
+  "en": "Volunteers: what status, what insurance, what reimbursement of expenses?"
+ },
+ "666": {
+  "ar": "ما هي مصادر التمويل المسموح بها للجمعية؟",
+  "dar": "شنو هما مصادر التمويل المسموح بيها للجمعية؟",
+  "en": "What are an association's authorised sources of funding?"
+ },
+ "667": {
+  "ar": "الهبات: من يمكنه التبرع، وهل الهبة قابلة للخصم من الضرائب؟",
+  "dar": "الهبات: شكون يقدر يتبرع، وواش الهبة كتنقص من الضرائب؟",
+  "en": "Donations: who can give, and is a donation tax deductible?"
+ },
+ "668": {
+  "ar": "المنح العمومية: كيف يتم طلبها، وبأي شروط، وبأي مراقبة، وهل يجب إرجاعها؟",
+  "dar": "المنح العمومية: كيفاش كنطلبوها، بشنو شروط، بشنو مراقبة، وواش خاص نرجعوها؟",
+  "en": "Public grants: how do you apply for them, under what conditions, with what control, and must they be repaid?"
+ },
+ "669": {
+  "ar": "المحاسبة: ما هي الالتزامات، وما هي الدفاتر، وما هي الحصيلة، وهل يلزم مراقب للحسابات؟",
+  "dar": "المحاسبة: شنو هما الالتزامات، شنو هما الدفاتر، شنو هي الحصيلة، وواش خاص مراقب للحسابات؟",
+  "en": "Accounting: what obligations, what books, what balance sheet, and is an auditor required?"
+ },
+ "670": {
+  "ar": "من يراقب مالية الجمعية، وكيف؟",
+  "dar": "شكون كيراقب مالية الجمعية، وكيفاش؟",
+  "en": "Who controls an association's finances, and how?"
+ },
+ "671": {
+  "ar": "هل يمكن للجمعية توزيع أرباحها على أعضائها؟",
+  "dar": "واش الجمعية تقدر توزع الأرباح على الأعضاء ديالها؟",
+  "en": "Can an association distribute its profits to its members?"
+ },
+ "672": {
+  "ar": "هل يجب على الجمعية أن تتوفر على حساب بنكي، وكيف يتم تدبيره؟",
+  "dar": "واش الجمعية خاص يكون عندها حساب بنكي، وكيفاش كتسير؟",
+  "en": "Must an association have a bank account, and how should it be managed?"
+ },
+ "673": {
+  "ar": "ما هي جباية الجمعيات بالنسبة للضريبة على الشركات: إعفاء أم خضوع؟",
+  "dar": "شنو هي الضريبة على الجمعيات بالنسبة للضريبة على الشركات: إعفاء ولا خضوع؟",
+  "en": "What is the taxation of associations for corporate tax: exemption or taxation?"
+ },
+ "674": {
+  "ar": "هل يجب على الجمعية أداء الضريبة على القيمة المضافة وضرائب أخرى؟",
+  "dar": "واش الجمعية خاصها تخلص الضريبة على القيمة المضافة وضرائب أخرى؟",
+  "en": "Must an association pay VAT and other taxes?"
+ },
+ "675": {
+  "ar": "جمع التبرعات: هل يلزم ترخيص، وما هي قواعد الشفافية؟",
+  "dar": "جمع التبرعات: واش خاص ترخيص، وشنو هما قواعد الشفافية؟",
+  "en": "Fundraising collections: is authorisation required, and what transparency rules apply?"
+ },
+ "676": {
+  "ar": "اليانصيب والطومبولا: هل يمكن للجمعية تنظيمها؟",
+  "dar": "اليانصيب والطومبولا: واش الجمعية تقدر تنظمهم؟",
+  "en": "Lotteries and raffles: can an association organise them?"
+ },
+ "677": {
+  "ar": "ما هي الأنشطة التي يمكن للجمعية القيام بها، وماذا يقول نظامها الأساسي؟",
+  "dar": "شنو هما الأنشطة اللي الجمعية تقدر تدير، وشنو كيقول القانون الأساسي ديالها؟",
+  "en": "What activities can an association carry out, and what do its articles say?"
+ },
+ "678": {
+  "ar": "كيف يتم تنظيم مظاهرة عمومية في الطريق العام، واجتماع عمومي؟",
+  "dar": "كيفاش ننظمو مظاهرة في الطريق العام، واجتماع عمومي؟",
+  "en": "How do you organise a public demonstration on public roads, and a public meeting?"
+ },
+ "679": {
+  "ar": "هل يمكن للجمعية القيام بجمع التبرعات في الطريق العام أو الدعوة إلى التبرع؟",
+  "dar": "واش الجمعية تقدر تجمع التبرعات في الطريق العام ولا تدعي للتبرع؟",
+  "en": "Can an association hold a collection on public roads or appeal for donations?"
+ },
+ "680": {
+  "ar": "هل يمكن للجمعية العمل مع جماعة أو إدارة، والحصول على منحة؟",
+  "dar": "واش الجمعية تقدر تخدم مع جماعة ولا إدارة، وتاخد منحة؟",
+  "en": "Can an association work with a municipality or an administration, and receive a grant?"
+ },
+ "681": {
+  "ar": "كيف تمول الجمعية مشاريعها، وماذا يجب عليها التصريح به عندما يأتي المال من الخارج؟",
+  "dar": "كيفاش الجمعية كتمول المشاريع ديالها، وشنو خاصها تصرح بيه ملي الفلوس كتجي من برا؟",
+  "en": "How does an association finance its projects, and what must it declare when money comes from abroad?"
+ },
+ "682": {
+  "ar": "هل يمكن للجمعية بيع منتجات أو خدمات، وأين هو الحد؟",
+  "dar": "واش الجمعية تقدر تبيع منتجات ولا خدمات، وفين هو الحد؟",
+  "en": "Can an association sell products or services, and where is the limit?"
+ },
+ "683": {
+  "ar": "هل يمكن للجمعية تشغيل أجراء، وما هي التزاماتها؟",
+  "dar": "واش الجمعية تقدر تخدم أجراء، وشنو هما الالتزامات ديالها؟",
+  "en": "Can an association employ staff, and what are its obligations?"
+ },
+ "684": {
+  "ar": "هل يمكن للجمعية كراء محل أو الحصول على محل موضوع رهن إشارتها؟",
+  "dar": "واش الجمعية تقدر تكري محل ولا تاخد محل محطوط رهن الإشارة ديالها؟",
+  "en": "Can an association rent premises or receive premises made available to it?"
+ },
+ "685": {
+  "ar": "هل يمكن للجمعية التحدث في وسائل الإعلام ونشر أفكارها؟",
+  "dar": "واش الجمعية تقدر تهضر في الإعلام وتنشر الأفكار ديالها؟",
+  "en": "Can an association speak in the media and publish its ideas?"
+ },
+ "686": {
+  "ar": "هل يمكن للجمعية أن تكون حاضرة على مواقع التواصل الاجتماعي، وما هي الاحتياطات التي يجب اتخاذها؟",
+  "dar": "واش الجمعية تقدر تكون في مواقع التواصل الاجتماعي، وشنو الاحتياطات اللي خاص تدير؟",
+  "en": "Can an association be present on social media, and what precautions should it take?"
+ },
+ "687": {
+  "ar": "هل الجمعية مسؤولة عن أفعالها، ومن يدفع إذا تسببت في ضرر؟",
+  "dar": "واش الجمعية مسؤولة على الأفعال ديالها، وشكون كيخلص إلا سببات ضرر؟",
+  "en": "Is an association liable for its acts, and who pays if it causes damage?"
+ },
+ "688": {
+  "ar": "ما هي الجمعية المعترف لها بصفة المنفعة العامة؟",
+  "dar": "شنو هي الجمعية المعترف ليها بالمنفعة العامة؟",
+  "en": "What is an association recognised as being of public utility?"
+ },
+ "689": {
+  "ar": "ما هي شروط الاعتراف بصفة المنفعة العامة؟",
+  "dar": "شنو هما شروط الاعتراف بالمنفعة العامة؟",
+  "en": "What are the conditions for recognition as being of public utility?"
+ },
+ "690": {
+  "ar": "كيف يتم طلب الاعتراف بصفة المنفعة العامة، ومن يقرر؟",
+  "dar": "كيفاش كنطلبو الاعتراف بالمنفعة العامة، وشكون كيقرر؟",
+  "en": "How do you apply for recognition as being of public utility, and who decides?"
+ },
+ "691": {
+  "ar": "ما هي المزايا التي يمنحها الاعتراف بصفة المنفعة العامة؟",
+  "dar": "شنو هما المزايا اللي كيعطي الاعتراف بالمنفعة العامة؟",
+  "en": "What advantages does recognition as being of public utility give?"
+ },
+ "692": {
+  "ar": "ما هي الالتزامات الإضافية التي تقع على الجمعية المعترف لها بصفة المنفعة العامة؟",
+  "dar": "شنو هما الالتزامات الزايدة اللي على الجمعية المعترف ليها بالمنفعة العامة؟",
+  "en": "What additional obligations apply to an association recognised as being of public utility?"
+ },
+ "693": {
+  "ar": "هل يمكن للجمعية أن تفقد الاعتراف بصفة المنفعة العامة، وكيف؟",
+  "dar": "واش الجمعية تقدر تخسر الاعتراف بالمنفعة العامة، وكيفاش؟",
+  "en": "Can an association lose recognition as being of public utility, and how?"
+ },
+ "694": {
+  "ar": "ما هو الفرق بين جمعية عادية وجمعية معترف لها بصفة المنفعة العامة؟",
+  "dar": "شنو الفرق بين جمعية عادية وجمعية معترف ليها بالمنفعة العامة؟",
+  "en": "What is the difference between an ordinary association and an association recognised as being of public utility?"
+ },
+ "695": {
+  "ar": "هل يمكن للجمعية المعترف لها بصفة المنفعة العامة تلقي وصية أو هبة؟",
+  "dar": "واش الجمعية المعترف ليها بالمنفعة العامة تقدر تاخد وصية ولا هبة؟",
+  "en": "Can an association recognised as being of public utility receive a legacy or a donation?"
+ },
+ "696": {
+  "ar": "من يراقب الجمعية المعترف لها بصفة المنفعة العامة، وكيف؟",
+  "dar": "شكون كيراقب الجمعية المعترف ليها بالمنفعة العامة، وكيفاش؟",
+  "en": "Who controls an association recognised as being of public utility, and how?"
+ },
+ "697": {
+  "ar": "في أي مجالات توجد الجمعيات المعترف لها بصفة المنفعة العامة؟",
+  "dar": "في شنو مجالات كنلقاو الجمعيات المعترف ليها بالمنفعة العامة؟",
+  "en": "In which fields are associations recognised as being of public utility found?"
+ },
+ "698": {
+  "ar": "كيف يتم التحقق من أن جمعية معترف لها فعلا بصفة المنفعة العامة؟",
+  "dar": "كيفاش نتأكدو بلي جمعية معترف ليها بالصح بالمنفعة العامة؟",
+  "en": "How do you verify that an association is truly recognised as being of public utility?"
+ },
+ "699": {
+  "ar": "جمعيتنا تريد حل نفسها بنفسها. كيف يتم اتخاذ قرار الحل الإرادي؟",
+  "dar": "الجمعية ديالنا بغات تحل راسها. كيفاش كنقررو الحل الإرادي؟",
+  "en": "Our association wants to dissolve itself. How do you decide a voluntary dissolution?"
+ },
+ "700": {
+  "ar": "نظامنا الأساسي لا يقول شيئا عن النصاب والأغلبية اللازمين للحل. ماذا نفعل؟",
+  "dar": "القانون الأساسي ديالنا ما كيقول والو على النصاب والأغلبية باش نحلو. شنو نديرو؟",
+  "en": "Our articles say nothing about the quorum and majority needed to dissolve. What should we do?"
+ },
+ "701": {
+  "ar": "لأي أسباب يمكن للقاضي حل جمعيتنا؟",
+  "dar": "علاش القاضي يقدر يحل الجمعية ديالنا؟",
+  "en": "On what grounds can a judge dissolve our association?"
+ },
+ "702": {
+  "ar": "من يمكنه طلب الحل القضائي، وكيف تجري المسطرة؟",
+  "dar": "شكون يقدر يطلب الحل القضائي، وكيفاش كتمشي المسطرة؟",
+  "en": "Who can request judicial dissolution, and how does the procedure unfold?"
+ },
+ "703": {
+  "ar": "بعد الحل، من يصفي الجمعية وماذا يحدث لممتلكاتها؟",
+  "dar": "من بعد الحل، شكون كيصفي الجمعية وشنو كيوقع للممتلكات ديالها؟",
+  "en": "After dissolution, who liquidates the association and what happens to its assets?"
+ },
+ "704": {
+  "ar": "بعد الحل، ما هي التصريحات والأرشيف الذي يجب الاحتفاظ به؟",
+  "dar": "من بعد الحل، شنو هما التصريحات والأرشيف اللي خاص نحتافظو بيهم؟",
+  "en": "After dissolution, what declarations and archives must be kept?"
+ },
+ "705": {
+  "ar": "ما هو شطب الجمعية، وكيف يتم الحصول عليه؟",
+  "dar": "شنو هو شطب الجمعية، وكيفاش كنحصلو عليه؟",
+  "en": "What is the deregistration of an association, and how do you obtain it?"
+ },
+ "706": {
+  "ar": "ماذا يحدث إذا تم حل جمعية معترف لها بصفة المنفعة العامة؟",
+  "dar": "شنو كيوقع إلا تحلات جمعية معترف ليها بالمنفعة العامة؟",
+  "en": "What happens if an association recognised as being of public utility is dissolved?"
+ },
+ "707": {
+  "ar": "هل يمكن الطعن في حل، وأمام أي قاض؟",
+  "dar": "واش نقدرو نطعنو في حل، وقدام شكون قاضي؟",
+  "en": "Can a dissolution be challenged, and before which judge?"
+ },
+ "708": {
+  "ar": "هل يمكن لجمعيتين الاندماج في جمعية واحدة؟",
+  "dar": "واش جوج جمعيات يقدرو يندمجو في وحدة؟",
+  "en": "Can two associations merge into one?"
+ },
+ "709": {
+  "ar": "هل يمكن للجمعية أن تتحول، مثلا أن تصبح تعاونية أو مؤسسة؟",
+  "dar": "واش الجمعية تقدر تتحول، مثلا تولي تعاونية ولا مؤسسة؟",
+  "en": "Can an association transform itself, for example become a cooperative or a foundation?"
+ },
+ "710": {
+  "ar": "ما هي الجمعية الأجنبية في المغرب؟",
+  "dar": "شنو هي الجمعية الأجنبية في المغرب؟",
+  "en": "What is a foreign association in Morocco?"
+ },
+ "711": {
+  "ar": "جمعية أجنبية تريد فتح فرع في المغرب. كيف تفعل؟",
+  "dar": "جمعية أجنبية بغات تفتح فرع في المغرب. كيفاش تدير؟",
+  "en": "A foreign association wants to open a branch in Morocco. How does it proceed?"
+ },
+ "712": {
+  "ar": "هل يمكن للحكومة الاعتراض على جمعية أجنبية؟ في أي أجل؟",
+  "dar": "واش الحكومة تقدر تعارض جمعية أجنبية؟ في شنو أجل؟",
+  "en": "Can the government oppose a foreign association? Within what time limit?"
+ },
+ "713": {
+  "ar": "ما هي الأنشطة التي يمكن للجمعية الأجنبية القيام بها في المغرب؟",
+  "dar": "شنو هما الأنشطة اللي الجمعية الأجنبية تقدر تدير في المغرب؟",
+  "en": "What activities can a foreign association carry out in Morocco?"
+ },
+ "714": {
+  "ar": "كيف تراقب الإدارة جمعية أجنبية؟",
+  "dar": "كيفاش الإدارة كتراقب جمعية أجنبية؟",
+  "en": "How does the administration control a foreign association?"
+ },
+ "715": {
+  "ar": "هل يمكن للجمعية تلقي مال من الخارج؟ هل يجب التصريح به؟",
+  "dar": "واش الجمعية تقدر تاخد فلوس من برا؟ واش خاص تصرح بيهم؟",
+  "en": "Can an association receive money from abroad? Must it declare it?"
+ },
+ "716": {
+  "ar": "ما هي الجمعية الدولية أو المنظمة غير الحكومية في المغرب؟ هل يميز الظهير بينهما؟",
+  "dar": "شنو هي الجمعية الدولية ولا المنظمة غير الحكومية في المغرب؟ واش الظهير كيفرق بيناتهم؟",
+  "en": "What is an international association or an NGO in Morocco? Does the dahir distinguish them?"
+ },
+ "717": {
+  "ar": "ما هو اتفاق المقر، وهل يجب على منظمة غير حكومية أن تتوفر عليه؟",
+  "dar": "شنو هو اتفاق المقر، وواش منظمة غير حكومية خاص يكون عندها؟",
+  "en": "What is a headquarters agreement, and must an NGO have one?"
+ },
+ "718": {
+  "ar": "هل يمكن لأجنبي أن يكون عضوا في جمعية مغربية؟",
+  "dar": "واش أجنبي يقدر يكون عضو في جمعية مغربية؟",
+  "en": "Can a foreigner be a member of a Moroccan association?"
+ },
+ "719": {
+  "ar": "هل يمكن لجمعية مغربية فتح فرع في الخارج؟",
+  "dar": "واش جمعية مغربية تقدر تفتح فرع في الخارج؟",
+  "en": "Can a Moroccan association open a branch abroad?"
+ },
+ "720": {
+  "ar": "ما هي العقوبات إذا لم تحترم جمعية أجنبية القانون؟",
+  "dar": "شنو هما العقوبات إلا جمعية أجنبية ما احترماتش القانون؟",
+  "en": "What are the sanctions if a foreign association does not respect the law?"
+ },
+ "721": {
+  "ar": "ما هي المنظمة غير الحكومية في المغرب؟",
+  "dar": "شنو هي المنظمة غير الحكومية في المغرب؟",
+  "en": "What is an NGO in Morocco?"
+ },
+ "722": {
+  "ar": "ما هو الفرق بين جمعية ومنظمة غير حكومية؟",
+  "dar": "شنو الفرق بين جمعية ومنظمة غير حكومية؟",
+  "en": "What is the difference between an association and an NGO?"
+ },
+ "723": {
+  "ar": "كيف تقيم جمعية أو منظمة غير حكومية شراكة مع الدولة ومع الجماعات الترابية؟",
+  "dar": "كيفاش جمعية ولا منظمة غير حكومية كتدير شراكة مع الدولة ومع الجماعات الترابية؟",
+  "en": "How does an association or an NGO set up a partnership with the State and with local authorities?"
+ },
+ "724": {
+  "ar": "كيف تطلب جمعية تمويلا دوليا وكيف تصرح به؟",
+  "dar": "كيفاش جمعية كتطلب تمويل دولي وكتصرح بيه؟",
+  "en": "How does an association apply for and declare international funding?"
+ },
+ "725": {
+  "ar": "ما هي المراقبات وقواعد الصرف بالنسبة لتمويل دولي؟",
+  "dar": "شنو هما المراقبات وقواعد الصرف بالنسبة لتمويل دولي؟",
+  "en": "What controls and exchange rules apply to international funding?"
+ },
+ "726": {
+  "ar": "ما هي تقارير الأنشطة والتقارير المالية التي يجب على جمعية أو منظمة غير حكومية إنتاجها؟",
+  "dar": "شنو هما تقارير الأنشطة والتقارير المالية اللي خاص جمعية ولا منظمة غير حكومية تخرج؟",
+  "en": "What activity reports and financial reports must an association or an NGO produce?"
+ },
+ "727": {
+  "ar": "كيف تتعاون جمعية مع المنظمات الدولية؟",
+  "dar": "كيفاش جمعية كتتعاون مع المنظمات الدولية؟",
+  "en": "How does an association cooperate with international organisations?"
+ },
+ "728": {
+  "ar": "كيف يتم إعداد وتنفيذ مشروع تنمية؟",
+  "dar": "كيفاش كنوجدو وننفذو مشروع تنمية؟",
+  "en": "How do you set up and implement a development project?"
+ },
+ "729": {
+  "ar": "كيف يتم تقييم مشروع جمعية أو منظمة غير حكومية؟",
+  "dar": "كيفاش كنقيمو مشروع جمعية ولا منظمة غير حكومية؟",
+  "en": "How do you evaluate an association or NGO project?"
+ },
+ "730": {
+  "ar": "ماذا يجب أن تتضمن اتفاقية شراكة، وما هي الفخاخ التي يجب تجنبها؟",
+  "dar": "شنو خاص يكون في اتفاقية شراكة، وشنو هما الفخاخ اللي خاص نتفاداو؟",
+  "en": "What must a partnership agreement contain, and what pitfalls should be avoided?"
+ },
+ "731": {
+  "ar": "ما هي المخاطر بالنسبة لمنظمة غير حكومية: التبعية، الاختلاس، غياب الشفافية؟",
+  "dar": "شنو هما المخاطر بالنسبة لمنظمة غير حكومية: التبعية، الاختلاس، غياب الشفافية؟",
+  "en": "What are the risks for an NGO: dependence, misappropriation, lack of transparency?"
+ },
+ "732": {
+  "ar": "كيف تعمل الجمعيات الرياضية: الأندية، الجامعات، القانون 30-09؟",
+  "dar": "كيفاش كيخدمو الجمعيات الرياضية: الأندية، الجامعات، القانون 30-09؟",
+  "en": "How do sports associations work: clubs, federations, Law 30-09?"
+ },
+ "733": {
+  "ar": "كيف تعمل جمعية ثقافية؟",
+  "dar": "كيفاش كتخدم جمعية ثقافية؟",
+  "en": "How does a cultural association work?"
+ },
+ "734": {
+  "ar": "كيف تعمل جمعية حي؟",
+  "dar": "كيفاش كتخدم جمعية حي؟",
+  "en": "How does a neighbourhood association work?"
+ },
+ "735": {
+  "ar": "كيف تعمل جمعية آباء وأولياء التلاميذ، وماذا يقول المرسوم 2-20-475؟",
+  "dar": "كيفاش كتخدم جمعية آباء وأولياء التلاميذ، وشنو كيقول المرسوم 2-20-475؟",
+  "en": "How does a parents' association work, and what does Decree 2-20-475 say?"
+ },
+ "736": {
+  "ar": "كيف تعمل جمعية نسائية؟",
+  "dar": "كيفاش كتخدم جمعية نسائية؟",
+  "en": "How does a women's association work?"
+ },
+ "737": {
+  "ar": "كيف تعمل جمعية شبابية؟",
+  "dar": "كيفاش كتخدم جمعية شبابية؟",
+  "en": "How does a youth association work?"
+ },
+ "738": {
+  "ar": "كيف تعمل جمعية الأشخاص في وضعية إعاقة؟",
+  "dar": "كيفاش كتخدم جمعية الأشخاص في وضعية إعاقة؟",
+  "en": "How does an association of persons with disabilities work?"
+ },
+ "739": {
+  "ar": "كيف تعمل جمعية المستهلكين؟",
+  "dar": "كيفاش كتخدم جمعية المستهلكين؟",
+  "en": "How does a consumer association work?"
+ },
+ "740": {
+  "ar": "كيف تعمل جمعية حماية البيئة؟",
+  "dar": "كيفاش كتخدم جمعية حماية البيئة؟",
+  "en": "How does an environmental protection association work?"
+ },
+ "741": {
+  "ar": "كيف تعمل جمعية دينية؟",
+  "dar": "كيفاش كتخدم جمعية دينية؟",
+  "en": "How does a religious association work?"
+ },
+ "742": {
+  "ar": "ما هو الفرق بين جمعية وودادية وتعاونية؟",
+  "dar": "شنو الفرق بين جمعية وودادية وتعاونية؟",
+  "en": "What is the difference between an association, a friendly society and a cooperative?"
+ },
+ "743": {
+  "ar": "هل يجب اشتراط الوصل النهائي قبل أي نشاط؟",
+  "dar": "واش خاص نطلبو الوصل النهائي قبل أي نشاط؟",
+  "en": "Should the final receipt be required before any activity?"
+ },
+ "744": {
+  "ar": "هل يجب أن يكون الاعتراف بصفة المنفعة العامة حقا أم يبقى امتيازا؟",
+  "dar": "واش الاعتراف بالمنفعة العامة خاص يكون حق ولا يبقى امتياز؟",
+  "en": "Should recognition as being of public utility be a right or remain a privilege?"
+ },
+ "745": {
+  "ar": "هل يجب مراقبة التمويلات الأجنبية للجمعيات؟",
+  "dar": "واش خاص نراقبو التمويلات الأجنبية ديال الجمعيات؟",
+  "en": "Should foreign funding of associations be controlled?"
+ },
+ "746": {
+  "ar": "هل يجب أن تتمكن الجمعية من ممارسة التجارة؟",
+  "dar": "واش الجمعية خاص تقدر تدير التجارة؟",
+  "en": "Should an association be able to engage in trade?"
+ },
+ "747": {
+  "ar": "هل يلزم سجل عمومي على الإنترنت لجميع الجمعيات؟",
+  "dar": "واش خاص سجل عمومي في الإنترنت لجميع الجمعيات؟",
+  "en": "Is an online public register of all associations needed?"
+ },
+ "748": {
+  "ar": "هل الحل الإداري بداعي النظام العام متوافق مع حرية الجمعيات؟",
+  "dar": "واش الحل الإداري على ود النظام العام متوافق مع حرية الجمعيات؟",
+  "en": "Is administrative dissolution for public order compatible with freedom of association?"
+ },
+ "749": {
+  "ar": "هل يلزم نظام أساسي للمتطوع؟",
+  "dar": "واش خاص نظام أساسي للمتطوع؟",
+  "en": "Is a volunteer status needed?"
+ },
+ "750": {
+  "ar": "هل يجب دمج الجمعيات والتعاونيات في نظام واحد للاقتصاد الاجتماعي؟",
+  "dar": "واش خاص ندمجو الجمعيات والتعاونيات في نظام واحد ديال الاقتصاد الاجتماعي؟",
+  "en": "Should associations and cooperatives be merged into a single social economy status?"
+ }
+}

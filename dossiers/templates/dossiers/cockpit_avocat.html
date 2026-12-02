@@ -1,0 +1,66 @@
+{% extends "recherche/base.html" %}
+
+{% block contenu %}
+<h1>Cockpit avocat</h1>
+<p class="avertissement">{{ avertissement }}</p>
+<nav class="cockpit-nav" aria-label="Outils avocat">
+<a href="{% url 'dossiers:page_reception_mre' %}">Réception des dossiers MRE</a>
+<a href="{% url 'dossiers:page_controleur_avocat' %}">Contrôleur de clauses</a>
+<a href="{% url 'page_redacteur' %}">Rédacteur d'actes</a>
+<a href="{% url 'communaute:page_bourse' %}">Bourse aux jurisprudences</a>
+</nav>
+
+{% if erreur_acces %}
+<p role="alert">{{ erreur_acces }}</p>
+{% endif %}
+
+{% if cockpit %}
+<p class="avertissement">{{ cockpit.note_fetes_religieuses }}</p>
+
+<h2>Alertes de délais triées par urgence</h2>
+<ul>
+{% for alerte in cockpit.alertes_f4 %}
+<li>
+<strong>{{ alerte.libelle }}</strong> | Niveau : {{ alerte.niveau_urgence }} | Echeance : {{ alerte.date_limite }} | {{ alerte.delai_restant }}
+</li>
+{% empty %}
+<li>Aucune alerte active.</li>
+{% endfor %}
+</ul>
+
+<h2>Alertes de cohérence et de prescription</h2>
+<p>{{ cockpit.alertes_coherence_total }} alerte(s) de contrôle, dont {{ cockpit.alertes_coherence_critiques }} critique(s). Aucune prescription n'est calculée sans date et règle vérifiées.</p>
+
+{% if cockpit.palier3 %}
+<h2>Palier 3 : analytics marché anonymisées</h2>
+<p>{{ cockpit.palier3.mention }}</p>
+<ul>
+{% for ligne in cockpit.palier3.analytics %}<li>{{ ligne.ville }} | {{ ligne.specialite }} | {{ ligne.dossiers }} dossier(s)</li>{% empty %}<li>Aucun groupe anonymisé affichable pour le moment.</li>{% endfor %}
+</ul>
+<p><a href="{% url 'dossiers:export_dossiers_palier3' %}">Exporter mes dossiers en CSV</a> | <a href="{% url 'dossiers:export_calendrier_palier3' %}">Exporter mon calendrier en ICS</a></p>
+<h3>Contenus relus</h3>
+<ul>
+{% for contenu in cockpit.palier3.contenus_relus %}<li>BO {{ contenu.bo_numero }} : {{ contenu.nature }} | {{ contenu.date_publication }}</li>{% empty %}<li>Aucun contenu relu publié pour le moment.</li>{% endfor %}
+</ul>
+{% endif %}
+
+<h2>Dossiers tries par urgence</h2>
+<ul>
+{% for item in cockpit.dossiers_f8 %}
+<li>
+<strong>{{ item.dossier.titre }}</strong> | Statut : {{ item.dossier.statut }} | Urgence : {{ item.couleur_limite }} | Citoyen : {{ item.dossier.citoyen.nom_complet }} | Cohérence : {{ item.alertes_coherence_total }} alerte(s)
+<p>Préparation F8 : {{ item.indicateur_preparation_f8.pieces_presentes_total }} pièce(s) présente(s), {{ item.indicateur_preparation_f8.pieces_manquantes_total }} à compléter, urgence {{ item.indicateur_preparation_f8.urgence }}. Prochain pas : {{ item.indicateur_preparation_f8.prochain_pas }} Dates candidates à confirmer : {{ item.dates_candidates_a_confirmer }}.</p>
+{% if item.alertes_coherence.alertes %}
+<ul>
+{% for alerte in item.alertes_coherence.alertes %}
+<li>{{ alerte.libelle }} : {{ alerte.detail }} {{ alerte.action }}</li>
+{% endfor %}
+</ul>
+{% endif %}
+</li>
+{% empty %}
+<li>Aucun dossier assigne.</li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

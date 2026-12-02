@@ -1,0 +1,27 @@
+{% extends "recherche/base.html" %}
+{% block contenu %}
+<section class="page-hero">
+<p class="section-kicker">{{ t.reponse_verifiee }}</p>
+<h1>{{ rendu.intitule }}</h1>
+<p>{{ t.domaine }} : {{ rendu.domaine }} | {{ t.question }} {{ rendu.numero }}</p>
+{% if rendu.intitule_traduction_manquante %}<p><em>{{ t.traduction_manquante }}</em></p>{% endif %}
+</section>
+<section class="answer-card">
+<h2>{{ t.reponse_verifiee }}</h2>
+<ol class="point-grid">
+{% for point in rendu.points %}
+<li><strong>{{ t.point }} {{ point.numero }}.</strong> {{ point.texte }}{% if point.traduction_manquante %} <em>{{ t.traduction_manquante }}</em>{% endif %}</li>
+{% endfor %}
+</ol>
+<h3>{{ t.sources }}</h3>
+{% if rendu.sources %}
+<ul class="source-list">
+{% for source in rendu.sources %}
+<li>{{ t.loi }} {{ source.loi_numero }}{% if source.loi_nom %} ({{ source.loi_nom }}){% endif %}, {{ t.article }} {{ source.article_numero }}{% if source.bo_numero %}, {{ t.bo }} {{ source.bo_numero }}{% endif %}</li>
+{% endfor %}
+</ul>
+{% else %}<p>{{ t.aucune_source }}</p>{% endif %}
+<p class="avertissement">{{ rendu.avertissement }}</p>
+<p><a href="{% url 'recherche:page_recherche' %}?langue={{ langue }}">{{ t.retour_recherche }}</a> | <a href="{% url 'recherche:mes_reponses' %}?langue={{ langue }}">{{ t.mes_reponses }}</a></p>
+</section>
+{% endblock %}

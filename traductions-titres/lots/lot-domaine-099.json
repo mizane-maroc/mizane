@@ -1,0 +1,592 @@
+{
+ "9991": {
+  "ar": "ما الذي يحميه القانون 103-13 بالضبط؟",
+  "dar": "شنو كيحمي القانون 103-13 بالضبط؟",
+  "en": "What exactly does Law 103-13 protect?"
+ },
+ "9992": {
+  "ar": "ما هو العنف الزوجي وفق القانون؟",
+  "dar": "شنو هو العنف الزوجي على حساب القانون؟",
+  "en": "What is domestic violence under the law?"
+ },
+ "9993": {
+  "ar": "هل يعاقب القانون على العنف النفسي؟",
+  "dar": "واش العنف النفسي كيتعاقب عليه القانون؟",
+  "en": "Is psychological violence punishable?"
+ },
+ "9994": {
+  "ar": "زوجي ضربني: ماذا يقول القانون 103-13؟",
+  "dar": "راجلي ضربني: شنو كيقول القانون 103-13؟",
+  "en": "My spouse hit me: what does Law 103-13 say?"
+ },
+ "9995": {
+  "ar": "ظروف التشديد عندما تكون الضحية امرأة أو زوجة أو زوجة سابقة؟",
+  "dar": "ظروف التشديد ملي كتكون الضحية مرا ولا زوجة ولا زوجة سابقة؟",
+  "en": "Aggravating circumstances when the victim is a woman, a wife or an ex-wife?"
+ },
+ "9996": {
+  "ar": "ما هو أمر الحماية؟",
+  "dar": "شنو هو أمر الحماية؟",
+  "en": "What is a protection order?"
+ },
+ "9997": {
+  "ar": "إبعاد الزوج العنيف عن المنزل: كيف يتم ذلك؟",
+  "dar": "إبعاد الزوج العنيف على الدار: كيفاش كيتم؟",
+  "en": "Removing a violent spouse from the home: how does it work?"
+ },
+ "9998": {
+  "ar": "طرد الزوج العنيف (المادة 480-1 من القانون الجنائي)؟",
+  "dar": "طرد الزوج العنيف (المادة 480-1 من القانون الجنائي)؟",
+  "en": "Expelling a violent spouse (art. 480-1 of the Criminal Code)?"
+ },
+ "9999": {
+  "ar": "هل يعاقب القانون على الزواج بالإكراه؟",
+  "dar": "واش الزواج بالإكراه كيتعاقب عليه القانون؟",
+  "en": "Is forced marriage punishable?"
+ },
+ "10000": {
+  "ar": "العنف ضد المرأة الحامل؟",
+  "dar": "العنف ضد المرا الحاملة؟",
+  "en": "Violence against a pregnant woman?"
+ },
+ "10001": {
+  "ar": "العنف بين أفراد الأسرة (خارج الزوج)؟",
+  "dar": "العنف بين أفراد العائلة (من غير الزوج)؟",
+  "en": "Violence between family members (other than a spouse)?"
+ },
+ "10002": {
+  "ar": "ماذا أفعل إذا لم أرد تقديم شكاية لكنني أريد الحماية؟",
+  "dar": "شنو ندير إلا ما بغيتش ندير شكاية ولكن بغيت نكون محمية؟",
+  "en": "What can I do if I do not want to file a complaint but want to be protected?"
+ },
+ "10003": {
+  "ar": "ما هو الاغتصاب وفق القانون الجنائي (المادة 486)؟",
+  "dar": "شنو هو الاغتصاب على حساب القانون الجنائي (المادة 486)؟",
+  "en": "What is rape under the Criminal Code (art. 486)?"
+ },
+ "10004": {
+  "ar": "ما هو الاعتداء الجنسي؟",
+  "dar": "شنو هو الاعتداء الجنسي؟",
+  "en": "What is sexual assault?"
+ },
+ "10005": {
+  "ar": "ما هو هتك العرض؟",
+  "dar": "شنو هو هتك العرض؟",
+  "en": "What is indecent assault?"
+ },
+ "10006": {
+  "ar": "التحرش الجنسي (المادة 503-1 من القانون الجنائي)؟",
+  "dar": "التحرش الجنسي (المادة 503-1 من القانون الجنائي)؟",
+  "en": "Sexual harassment (art. 503-1 of the Criminal Code)?"
+ },
+ "10007": {
+  "ar": "التحرش الجنسي من شخص له سلطة (المادة 503-1-2)؟",
+  "dar": "التحرش الجنسي من عند شخص عندو سلطة (المادة 503-1-2)؟",
+  "en": "Sexual harassment by a person in authority (art. 503-1-2)?"
+ },
+ "10008": {
+  "ar": "تعرضت لاعتداء جنسي: ماذا أفعل في الساعات الأولى؟",
+  "dar": "تعرضت لاعتداء جنسي: شنو ندير في الساعات الأولى؟",
+  "en": "I was sexually assaulted: what should I do in the first hours?"
+ },
+ "10009": {
+  "ar": "الشهادة الطبية بعد الاعتداء الجنسي؟",
+  "dar": "الشهادة الطبية من بعد الاعتداء الجنسي؟",
+  "en": "The medical certificate after a sexual assault?"
+ },
+ "10010": {
+  "ar": "هل يمكن تقديم شكاية بعد سنوات؟",
+  "dar": "واش يمكن ندير شكاية من بعد سنين؟",
+  "en": "Can a complaint be filed years later?"
+ },
+ "10011": {
+  "ar": "الضحية القاصرة في جريمة جنسية؟",
+  "dar": "الضحية القاصرة في جريمة جنسية؟",
+  "en": "A minor victim of a sexual offence?"
+ },
+ "10012": {
+  "ar": "هل يوجد الاغتصاب الزوجي في القانون المغربي؟",
+  "dar": "واش الاغتصاب الزوجي كاين في القانون المغربي؟",
+  "en": "Does marital rape exist in Moroccan law?"
+ },
+ "10013": {
+  "ar": "الأدلة في قضية الاعتداء الجنسي؟",
+  "dar": "الأدلة في قضية الاعتداء الجنسي؟",
+  "en": "Evidence in a sexual assault case?"
+ },
+ "10014": {
+  "ar": "حماية هوية ضحية جريمة جنسية؟",
+  "dar": "حماية هوية ضحية جريمة جنسية؟",
+  "en": "Protecting the identity of a victim of a sexual offence?"
+ },
+ "10015": {
+  "ar": "ما هي سوء معاملة طفل في القانون؟",
+  "dar": "شنو هي سوء معاملة طفل في القانون؟",
+  "en": "What is child abuse in law?"
+ },
+ "10016": {
+  "ar": "هل العقوبات البدنية على طفل مسموحة؟",
+  "dar": "واش العقوبات البدنية على طفل مسموحة؟",
+  "en": "Is corporal punishment of a child allowed?"
+ },
+ "10017": {
+  "ar": "هل يعاقب القانون على إهمال طفل؟",
+  "dar": "واش إهمال طفل كيتعاقب عليه القانون؟",
+  "en": "Is child neglect punishable?"
+ },
+ "10018": {
+  "ar": "من يمكنه التبليغ عن سوء معاملة طفل؟",
+  "dar": "شكون يقدر يبلغ على سوء معاملة طفل؟",
+  "en": "Who can report child abuse?"
+ },
+ "10019": {
+  "ar": "استغلال طفل (العمل، التسول)؟",
+  "dar": "استغلال طفل (الخدمة، التسول)؟",
+  "en": "Exploitation of a child (work, begging)?"
+ },
+ "10020": {
+  "ar": "الطفل ضحية اعتداء جنسي: هل هناك مسطرة خاصة؟",
+  "dar": "الطفل ضحية اعتداء جنسي: واش كاينة مسطرة خاصة؟",
+  "en": "A child victim of sexual assault: is there a special procedure?"
+ },
+ "10021": {
+  "ar": "الاستماع إلى طفل ضحية، كيف يتم؟",
+  "dar": "الاستماع لطفل ضحية، كيفاش كيتم؟",
+  "en": "Hearing a child victim: how does it take place?"
+ },
+ "10022": {
+  "ar": "إيداع طفل يوجد في خطر؟",
+  "dar": "إيداع طفل كاين في خطر؟",
+  "en": "Placement of a child who is in danger?"
+ },
+ "10023": {
+  "ar": "حماية الطفل داخل الأسرة (مدونة الأسرة)؟",
+  "dar": "حماية الطفل داخل العائلة (مدونة الأسرة)؟",
+  "en": "Protection of the child in the family (Moudawana)?"
+ },
+ "10024": {
+  "ar": "العنف في المدرسة؟",
+  "dar": "العنف في المدرسة؟",
+  "en": "Violence at school?"
+ },
+ "10025": {
+  "ar": "هل زواج القاصرة عنف؟",
+  "dar": "واش زواج القاصرة عنف؟",
+  "en": "Is the marriage of a minor violence?"
+ },
+ "10026": {
+  "ar": "الطفل الشاهد على العنف الزوجي؟",
+  "dar": "الطفل اللي كيشوف العنف الزوجي؟",
+  "en": "A child who witnesses domestic violence?"
+ },
+ "10027": {
+  "ar": "التحرش الجنسي في العمل (مدونة الشغل، المادة 40)؟",
+  "dar": "التحرش الجنسي في الخدمة (مدونة الشغل، المادة 40)؟",
+  "en": "Sexual harassment at work (Labour Code, art. 40)?"
+ },
+ "10028": {
+  "ar": "التحرش المعنوي في العمل؟",
+  "dar": "التحرش المعنوي في الخدمة؟",
+  "en": "Moral harassment at work?"
+ },
+ "10029": {
+  "ar": "ماذا أفعل إذا كان المشغل يتحرش بي؟",
+  "dar": "شنو ندير إلا كان المشغل كيتحرش بيا؟",
+  "en": "What should I do if my employer harasses me?"
+ },
+ "10030": {
+  "ar": "هل يعاقب القانون على التحرش في الشارع (القانون 103-13)؟",
+  "dar": "واش التحرش في الزنقة كيتعاقب عليه القانون (القانون 103-13)؟",
+  "en": "Is street harassment punishable (Law 103-13)?"
+ },
+ "10031": {
+  "ar": "اللمس الجنسي في وسائل النقل العمومية؟",
+  "dar": "اللمس الجنسي في وسائل النقل العمومية؟",
+  "en": "Groping on public transport?"
+ },
+ "10032": {
+  "ar": "التحرش من موظف أو عون؟",
+  "dar": "التحرش من عند موظف ولا عون؟",
+  "en": "Harassment by a civil servant or an officer?"
+ },
+ "10033": {
+  "ar": "العنف ضد شخص مسن؟",
+  "dar": "العنف ضد شخص مسن؟",
+  "en": "Violence against an elderly person?"
+ },
+ "10034": {
+  "ar": "العنف ضد شخص في وضعية إعاقة؟",
+  "dar": "العنف ضد شخص في وضعية إعاقة؟",
+  "en": "Violence against a person with a disability?"
+ },
+ "10035": {
+  "ar": "العنف في المؤسسات الصحية؟",
+  "dar": "العنف في المؤسسات الصحية؟",
+  "en": "Violence in health establishments?"
+ },
+ "10036": {
+  "ar": "العنف في مؤسسات الحماية الاجتماعية؟",
+  "dar": "العنف في مؤسسات الحماية الاجتماعية؟",
+  "en": "Violence in social protection establishments?"
+ },
+ "10037": {
+  "ar": "التمييز كعنف؟",
+  "dar": "التمييز كعنف؟",
+  "en": "Discrimination as violence?"
+ },
+ "10038": {
+  "ar": "حماية النساء في الفضاء العمومي، ماذا يقول القانون؟",
+  "dar": "حماية النسا في الفضاء العمومي، شنو كيقول القانون؟",
+  "en": "Protection of women in public space: what does the law say?"
+ },
+ "10039": {
+  "ar": "أين تقدم الشكاية عن العنف؟",
+  "dar": "فين تدار الشكاية على العنف؟",
+  "en": "Where should a complaint for violence be filed?"
+ },
+ "10040": {
+  "ar": "الشكاية، كيف تتم عمليا؟",
+  "dar": "الشكاية، كيفاش كتتم في الواقع؟",
+  "en": "The complaint: how does it work in practice?"
+ },
+ "10041": {
+  "ar": "هل الشهادة الطبية ضرورية لتقديم شكاية؟",
+  "dar": "واش الشهادة الطبية ضرورية باش ندير شكاية؟",
+  "en": "Is a medical certificate required to file a complaint?"
+ },
+ "10042": {
+  "ar": "الشهادة الطبية: من يسلمها، وماذا يجب أن تتضمن؟",
+  "dar": "الشهادة الطبية: شكون كيعطيها، وشنو خاص يكون فيها؟",
+  "en": "The medical certificate: who issues it and what must it contain?"
+ },
+ "10043": {
+  "ar": "الأدلة: الصور والرسائل والتسجيلات، هل تصلح؟",
+  "dar": "الأدلة: التصاور والرسائل والتسجيلات، واش كتصلح؟",
+  "en": "Evidence: do photos, messages and recordings count?"
+ },
+ "10044": {
+  "ar": "الشهود: من يمكنه الشهادة؟",
+  "dar": "الشهود: شكون يقدر يشهد؟",
+  "en": "Witnesses: who can testify?"
+ },
+ "10045": {
+  "ar": "هل يمكن تقديم شكاية دون دليل؟",
+  "dar": "واش يمكن ندير شكاية بلا دليل؟",
+  "en": "Can a complaint be filed without evidence?"
+ },
+ "10046": {
+  "ar": "هل يمكن سحب الشكاية؟ وما هي النتائج؟",
+  "dar": "واش يمكن نسحب الشكاية؟ وشنو هي النتائج؟",
+  "en": "Can a complaint be withdrawn? What are the consequences?"
+ },
+ "10047": {
+  "ar": "حماية هوية الضحية؟",
+  "dar": "حماية هوية الضحية؟",
+  "en": "Protecting the victim's identity?"
+ },
+ "10048": {
+  "ar": "إخفاء الهوية في المسطرة؟",
+  "dar": "إخفاء الهوية في المسطرة؟",
+  "en": "Anonymity in the procedure?"
+ },
+ "10049": {
+  "ar": "المواكبة النفسية: من يقدمها؟",
+  "dar": "المواكبة النفسية: شكون كيقدمها؟",
+  "en": "Psychological support: who provides it?"
+ },
+ "10050": {
+  "ar": "جمعيات مساعدة الضحايا، ماذا تفعل؟",
+  "dar": "جمعيات مساعدة الضحايا، شنو كتدير؟",
+  "en": "Victim support associations: what do they do?"
+ },
+ "10051": {
+  "ar": "بعد الشكاية، ماذا يحدث (البحث)؟",
+  "dar": "من بعد الشكاية، شنو كيوقع (البحث)؟",
+  "en": "After the complaint, what happens (the investigation)?"
+ },
+ "10052": {
+  "ar": "وكيل الملك، ما دوره بالنسبة للضحية؟",
+  "dar": "وكيل الملك، شنو هو الدور ديالو بالنسبة للضحية؟",
+  "en": "The Public Prosecutor: what is his role for the victim?"
+ },
+ "10053": {
+  "ar": "ما هو الانتصاب كمطالب بالحق المدني؟",
+  "dar": "شنو هو الانتصاب كمطالب بالحق المدني؟",
+  "en": "What is joining the case as a civil party?"
+ },
+ "10054": {
+  "ar": "تعويض الضحية، كيف يتم؟",
+  "dar": "تعويض الضحية، كيفاش كيتم؟",
+  "en": "Compensation for the victim: how does it work?"
+ },
+ "10055": {
+  "ar": "المساعدة القضائية لضحية (المرسوم 65-514)؟",
+  "dar": "المساعدة القضائية لضحية (المرسوم 65-514)؟",
+  "en": "Legal aid for a victim (Decree 65-514)?"
+ },
+ "10056": {
+  "ar": "كم تدوم المسطرة؟",
+  "dar": "شحال كتطول المسطرة؟",
+  "en": "How long does a procedure last?"
+ },
+ "10057": {
+  "ar": "هل تحتاج الضحية إلى محام؟",
+  "dar": "واش الضحية خاصها محامي؟",
+  "en": "Does a victim need a lawyer?"
+ },
+ "10058": {
+  "ar": "هل يمكن الاستماع إلى الضحية دون حضور المعتدي؟",
+  "dar": "واش يمكن الاستماع للضحية بلا حضور المعتدي؟",
+  "en": "Can the victim be heard without the aggressor present?"
+ },
+ "10059": {
+  "ar": "ماذا يحدث إذا كان المعتدي في حالة فرار؟",
+  "dar": "شنو كيوقع إلا كان المعتدي هارب؟",
+  "en": "What happens if the aggressor is on the run?"
+ },
+ "10060": {
+  "ar": "هل يمكن للضحية طلب التعويض عن الضرر؟",
+  "dar": "واش الضحية تقدر تطلب التعويض على الضرر؟",
+  "en": "Can the victim claim damages?"
+ },
+ "10061": {
+  "ar": "هل الوساطة ممكنة في العنف الزوجي؟",
+  "dar": "واش الوساطة ممكنة في العنف الزوجي؟",
+  "en": "Is mediation possible in domestic violence cases?"
+ },
+ "10062": {
+  "ar": "خلايا التكفل في المحاكم؟",
+  "dar": "خلايا التكفل في المحاكم؟",
+  "en": "Care units in the courts?"
+ },
+ "10063": {
+  "ar": "ما هي حماية الشهود (القانون 37-10)؟",
+  "dar": "شنو هي حماية الشهود (القانون 37-10)؟",
+  "en": "What is witness protection (Law 37-10)?"
+ },
+ "10064": {
+  "ar": "تدابير حماية شاهد (المواد 82-4 إلى 82-10 من قانون المسطرة الجنائية)؟",
+  "dar": "تدابير حماية شاهد (المواد 82-4 حتى 82-10 من قانون المسطرة الجنائية)؟",
+  "en": "Witness protection measures (arts. 82-4 to 82-10 of the Code of Criminal Procedure)?"
+ },
+ "10065": {
+  "ar": "هل يمكن الشهادة دون كشف الهوية؟",
+  "dar": "واش يمكن الشهادة بلا ما تبان الهوية؟",
+  "en": "Can testimony be given anonymously?"
+ },
+ "10066": {
+  "ar": "حماية الخبراء؟",
+  "dar": "حماية الخبراء؟",
+  "en": "Protection of experts?"
+ },
+ "10067": {
+  "ar": "حماية المبلغين؟",
+  "dar": "حماية المبلغين؟",
+  "en": "Protection of persons who report offences?"
+ },
+ "10068": {
+  "ar": "ما الذي يخاطر به شاهد يتراجع عن شهادته؟",
+  "dar": "شنو يقدر يوقع لشاهد رجع في الشهادة ديالو؟",
+  "en": "What does a witness who retracts risk?"
+ },
+ "10069": {
+  "ar": "هل يمكن حماية الشاهد من الانتقام؟",
+  "dar": "واش يمكن حماية الشاهد من الانتقام؟",
+  "en": "Can a witness be protected against reprisals?"
+ },
+ "10070": {
+  "ar": "هل التبليغ عن العنف إجباري؟",
+  "dar": "واش التبليغ على العنف إجباري؟",
+  "en": "Is reporting violence mandatory?"
+ },
+ "10071": {
+  "ar": "السر المهني أمام العنف؟",
+  "dar": "السر المهني قدام العنف؟",
+  "en": "Professional secrecy when faced with violence?"
+ },
+ "10072": {
+  "ar": "حماية المبلغين عن المخالفات (لا يوجد قانون عام)؟",
+  "dar": "حماية المبلغين على المخالفات (ما كاينش قانون عام)؟",
+  "en": "Protection of whistleblowers (no general law)?"
+ },
+ "10073": {
+  "ar": "ما هو العنف الاقتصادي؟",
+  "dar": "شنو هو العنف الاقتصادي؟",
+  "en": "What is economic violence?"
+ },
+ "10074": {
+  "ar": "الحرمان من الموارد من طرف الزوج؟",
+  "dar": "الحرمان من الموارد من عند الزوج؟",
+  "en": "Deprivation of resources by a spouse?"
+ },
+ "10075": {
+  "ar": "النفقة: من يؤديها، ولمن؟",
+  "dar": "النفقة: شكون كيخلصها، ولشكون؟",
+  "en": "Maintenance (nafaka): who owes it, and to whom?"
+ },
+ "10076": {
+  "ar": "عدم أداء النفقة (المادة 480 من القانون الجنائي)؟",
+  "dar": "عدم أداء النفقة (المادة 480 من القانون الجنائي)؟",
+  "en": "Failure to pay maintenance (art. 480 of the Criminal Code)?"
+ },
+ "10077": {
+  "ar": "إهمال الأسرة (المادة 479 من القانون الجنائي)؟",
+  "dar": "إهمال الأسرة (المادة 479 من القانون الجنائي)؟",
+  "en": "Family abandonment (art. 479 of the Criminal Code)?"
+ },
+ "10078": {
+  "ar": "الطرد من بيت الزوجية ونتائجه المالية؟",
+  "dar": "الطرد من بيت الزوجية والنتائج المالية ديالو؟",
+  "en": "Expulsion from the marital home and its financial consequences?"
+ },
+ "10079": {
+  "ar": "النفقة المستعجلة؟",
+  "dar": "النفقة المستعجلة؟",
+  "en": "Urgent maintenance?"
+ },
+ "10080": {
+  "ar": "الزوج الذي يبيع ممتلكات منزل الزوجية؟",
+  "dar": "الزوج اللي كيبيع ممتلكات دار الزوجية؟",
+  "en": "A spouse who sells the household property?"
+ },
+ "10081": {
+  "ar": "العنف الاقتصادي ضد شخص مسن؟",
+  "dar": "العنف الاقتصادي ضد شخص مسن؟",
+  "en": "Economic violence against an elderly person?"
+ },
+ "10082": {
+  "ar": "المساعدات الاجتماعية المستعجلة لضحية؟",
+  "dar": "المساعدات الاجتماعية المستعجلة لضحية؟",
+  "en": "Emergency social assistance for a victim?"
+ },
+ "10083": {
+  "ar": "هل يعاقب القانون على التحرش عبر الإنترنت؟",
+  "dar": "واش التحرش في الإنترنت كيتعاقب عليه القانون؟",
+  "en": "Is online harassment punishable?"
+ },
+ "10084": {
+  "ar": "التحرش الجنسي عبر الإنترنت؟",
+  "dar": "التحرش الجنسي في الإنترنت؟",
+  "en": "Online sexual harassment?"
+ },
+ "10085": {
+  "ar": "نشر صور حميمية دون رضا؟",
+  "dar": "نشر صور حميمية بلا رضا؟",
+  "en": "Sharing intimate images without consent?"
+ },
+ "10086": {
+  "ar": "التهديدات عبر الإنترنت؟",
+  "dar": "التهديدات في الإنترنت؟",
+  "en": "Online threats?"
+ },
+ "10087": {
+  "ar": "ماذا أفعل إذا تعرضت للتحرش في شبكات التواصل الاجتماعي؟",
+  "dar": "شنو ندير إلا تعرضت للتحرش في شبكات التواصل الاجتماعي؟",
+  "en": "What should I do if I am harassed on social media?"
+ },
+ "10088": {
+  "ar": "الأدلة الرقمية: هل تصلح لقطات الشاشة؟",
+  "dar": "الأدلة الرقمية: واش كتصلح لقطات الشاشة؟",
+  "en": "Digital evidence: do screenshots count?"
+ },
+ "10089": {
+  "ar": "حماية المعطيات ذات الطابع الشخصي (القانون 09-08) لضحية؟",
+  "dar": "حماية المعطيات ذات الطابع الشخصي (القانون 09-08) لضحية؟",
+  "en": "Protection of personal data (Law 09-08) for a victim?"
+ },
+ "10090": {
+  "ar": "التبليغ عن محتوى عنيف عبر الإنترنت؟",
+  "dar": "التبليغ على محتوى عنيف في الإنترنت؟",
+  "en": "Reporting violent content online?"
+ },
+ "10091": {
+  "ar": "التحرش عبر الإنترنت ضد طفل؟",
+  "dar": "التحرش في الإنترنت ضد طفل؟",
+  "en": "Online harassment against a child?"
+ },
+ "10092": {
+  "ar": "التشهير عبر الإنترنت كعنف؟",
+  "dar": "التشهير في الإنترنت كعنف؟",
+  "en": "Online defamation as violence?"
+ },
+ "10093": {
+  "ar": "أنا في خطر فوري: ماذا أفعل؟",
+  "dar": "أنا في خطر فوري: شنو ندير؟",
+  "en": "I am in immediate danger: what should I do?"
+ },
+ "10094": {
+  "ar": "أرقام الطوارئ في المغرب؟",
+  "dar": "أرقام الطوارئ في المغرب؟",
+  "en": "Emergency numbers in Morocco?"
+ },
+ "10095": {
+  "ar": "الإيواء المستعجل لضحية؟",
+  "dar": "الإيواء المستعجل لضحية؟",
+  "en": "Emergency shelter for a victim?"
+ },
+ "10096": {
+  "ar": "خلايا الاستماع: أين، وكيف؟",
+  "dar": "خلايا الاستماع: فين، وكيفاش؟",
+  "en": "Listening units: where and how?"
+ },
+ "10097": {
+  "ar": "مراكز استقبال النساء ضحايا العنف؟",
+  "dar": "مراكز استقبال النسا ضحايا العنف؟",
+  "en": "Reception centres for women victims of violence?"
+ },
+ "10098": {
+  "ar": "دور الجمعيات (ماذا تفعل عمليا)؟",
+  "dar": "دور الجمعيات (شنو كتدير في الواقع)؟",
+  "en": "The role of associations (what do they do in practice)?"
+ },
+ "10099": {
+  "ar": "المواكبة الاجتماعية: من يساعد الضحية على إعادة البناء؟",
+  "dar": "المواكبة الاجتماعية: شكون كيعاون الضحية باش تعاود تبني حياتها؟",
+  "en": "Social support: who helps the victim rebuild?"
+ },
+ "10100": {
+  "ar": "الأخطاء التي يجب على الضحية تجنبها؟",
+  "dar": "الأخطاء اللي خاص الضحية تجنبها؟",
+  "en": "Pitfalls a victim should avoid?"
+ },
+ "10101": {
+  "ar": "القانون 103-13: قانون حماية، وليس قانون زجر فقط",
+  "dar": "القانون 103-13: قانون حماية، ماشي غير قانون زجر",
+  "en": "Law 103-13: a protection law, not only a repressive law"
+ },
+ "10102": {
+  "ar": "الرضا ومكانته في العنف الجنسي",
+  "dar": "الرضا والمكانة ديالو في العنف الجنسي",
+  "en": "Consent and its place in sexual violence"
+ },
+ "10103": {
+  "ar": "العنف النفسي والاقتصادي: صعوبة الإثبات",
+  "dar": "العنف النفسي والاقتصادي: صعوبة الإثبات",
+  "en": "Psychological and economic violence: the difficulty of proof"
+ },
+ "10104": {
+  "ar": "الطفل الضحية: المصلحة الفضلى والاستماع المحمي",
+  "dar": "الطفل الضحية: المصلحة الفضلى والاستماع المحمي",
+  "en": "The child victim: best interests and protected hearing"
+ },
+ "10105": {
+  "ar": "حماية الشهود: التوازن بين إخفاء الهوية وحقوق الدفاع",
+  "dar": "حماية الشهود: التوازن بين إخفاء الهوية وحقوق الدفاع",
+  "en": "Witness protection: the balance between anonymity and defence rights"
+ },
+ "10106": {
+  "ar": "النفقة كأداة للحماية الاقتصادية",
+  "dar": "النفقة كأداة للحماية الاقتصادية",
+  "en": "Maintenance as a tool of economic protection"
+ },
+ "10107": {
+  "ar": "خلايا التكفل: المقاربة متعددة التخصصات",
+  "dar": "خلايا التكفل: المقاربة متعددة التخصصات",
+  "en": "Care units: the multidisciplinary approach"
+ },
+ "10108": {
+  "ar": "التبليغ والوقاية: دور الجمعيات",
+  "dar": "التبليغ والوقاية: دور الجمعيات",
+  "en": "Reporting and prevention: the role of associations"
+ }
+}

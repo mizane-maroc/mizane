@@ -1,0 +1,592 @@
+{
+ "2587": {
+  "ar": "ما هو القانون 10-23؟",
+  "dar": "شنو هو القانون 10-23؟",
+  "en": "What is Law 10-23?"
+ },
+ "2588": {
+  "ar": "ما تغير مقارنة بالقانون 23-98",
+  "dar": "شنو تبدل مقارنة مع القانون 23-98",
+  "en": "What has changed compared to Law 23-98"
+ },
+ "2589": {
+  "ar": "الكرامة والسلامة الجسدية والمعنوية وعدم التمييز",
+  "dar": "الكرامة والسلامة وعدم التمييز",
+  "en": "Dignity, integrity and non-discrimination"
+ },
+ "2590": {
+  "ar": "الحق في الإخبار بالحقوق",
+  "dar": "الحق في معرفة الحقوق",
+  "en": "The right to be informed of one's rights"
+ },
+ "2591": {
+  "ar": "الاتصال بالمحامي",
+  "dar": "التواصل مع المحامي",
+  "en": "Access to a lawyer"
+ },
+ "2592": {
+  "ar": "اللجوء إلى القاضي ووسائل الطعن والشكايات والتظلمات",
+  "dar": "اللجوء للقاضي والطعون والشكايات والتظلمات",
+  "en": "Access to a judge and appeals, complaints and grievances"
+ },
+ "2593": {
+  "ar": "من يسير السجون، المندوبية العامة لإدارة السجون وإعادة الإدماج",
+  "dar": "شكون كيسير الحبوسات، المندوبية العامة لإدارة السجون وإعادة الإدماج",
+  "en": "Who manages the prisons, the DGAPR"
+ },
+ "2594": {
+  "ar": "أصناف المؤسسات السجنية",
+  "dar": "الأنواع ديال المؤسسات السجنية",
+  "en": "The categories of prison establishments"
+ },
+ "2595": {
+  "ar": "الإيداع في الاعتقال والقرار القضائي وسجل الاعتقال",
+  "dar": "الدخول للحبس والقرار القضائي وسجل الاعتقال",
+  "en": "Admission into detention, the court decision and the committal register"
+ },
+ "2596": {
+  "ar": "حقوق السجين منذ الوصول",
+  "dar": "الحقوق ديال المعتقل من نهار كيوصل",
+  "en": "The detainee's rights from arrival"
+ },
+ "2597": {
+  "ar": "النظام الداخلي وفصل الأصناف",
+  "dar": "النظام الداخلي والفصل بين الأصناف",
+  "en": "The internal regulations and the separation of categories"
+ },
+ "2598": {
+  "ar": "زيارات العائلة والمحامي",
+  "dar": "الزيارات ديال العائلة والمحامي",
+  "en": "Visits by family and by the lawyer"
+ },
+ "2599": {
+  "ar": "المراسلات",
+  "dar": "المراسلات",
+  "en": "Correspondence"
+ },
+ "2600": {
+  "ar": "الهاتف ووسائل الاتصال",
+  "dar": "التيليفون ووسائل الاتصال",
+  "en": "The telephone and means of communication"
+ },
+ "2601": {
+  "ar": "الرعاية الصحية",
+  "dar": "العلاج والرعاية الصحية",
+  "en": "Health care"
+ },
+ "2602": {
+  "ar": "التغذية",
+  "dar": "الماكلة والتغذية",
+  "en": "Food"
+ },
+ "2603": {
+  "ar": "النظافة وظروف العيش",
+  "dar": "النظافة وظروف العيش",
+  "en": "Hygiene and living conditions"
+ },
+ "2604": {
+  "ar": "الشغل داخل الاعتقال",
+  "dar": "الخدمة في الحبس",
+  "en": "Work in detention"
+ },
+ "2605": {
+  "ar": "التكوين والتمدرس",
+  "dar": "التكوين والقراية",
+  "en": "Training and schooling"
+ },
+ "2606": {
+  "ar": "ممارسة الشعائر الدينية",
+  "dar": "ممارسة الشعائر الدينية",
+  "en": "Worship and religious practices"
+ },
+ "2607": {
+  "ar": "الخروج والرخص الاستثنائية",
+  "dar": "الخروج والرخص الاستثنائية",
+  "en": "Outings and exceptional leave permits"
+ },
+ "2608": {
+  "ar": "الأنشطة الرياضية والثقافية",
+  "dar": "الأنشطة الرياضية والثقافية",
+  "en": "Sports and cultural activities"
+ },
+ "2609": {
+  "ar": "السجينات: أجنحة منفصلة وموظفات للحراسة",
+  "dar": "العيالات المعتقلات: بلايص منفصلة وموظفات للحراسة",
+  "en": "Women detainees: separate quarters and female staff"
+ },
+ "2610": {
+  "ar": "المرأة الحامل في الاعتقال: المتابعة الطبية وتأجيل العقوبة",
+  "dar": "المرأة الحاملة في الحبس: المتابعة الطبية وتأجيل العقوبة",
+  "en": "Pregnant woman in detention: medical follow-up and postponement of the sentence"
+ },
+ "2611": {
+  "ar": "الولادة في الاعتقال: المكان والتصريح وعقد الازدياد",
+  "dar": "الولادة في الحبس: البلاصة والتصريح وعقد الازدياد",
+  "en": "Childbirth in detention: place, declaration and birth certificate"
+ },
+ "2612": {
+  "ar": "الطفل المرافق لأمه في الاعتقال",
+  "dar": "الولد اللي كيرافق مو في الحبس",
+  "en": "Child accompanying his mother in detention"
+ },
+ "2613": {
+  "ar": "الرضاعة والعناية بالرضيع في الاعتقال",
+  "dar": "الرضاعة والعناية بالبيبي في الحبس",
+  "en": "Breastfeeding and care of the baby in detention"
+ },
+ "2614": {
+  "ar": "الحدث المعتقل: الاعتقال كحل أخير والفصل عن الراشدين",
+  "dar": "القاصر المعتقل: الحبس كحل أخير والفصل على الكبار",
+  "en": "Detained minor: detention as a last resort and separation from adults"
+ },
+ "2615": {
+  "ar": "الحدث المعتقل: التعليم والتكوين والاتصال بالعائلة",
+  "dar": "القاصر المعتقل: القراية والتكوين والتواصل مع العائلة",
+  "en": "Detained minor: education, training and contact with the family"
+ },
+ "2616": {
+  "ar": "الأجنبي المعتقل: القنصلية واللغة والمترجم",
+  "dar": "الأجنبي المعتقل: القنصلية واللغة والمترجم",
+  "en": "Detained foreigner: consulate, language and interpreter"
+ },
+ "2617": {
+  "ar": "الأجنبي المعتقل: انتهاء العقوبة والطرد والعودة",
+  "dar": "الأجنبي المعتقل: سالات العقوبة والطرد والرجوع",
+  "en": "Detained foreigner: end of sentence, expulsion and return"
+ },
+ "2618": {
+  "ar": "السجين المريض: العلاج والوحدة الصحية والنقل إلى المستشفى",
+  "dar": "المعتقل المريض: العلاج والوحدة الصحية والنقل للسبيطار",
+  "en": "Sick detainee: care, health unit and transfer to hospital"
+ },
+ "2619": {
+  "ar": "السجين المسن أو في وضعية إعاقة أو المصاب بمرض خطير: الحماية ووقف تنفيذ العقوبة",
+  "dar": "المعتقل الكبير في السن ولا في وضعية إعاقة ولا عندو مرض خطير: الحماية ووقف العقوبة",
+  "en": "Elderly, disabled or seriously ill detainee: protection and suspension of the sentence"
+ },
+ "2620": {
+  "ar": "المخالفات في الاعتقال: الدرجات الثلاث",
+  "dar": "المخالفات في الحبس: الدرجات الثلاثة",
+  "en": "Misconduct in detention: the three degrees"
+ },
+ "2621": {
+  "ar": "العقوبات التأديبية: ما يمكن تقريره",
+  "dar": "العقوبات التأديبية: شنو يمكن يتقرر",
+  "en": "Disciplinary sanctions: what can be decided"
+ },
+ "2622": {
+  "ar": "المسطرة التأديبية: الاستماع والدفاع عن النفس",
+  "dar": "المسطرة التأديبية: يسمعو ليك وتدافع على راسك",
+  "en": "Disciplinary procedure: being heard and defending oneself"
+ },
+ "2623": {
+  "ar": "العزل: تدبير للحماية وليس عقوبة",
+  "dar": "العزل: تدبير ديال الحماية ماشي عقوبة",
+  "en": "Isolation: a protective measure, not a sanction"
+ },
+ "2624": {
+  "ar": "الزنزانة التأديبية: المدة والفحص الطبي والحدود",
+  "dar": "الزنزانة التأديبية: المدة والفحص الطبي والحدود",
+  "en": "Disciplinary cell: duration, medical examination and limits"
+ },
+ "2625": {
+  "ar": "الشكاية إلى مدير المؤسسة وإلى المندوبية العامة لإدارة السجون وإعادة الإدماج",
+  "dar": "الشكاية لمدير المؤسسة وللمندوبية العامة لإدارة السجون وإعادة الإدماج",
+  "en": "Complaint to the establishment director and to the DGAPR"
+ },
+ "2626": {
+  "ar": "الشكاية إلى وكيل الملك وإلى قاضي تطبيق العقوبات",
+  "dar": "الشكاية لوكيل الملك ولقاضي تطبيق العقوبات",
+  "en": "Complaint to the King's prosecutor and to the sentence enforcement judge"
+ },
+ "2627": {
+  "ar": "وسيط المملكة والمجلس الوطني لحقوق الإنسان والجمعيات: طرق أخرى للطعن",
+  "dar": "وسيط المملكة والمجلس الوطني لحقوق الإنسان والجمعيات: طرق أخرى للطعن",
+  "en": "Mediator of the Kingdom, CNDH and associations: other remedies"
+ },
+ "2628": {
+  "ar": "قاضي تطبيق العقوبات: دوره وزيارات المراقبة",
+  "dar": "قاضي تطبيق العقوبات: الدور ديالو وزيارات المراقبة",
+  "en": "Sentence enforcement judge: role and inspection visits"
+ },
+ "2629": {
+  "ar": "زيارات المراقبة: النيابة العامة والتفتيش والمراقبة الخارجية",
+  "dar": "زيارات المراقبة: النيابة العامة والتفتيش والمراقبة الخارجية",
+  "en": "Inspection visits: public prosecutor's office, inspections and external oversight"
+ },
+ "2630": {
+  "ar": "الحماية من سوء المعاملة والحق في اللجوء إلى القضاء أثناء الاعتقال",
+  "dar": "الحماية من سوء المعاملة والحق في اللجوء للقضاء في الحبس",
+  "en": "Protection against ill-treatment and the right to go to court during detention"
+ },
+ "2631": {
+  "ar": "ما هو الإفراج المقيد بشروط؟",
+  "dar": "شنو هو الإفراج المقيد بشروط؟",
+  "en": "What is conditional release?"
+ },
+ "2632": {
+  "ar": "الإفراج المقيد بشروط: ما هي الشروط وما هي المدة الدنيا المنفذة؟",
+  "dar": "الإفراج المقيد بشروط: شنو هي الشروط وشحال هي المدة اللي خاصها تدوز؟",
+  "en": "Conditional release: what conditions and what minimum time served?"
+ },
+ "2633": {
+  "ar": "الإفراج المقيد بشروط: من يقرر وكيف يقدم الطلب؟",
+  "dar": "الإفراج المقيد بشروط: شكون كيقرر وكيفاش كيتقدم الطلب؟",
+  "en": "Conditional release: who decides and how to apply?"
+ },
+ "2634": {
+  "ar": "الإفراج المقيد بشروط: ما هي الالتزامات خلال مدة الاختبار؟",
+  "dar": "الإفراج المقيد بشروط: شنو هي الالتزامات في مدة الاختبار؟",
+  "en": "Conditional release: what obligations during the probationary period?"
+ },
+ "2635": {
+  "ar": "الإفراج المقيد بشروط: كيف يمكن إلغاؤه؟",
+  "dar": "الإفراج المقيد بشروط: كيفاش يمكن يتلغى؟",
+  "en": "Conditional release: how can it be revoked?"
+ },
+ "2636": {
+  "ar": "رخص الخروج: هل يمكن الخروج من السجن لبضعة أيام؟",
+  "dar": "رخص الخروج: واش يمكن تخرج من الحبس شي أيام؟",
+  "en": "Leave permits: leaving prison for a few days, is it possible?"
+ },
+ "2637": {
+  "ar": "شبه الحرية والشغل خارج المؤسسة والخروج للدراسة: ماذا ينص عليه القانون؟",
+  "dar": "شبه الحرية والخدمة برا والخروج للقراية: شنو كينص عليه القانون؟",
+  "en": "Semi-liberty, work outside and outings for studies: what does the law provide?"
+ },
+ "2638": {
+  "ar": "العفو الملكي: من يمكنه طلبه ومن يقرر؟",
+  "dar": "العفو الملكي: شكون يمكن يطلبو وشكون كيقرر؟",
+  "en": "Royal pardon: who can request it and who decides?"
+ },
+ "2639": {
+  "ar": "تخفيض العقوبة: التخفيضات وحسن السلوك، كيف يمكن أن تنقص العقوبة؟",
+  "dar": "تخفيض العقوبة: التخفيضات وحسن السلوك، كيفاش يمكن تنقص العقوبة؟",
+  "en": "Sentence reduction: remissions and good conduct, how can the sentence be reduced?"
+ },
+ "2640": {
+  "ar": "العقوبات البديلة في القانون 43-22: ما هي وعلى من تطبق؟",
+  "dar": "العقوبات البديلة في القانون 43-22: شنو هي وعلى شكون كتطبق؟",
+  "en": "Alternative penalties under Law 43-22: what are they and to whom do they apply?"
+ },
+ "2641": {
+  "ar": "قاضي تطبيق العقوبات: ما هو دوره، وماذا يفعل عند رفض تدبير لتكييف العقوبة؟",
+  "dar": "قاضي تطبيق العقوبات: شنو هو الدور ديالو، وشنو تدير إلا ترفض تدبير ديال تكييف العقوبة؟",
+  "en": "The sentence enforcement judge: what is his role, and what to do if an adjustment is refused?"
+ },
+ "2642": {
+  "ar": "انتهاء العقوبة: كيف يحسب تاريخ الخروج؟",
+  "dar": "سالات العقوبة: كيفاش كيتحسب تاريخ الخروج؟",
+  "en": "End of sentence: how is the release date calculated?"
+ },
+ "2643": {
+  "ar": "يوم الخروج: ماذا يتسلم السجين عند الإفراج عنه؟",
+  "dar": "نهار الخروج: شنو كياخد المعتقل ملي كيخرج؟",
+  "en": "Release day: what does the detainee receive upon release?"
+ },
+ "2644": {
+  "ar": "الخروج: ما هي الأغراض والوثائق التي ترد إلى السجين؟",
+  "dar": "الخروج: شنو هي الحوايج والوثائق اللي كترجع للمعتقل؟",
+  "en": "Release: what belongings and documents are returned to the detainee?"
+ },
+ "2645": {
+  "ar": "مؤسسة محمد السادس لإعادة إدماج السجناء: ماذا تفعل؟",
+  "dar": "مؤسسة محمد السادس لإعادة إدماج السجناء: شنو كتدير؟",
+  "en": "The Mohammed VI Foundation for the Reintegration of Detainees: what does it do?"
+ },
+ "2646": {
+  "ar": "المشاريع الصغرى والتكوين: كيف تساعد المؤسسة على كسب العيش بعد الخروج؟",
+  "dar": "المشاريع الصغيرة والتكوين: كيفاش كتعاون المؤسسة باش تكسب عيشك بعد الخروج؟",
+  "en": "Micro-projects and training: how does the Foundation help earn a living after release?"
+ },
+ "2647": {
+  "ar": "المواكبة بعد الخروج: الجمعيات والمساعدة الاجتماعية، من يمكنه المساعدة؟",
+  "dar": "المواكبة بعد الخروج: الجمعيات والمساعدة الاجتماعية، شكون يمكن يعاون؟",
+  "en": "Support after release: associations, social assistance, who can help?"
+ },
+ "2648": {
+  "ar": "المنع الذي يبقى بعد الخروج مباشرة: ما الذي يبقى ممنوعا؟",
+  "dar": "المنع اللي كيبقى بعد الخروج مباشرة: شنو اللي كيبقى ممنوع؟",
+  "en": "The prohibitions that remain just after release: what remains prohibited?"
+ },
+ "2649": {
+  "ar": "العودة إلى العائلة والشغل: كيف يستعد الإنسان؟",
+  "dar": "الرجوع للعائلة والخدمة: كيفاش تستعد؟",
+  "en": "Returning to family and work: how to prepare?"
+ },
+ "2650": {
+  "ar": "الوثائق التي يجب تجديدها بعد الخروج: بطاقة التعريف ووثائق أخرى",
+  "dar": "الوثائق اللي خاصها تعاود بعد الخروج: بطاقة التعريف ووثائق أخرى",
+  "en": "Documents to redo after release: identity card and other documents"
+ },
+ "2651": {
+  "ar": "المساعدات المالية أو المادية عند الخروج: ماذا يمكن الحصول عليه؟",
+  "dar": "المساعدات المالية ولا المادية عند الخروج: شنو يمكن تاخد؟",
+  "en": "Financial or material aid upon release: what can one receive?"
+ },
+ "2652": {
+  "ar": "السجل العدلي ورد الاعتبار: هل تبقى الإدانة ظاهرة بعد الخروج؟",
+  "dar": "السجل العدلي ورد الاعتبار: واش الإدانة كتبقى باينة بعد الخروج؟",
+  "en": "Criminal record and rehabilitation: does the conviction remain visible after release?"
+ },
+ "2653": {
+  "ar": "ما هو السجل العدلي؟",
+  "dar": "شنو هو السجل العدلي؟",
+  "en": "What is the criminal record?"
+ },
+ "2654": {
+  "ar": "البطائق الثلاث: رقم 1 ورقم 2 ورقم 3. من يتسلم ماذا؟",
+  "dar": "البطائق الثلاثة: رقم 1 ورقم 2 ورقم 3. شكون كياخد شنو؟",
+  "en": "The three bulletins: No. 1, No. 2, No. 3. Who receives what?"
+ },
+ "2655": {
+  "ar": "من يمكنه طلب نسخة، وكيف؟",
+  "dar": "شكون يمكن يطلب نسخة، وكيفاش؟",
+  "en": "Who can request an extract, and how?"
+ },
+ "2656": {
+  "ar": "ما يدرج في السجل العدلي وما لا يدرج فيه",
+  "dar": "شنو كيتسجل في السجل العدلي وشنو ما كيتسجلش",
+  "en": "What appears on the criminal record, and what does not"
+ },
+ "2657": {
+  "ar": "مدد الاحتفاظ بالبيانات",
+  "dar": "شحال كتبقى البيانات مسجلة",
+  "en": "How long entries are kept"
+ },
+ "2658": {
+  "ar": "المحو التلقائي للبيانات بعد أجل",
+  "dar": "المحو التلقائي ديال البيانات بعد أجل",
+  "en": "Automatic deletion of entries after a period"
+ },
+ "2659": {
+  "ar": "السجل العدلي للأحداث",
+  "dar": "السجل العدلي ديال القاصرين",
+  "en": "The criminal record of minors"
+ },
+ "2660": {
+  "ar": "السجل العدلي والتشغيل",
+  "dar": "السجل العدلي والخدمة",
+  "en": "The criminal record and hiring"
+ },
+ "2661": {
+  "ar": "الأخطاء في السجل العدلي وكيف يتم تصحيحها",
+  "dar": "الأخطاء في السجل العدلي وكيفاش تتصلح",
+  "en": "Errors on the criminal record and how to have them corrected"
+ },
+ "2662": {
+  "ar": "السجل العدلي الوطني والسجل المحلي: المزداد بالمغرب والمزداد بالخارج والشخص المعنوي",
+  "dar": "السجل العدلي الوطني والسجل المحلي: اللي تزاد في المغرب واللي تزاد برا والشخص المعنوي",
+  "en": "The national record and the local record: born in Morocco, born abroad, legal person"
+ },
+ "2663": {
+  "ar": "السجل العدلي والأحكام الأجنبية",
+  "dar": "السجل العدلي والأحكام الأجنبية",
+  "en": "The criminal record and foreign decisions"
+ },
+ "2664": {
+  "ar": "ما هو رد الاعتبار؟",
+  "dar": "شنو هو رد الاعتبار؟",
+  "en": "What is rehabilitation?"
+ },
+ "2665": {
+  "ar": "رد الاعتبار بقوة القانون",
+  "dar": "رد الاعتبار بقوة القانون",
+  "en": "Legal rehabilitation (as of right)"
+ },
+ "2666": {
+  "ar": "رد الاعتبار القضائي",
+  "dar": "رد الاعتبار القضائي",
+  "en": "Judicial rehabilitation"
+ },
+ "2667": {
+  "ar": "الشروط: تنفيذ العقوبة والآجال حسب الخطورة وحسن السلوك",
+  "dar": "الشروط: العقوبة تسالات والآجال حسب الخطورة وحسن السلوك",
+  "en": "The conditions: sentence served, time limits according to seriousness, good conduct"
+ },
+ "2668": {
+  "ar": "مسطرة الطلب: أين يقدم والوثائق وآجال المعالجة",
+  "dar": "مسطرة الطلب: فين كيتقدم والوثائق وآجال المعالجة",
+  "en": "The application procedure: where, documents, processing times"
+ },
+ "2669": {
+  "ar": "الآثار: تطهير السجل العدلي واسترداد الحقوق",
+  "dar": "الآثار: السجل العدلي كيتنقى والحقوق كترجع",
+  "en": "The effects: record cleared, rights restored"
+ },
+ "2670": {
+  "ar": "ما لا يفعله رد الاعتبار",
+  "dar": "شنو اللي ما كيديروش رد الاعتبار",
+  "en": "What rehabilitation does not do"
+ },
+ "2671": {
+  "ar": "رد الاعتبار للأشخاص المعنويين",
+  "dar": "رد الاعتبار ديال الأشخاص المعنويين",
+  "en": "Rehabilitation of legal persons"
+ },
+ "2672": {
+  "ar": "الرفض وطرق الطعن",
+  "dar": "الرفض والطعون",
+  "en": "Refusal and appeals"
+ },
+ "2673": {
+  "ar": "رد الاعتبار للأحداث",
+  "dar": "رد الاعتبار ديال القاصرين",
+  "en": "Rehabilitation of minors"
+ },
+ "2674": {
+  "ar": "حالات خاصة: الخدمات الجليلة ووفاة المحكوم عليه والتقادم والعفو الشامل",
+  "dar": "حالات خاصة: الخدمات الجليلة وموت المحكوم عليه والتقادم والعفو الشامل",
+  "en": "Special cases: eminent services, death of the convicted person, limitation and amnesty"
+ },
+ "2675": {
+  "ar": "التصويت والترشح للانتخابات بعد الإدانة: ما هي الحقوق المتبقية؟",
+  "dar": "التصويت والترشح للانتخابات بعد الإدانة: شنو هي الحقوق اللي كتبقى؟",
+  "en": "Voting and standing for election after a conviction: what rights remain?"
+ },
+ "2676": {
+  "ar": "الشغل في الوظيفة العمومية بعد الإدانة: هل هو ممكن؟",
+  "dar": "الخدمة في الوظيفة العمومية بعد الإدانة: واش ممكنة؟",
+  "en": "Working in the civil service after a conviction: is it possible?"
+ },
+ "2677": {
+  "ar": "مزاولة مهنة منظمة بعد الإدانة: محامي أو طبيب أو موثق أو خبير محاسب؟",
+  "dar": "مزاولة مهنة منظمة بعد الإدانة: محامي ولا طبيب ولا موثق ولا خبير محاسب؟",
+  "en": "Practising a regulated profession after a conviction: lawyer, doctor, notary, chartered accountant?"
+ },
+ "2678": {
+  "ar": "الشغل في مهن الأمن بعد الإدانة: الحراسة والأمن الخاص وحمل السلاح؟",
+  "dar": "الخدمة في مهن الأمن بعد الإدانة: الحراسة والأمن الخاص وحمل السلاح؟",
+  "en": "Working in security jobs after a conviction: guarding, private security, carrying a weapon?"
+ },
+ "2679": {
+  "ar": "إسقاط الحقوق الأبوية: في أي حالات وبأي مسطرة؟",
+  "dar": "إسقاط الحقوق الأبوية: في أي حالات وبأي مسطرة؟",
+  "en": "Loss of parental rights: in which cases, and by what procedure?"
+ },
+ "2680": {
+  "ar": "المنع من الإقامة: ما هو وكم تدوم مدته؟",
+  "dar": "المنع من الإقامة: شنو هو وشحال كيدوم؟",
+  "en": "Residence ban: what is it, and how long does it last?"
+ },
+ "2681": {
+  "ar": "المنع من التراب الوطني: من هو المعني وماذا يقع بعد ذلك؟",
+  "dar": "المنع من التراب الوطني: شكون معني وشنو كيوقع من بعد؟",
+  "en": "Ban from the territory: who is concerned, and what happens next?"
+ },
+ "2682": {
+  "ar": "المنع من مزاولة نشاط: التجارة وتسيير المقاولة والمهنة؟",
+  "dar": "المنع من مزاولة نشاط: التجارة وتسيير المقاولة والمهنة؟",
+  "en": "Ban on exercising an activity: trade, running a business, profession?"
+ },
+ "2683": {
+  "ar": "مدة المنع وحالات فقدان الأهلية: متى تنتهي؟",
+  "dar": "مدة المنع وفقدان الأهلية: فوقاش كيساليو؟",
+  "en": "Duration of bans and disqualifications: when do they end?"
+ },
+ "2684": {
+  "ar": "استرداد الحقوق: كيف تسترد الحقوق المفقودة؟",
+  "dar": "استرجاع الحقوق: كيفاش ترجع الحقوق اللي مشات؟",
+  "en": "Restoration of rights: how to recover lost rights?"
+ },
+ "2685": {
+  "ar": "الآثار على العائلة: الولاية وحضانة الأطفال والزيارات؟",
+  "dar": "الآثار على العائلة: الولاية وحضانة الوليدات والزيارات؟",
+  "en": "Effects on the family: parental authority, child custody, visits?"
+ },
+ "2686": {
+  "ar": "الاعتقال الاحتياطي: ما هي مدته القصوى؟",
+  "dar": "الاعتقال الاحتياطي: شحال هي المدة القصوى ديالو؟",
+  "en": "Pre-trial detention: how long can it last at most?"
+ },
+ "2687": {
+  "ar": "تمديد الاعتقال الاحتياطي: من يقرر وكيف يتم الطعن فيه؟",
+  "dar": "تمديد الاعتقال الاحتياطي: شكون كيقرر وكيفاش تطعن فيه؟",
+  "en": "Extension of pre-trial detention: who decides, and how to challenge it?"
+ },
+ "2688": {
+  "ar": "الاعتقال الاحتياطي التعسفي: هل يوجد تعويض في المغرب؟",
+  "dar": "الاعتقال الاحتياطي التعسفي: واش كاين تعويض في المغرب؟",
+  "en": "Abusive pre-trial detention: is there compensation in Morocco?"
+ },
+ "2689": {
+  "ar": "الخطأ القضائي: كيف تتم مراجعة محاكمة حكم فيها نهائيا؟",
+  "dar": "الخطأ القضائي: كيفاش تراجع محاكمة تحكم فيها نهائيا؟",
+  "en": "Miscarriage of justice: how to have a definitively judged trial reviewed?"
+ },
+ "2690": {
+  "ar": "الخطأ القضائي: هل يوجد تعويض بعد المراجعة؟",
+  "dar": "الخطأ القضائي: واش كاين تعويض بعد المراجعة؟",
+  "en": "Miscarriage of justice: is compensation provided after review?"
+ },
+ "2691": {
+  "ar": "الوفاة في الاعتقال: من يخبر وأي تحقيق وأي تشريح؟",
+  "dar": "الموت في الحبس: شكون كيتخبر وشنو التحقيق وشنو التشريح؟",
+  "en": "Death in detention: who is informed, what investigation, what autopsy?"
+ },
+ "2692": {
+  "ar": "النقل من مؤسسة إلى أخرى: كيف يطلب ولأي أسباب؟",
+  "dar": "النقل من مؤسسة لأخرى: كيفاش كيتطلب وعلاش؟",
+  "en": "Transfer from one establishment to another: how to request it, for what reasons?"
+ },
+ "2693": {
+  "ar": "الفرار: ما هي العواقب على السجين وعلى من يساعده؟",
+  "dar": "الهروب: شنو هي العواقب على المعتقل وعلى اللي كيعاونوه؟",
+  "en": "Escape: what consequences for the detainee and for those who help him?"
+ },
+ "2694": {
+  "ar": "الاحتجاز في انتظار الطرد: من هو المعني وكم المدة وما هي طرق الطعن؟",
+  "dar": "الاحتجاز في انتظار الطرد: شكون معني وشحال المدة وشنو هي الطعون؟",
+  "en": "Detention pending expulsion: who is concerned, how long, what remedies?"
+ },
+ "2695": {
+  "ar": "الإضراب عن الطعام في الاعتقال: ماذا تفعل الإدارة وما هي المخاطر؟",
+  "dar": "الإضراب على الماكلة في الحبس: شنو كتدير الإدارة وشنو هي المخاطر؟",
+  "en": "Hunger strike in detention: what does the administration do, what are the risks?"
+ },
+ "2696": {
+  "ar": "جمعيات الدفاع عن السجناء والمجلس الوطني لحقوق الإنسان والزيارات الدولية: من يمكنه التدخل؟",
+  "dar": "جمعيات الدفاع على المعتقلين والمجلس الوطني لحقوق الإنسان والزيارات الدولية: شكون يمكن يتدخل؟",
+  "en": "Associations defending detainees, CNDH and international visits: who can intervene?"
+ },
+ "2697": {
+  "ar": "القانون 10-23: قانون لتسيير السجون وليس قانونا لحقوق السجين؟",
+  "dar": "القانون 10-23: قانون ديال تسيير الحبوسات ماشي قانون ديال حقوق المعتقل؟",
+  "en": "Law 10-23: a prison management law, not a detainee rights law?"
+ },
+ "2698": {
+  "ar": "الكرامة في الاعتقال: اكتظاظ السجون والظروف المادية",
+  "dar": "الكرامة في الحبس: اكتظاظ الحبوسات والظروف المادية",
+  "en": "Dignity in detention: prison overcrowding and material conditions"
+ },
+ "2699": {
+  "ar": "الإفراج المقيد بشروط: مكافأة أم حق أم أداة للتسيير؟",
+  "dar": "الإفراج المقيد بشروط: مكافأة ولا حق ولا أداة ديال التسيير؟",
+  "en": "Conditional release: reward, right or management tool?"
+ },
+ "2700": {
+  "ar": "السجل العدلي: عقوبة تستمر بعد العقوبة",
+  "dar": "السجل العدلي: عقوبة كتكمل بعد العقوبة",
+  "en": "The criminal record: a penalty that continues after the penalty"
+ },
+ "2701": {
+  "ar": "رد الاعتبار: تلقائي أم قضائي، محو أم عفو؟",
+  "dar": "رد الاعتبار: تلقائي ولا قضائي، محو ولا عفو؟",
+  "en": "Rehabilitation: automatic or judicial, erase or forgive?"
+ },
+ "2702": {
+  "ar": "المنع بعد العقوبة: حماية المجتمع أم العقاب مرتين؟",
+  "dar": "المنع بعد العقوبة: حماية المجتمع ولا العقاب جوج مرات؟",
+  "en": "Bans after the sentence: protecting society or punishing twice?"
+ },
+ "2703": {
+  "ar": "الاعتقال الاحتياطي: قرينة البراءة في مواجهة الآجال",
+  "dar": "الاعتقال الاحتياطي: قرينة البراءة ضد الآجال",
+  "en": "Pre-trial detention: presumption of innocence versus time limits"
+ },
+ "2704": {
+  "ar": "إعادة الإدماج: من يدفع ثمن العودة، الدولة أم الجمعيات أم العائلة؟",
+  "dar": "إعادة الإدماج: شكون كيخلص الرجوع، الدولة ولا الجمعيات ولا العائلة؟",
+  "en": "Reintegration: who pays for the return, the State, associations, the family?"
+ }
+}

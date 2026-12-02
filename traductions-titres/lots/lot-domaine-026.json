@@ -1,0 +1,502 @@
+{
+  "2369": {
+    "ar": "ما المقصود بالجريمة المعلوماتية في القانون المغربي؟",
+    "dar": "شنو هي الجريمة المعلوماتية في القانون المغربي؟",
+    "en": "What is cybercrime under Moroccan law?"
+  },
+  "2370": {
+    "ar": "ما هو القانون 07-03 بالضبط؟ وماذا ينص عليه؟",
+    "dar": "شنو هو القانون 07-03 بالضبط؟ وشنو كيقول؟",
+    "en": "What exactly is Law 07-03? What does it provide?"
+  },
+  "2371": {
+    "ar": "هل توجد جريمة تسمى الاحتيال المعلوماتي في المغرب؟",
+    "dar": "واش كاينة جريمة سميتها الاحتيال المعلوماتي في المغرب؟",
+    "en": "Is there an offence called computer fraud in Morocco?"
+  },
+  "2372": {
+    "ar": "هل يعاقب على محاولة القرصنة حتى إذا فشلت؟",
+    "dar": "واش كيتعاقب على محاولة القرصنة حتى إلا ما نجحاتش؟",
+    "en": "Is attempted hacking punished even if it fails?"
+  },
+  "2373": {
+    "ar": "ما الذي يتغير عند القرصنة بشكل جماعي أو في إطار عصابة منظمة؟",
+    "dar": "شنو كيتبدل إلا كانت القرصنة جماعية ولا في عصابة منظمة؟",
+    "en": "What changes if hacking is done by several people or as an organized gang?"
+  },
+  "2374": {
+    "ar": "هل يعاقب على حيازة أداة للقرصنة أو نشرها حتى دون استعمالها؟",
+    "dar": "واش كيتعاقب على حيازة أداة ديال القرصنة ولا نشرها حتى بلا ما تستعمل؟",
+    "en": "Is possessing or distributing a hacking tool punished even without using it?"
+  },
+  "2375": {
+    "ar": "ما العقوبات الإضافية الممكنة إلى جانب الحبس والغرامة في الجريمة المعلوماتية؟",
+    "dar": "شنو العقوبات الأخرى اللي ممكن تزيد على الحبس والغرامة في الجريمة المعلوماتية؟",
+    "en": "What additional penalties can apply besides imprisonment and a fine for cybercrime?"
+  },
+  "2376": {
+    "ar": "كم من الوقت لدي لتقديم شكاية بشأن الجريمة المعلوماتية؟",
+    "dar": "شحال عندي ديال الوقت باش ندير شكاية على الجريمة المعلوماتية؟",
+    "en": "How long do I have to file a complaint for cybercrime?"
+  },
+  "2377": {
+    "ar": "كيف يعاقب على قرصنة حساب أو حاسوب؟",
+    "dar": "كيفاش كيتعاقب على قرصنة حساب ولا حاسوب؟",
+    "en": "How is hacking an account or a computer punished?"
+  },
+  "2378": {
+    "ar": "هل تعد قرصنة نظام تابع للدولة أو سر اقتصادي أكثر خطورة؟",
+    "dar": "واش قرصنة نظام ديال الدولة ولا سر اقتصادي كتعتبر أخطر؟",
+    "en": "Is hacking a State system or an economic secret more serious?"
+  },
+  "2379": {
+    "ar": "فتح شخص حسابي عن طريق الخطأ وبقي فيه، فهل يعاقب على ذلك؟",
+    "dar": "شي واحد حل الحساب ديالي بالغلط وبقى فيه، واش كيتعاقب على هاد الشي؟",
+    "en": "Someone opened my account by mistake and stayed in it: is that punished?"
+  },
+  "2380": {
+    "ar": "ما الذي يتعرض له موظف يقرصن نظام شركته أو يساعد قرصانا؟",
+    "dar": "شنو كيتسنى موظف قرصن النظام ديال الشركة ديالو ولا عاون قرصان؟",
+    "en": "What does an employee who hacks his company's system or helps a hacker risk?"
+  },
+  "2381": {
+    "ar": "هل يسمح باختبار أمن موقع أو نظام دون ترخيص؟",
+    "dar": "واش مسموح نختبر أمن موقع ولا نظام بلا ترخيص؟",
+    "en": "Is it allowed to test the security of a website or system without authorization?"
+  },
+  "2382": {
+    "ar": "يستعمل شخص شبكة الواي فاي أو الحاسوب الخاص بي دون علمي للقرصنة، فهل أنا مسؤول؟",
+    "dar": "شي واحد كيستعمل الواي فاي ولا الحاسوب ديالي بلا ما نعرف باش يقرصن، واش أنا مسؤول؟",
+    "en": "Someone uses my Wi-Fi or my computer without my knowledge to hack: am I liable?"
+  },
+  "2383": {
+    "ar": "كيف يعاقب على تعطيل نظام معلوماتي أو تخريبه؟",
+    "dar": "كيفاش كيتعاقب على تعطيل نظام معلوماتي ولا تخريبو؟",
+    "en": "How is blocking or sabotaging a computer system punished?"
+  },
+  "2384": {
+    "ar": "كيف يعاقب على حذف بيانات شخص آخر أو تغييرها؟",
+    "dar": "كيفاش كيتعاقب على مسح بيانات ديال شي واحد ولا تبديلها؟",
+    "en": "How is deleting or altering someone else's data punished?"
+  },
+  "2385": {
+    "ar": "كيف يعاقب على تزوير وثيقة معلوماتية مثل شهادة مزورة أو كشف مزور أو دبلوم مزور؟",
+    "dar": "كيفاش كيتعاقب على تزوير وثيقة معلوماتية بحال شهادة مزورة ولا كشف مزور ولا دبلوم مزور؟",
+    "en": "How is forging a computer document, such as a false certificate, false statement or false diploma, punished?"
+  },
+  "2386": {
+    "ar": "في حالة برمجية الفدية التي تحجز ملفاتي وتطلب فدية، ماذا يقول القانون؟",
+    "dar": "في حالة برمجية الفدية اللي كتحبس الملفات ديالي وكتطلب فدية، شنو كيقول القانون؟",
+    "en": "Ransomware blocks my files and demands a ransom: what does the law say?"
+  },
+  "2387": {
+    "ar": "كيف يعاقب على نشر فيروس أو برمجية خبيثة؟",
+    "dar": "كيفاش كيتعاقب على نشر فيروس ولا برمجية خبيثة؟",
+    "en": "How is spreading a virus or malicious software punished?"
+  },
+  "2388": {
+    "ar": "هل يعاقب مرتين على هجوم معلوماتي ارتكب في إطار مشروع إرهابي؟",
+    "dar": "واش كيتعاقب جوج مرات على هجوم معلوماتي تدار في مشروع إرهابي؟",
+    "en": "Is a computer attack committed as part of a terrorist project punished twice?"
+  },
+  "2389": {
+    "ar": "كيف يعاقب على النصب عبر الإنترنت مثل التصيد الاحتيالي أو الموقع المزور أو الإعلان الكاذب؟",
+    "dar": "كيفاش كيتعاقب على النصب عبر الإنترنت بحال التصيد الاحتيالي ولا الموقع المزور ولا الإعلان الكاذب؟",
+    "en": "How is online fraud such as phishing, a fake website or a false advertisement punished?"
+  },
+  "2390": {
+    "ar": "أتوصل برسالة إلكترونية أو رسالة نصية تنتحل صفة البنك وتطلب رموزي، فماذا أفعل؟",
+    "dar": "كنتوصل بإيميل ولا رسالة نصية كتنتحل صفة البنك وكتطلب الرموز ديالي، شنو خاصني ندير؟",
+    "en": "I receive an email or text message impersonating my bank and asking for my codes: what should I do?"
+  },
+  "2391": {
+    "ar": "دفعت عبر الإنترنت ولم أتوصل أبدا بالمنتج من بائع مزور، فما هي سبل الانتصاف المتاحة لي؟",
+    "dar": "خلصت عبر الإنترنت وما وصلنيش المنتج أبدا من بائع مزور، شنو هي الحلول اللي عندي؟",
+    "en": "I paid online and never received the product from a fake seller: what remedies do I have?"
+  },
+  "2392": {
+    "ar": "ماذا يقول القانون عن عملية نصب الدعم التقني المزور أو المستشار المزور؟",
+    "dar": "شنو كيقول القانون على نصب الدعم التقني المزور ولا المستشار المزور؟",
+    "en": "What does the law say about the fake technical support or fake adviser scam?"
+  },
+  "2393": {
+    "ar": "ماذا يقول القانون عن النصب العاطفي عبر الإنترنت المتمثل في حب مزور وطلب المال؟",
+    "dar": "شنو كيقول القانون على النصب العاطفي عبر الإنترنت بحال الحب المزور وطلب الفلوس؟",
+    "en": "What does the law say about online romance scams involving fake love and requests for money?"
+  },
+  "2394": {
+    "ar": "ماذا يقول القانون عن الاحتيال باسم الرئيس أو المورد المزور عندما تكون الشركة هي الضحية؟",
+    "dar": "شنو كيقول القانون على الاحتيال باسم الرئيس ولا المورد المزور ملي كتكون الشركة هي الضحية؟",
+    "en": "What does the law say about CEO fraud or fake supplier fraud where a company is the victim?"
+  },
+  "2395": {
+    "ar": "سرق مالي بواسطة بطاقتي أو حسابي عبر الإنترنت، فهل يجب على البنك تعويضي؟",
+    "dar": "تسرقات ليا الفلوس بالبطاقة ديالي ولا الحساب ديالي عبر الإنترنت، واش خاص البنك يعوضني؟",
+    "en": "Money was stolen from me using my card or online account: must the bank reimburse me?"
+  },
+  "2396": {
+    "ar": "سجل شخص أقوالي الخاصة أو نشرها دون موافقتي، فماذا يقول القانون؟",
+    "dar": "شي واحد سجل الهضرة الخاصة ديالي ولا نشرها بلا الموافقة ديالي، شنو كيقول القانون؟",
+    "en": "Someone recorded or disseminated my private words without my consent: what does the law say?"
+  },
+  "2397": {
+    "ar": "نشر شخص تركيبا بصورتي أو بأقوالي أو اتهامات كاذبة ضدي، فماذا يقول القانون؟",
+    "dar": "شي واحد نشر تركيب بالصورة ديالي ولا بالهضرة ديالي ولا اتهامات كاذبة ضدي، شنو كيقول القانون؟",
+    "en": "Someone disseminated a montage using my photo or my words, or false accusations against me: what does the law say?"
+  },
+  "2398": {
+    "ar": "يهددني شريكي السابق بنشر صوري الحميمة إذا لم أدفع، فماذا يقول القانون؟",
+    "dar": "الشريك السابق ديالي كيهددني بنشر الصور الحميمة ديالي إلا ما خلصتش، شنو كيقول القانون؟",
+    "en": "My ex threatens to disseminate my intimate photos if I do not pay: what does the law say?"
+  },
+  "2399": {
+    "ar": "ماذا يقول القانون عن التحرش عبر الإنترنت المتمثل في رسائل متكررة وإهانات عبر الإنترنت؟",
+    "dar": "شنو كيقول القانون على التحرش عبر الإنترنت بحال الرسائل المتكررة والإهانات عبر الإنترنت؟",
+    "en": "What does the law say about cyberharassment involving repeated messages and online insults?"
+  },
+  "2400": {
+    "ar": "تنتشر صور أو فيديوهات لي عبر الإنترنت دون موافقتي، فكيف أجعلها تحذف؟",
+    "dar": "صور ولا فيديوهات ديالي كيدورو عبر الإنترنت بلا الموافقة ديالي، كيفاش نخليهم يتمسحو؟",
+    "en": "Photos or videos of me are circulating online without my consent: how can I have them removed?"
+  },
+  "2401": {
+    "ar": "أنشأ شخص ملفا مزورا باسمي وصورتي، فماذا يقول القانون؟",
+    "dar": "شي واحد دار ملف مزور بالسمية ديالي والصورة ديالي، شنو كيقول القانون؟",
+    "en": "Someone created a fake profile with my name and photo: what does the law say?"
+  },
+  "2402": {
+    "ar": "تنتشر صور جنسية لأطفال عبر الإنترنت، فماذا يقول القانون؟",
+    "dar": "صور جنسية ديال أطفال كيدورو عبر الإنترنت، شنو كيقول القانون؟",
+    "en": "Sexual images of children are circulating online: what does the law say?"
+  },
+  "2403": {
+    "ar": "هل يمكن لمشغلي مراقبتي عبر الإنترنت من خلال الرسائل الإلكترونية أو الكاميرا أو تحديد الموقع الجغرافي؟",
+    "dar": "واش يقدر المشغل ديالي يراقبني عبر الإنترنت بالإيميلات ولا الكاميرا ولا تحديد الموقع؟",
+    "en": "Can my employer monitor me online through emails, cameras or geolocation?"
+  },
+  "2404": {
+    "ar": "تعرضت للتشهير عبر الإنترنت، فماذا يقول القانون وضد من يمكنني التحرك؟",
+    "dar": "تعرضت للتشهير عبر الإنترنت، شنو كيقول القانون وضد شكون نقدر نتحرك؟",
+    "en": "I have been defamed online: what does the law say, and against whom can I act?"
+  },
+  "2405": {
+    "ar": "هل تعد الحقيقة دفاعا ضد اتهام بالتشهير عبر الإنترنت؟",
+    "dar": "واش الحقيقة كتعتبر دفاع ضد اتهام بالتشهير عبر الإنترنت؟",
+    "en": "Is truth a defence against an online defamation charge?"
+  },
+  "2406": {
+    "ar": "كيف يعاقب على التشهير بالملك أو بوزير أو بموظف عبر الإنترنت؟",
+    "dar": "كيفاش كيتعاقب على التشهير بالملك ولا بوزير ولا بموظف عبر الإنترنت؟",
+    "en": "How is defaming the King, a minister or a public official online punished?"
+  },
+  "2407": {
+    "ar": "هل يعاقب على مشاركة خبر كاذب عبر الإنترنت؟",
+    "dar": "واش كيتعاقب على مشاركة خبر كاذب عبر الإنترنت؟",
+    "en": "Is sharing false news online punished?"
+  },
+  "2408": {
+    "ar": "هل يمكن التعرض للحبس بسبب التشهير أو الخبر الكاذب عبر الإنترنت؟",
+    "dar": "واش ممكن نتعرض للحبس بسباب التشهير ولا الخبر الكاذب عبر الإنترنت؟",
+    "en": "Can one face imprisonment for online defamation or false news?"
+  },
+  "2409": {
+    "ar": "تعرضت للتشهير عبر الإنترنت، فهل يمكنني طلب التعويض وحق الرد؟",
+    "dar": "تعرضت للتشهير عبر الإنترنت، واش نقدر نطلب التعويض وحق الرد؟",
+    "en": "I have been defamed online: can I claim compensation and a right of reply?"
+  },
+  "2410": {
+    "ar": "ما هو القانون 05-20 المتعلق بالأمن السيبراني، ومن هم المعنيون به؟",
+    "dar": "شنو هو القانون 05-20 المتعلق بالأمن السيبراني، وشكون هما المعنيين بيه؟",
+    "en": "What is Law 05-20 on cybersecurity, and who is concerned by it?"
+  },
+  "2411": {
+    "ar": "ما هي الالتزامات المفروضة على إدارة أو هيئة عمومية بموجب القانون 05-20؟",
+    "dar": "شنو هي الالتزامات المفروضة على إدارة ولا هيئة عمومية بموجب القانون 05-20؟",
+    "en": "What obligations apply to a public administration or public entity under Law 05-20?"
+  },
+  "2412": {
+    "ar": "ما هي البنية التحتية ذات الأهمية الحيوية؟ وما هي التزاماتها؟",
+    "dar": "شنو هي البنية التحتية ذات الأهمية الحيوية؟ وشنو هي الالتزامات ديالها؟",
+    "en": "What is infrastructure of vital importance? What are its obligations?"
+  },
+  "2413": {
+    "ar": "من هي السلطة الوطنية للأمن السيبراني؟ هل هي الوكالة الوطنية لأمن نظم المعلومات ANSSI؟",
+    "dar": "شكون هي السلطة الوطنية للأمن السيبراني؟ واش هي الوكالة الوطنية لأمن نظم المعلومات ANSSI؟",
+    "en": "Who is the national cybersecurity authority? Is it ANSSI?"
+  },
+  "2414": {
+    "ar": "ما هي تدقيقات الأمن التي يفرضها القانون 05-20؟",
+    "dar": "شنو هي تدقيقات الأمن اللي كيفرضها القانون 05-20؟",
+    "en": "What security audits does Law 05-20 impose?"
+  },
+  "2415": {
+    "ar": "ما هي الالتزامات المفروضة على متعهدي الاتصالات ومقدمي خدمات الولوج والمنصات؟",
+    "dar": "شنو هي الالتزامات المفروضة على متعهدي الاتصالات ومقدمي خدمات الولوج والمنصات؟",
+    "en": "What obligations apply to telecom operators, access providers and platforms?"
+  },
+  "2416": {
+    "ar": "كيف يتناسق القانون 05-20 مع القانون الجنائي؟",
+    "dar": "كيفاش كيتناسق القانون 05-20 مع القانون الجنائي؟",
+    "en": "How does Law 05-20 fit together with the Penal Code?"
+  },
+  "2417": {
+    "ar": "ما هي العقوبات التي ينص عليها القانون 05-20؟",
+    "dar": "شنو هي العقوبات اللي كينص عليها القانون 05-20؟",
+    "en": "What sanctions does Law 05-20 provide for?"
+  },
+  "2418": {
+    "ar": "متى دخل القانون 05-20 حيز التنفيذ؟ وماذا عن مرسومه التطبيقي؟",
+    "dar": "إمتى دخل القانون 05-20 حيز التنفيذ؟ وشنو على المرسوم التطبيقي ديالو؟",
+    "en": "When did Law 05-20 enter into force? And what about its implementing decree?"
+  },
+  "2419": {
+    "ar": "تمت قرصنة قاعدة بيانات تحتوي على معطياتي الشخصية، فماذا يقول القانون 09-08؟",
+    "dar": "تقرصنت قاعدة بيانات فيها المعطيات الشخصية ديالي، شنو كيقول القانون 09-08؟",
+    "en": "A database containing my personal data was hacked: what does Law 09-08 say?"
+  },
+  "2420": {
+    "ar": "ما هي العقوبات التي ينص عليها القانون 09-08 بشأن المعالجات غير القانونية للمعطيات؟",
+    "dar": "شنو هي العقوبات اللي كينص عليها القانون 09-08 على المعالجات غير القانونية للمعطيات؟",
+    "en": "What sanctions does Law 09-08 provide for unlawful data processing?"
+  },
+  "2421": {
+    "ar": "هل يجب على شركة إخباري إذا تسربت معطياتي؟",
+    "dar": "واش خاص شركة تخبرني إلا تسربات المعطيات ديالي؟",
+    "en": "Must a company notify me if my data has been leaked?"
+  },
+  "2422": {
+    "ar": "هل يمكن للجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي CNDP معاقبة شركة لا تحمي معطياتي؟",
+    "dar": "واش تقدر اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي CNDP تعاقب شركة ما كتحميش المعطيات ديالي؟",
+    "en": "Can the CNDP sanction a company that does not protect my data?"
+  },
+  "2423": {
+    "ar": "هل يمكن نقل معطياتي إلى الخارج بعد قرصنة؟",
+    "dar": "واش يمكن تنقل المعطيات ديالي للخارج بعد قرصنة؟",
+    "en": "Can my data be transferred abroad after a hack?"
+  },
+  "2424": {
+    "ar": "شكاية جنائية أم شكاية لدى اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي CNDP، هل يجب الاختيار؟",
+    "dar": "شكاية جنائية ولا شكاية لدى اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي CNDP، واش خاصني نختار؟",
+    "en": "Criminal complaint or complaint to the CNDP: must I choose?"
+  },
+  "2425": {
+    "ar": "أشتري أو أبيع عبر الإنترنت في المغرب، فما هي القوانين المطبقة؟",
+    "dar": "كنشري ولا كنبيع عبر الإنترنت في المغرب، شنو هي القوانين اللي كتطبق؟",
+    "en": "I buy or sell online in Morocco: which laws apply?"
+  },
+  "2426": {
+    "ar": "كيف يعاقب على إشهار كاذب عبر الإنترنت؟",
+    "dar": "كيفاش كيتعاقب على إشهار كاذب عبر الإنترنت؟",
+    "en": "How is misleading online advertising punished?"
+  },
+  "2427": {
+    "ar": "أبيع عبر الإنترنت، فما الذي يجب أن يتضمنه عرضي، وما الذي أتعرض له إذا غششت؟",
+    "dar": "كنبيع عبر الإنترنت، شنو خاص يكون في العرض ديالي، وشنو كنتعرض ليه إلا غشيت؟",
+    "en": "I sell online: what must my offer contain, and what do I risk if I cheat?"
+  },
+  "2428": {
+    "ar": "اشتريت عبر الإنترنت، فكم من الأيام لدي لتغيير رأيي، ومتى أتوصل بالمبلغ المسترجع؟",
+    "dar": "شريت عبر الإنترنت، شحال عندي ديال الأيام باش نبدل رأيي، وإمتى كنتوصل بالمبلغ المسترجع؟",
+    "en": "I bought online: how many days do I have to change my mind, and when am I reimbursed?"
+  },
+  "2429": {
+    "ar": "هل يعاقب على رأي مزور أو نقطة مزورة على موقع؟",
+    "dar": "واش كيتعاقب على رأي مزور ولا نقطة مزورة على موقع؟",
+    "en": "Is a fake review or fake rating on a website punished?"
+  },
+  "2430": {
+    "ar": "أدفع بالعملة المشفرة أو ألعب عبر الإنترنت، فما هي المخاطر الجنائية؟",
+    "dar": "كنخلص بالعملة المشفرة ولا كنلعب عبر الإنترنت، شنو هي المخاطر الجنائية؟",
+    "en": "I pay in cryptocurrency or gamble online: what are the criminal risks?"
+  },
+  "2431": {
+    "ar": "يتعرض طفلي لمحتويات خطيرة عبر الإنترنت، فماذا يقول القانون؟",
+    "dar": "ولدي كيتعرض لمحتويات خطيرة عبر الإنترنت، شنو كيقول القانون؟",
+    "en": "My child is exposed to dangerous content online: what does the law say?"
+  },
+  "2432": {
+    "ar": "هل يمكن متابعة قاصر من أجل القرصنة أو التحرش عبر الإنترنت؟",
+    "dar": "واش يمكن متابعة قاصر على القرصنة ولا التحرش عبر الإنترنت؟",
+    "en": "Can a minor be prosecuted for hacking or cyberharassment?"
+  },
+  "2433": {
+    "ar": "هل يجب على المنصات حماية القاصرين؟",
+    "dar": "واش خاص المنصات تحمي القاصرين؟",
+    "en": "Must platforms protect minors?"
+  },
+  "2434": {
+    "ar": "ماذا أفعل إذا كان طفلي ضحية ابتزاز عبر الإنترنت من نوع الابتزاز الجنسي؟",
+    "dar": "شنو ندير إلا كان ولدي ضحية ابتزاز عبر الإنترنت من نوع الابتزاز الجنسي؟",
+    "en": "What should I do if my child is a victim of online blackmail in the form of sextortion?"
+  },
+  "2435": {
+    "ar": "هل تصلح لقطة شاشة أو رسالة واتساب كدليل أمام محكمة مغربية؟",
+    "dar": "واش لقطة شاشة ولا رسالة واتساب كتصلح كدليل قدام محكمة مغربية؟",
+    "en": "Is a screenshot or a WhatsApp message valid as evidence before a Moroccan court?"
+  },
+  "2436": {
+    "ar": "أين وكيف أقدم شكاية بشأن جريمة عبر الإنترنت؟",
+    "dar": "فين وكيفاش ندير شكاية على جريمة عبر الإنترنت؟",
+    "en": "Where and how do I file a complaint for an online offence?"
+  },
+  "2437": {
+    "ar": "ما أول ما يجب فعله عند اكتشاف قرصنة؟",
+    "dar": "شنو أول حاجة خاص تدار ملي كنكتاشفو قرصنة؟",
+    "en": "What should be done first when a hack is discovered?"
+  },
+  "2438": {
+    "ar": "هل يمكن للشرطة تفتيش حاسوبي أو هاتفي؟",
+    "dar": "واش تقدر الشرطة تفتش الحاسوب ديالي ولا الهاتف ديالي؟",
+    "en": "Can the police search my computer or my phone?"
+  },
+  "2439": {
+    "ar": "هل يمكنني الحصول على تعويض عن ضرر ناتج عن جريمة عبر الإنترنت؟",
+    "dar": "واش نقدر نحصل على تعويض على ضرر ناتج على جريمة عبر الإنترنت؟",
+    "en": "Can I obtain compensation for harm caused by an online offence?"
+  },
+  "2440": {
+    "ar": "الفاعل موجود في الخارج، فهل يمكنني مع ذلك تقديم شكاية في المغرب؟",
+    "dar": "الفاعل كاين في الخارج، واش نقدر مع ذلك ندير شكاية في المغرب؟",
+    "en": "The perpetrator is abroad: can I still file a complaint in Morocco?"
+  },
+  "2441": {
+    "ar": "هل صادق المغرب على اتفاقية بودابست بشأن الجريمة المعلوماتية؟",
+    "dar": "واش صادق المغرب على اتفاقية بودابست بشأن الجريمة المعلوماتية؟",
+    "en": "Has Morocco ratified the Budapest Convention on Cybercrime?"
+  },
+  "2442": {
+    "ar": "ماذا تتضمن اتفاقية بودابست؟",
+    "dar": "شنو كتضمن اتفاقية بودابست؟",
+    "en": "What does the Budapest Convention contain?"
+  },
+  "2443": {
+    "ar": "هل وقع المغرب على البروتوكول الإضافي الثاني لاتفاقية بودابست؟",
+    "dar": "واش وقع المغرب على البروتوكول الإضافي الثاني لاتفاقية بودابست؟",
+    "en": "Has Morocco signed the Second Additional Protocol to the Budapest Convention?"
+  },
+  "2444": {
+    "ar": "هل توجد اتفاقيات دولية أخرى ضد الجريمة المعلوماتية تلزم المغرب؟",
+    "dar": "واش كاينين اتفاقيات دولية أخرى ضد الجريمة المعلوماتية كتلزم المغرب؟",
+    "en": "Are there other international conventions against cybercrime that bind Morocco?"
+  },
+  "2445": {
+    "ar": "كيف تعمل المساعدة الدولية في تحقيق معلوماتي؟",
+    "dar": "كيفاش كتخدم المساعدة الدولية في تحقيق معلوماتي؟",
+    "en": "How does international mutual assistance work for a cyber investigation?"
+  },
+  "2446": {
+    "ar": "هل يمكن محاكمة أجنبي يقرصن من الخارج في المغرب؟",
+    "dar": "واش يمكن محاكمة أجنبي كيقرصن من الخارج في المغرب؟",
+    "en": "Can a foreigner who hacks from abroad be tried in Morocco?"
+  },
+  "2447": {
+    "ar": "هل تخضع شركتي الصغيرة والمتوسطة للقانون 05-20؟",
+    "dar": "واش الشركة الصغيرة والمتوسطة ديالي خاضعة للقانون 05-20؟",
+    "en": "Is my SME subject to Law 05-20?"
+  },
+  "2448": {
+    "ar": "أنا مقدم خدمات في الأمن السيبراني أو مدقق، فهل يجب أن أكون مؤهلا من طرف المديرية العامة لأمن نظم المعلومات DGSSI؟",
+    "dar": "أنا مقدم خدمات في الأمن السيبراني ولا مدقق، واش خاصني نكون مؤهل من طرف المديرية العامة لأمن نظم المعلومات DGSSI؟",
+    "en": "I am a cybersecurity provider or auditor: must I be qualified by the DGSSI?"
+  },
+  "2449": {
+    "ar": "تمت قرصنة شركتي، فماذا يجب أن أفعل، وهل يجب أن أصرح بذلك؟",
+    "dar": "تقرصنت الشركة ديالي، شنو خاصني ندير، وواش خاصني نصرح بذلك؟",
+    "en": "My company was hacked: what must I do, and must I report it?"
+  },
+  "2450": {
+    "ar": "قرصن أجير نظام الشركة أو سرق معطيات، فماذا يمكن أن يفعل المشغل؟",
+    "dar": "أجير قرصن نظام الشركة ولا سرق معطيات، شنو يقدر يدير المشغل؟",
+    "en": "An employee hacked the company's system or stole data: what can the employer do?"
+  },
+  "2451": {
+    "ar": "هل يمكن معاقبة شركة من أجل الجريمة المعلوماتية؟",
+    "dar": "واش يمكن معاقبة شركة على الجريمة المعلوماتية؟",
+    "en": "Can a company be punished for cybercrime?"
+  },
+  "2452": {
+    "ar": "هل يجب أن أؤمن شركتي ضد المخاطر السيبرانية؟",
+    "dar": "واش خاصني نأمن الشركة ديالي ضد المخاطر السيبرانية؟",
+    "en": "Should I insure my company against cyber risks?"
+  },
+  "2453": {
+    "ar": "أنا مطور أو مسؤول عن نظام، فما هي مسؤولياتي؟",
+    "dar": "أنا مطور ولا مسؤول على نظام، شنو هي المسؤوليات ديالي؟",
+    "en": "I am a developer or system administrator: what are my responsibilities?"
+  },
+  "2454": {
+    "ar": "ما الذي يجب أن يتضمنه ميثاق معلوماتي لشركة؟",
+    "dar": "شنو خاص يتضمن ميثاق معلوماتي ديال شركة؟",
+    "en": "What must a company's IT charter contain?"
+  },
+  "2455": {
+    "ar": "كيف أحمي حساباتي عبر الإنترنت؟",
+    "dar": "كيفاش نحمي الحسابات ديالي عبر الإنترنت؟",
+    "en": "How can I protect my online accounts?"
+  },
+  "2456": {
+    "ar": "هل شبكة الواي فاي العمومية خطيرة؟",
+    "dar": "واش الواي فاي العمومي خطير؟",
+    "en": "Is public Wi-Fi dangerous?"
+  },
+  "2457": {
+    "ar": "ماذا أفعل إذا توصلت برابط مشبوه أو مرفق غريب؟",
+    "dar": "شنو ندير إلا وصلني رابط مشبوه ولا مرفق غريب؟",
+    "en": "What should I do if I receive a suspicious link or a strange attachment?"
+  },
+  "2458": {
+    "ar": "كيف أتحقق من جدية موقع أو بائع عبر الإنترنت؟",
+    "dar": "كيفاش نتحقق من جدية موقع ولا بائع عبر الإنترنت؟",
+    "en": "How can I check that a website or online seller is reliable?"
+  },
+  "2459": {
+    "ar": "يستعمل أطفالي الإنترنت، فكيف أحميهم؟",
+    "dar": "ولادي كيستعملو الإنترنت، كيفاش نحميهم؟",
+    "en": "My children use the internet: how can I protect them?"
+  },
+  "2460": {
+    "ar": "ماذا أفعل إذا تمت قرصنة حسابي على شبكة اجتماعية أو بريدي الإلكتروني أو حسابي البنكي؟",
+    "dar": "شنو ندير إلا تقرصن الحساب ديالي على شبكة اجتماعية ولا الإيميل ديالي ولا الحساب البنكي ديالي؟",
+    "en": "What should I do if my social media, email or bank account has been hacked?"
+  },
+  "2461": {
+    "ar": "أين أجد نصائح موثوقة حول الأمن السيبراني في المغرب؟",
+    "dar": "فين نلقى نصائح موثوقة على الأمن السيبراني في المغرب؟",
+    "en": "Where can I find reliable advice on cybersecurity in Morocco?"
+  },
+  "2462": {
+    "ar": "بمن أتصل على وجه الاستعجال في حالة هجوم سيبراني؟",
+    "dar": "بشكون نتصل على وجه الاستعجال في حالة هجوم سيبراني؟",
+    "en": "Who should I call in an emergency in the event of a cyberattack?"
+  },
+  "2463": {
+    "ar": "يهاجمني تزييف عميق يتمثل في فيديو مزور أو صوت مزور، فماذا يقول القانون؟",
+    "dar": "كيهاجمني تزييف عميق بحال فيديو مزور ولا صوت مزور، شنو كيقول القانون؟",
+    "en": "A deepfake in the form of a fake video or fake voice attacks me: what does the law say?"
+  },
+  "2464": {
+    "ar": "هل يمكن للذكاء الاصطناعي ارتكاب جريمة؟ ومن هو المسؤول؟",
+    "dar": "واش يقدر الذكاء الاصطناعي يرتكب جريمة؟ وشكون هو المسؤول؟",
+    "en": "Can artificial intelligence commit an offence? Who is liable?"
+  },
+  "2465": {
+    "ar": "تمت قرصنة حساب قريب متوفى، فماذا يمكن أن تفعل الأسرة؟",
+    "dar": "تقرصن حساب قريب متوفى، شنو تقدر تدير الأسرة؟",
+    "en": "A deceased relative's account was hacked: what can the family do?"
+  },
+  "2466": {
+    "ar": "أنا ضحية عملية نصب عبر الإنترنت من الخارج من موقع أجنبي أو بائع أجنبي، فماذا أفعل؟",
+    "dar": "أنا ضحية عملية نصب عبر الإنترنت من الخارج من موقع أجنبي ولا بائع أجنبي، شنو ندير؟",
+    "en": "I am a victim of an online scam from abroad involving a foreign website or foreign seller: what should I do?"
+  },
+  "2467": {
+    "ar": "يطلب مني موقع أو تطبيق أذونات مفرطة، فماذا يقول القانون؟",
+    "dar": "كيطلب مني موقع ولا تطبيق أذونات مفرطة، شنو كيقول القانون؟",
+    "en": "A website or application asks me for excessive permissions: what does the law say?"
+  },
+  "2468": {
+    "ar": "أين أجد محاميا لقضية جريمة معلوماتية؟",
+    "dar": "فين نلقى محامي لقضية جريمة معلوماتية؟",
+    "en": "Where can I find a lawyer for a cybercrime case?"
+  }
+}

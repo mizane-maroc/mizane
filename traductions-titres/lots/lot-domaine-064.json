@@ -1,0 +1,552 @@
+{
+ "6431": {
+  "ar": "ما هو الصيد البحري في المغرب، ومن يحق له ممارسة الصيد؟",
+  "dar": "شنو هو الصيد البحري في المغرب، وشكون يقدر يصيد؟",
+  "en": "What is sea fishing in Morocco, and who may fish?"
+ },
+ "6432": {
+  "ar": "رخصة الصيد: على من هي إلزامية، ولكم من الوقت؟",
+  "dar": "رخصة الصيد: شكون ملزم بيها، وشحال كتبقى صالحة؟",
+  "en": "The fishing licence: who must have one, and for how long?"
+ },
+ "6433": {
+  "ar": "الصيد التجاري بسفينة أو بدون سفينة: ما الذي يجب عليك فعله؟",
+  "dar": "الصيد التجاري بالمركب ولا بلا مركب: شنو خاصك تدير؟",
+  "en": "Commercial fishing with or without a vessel: what must you do?"
+ },
+ "6434": {
+  "ar": "دفتر الصيد والتصريح بالمصطادات: ماذا يجب أن يتضمنا؟",
+  "dar": "دفتر الصيد والتصريح بالمصطادات: شنو خاص يكون فيهما؟",
+  "en": "The fishing logbook and the catch declaration: what must they contain?"
+ },
+ "6435": {
+  "ar": "صيد الترفيه: ماذا يمكنك أن تفعل، ولماذا لا يمكنك بيع مصطاداتك؟",
+  "dar": "صيد الترفيه: شنو تقدر تدير، وعلاش ما تقدرش تبيع الحوت اللي صيدتي؟",
+  "en": "Recreational fishing: what may you do, and why may you not sell your catch?"
+ },
+ "6436": {
+  "ar": "الصيد مشيا على الأقدام أو سباحة أو غوصا: ما هي القواعد؟",
+  "dar": "الصيد على الرجلين ولا بالعوم ولا بالغوص: شنو هي القواعد؟",
+  "en": "Fishing on foot, swimming or diving: what are the rules?"
+ },
+ "6437": {
+  "ar": "الصيد خارج المنطقة الاقتصادية الخالصة: ما هو الترخيص المطلوب؟",
+  "dar": "الصيد برا المنطقة الاقتصادية الخالصة: شنو الترخيص اللي خاص؟",
+  "en": "Fishing beyond the exclusive economic zone: what authorisation is required?"
+ },
+ "6438": {
+  "ar": "هل نقل المصطادات في البحر ممنوع؟",
+  "dar": "واش النقل ديال الحوت في البحر ممنوع؟",
+  "en": "Is transhipment at sea prohibited?"
+ },
+ "6439": {
+  "ar": "هل يمكن استئجار سفينة صيد أجنبية؟",
+  "dar": "واش يمكن تكري مركب صيد أجنبي؟",
+  "en": "Can a foreign fishing vessel be chartered?"
+ },
+ "6440": {
+  "ar": "الصيد في البحر والصيد في البحيرة الشاطئية والصيد في النهر: أين يقع الحد الفاصل؟",
+  "dar": "الصيد في البحر والصيد في البحيرة الشاطئية والصيد في الواد: فين كاين الحد؟",
+  "en": "Fishing at sea, in a lagoon and in a river: where is the boundary?"
+ },
+ "6441": {
+  "ar": "ما هو الصيد غير القانوني وغير المصرح به وغير المنظم، ولماذا يهمك؟",
+  "dar": "شنو هو الصيد غير القانوني وغير المصرح به وغير المنظم، وعلاش كيهمك؟",
+  "en": "What is IUU fishing, and why does it concern you?"
+ },
+ "6442": {
+  "ar": "أين يمنع الصيد بصفة دائمة؟",
+  "dar": "فين الصيد ممنوع ديما؟",
+  "en": "Where is fishing permanently prohibited?"
+ },
+ "6443": {
+  "ar": "المنع المؤقت والراحة البيولوجية: كيف تعرف متى لا يمكن الصيد؟",
+  "dar": "المنع المؤقت والراحة البيولوجية: كيفاش تعرف إمتى ما يمكنش تصيد؟",
+  "en": "Temporary bans and the biological rest period: how do you know when you may not fish?"
+ },
+ "6444": {
+  "ar": "الصيد داخل ميناء: ماذا يمكنك أن تفعل، وماذا لا يمكنك أن تفعل؟",
+  "dar": "الصيد داخل الميناء: شنو تقدر تدير، وشنو ما تقدرش تدير؟",
+  "en": "Fishing in a port: what may you do, and what may you not do?"
+ },
+ "6445": {
+  "ar": "المضربات ومناطق الحماية: ما الذي يجب عليك احترامه؟",
+  "dar": "المضربات ومناطق الحماية: شنو خاصك تحترم؟",
+  "en": "Tuna traps and protection zones: what must you respect?"
+ },
+ "6446": {
+  "ar": "هل يمكن نقل السمك أو بيعه خلال فترة المنع؟",
+  "dar": "واش يمكن تنقل الحوت ولا تبيعو في وقت المنع؟",
+  "en": "May fish be transported or sold during a ban period?"
+ },
+ "6447": {
+  "ar": "هل يمكن تنظيم أسعار السمك خلال فترة المنع؟",
+  "dar": "واش يمكن يتنظم ثمن الحوت في وقت المنع؟",
+  "en": "Can fish prices be regulated during a ban?"
+ },
+ "6448": {
+  "ar": "ما هي مخطط تهيئة وتدبير مصيدة؟",
+  "dar": "شنو هي مخطط تهيئة وتدبير مصيدة؟",
+  "en": "What is a fishery development and management plan?"
+ },
+ "6449": {
+  "ar": "الحصص: ماذا يحدث إذا اصطدت بدون حصة أو بعد استنفادها؟",
+  "dar": "الحصص: شنو كيوقع إلا صيدتي بلا حصة ولا من بعد ما سالات الحصة ديالك؟",
+  "en": "Quotas: what happens if you fish without a quota or after exhausting it?"
+ },
+ "6450": {
+  "ar": "الصيد في زمن الحرب أو لأسباب عسكرية: هل يمكن منعك من الصيد؟",
+  "dar": "الصيد في وقت الحرب ولا لأسباب عسكرية: واش يمكن يمنعوك من الصيد؟",
+  "en": "Fishing in wartime or for military reasons: can you be banned from fishing?"
+ },
+ "6451": {
+  "ar": "المناطق المحمية ومناطق التفريخ والمناطق الهشة: ما الذي يجب عليك احترامه؟",
+  "dar": "المناطق المحمية ومناطق التفريخ والمناطق الهشة: شنو خاصك تحترم؟",
+  "en": "Protected areas, spawning grounds and vulnerable zones: what must you respect?"
+ },
+ "6452": {
+  "ar": "ماذا تفعل إذا اصطدت بالخطأ نوعا ممنوعا أو أنثى حاملة للبيض؟",
+  "dar": "شنو تدير إلا صيدتي بالغلط نوع ممنوع ولا أنثى حاملة البيض؟",
+  "en": "What should you do if you accidentally catch a prohibited species or a berried female?"
+ },
+ "6453": {
+  "ar": "ما هي الفئات الثلاث للشباك؟",
+  "dar": "شنو هي الفئات الثلاثة ديال الشباك؟",
+  "en": "What are the three categories of nets?"
+ },
+ "6454": {
+  "ar": "الشباك الثابتة: ما هي القواعد؟",
+  "dar": "الشباك الثابتة: شنو هي القواعد؟",
+  "en": "Fixed nets: what are the rules?"
+ },
+ "6455": {
+  "ar": "الشباك العائمة والشبكة العائمة الانجرافية: ما هو الممنوع؟",
+  "dar": "الشباك العائمة والشبكة الانجرافية: شنو اللي ممنوع؟",
+  "en": "Floating nets and driftnets: what is prohibited?"
+ },
+ "6456": {
+  "ar": "الشباك الجرافة: ما هو حجم العيون، وعلى أي مسافة من الساحل؟",
+  "dar": "الشباك اللي كتجر: شحال خاص تكون العيون، وشحال بعيدة على الشاطئ؟",
+  "en": "Towed nets: what mesh size, and at what distance from the coast?"
+ },
+ "6457": {
+  "ar": "الأدوات الأخرى: الأقفاص والسلال والخيوط الطويلة والحراب، كيف تنظم؟",
+  "dar": "الأدوات الأخرى: الأقفاص والسلال والبالانغري والحراب، كيفاش منظمين؟",
+  "en": "Other gear: pots, traps, longlines and harpoons, how are they regulated?"
+ },
+ "6458": {
+  "ar": "الطعوم والمواد السامة: ما هو الممنوع على متن السفينة؟",
+  "dar": "الطعم والمواد السامة: شنو الممنوع فوق المركب؟",
+  "en": "Baits and toxic substances: what is prohibited on board?"
+ },
+ "6459": {
+  "ar": "المتفجرات والأسلحة النارية على متن السفينة: ما هو الممنوع؟",
+  "dar": "المتفجرات والسلاح فوق المركب: شنو الممنوع؟",
+  "en": "Explosives and firearms on board: what is prohibited?"
+ },
+ "6460": {
+  "ar": "الصيد بالضوء والصيد تحت الماء: ماذا يقول القانون؟",
+  "dar": "الصيد بالضو والصيد تحت الما: شنو كيقول القانون؟",
+  "en": "Fishing with lights and underwater fishing: what does the law say?"
+ },
+ "6461": {
+  "ar": "جذب السمك بتعكير الماء أو بإقامة حواجز: هل هذا ممنوع؟",
+  "dar": "تجبد الحوت بتعكير الما ولا بدير حواجز: واش هذا ممنوع؟",
+  "en": "Attracting fish by stirring the water or setting up barriers: is this prohibited?"
+ },
+ "6462": {
+  "ar": "البحث عن الأدوات الممنوعة وحجزها: ماذا يمكن للأعوان أن يفعلوا؟",
+  "dar": "التفتيش على الأدوات الممنوعة وحجزها: شنو يقدرو يديرو الأعوان؟",
+  "en": "Searching for and seizing prohibited gear: what may officers do?"
+ },
+ "6463": {
+  "ar": "هل يمكن لمصنع على الساحل أن يصرف مياهه في البحر؟",
+  "dar": "واش مصنع على الشاطئ يقدر يخوي الما ديالو في البحر؟",
+  "en": "May a factory on the coast discharge its water into the sea?"
+ },
+ "6464": {
+  "ar": "الحجم الأدنى: ما هي قاعدة 10 سنتيمترات؟",
+  "dar": "الحجم الأدنى: شنو هي قاعدة 10 سنتيمترات؟",
+  "en": "Minimum size: what is the 10 centimetre rule?"
+ },
+ "6465": {
+  "ar": "الأحجام حسب النوع: أين تجد الحجم الأدنى لكل سمكة؟",
+  "dar": "الأحجام على حساب النوع: فين تلقى الحجم الأدنى ديال كل حوتة؟",
+  "en": "Sizes by species: where can you find the minimum size for each fish?"
+ },
+ "6466": {
+  "ar": "سرطان البحر واللانغوست: ما هي القواعد؟",
+  "dar": "الكركند واللانغوست: شنو هي القواعد؟",
+  "en": "Lobsters and spiny lobsters: what are the rules?"
+ },
+ "6467": {
+  "ar": "المحار وبلح البحر والمحار الصغير وقنافذ البحر: ما هي الأحجام الدنيا؟",
+  "dar": "المحار وبوزروك والمحار الصغير وقنافذ البحر: شنو هي الأحجام الدنيا؟",
+  "en": "Oysters, mussels, clams and sea urchins: what are the minimum sizes?"
+ },
+ "6468": {
+  "ar": "إعادة المصطادات الصغيرة جدا إلى البحر فورا: ماذا يقول القانون؟",
+  "dar": "ترجع الحوت الصغير بزاف للبحر في الحين: شنو كيقول القانون؟",
+  "en": "Immediately returning undersized catch: what does the law say?"
+ },
+ "6469": {
+  "ar": "مراقبة الأحجام وحجز الكمية: كيف يتم ذلك؟",
+  "dar": "مراقبة الأحجام وحجز الكمية: كيفاش كيدار؟",
+  "en": "Size checks and seizure of the lot: how does it work?"
+ },
+ "6470": {
+  "ar": "الأنواع المحمية: ماذا يقول القانون 29-05؟",
+  "dar": "الأنواع المحمية: شنو كيقول القانون 29-05؟",
+  "en": "Protected species: what does Law 29-05 say?"
+ },
+ "6471": {
+  "ar": "جمع الطحالب وقدم الظبي: ما هي القواعد؟",
+  "dar": "جمع الطحالب وقدم الظبي: شنو هي القواعد؟",
+  "en": "Gathering seaweed and goose barnacles: what are the rules?"
+ },
+ "6472": {
+  "ar": "هل صيد الرخويات وقنافذ البحر والقشريات حر فعلا؟",
+  "dar": "واش صيد الرخويات وقنافذ البحر والقشريات حر بصح؟",
+  "en": "Is fishing for molluscs, sea urchins and crustaceans really unrestricted?"
+ },
+ "6473": {
+  "ar": "الأسماك العابرة والأنواع الصغيرة: ماذا يقول القانون؟",
+  "dar": "الحوت العابر والأنواع الصغيرة: شنو كيقول القانون؟",
+  "en": "Migratory fish and small species: what does the law say?"
+ },
+ "6474": {
+  "ar": "ما الذي يخاطر به من يبيع سمكا صغيرا جدا؟",
+  "dar": "شنو كيخاطر بيه اللي كيبيع حوت صغير بزاف؟",
+  "en": "What does a person who sells undersized fish risk?"
+ },
+ "6475": {
+  "ar": "تسجيل قاربك وعلاماته: ما الذي يجب عليك احترامه؟",
+  "dar": "تسجيل الفلوكة ديالك والعلامات ديالها: شنو خاصك تحترم؟",
+  "en": "Registration and markings of your boat: what must you respect?"
+ },
+ "6476": {
+  "ar": "معاينة سفينتك: ما فائدتها، ومتى تتم؟",
+  "dar": "المعاينة ديال المركب ديالك: شنو الفايدة ديالها، وإمتى كتدار؟",
+  "en": "Inspection of your vessel: what is it for, and when does it take place?"
+ },
+ "6477": {
+  "ar": "قواعد الملاحة: ما هو النص الذي ينطبق على سفينة الصيد الخاصة بك؟",
+  "dar": "قواعد الملاحة: شنو النص اللي كينطبق على مركب الصيد ديالك؟",
+  "en": "Navigation rules: which text applies to your fishing vessel?"
+ },
+ "6478": {
+  "ar": "نظام تحديد الموقع عبر الأقمار الصناعية (VMS): من يجب أن يكون لديه على متن السفينة؟",
+  "dar": "نظام تحديد الموقع بالأقمار الصناعية (VMS): شكون خاص يكون عندو فوق المركب؟",
+  "en": "The satellite vessel monitoring system (VMS): who must have it on board?"
+ },
+ "6479": {
+  "ar": "ماذا تفعل إذا تعطل نظام تحديد الموقع (VMS) الخاص بك في البحر؟",
+  "dar": "شنو تدير إلا خسر نظام تحديد الموقع (VMS) ديالك في البحر؟",
+  "en": "What should you do if your positioning system (VMS) breaks down at sea?"
+ },
+ "6480": {
+  "ar": "قطع نظام VMS الخاص بك أو التشويش عليه: ما هي العقوبة؟",
+  "dar": "تقطع VMS ديالك ولا تشوش عليه: شنو هي العقوبة؟",
+  "en": "Switching off or jamming your VMS: what is the penalty?"
+ },
+ "6481": {
+  "ar": "السلامة في البحر: ماذا يجب أن يكون لديك على متن قاربك؟",
+  "dar": "السلامة في البحر: شنو خاص يكون عندك فوق الفلوكة ديالك؟",
+  "en": "Safety at sea: what must you have on board your boat?"
+ },
+ "6482": {
+  "ar": "الربان والطاقم: من يقود على متن السفينة، ومن هو المسؤول؟",
+  "dar": "الريس والطاقم: شكون كيحكم فوق المركب، وشكون المسؤول؟",
+  "en": "The skipper and the crew: who is in command on board, and who is responsible?"
+ },
+ "6483": {
+  "ar": "هل البحار الصياد أجير، وما هو العقد الذي يحميه؟",
+  "dar": "واش البحري الصياد خدام بأجرة، وشنو العقد اللي كيحميه؟",
+  "en": "Is a fisher a salaried employee, and what contract protects him?"
+ },
+ "6484": {
+  "ar": "حادث في البحر والحماية الاجتماعية: ما هي حقوقك؟",
+  "dar": "حادث في البحر والحماية الاجتماعية: شنو الحقوق ديالك؟",
+  "en": "Accident at sea and social protection: what are you entitled to?"
+ },
+ "6485": {
+  "ar": "هل يمكن حجز سفينتك وبيعها لدفع غراماتك؟",
+  "dar": "واش يمكن يحجزو المركب ديالك ويبيعوه باش تخلص الغرامات؟",
+  "en": "Can your vessel be seized and sold to pay your fines?"
+ },
+ "6486": {
+  "ar": "ما هي مؤسسة الصيد البحري؟",
+  "dar": "شنو هي مؤسسة الصيد البحري؟",
+  "en": "What is a sea fishing establishment?"
+ },
+ "6487": {
+  "ar": "امتياز مؤسسة صيد: مؤقت وقابل للإلغاء ومقابل إتاوة، ماذا يعني ذلك؟",
+  "dar": "امتياز مؤسسة صيد: مؤقت ويقدر يتلغى وبالإتاوة، شنو كيعني هذا؟",
+  "en": "The concession of a fishing establishment: precarious, revocable, with a fee, what does that mean?"
+ },
+ "6488": {
+  "ar": "هل يمكن بيع مؤسسة الصيد أو كراؤها أو نقلها؟",
+  "dar": "واش يمكن تبيع مؤسسة الصيد ولا تكريها ولا تنقلها؟",
+  "en": "Can a fishing establishment be sold, rented or transferred?"
+ },
+ "6489": {
+  "ar": "ما هي الأدوات التي يمكن استعمالها في مؤسسة صيد؟",
+  "dar": "شنو الأدوات اللي يمكن تستعمل في مؤسسة صيد؟",
+  "en": "What gear may be used in a fishing establishment?"
+ },
+ "6490": {
+  "ar": "مؤسسة مهجورة لأكثر من سنة: ماذا يحدث؟",
+  "dar": "مؤسسة مخليا كثر من عام: شنو كيوقع؟",
+  "en": "An establishment abandoned for more than a year: what happens?"
+ },
+ "6491": {
+  "ar": "تربية الأسماك وتربية الأحياء المائية: نظام مختلف عن الصيد؟",
+  "dar": "تربية الحوت وتربية الأحياء المائية: واش نظام آخر ماشي بحال الصيد؟",
+  "en": "Fish farming and aquaculture: a different regime from fishing?"
+ },
+ "6492": {
+  "ar": "سجل المؤسسات: المضربات ومزارع تربية الأحياء المائية، ماذا يجب أن تكتب فيه؟",
+  "dar": "سجل المؤسسات: المضربات ومزارع تربية الأحياء المائية، شنو خاصك تكتب فيه؟",
+  "en": "The establishments register: tuna traps and aquaculture farms, what must you write in it?"
+ },
+ "6493": {
+  "ar": "الصيد في الأحواض والمستودعات: ما هي العقوبات؟",
+  "dar": "الصيد في الأحواض والمستودعات: شنو العقوبات؟",
+  "en": "Fishing in parks and depots: what penalties apply?"
+ },
+ "6494": {
+  "ar": "احتلال الملك العمومي البحري: من يمكنه الترخيص به، وبأي شروط؟",
+  "dar": "احتلال الملك العمومي البحري: شكون يقدر يرخص ليه، وبأي شروط؟",
+  "en": "Occupation of the maritime public domain: who may authorise it, and on what conditions?"
+ },
+ "6495": {
+  "ar": "البناء على الساحل: ماذا يقول الشريط غير القابل للبناء بعرض 100 متر؟",
+  "dar": "البني على الشاطئ: شنو كيقول الشريط ديال 100 متر اللي ما يمكنش تبني فيه؟",
+  "en": "Building on the coast: what does the 100 metre non-buildable strip say?"
+ },
+ "6496": {
+  "ar": "التصريفات وتلوث الساحل: ما الذي يخاطر به الملوث، وماذا يمكنك أن تفعل؟",
+  "dar": "التصريفات وتلوث الشاطئ: شنو كيخاطر بيه اللي كيلوث، وشنو تقدر تدير؟",
+  "en": "Discharges and coastal pollution: what does the polluter risk, and what can you do?"
+ },
+ "6497": {
+  "ar": "البيع الأول: الفرز والوزن والتصريح، كيف يتم ذلك؟",
+  "dar": "البيع الأول: الفرز والوزن والتصريح، كيفاش كيدار؟",
+  "en": "The first sale: sorting, weighing, declaration, how does it work?"
+ },
+ "6498": {
+  "ar": "سوق السمك التابع للمكتب الوطني للصيد (ONP): ما هو، ومن يديره؟",
+  "dar": "سوق الحوت ديال المكتب الوطني للصيد (ONP): شنو هو، وشكون كيسيرو؟",
+  "en": "The ONP fish market hall: what is it, and who manages it?"
+ },
+ "6499": {
+  "ar": "رسم السوق: 4 % على عاتق البائع، ما هو؟",
+  "dar": "رسم السوق: 4 % على البائع، شنو هو؟",
+  "en": "The market hall tax: 4% payable by the seller, what is it?"
+ },
+ "6500": {
+  "ar": "تاجر السمك بالجملة: من يمكنه شراء سمكك في البيع الأول؟",
+  "dar": "تاجر الحوت بالجملة: شكون يقدر يشري الحوت ديالك في البيع الأول؟",
+  "en": "The fish merchant: who may buy your fish at the first sale?"
+ },
+ "6501": {
+  "ar": "بطاقة تاجر السمك بالجملة: كيف تحصل عليها، ولماذا هي مهمة؟",
+  "dar": "بطاقة تاجر الحوت بالجملة: كيفاش تاخدها، وعلاش مهمة؟",
+  "en": "The fish merchant card: how to obtain it, and why does it matter?"
+ },
+ "6502": {
+  "ar": "سجل مصدر المصطادات والتتبع: الاحتفاظ لمدة 3 سنوات، لماذا؟",
+  "dar": "سجل مصدر المصطادات والتتبع: الاحتفاظ 3 سنين، علاش؟",
+  "en": "The catch origin register and traceability: 3 years of retention, why?"
+ },
+ "6503": {
+  "ar": "الأنواع بدون تصريح لا يمكن بيعها: ماذا تعني المادة 4-2؟",
+  "dar": "الأنواع بلا تصريح ما يمكنش تتباع: شنو كتعني المادة 4-2؟",
+  "en": "Species without a declaration cannot be sold: what does Article 4-2 mean?"
+ },
+ "6504": {
+  "ar": "البيع المباشر للمستهلك: هل هو مسموح؟",
+  "dar": "البيع المباشر للمستهلك: واش مسموح؟",
+  "en": "Direct sale to the consumer: is it allowed?"
+ },
+ "6505": {
+  "ar": "السلامة الصحية للسمك: من يراقب، وماذا يجب عليك احترامه؟",
+  "dar": "السلامة الصحية ديال الحوت: شكون كيراقب، وشنو خاصك تحترم؟",
+  "en": "Fish food safety: who inspects, and what must you respect?"
+ },
+ "6506": {
+  "ar": "تصدير سمكك: شهادة قانونية المصطادات، ما هي؟",
+  "dar": "تصدير الحوت ديالك: شهادة قانونية المصطادات، شنو هي؟",
+  "en": "Exporting your fish: the catch legality certificate, what is it?"
+ },
+ "6507": {
+  "ar": "سعر السمك: حر أم منظم؟",
+  "dar": "ثمن الحوت: حر ولا منظم؟",
+  "en": "The price of fish: free or regulated?"
+ },
+ "6508": {
+  "ar": "لماذا التجمع في تعاونية صيد؟",
+  "dar": "علاش تجمعو في تعاونية صيد؟",
+  "en": "Why join together in a fishing cooperative?"
+ },
+ "6509": {
+  "ar": "كيف تنشئ تعاونية صيد؟",
+  "dar": "كيفاش تأسس تعاونية صيد؟",
+  "en": "How do you create a fishing cooperative?"
+ },
+ "6510": {
+  "ar": "عضو واحد يساوي صوتا واحدا: ماذا يعني هذا المبدأ؟",
+  "dar": "عضو واحد يساوي صوت واحد: شنو كيعني هذا المبدأ؟",
+  "en": "One member, one vote: what does this principle mean?"
+ },
+ "6511": {
+  "ar": "هل يمكن لمنظمة منتجين أن تصرح بالمصطادات نيابة عن أعضائها؟",
+  "dar": "واش منظمة منتجين تقدر تصرح بالمصطادات في بلاصة الأعضاء ديالها؟",
+  "en": "Can a producers organisation declare catches for its members?"
+ },
+ "6512": {
+  "ar": "هل يمكن لتعاونية أن تكون تاجر سمك بالجملة؟",
+  "dar": "واش تعاونية تقدر تكون تاجر حوت بالجملة؟",
+  "en": "Can a cooperative be a fish merchant?"
+ },
+ "6513": {
+  "ar": "الجمعية العامة ومجلس إدارة تعاونيتك: من يقرر ماذا؟",
+  "dar": "الجمعية العامة ومجلس إدارة التعاونية ديالك: شكون كيقرر شنو؟",
+  "en": "The general meeting and the board of directors of your cooperative: who decides what?"
+ },
+ "6514": {
+  "ar": "مكتب تنمية التعاون (ODCO): من يراقب تعاونيتك؟",
+  "dar": "مكتب تنمية التعاون (ODCO): شكون كيراقب التعاونية ديالك؟",
+  "en": "The ODCO: who oversees your cooperative?"
+ },
+ "6515": {
+  "ar": "غرف الصيد البحري: ما فائدتها؟",
+  "dar": "غرف الصيد البحري: شنو الفايدة ديالها؟",
+  "en": "The sea fisheries chambers: what are they for?"
+ },
+ "6516": {
+  "ar": "اللجان المحلية للصيد البحري: هل ما زالت موجودة؟",
+  "dar": "اللجان المحلية للصيد البحري: واش مازال كاينة؟",
+  "en": "The local sea fisheries committees: do they still exist?"
+ },
+ "6517": {
+  "ar": "المعهد الوطني للبحث في الصيد البحري (INRH): من يقرر الراحات البيولوجية والحصص؟",
+  "dar": "المعهد الوطني للبحث في الصيد البحري (INRH): شكون كيقرر الراحات البيولوجية والحصص؟",
+  "en": "The INRH: who decides biological rest periods and quotas?"
+ },
+ "6518": {
+  "ar": "الوكالة الوطنية لتنمية تربية الأحياء المائية (ANDA) وتربية الأحياء المائية: من يرافقك إذا أردت تربية السمك؟",
+  "dar": "الوكالة الوطنية لتنمية تربية الأحياء المائية (ANDA) وتربية الأحياء المائية: شكون كيعاونك إلا بغيتي تربي الحوت؟",
+  "en": "The ANDA and aquaculture: who supports you if you want to farm fish?"
+ },
+ "6519": {
+  "ar": "من يمكنه مراقبتك في البحر وفي الميناء؟",
+  "dar": "شكون يقدر يراقبك في البحر وفي الميناء؟",
+  "en": "Who may inspect you at sea and in port?"
+ },
+ "6520": {
+  "ar": "التوقيف في البحر: ماذا يحدث عندما يتم إيقاف سفينتك في البحر؟",
+  "dar": "التوقيف في البحر: شنو كيوقع ملي كيوقفو المركب ديالك في البحر؟",
+  "en": "Boarding: what happens when your vessel is stopped at sea?"
+ },
+ "6521": {
+  "ar": "المحضر: ماذا يجب أن يتضمن، وهل يجب عليك توقيعه؟",
+  "dar": "المحضر: شنو خاص يكون فيه، وواش خاصك تسنيه؟",
+  "en": "The report: what must it contain, and must you sign it?"
+ },
+ "6522": {
+  "ar": "المحضر له حجية إلى أن يثبت العكس: ماذا تعني هذه القاعدة؟",
+  "dar": "المحضر كيتعتبر صحيح حتى يثبت العكس: شنو كتعني هاد القاعدة؟",
+  "en": "The report is authoritative until proven otherwise: what does this rule mean?"
+ },
+ "6523": {
+  "ar": "حجز السمك والشباك: ماذا يحدث لما يؤخذ منك؟",
+  "dar": "حجز الحوت والشباك: شنو كيوقع لداكشي اللي خداو ليك؟",
+  "en": "Seizure of fish and nets: what happens to what is taken from you?"
+ },
+ "6524": {
+  "ar": "سفينتك موقوفة: كيف تستعيدها؟",
+  "dar": "المركب ديالك موقف: كيفاش ترجعو؟",
+  "en": "Your vessel is immobilised: how do you get it back?"
+ },
+ "6525": {
+  "ar": "سفينتك محتجزة إلى حين الدفع، ثم تباع: ماذا تقول المادة 52؟",
+  "dar": "المركب ديالك محجوز حتى تخلص، ومن بعد يتباع: شنو كتقول المادة 52؟",
+  "en": "Your vessel is held until payment, then sold: what does Article 52 say?"
+ },
+ "6526": {
+  "ar": "الغرامات الرئيسية: من 3 أشهر إلى سنة سجنا ومن 5 000 إلى 1 000 000 درهم، لأي مخالفات؟",
+  "dar": "الغرامات الرئيسية: من 3 شهور حتى عام حبس ومن 5 000 حتى 1 000 000 درهم، على أي مخالفات؟",
+  "en": "The main penalties: 3 months to 1 year in prison and 5 000 to 1 000 000 DH, for which offences?"
+ },
+ "6527": {
+  "ar": "المخالفات الأخرى: من 120 إلى 1 200 درهم، لماذا؟",
+  "dar": "المخالفات الأخرى: من 120 حتى 1 200 درهم، على شنو؟",
+  "en": "Other offences: 120 to 1 200 DH, for what?"
+ },
+ "6528": {
+  "ar": "العود: تضاعف العقوبات، في أي شروط؟",
+  "dar": "العود: العقوبات كتضاعف، في أي شروط؟",
+  "en": "Repeat offending: penalties are doubled, under what conditions?"
+ },
+ "6529": {
+  "ar": "المسؤولية المدنية: المجهز يدفع عن طاقمه، والظروف المخففة؟",
+  "dar": "المسؤولية المدنية: المجهز كيخلص على الطاقم ديالو، والظروف المخففة؟",
+  "en": "Civil liability: the shipowner pays for his crew, and mitigating circumstances?"
+ },
+ "6530": {
+  "ar": "الصلح: التسوية بدون محكمة، هل هي ممكنة؟",
+  "dar": "الصلح: التسوية بلا محكمة، واش ممكنة؟",
+  "en": "Settlement: resolving without a court, is it possible?"
+ },
+ "6531": {
+  "ar": "آجال الصلح: 15 يوما للطلب، 30 يوما للقرار، ما الذي يجب تذكره؟",
+  "dar": "آجال الصلح: 15 يوم للطلب، 30 يوم للقرار، شنو خاصك تعقل عليه؟",
+  "en": "Settlement time limits: 15 days to apply, 30 days to decide, what should you remember?"
+ },
+ "6532": {
+  "ar": "الصلح نهائي: ورق مدموغ، بدون طعن، ماذا يعني هذا الالتزام؟",
+  "dar": "الصلح نهائي: ورق مدموغ، بلا طعن، شنو كيعني هاد الالتزام؟",
+  "en": "The settlement is final: stamped paper, no appeal, what does this commitment mean?"
+ },
+ "6533": {
+  "ar": "دفع الصلح: 60 يوم عمل، ومبلغ لا يقل أبدا عن الحد الأدنى؟",
+  "dar": "خلاص الصلح: 60 يوم عمل، ومبلغ عمره ما يقل على الحد الأدنى؟",
+  "en": "Paying the settlement: 60 working days, and an amount never below the minimum?"
+ },
+ "6534": {
+  "ar": "من يمكنه إجراء الصلح معك؟",
+  "dar": "شكون يقدر يدير الصلح معاك؟",
+  "en": "Who may settle with you?"
+ },
+ "6535": {
+  "ar": "أمام أي محكمة ستتم محاكمتك؟",
+  "dar": "قدام أي محكمة غادي تتحاكم؟",
+  "en": "Before which court will you be tried?"
+ },
+ "6536": {
+  "ar": "الصيد غير القانوني وغير المصرح به وغير المنظم لسفينة أجنبية: سجل الصيد غير القانوني وغير المصرح به وغير المنظم، ما هو؟",
+  "dar": "الصيد غير القانوني وغير المصرح به وغير المنظم ديال مركب أجنبي: سجل هاد الصيد، شنو هو؟",
+  "en": "IUU fishing by a foreign vessel: the IUU register, what is it?"
+ },
+ "6537": {
+  "ar": "استيراد سمك الصيد غير القانوني وغير المصرح به وغير المنظم ممنوع: ما الذي يخاطر به المستورد؟",
+  "dar": "استيراد حوت الصيد غير القانوني وغير المصرح به وغير المنظم ممنوع: شنو كيخاطر بيه المستورد؟",
+  "en": "Importing IUU fish is prohibited: what does the importer risk?"
+ },
+ "6538": {
+  "ar": "عقوبات الصيد غير القانوني وغير المصرح به وغير المنظم: من 10 000 إلى 100 000 درهم، لأي مخالفات؟",
+  "dar": "عقوبات الصيد غير القانوني وغير المصرح به وغير المنظم: من 10 000 حتى 100 000 درهم، على أي مخالفات؟",
+  "en": "IUU penalties: 10 000 to 100 000 DH, for which offences?"
+ },
+ "6539": {
+  "ar": "الطعن في المحضر: كيف تفعل ذلك، وبأي أدلة؟",
+  "dar": "الطعن في المحضر: كيفاش تدير، وبأي أدلة؟",
+  "en": "Challenging the report: how do you do it, and with what evidence?"
+ },
+ "6540": {
+  "ar": "ولوجك إلى البحر ممنوع: ماذا يقول القانون عن الولوج الحر إلى الشاطئ؟",
+  "dar": "الوصول ديالك للبحر ممنوع: شنو كيقول القانون على الوصول الحر للشاطئ؟",
+  "en": "Your access to the sea is blocked: what does the law say about free access to the shore?"
+ }
+}

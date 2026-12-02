@@ -1,0 +1,30 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Boîte à Idées | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Boîte à Idées Mizane</p><h1>Sondo9 L'afkar</h1><p>Idées publiées après validation. Examen officiel à 15 votes, priorité à 50, 10 votes actifs maximum par compte.</p><div class="meta-row"><span class="meta-badge">{{ idees|length }} idée(s) publiée(s)</span></div>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+<section class="content-card">
+<h2>Soumettre une idée</h2>
+{% if user.is_authenticated %}
+<form method="post">
+{% csrf_token %}
+<label>Catégorie <select name="categorie">{% for code, label in categories %}<option value="{{ code }}">{{ label }}</option>{% endfor %}</select></label>
+<label>Domaine <select name="domaine_id"><option value="">Aucun domaine précis</option>{% for domaine in domaines %}<option value="{{ domaine.pk }}">{{ domaine.nom }}</option>{% endfor %}</select></label>
+<label>Texte court, 300 caractères maximum <textarea name="description" maxlength="300" rows="4"></textarea></label>
+<button type="submit">Envoyer l'idée</button>
+</form>
+{% else %}
+<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'communaute:page_idees' %}">Connecte-toi pour soumettre une idée</a></p>
+{% endif %}
+</section>
+{% if idees %}
+<div class="role-grid">
+{% for idee in idees %}
+<article class="role-card"><strong>{{ idee.titre_court|default:idee.texte_original|truncatechars:90 }}</strong><span>{{ idee.get_categorie_display }}</span><b>{{ idee.nombre_votes }} vote(s)</b>
+{% if user.is_authenticated %}<form method="post">{% csrf_token %}<input type="hidden" name="action" value="voter"><input type="hidden" name="idee_id" value="{{ idee.pk }}"><button type="submit">Voter</button></form>{% endif %}
+</article>
+{% endfor %}
+</div>
+{% else %}
+<section class="content-card"><h2>Aucune idée publiée</h2><p>Les idées restent privées avant validation. Mizane n'affiche aucune idée non validée.</p></section>
+{% endif %}
+{% endblock %}

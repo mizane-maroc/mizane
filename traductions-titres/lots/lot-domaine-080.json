@@ -1,0 +1,257 @@
+{
+ "8133": {
+  "ar": "من المشمول بالتأمين الإجباري الأساسي عن المرض AMO وكيف ينخرط فيه (الأجراء، الموظفون، TNS، AMO-TADAMON، AMO-ACHAMIL)؟",
+  "dar": "شكون مغطى بـ AMO وكيفاش ينخرط فيه (الأجراء، الموظفين، TNS، AMO-TADAMON، AMO-ACHAMIL)؟",
+  "en": "Who is covered by AMO and how do you join it (employees, civil servants, TNS, AMO-TADAMON, AMO-ACHAMIL)?"
+ },
+ "8134": {
+  "ar": "AMO-TADAMON: من يستفيد منه، الشروط (RSU، عدم القدرة على الأداء)، المجانية",
+  "dar": "AMO-TADAMON: شكون كيستافد منو، الشروط (RSU، ما يقدرش يخلص)، المجانية",
+  "en": "AMO-TADAMON: who benefits from it, conditions (RSU, inability to pay), free of charge"
+ },
+ "8135": {
+  "ar": "AMO-ACHAMIL (القانون 60-22): الأشخاص القادرون على الأداء دون نشاط، الاشتراك",
+  "dar": "AMO-ACHAMIL (القانون 60-22): الناس اللي يقدرو يخلصو بلا نشاط، الاشتراك",
+  "en": "AMO-ACHAMIL (Law 60-22): people able to pay with no activity, contribution"
+ },
+ "8136": {
+  "ar": "سلة العلاجات في AMO: ما هي الخدمات التي يتحملها؟",
+  "dar": "سلة العلاجات ديال AMO: شنو هي الخدمات اللي كيتحملها؟",
+  "en": "AMO care basket: which services are covered?"
+ },
+ "8137": {
+  "ar": "نسبة التعويض والمبلغ المتبقي على عاتق المؤمن له، التعريفة الوطنية المرجعية",
+  "dar": "نسبة التعويض والمبلغ اللي كيبقى على المؤمن له، التعريفة الوطنية المرجعية",
+  "en": "Reimbursement rate and patient co-payment, national reference pricing"
+ },
+ "8138": {
+  "ar": "الأداء من طرف الغير والتحمل (الموافقة القبلية، الأمراض الطويلة الأمد ALD)",
+  "dar": "الخلاص من عند الغير والتحمل (الموافقة قبل، الأمراض الطويلة الأمد ALD)",
+  "en": "Third-party payment and coverage (prior agreement, long-term illnesses ALD)"
+ },
+ "8139": {
+  "ar": "التعويض عن الأدوية: لائحة الأدوية القابلة للتعويض، الثمن المرجعي",
+  "dar": "التعويض على الأدوية: لائحة الأدوية اللي كيتعوض عليها، الثمن المرجعي",
+  "en": "Reimbursement of medicines: list of reimbursable medicines, reference price"
+ },
+ "8140": {
+  "ar": "ماذا تفعل إذا رفضت CNSS/CNOPS تعويضا (الطعن، الآجال)؟",
+  "dar": "شنو تدير إلا رفضات CNSS/CNOPS التعويض (الطعن، الآجال)؟",
+  "en": "What to do if CNSS/CNOPS refuses reimbursement (appeals, deadlines)?"
+ },
+ "8141": {
+  "ar": "التأمين عن المرض للطلبة (القانون 116-12)",
+  "dar": "التأمين على المرض ديال الطلبة (القانون 116-12)",
+  "en": "Student health insurance (Law 116-12)"
+ },
+ "8142": {
+  "ar": "تغطية ذوي الحقوق (الزوج، الأبناء، الأصول)",
+  "dar": "التغطية ديال ذوي الحقوق (الزوج، الأولاد، الأصول)",
+  "en": "Coverage of dependants (spouse, children, ascendants)"
+ },
+ "8143": {
+  "ar": "الاحتفاظ بالحقوق بعد فقدان الشغل / التقاعد",
+  "dar": "بقاء الحقوق من بعد فقدان الخدمة / التقاعد",
+  "en": "Retention of rights after loss of employment / retirement"
+ },
+ "8144": {
+  "ar": "التغطية الصحية التكميلية (التعاضديات، التأمين التكميلي عن المرض)",
+  "dar": "التغطية الصحية التكميلية (التعاضديات، التأمين التكميلي على المرض)",
+  "en": "Supplementary health cover (mutual societies, supplementary health insurance)"
+ },
+ "8145": {
+  "ar": "تعميم الحماية الاجتماعية (القانون الإطار 09-21): الجدولة الزمنية والمكونات",
+  "dar": "تعميم الحماية الاجتماعية (القانون الإطار 09-21): الجدولة والمكونات",
+  "en": "Generalization of social protection (Framework Law 09-21): timetable and components"
+ },
+ "8146": {
+  "ar": "RAMED: ماذا أصبح بعد AMO-TADAMON؟",
+  "dar": "RAMED: شنو ولا من بعد AMO-TADAMON؟",
+  "en": "RAMED: what happens to it after AMO-TADAMON?"
+ },
+ "8147": {
+  "ar": "اشتراكات AMO: النسب، وعاء الاشتراك، من يؤدي ماذا (الأجير/المشغل، TNS)؟",
+  "dar": "اشتراكات AMO: النسب، وعاء الاشتراك، شكون كيخلص شنو (الأجير/المشغل، TNS)؟",
+  "en": "AMO contributions: rates, contribution base, who pays what (employee/employer, TNS)?"
+ },
+ "8148": {
+  "ar": "حق المريض في المعلومة وموافقته المستنيرة",
+  "dar": "حق المريض في المعلومة والموافقة المستنيرة ديالو",
+  "en": "Patient's right to information and informed consent"
+ },
+ "8149": {
+  "ar": "الملف الطبي: الولوج، المحتوى، الحفظ، من يمكنه الاطلاع عليه؟",
+  "dar": "الملف الطبي: الولوج، المحتوى، الحفظ، شكون يقدر يشوفو؟",
+  "en": "Medical file: access, content, retention, who may consult it?"
+ },
+ "8150": {
+  "ar": "السر الطبي: من يلتزم به، الاستثناءات (التصريح الإجباري، التسخير)؟",
+  "dar": "السر الطبي: شكون ملزم بيه، الاستثناءات (التصريح الإجباري، التسخير)؟",
+  "en": "Medical secrecy: who is bound by it, exceptions (mandatory reporting, requisition)?"
+ },
+ "8151": {
+  "ar": "رفض العلاجات وحق اختيار الطبيب / المؤسسة الصحية",
+  "dar": "رفض العلاج وحق اختيار الطبيب / المؤسسة ديالك",
+  "en": "Refusal of care and right to choose your doctor / your facility"
+ },
+ "8152": {
+  "ar": "مجانية العلاجات والمساواة في الولوج إليها (القانون الإطار 06-22، حقوق الساكنة)",
+  "dar": "مجانية العلاجات والمساواة في الولوج ليها (القانون الإطار 06-22، حقوق الساكنة)",
+  "en": "Free care and equal access to care (Framework Law 06-22, rights of the population)"
+ },
+ "8153": {
+  "ar": "ماذا تفعل في حالة خطأ طبي: الخطأ، الخطر العلاجي، من المسؤول؟",
+  "dar": "شنو تدير في حالة خطأ طبي: الخطأ، الخطر العلاجي، شكون المسؤول؟",
+  "en": "What to do in the event of a medical error: fault, therapeutic risk, who is responsible?"
+ },
+ "8154": {
+  "ar": "التعويض عن ضرر طبي: الخبرة، المسطرة، الآجال، المحكمة المختصة",
+  "dar": "التعويض على ضرر طبي: الخبرة، المسطرة، الآجال، المحكمة المختصة",
+  "en": "Compensation for medical harm: expert assessment, procedure, deadlines, competent court"
+ },
+ "8155": {
+  "ar": "مسؤولية المستشفى العمومي مقابل المصحة الخاصة",
+  "dar": "مسؤولية السبيطار العمومي مقابل الكلينيك الخاصة",
+  "en": "Liability of a public hospital vs a private clinic"
+ },
+ "8156": {
+  "ar": "حالة استعجالية حيوية: هل يمكن لمؤسسة أن ترفض مريضا في حالة استعجالية؟",
+  "dar": "حالة مستعجلة حيوية: واش تقدر مؤسسة ترفض مريض في حالة مستعجلة؟",
+  "en": "Life-threatening emergency: can a facility refuse a patient in an emergency?"
+ },
+ "8157": {
+  "ar": "المؤسسات الصحية العمومية: التنظيم، الخريطة الصحية، الشبكات (RESSP، RH، RISUM، REMS)",
+  "dar": "المؤسسات الصحية العمومية: التنظيم، الخريطة الصحية، الشبكات (RESSP، RH، RISUM، REMS)",
+  "en": "Public health facilities: organization, health map, networks (RESSP, RH, RISUM, REMS)"
+ },
+ "8158": {
+  "ar": "المصحات الخاصة: الترخيص، الاعتماد، المراقبة، التعريفات",
+  "dar": "الكلينيكات الخاصة: الترخيص، الاعتماد، المراقبة، التعريفات",
+  "en": "Private clinics: authorization, approval, control, tariffs"
+ },
+ "8159": {
+  "ar": "المجموعات الصحية الترابية والهيئة العليا للصحة (القانون الإطار 06-22)",
+  "dar": "المجموعات الصحية الترابية والهيئة العليا للصحة (القانون الإطار 06-22)",
+  "en": "Territorial health groupings and High Authority for Health (Framework Law 06-22)"
+ },
+ "8160": {
+  "ar": "اعتماد المؤسسات الصحية (القانون الإطار 06-22)",
+  "dar": "اعتماد المؤسسات الصحية (القانون الإطار 06-22)",
+  "en": "Accreditation of health facilities (Framework Law 06-22)"
+ },
+ "8161": {
+  "ar": "حقوق المريض المستشفى (الزيارات، المرافقة، الخروج خلافا لرأي الطبيب)",
+  "dar": "حقوق المريض اللي في السبيطار (الزيارات، المرافقة، الخروج ضد رأي الطبيب)",
+  "en": "Rights of the hospitalized patient (visits, accompaniment, discharge against medical advice)"
+ },
+ "8162": {
+  "ar": "نهاية الحياة، الإصرار العلاجي وتوجيهات المريض: ماذا يقول القانون المغربي؟",
+  "dar": "نهاية الحياة، الإصرار العلاجي وتوجيهات المريض: شنو كيقول القانون المغربي؟",
+  "en": "End of life, therapeutic obstinacy and patient directives: what does Moroccan law say?"
+ },
+ "8163": {
+  "ar": "أثمنة الأدوية: كيف تحدد، هل يمكن الطعن في ثمن؟",
+  "dar": "أثمنة الأدوية: كيفاش كتحدد، واش يمكن الطعن في ثمن؟",
+  "en": "Medicine prices: how are they set, can a price be challenged?"
+ },
+ "8164": {
+  "ar": "الأدوية الجنيسة والاستبدال من طرف الصيدلي",
+  "dar": "الأدوية الجنيسة والاستبدال من عند الصيدلي",
+  "en": "Generic medicines and substitution by the pharmacist"
+ },
+ "8165": {
+  "ar": "فتح صيدلية: الشروط، المسافة، الترخيص",
+  "dar": "فتح صيدلية: الشروط، المسافة، الترخيص",
+  "en": "Opening a pharmacy: conditions, distance, authorization"
+ },
+ "8166": {
+  "ar": "بيع الأدوية عبر الإنترنت وإشهار الأدوية",
+  "dar": "بيع الأدوية في الإنترنت وإشهار الأدوية",
+  "en": "Online sale of medicines and medicine advertising"
+ },
+ "8167": {
+  "ar": "الأدوية المزيفة أو المنتهية الصلاحية: العقوبات وسبل الطعن",
+  "dar": "الأدوية المزورة ولا اللي سالات صلاحيتها: العقوبات وسبل الطعن",
+  "en": "Falsified or expired medicines: penalties and remedies"
+ },
+ "8168": {
+  "ar": "من يمكنه مزاولة الطب في المغرب: الشهادة، التسجيل في الهيئة، الأطباء الأجانب؟",
+  "dar": "شكون يقدر يزاول الطب في المغرب: الشهادة، التسجيل في الهيئة، الأطباء الأجانب؟",
+  "en": "Who may practice medicine in Morocco: diploma, registration with the Order, foreign doctors?"
+ },
+ "8169": {
+  "ar": "الهيئات المهنية الصحية (الأطباء القانون 08-12، الصيادلة، الممرضون، القابلات): الدور، التأديب",
+  "dar": "الهيئات المهنية الصحية (الأطباء القانون 08-12، الصيادلة، الممرضين، القابلات): الدور، التأديب",
+  "en": "Health professional orders (doctors Law 08-12, pharmacists, nurses, midwives): role, discipline"
+ },
+ "8170": {
+  "ar": "التبرع بالأعضاء: الشروط، الموافقة، المجانية، من يمكنه التبرع والاستفادة؟",
+  "dar": "التبرع بالأعضاء: الشروط، الموافقة، المجانية، شكون يقدر يتبرع ويستافد؟",
+  "en": "Organ donation: conditions, consent, free of charge, who can give and receive?"
+ },
+ "8171": {
+  "ar": "أخذ الأعضاء من شخص متوفى: الموافقة المفترضة أو الصريحة",
+  "dar": "أخذ الأعضاء من شخص ميت: الموافقة المفترضة ولا الصريحة",
+  "en": "Organ removal from a deceased person: presumed or express consent"
+ },
+ "8172": {
+  "ar": "المساعدة الطبية على الإنجاب (القانون 47-14): الشروط والحدود",
+  "dar": "المساعدة الطبية على الإنجاب (القانون 47-14): الشروط والحدود",
+  "en": "Medically assisted reproduction (Law 47-14): conditions and limits"
+ },
+ "8173": {
+  "ar": "الصحة النفسية: الاستشفاء دون موافقة، حقوق المريض، أي قانون؟",
+  "dar": "الصحة النفسية: الدخول للسبيطار بلا موافقة، حقوق المريض، أي قانون؟",
+  "en": "Mental health: hospitalization without consent, patient rights, which law?"
+ },
+ "8174": {
+  "ar": "الصحة النفسية للأطفال: ما هي الحقوق وما هي الخدمات؟",
+  "dar": "الصحة النفسية ديال الدراري: شنو هي الحقوق وشنو هي الخدمات؟",
+  "en": "Children's mental health: what rights and what services?"
+ },
+ "8175": {
+  "ar": "حوادث الشغل والأمراض المهنية: التصريح، التعويض (الجانب الصحي)",
+  "dar": "حوادث الشغل والأمراض المهنية: التصريح، التعويض (الجانب الصحي)",
+  "en": "Work accidents and occupational diseases: reporting, compensation (health aspect)"
+ },
+ "8176": {
+  "ar": "طب الشغل: الفحوصات، الأهلية، دور طبيب الشغل (الإحالة إلى مرجع الشغل)",
+  "dar": "طب الشغل: الفحوصات، الأهلية، دور طبيب الشغل (الإحالة إلى مرجع الشغل)",
+  "en": "Occupational medicine: examinations, fitness, role of the occupational doctor (reference to the Labour corpus)"
+ },
+ "8177": {
+  "ar": "التلقيح الإجباري والصحة العمومية: ما هي الالتزامات، ما هي العقوبات؟",
+  "dar": "التلقيح الإجباري والصحة العمومية: شنو هي الالتزامات، شنو هي العقوبات؟",
+  "en": "Mandatory vaccination and public health: what obligations, what penalties?"
+ },
+ "8178": {
+  "ar": "المستعجلات وSAMU: بمن تتصل، التحمل، النقل الصحي؟",
+  "dar": "المستعجلات وSAMU: بشكون تتصل، التحمل، النقل الصحي؟",
+  "en": "Emergencies and SAMU: who to call, coverage, medical transport?"
+ },
+ "8179": {
+  "ar": "الخطأ الطبي: الخطأ البسيط، الخطأ الجسيم، الخطر العلاجي: أين يضع الاجتهاد القضائي المغربي الحد؟",
+  "dar": "الخطأ الطبي: الخطأ البسيط، الخطأ الجسيم، الخطر العلاجي: فين كيحط الاجتهاد القضائي المغربي الحد؟",
+  "en": "Medical fault: simple fault, gross fault, therapeutic risk: where does Moroccan case law draw the line?"
+ },
+ "8180": {
+  "ar": "موافقة القاصر والشخص العاجز على العلاجات: من يقرر؟",
+  "dar": "موافقة القاصر والشخص العاجز على العلاجات: شكون كيقرر؟",
+  "en": "Consent of the minor and the incapacitated person to care: who decides?"
+ },
+ "8181": {
+  "ar": "الطب عن بعد في المغرب: ما هو الإطار القانوني (القانون 131-13، القانون الإطار 06-22، القانون 09-08)؟",
+  "dar": "الطب عن بعد في المغرب: شنو هو الإطار القانوني (القانون 131-13، القانون الإطار 06-22، القانون 09-08)؟",
+  "en": "Telemedicine in Morocco: what legal framework (Law 131-13, Framework Law 06-22, Law 09-08)?"
+ },
+ "8182": {
+  "ar": "المعطيات الصحية: الملف الطبي المعلوماتي، القانون 09-08 وCNDP، السر الطبي في العصر الرقمي",
+  "dar": "المعطيات الصحية: الملف الطبي المعلوماتي، القانون 09-08 وCNDP، السر الطبي في العصر الرقمي",
+  "en": "Health data: computerized medical file, Law 09-08 and CNDP, medical secrecy in the digital age"
+ },
+ "10220": {
+  "ar": "الوكالة المغربية للأدوية والمنتجات الصحية: المهام والمكانة في المنظومة (القانون 10-22)",
+  "dar": "الوكالة المغربية للأدوية والمنتجات الصحية: المهام والمكانة في المنظومة (القانون 10-22)",
+  "en": "The Moroccan Agency for Medicines and Health Products: missions and place in the system (Law 10-22)"
+ }
+}

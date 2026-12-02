@@ -1,0 +1,592 @@
+{
+ "5697": {
+  "ar": "ما هي الصفقة العمومية؟",
+  "dar": "شنو هي الصفقة العمومية؟",
+  "en": "What is a public contract?"
+ },
+ "5698": {
+  "ar": "ما هي المبادئ التي تحكم الصفقات العمومية؟",
+  "dar": "شنو هي المبادئ اللي كتحكم الصفقات العمومية؟",
+  "en": "What are the principles governing public contracts?"
+ },
+ "5699": {
+  "ar": "لحساب من تبرم الصفقات العمومية؟ ومن هو صاحب المشروع؟",
+  "dar": "على حساب شكون كيدارو الصفقات العمومية؟ وشكون هو صاحب المشروع؟",
+  "en": "On whose behalf are public contracts awarded? Who is the contracting authority?"
+ },
+ "5700": {
+  "ar": "ما الذي يستثنى من مرسوم الصفقات العمومية؟",
+  "dar": "شنو اللي مستثنى من مرسوم الصفقات العمومية؟",
+  "en": "What is excluded from the public contracts decree?"
+ },
+ "5701": {
+  "ar": "المصطلحات التي يجب معرفتها: المتنافس، والحاصل على الصفقة، وصاحب الصفقة، والسلطة المختصة",
+  "dar": "الكلمات اللي خاص تعرف: المتنافس، واللي ربح الصفقة، وصاحب الصفقة، والسلطة المختصة",
+  "en": "Terms to know: competitor, successful bidder, contractor, competent authority"
+ },
+ "5702": {
+  "ar": "الأشغال والتوريدات والخدمات: ما هي الفروق؟",
+  "dar": "الأشغال والتوريدات والخدمات: شنو الفرق بيناتهم؟",
+  "en": "Works, supplies, services: what are the differences?"
+ },
+ "5703": {
+  "ar": "أنواع الصفقات: الإطار، والقابلة للتجديد، والمقسمة إلى أشطر، والمحصصة، والتصميم والإنجاز",
+  "dar": "أنواع الصفقات: الإطار، والقابلة للتجديد، والمقسمة لأشطر، والمحصصة، والتصميم والإنجاز",
+  "en": "Types of contracts: framework, renewable, tranches, lots, design-build"
+ },
+ "5704": {
+  "ar": "صفقة بالثمن الإجمالي، وبالأثمنة الأحادية، وبالأثمنة المختلطة، وبالثمن بالنسبة المئوية",
+  "dar": "صفقة بالثمن الإجمالي، وبالأثمنة الأحادية، وبالأثمنة المختلطة، وبالثمن بالنسبة المئوية",
+  "en": "Lump-sum, unit-price, mixed-price and percentage-price contracts"
+ },
+ "5705": {
+  "ar": "الثمن الثابت والثمن القابل للمراجعة والثمن المؤقت",
+  "dar": "الثمن الثابت والثمن اللي كيتراجع والثمن المؤقت",
+  "en": "Firm price, revisable price, provisional price"
+ },
+ "5706": {
+  "ar": "CCAG وCPC وCPS: دفاتر التحملات الثلاثة",
+  "dar": "CCAG وCPC وCPS: دفاتر التحملات الثلاثة",
+  "en": "CCAG, CPC, CPS: the three specifications"
+ },
+ "5707": {
+  "ar": "مرسوم 2023 يعوض مرسوم 2013: منذ متى يطبق؟",
+  "dar": "مرسوم 2023 كيعوض مرسوم 2013: من إمتى كيتطبق؟",
+  "en": "The 2023 decree replaces the 2013 decree: since when does it apply?"
+ },
+ "5708": {
+  "ar": "أين توجد طلبات العروض؟",
+  "dar": "فين تلقى طلبات العروض؟",
+  "en": "Where can calls for tenders be found?"
+ },
+ "5709": {
+  "ar": "البرنامج التوقعي: كيف تعرف مسبقا ما سيصدر؟",
+  "dar": "البرنامج التوقعي: كيفاش تعرف من قبل شنو غادي يخرج؟",
+  "en": "The forecast programme: how to know in advance what will be issued?"
+ },
+ "5710": {
+  "ar": "طلب إبداء الاهتمام: ما فائدته؟",
+  "dar": "طلب إبداء الاهتمام: لاش كيصلح؟",
+  "en": "Call for expressions of interest: what is it for?"
+ },
+ "5711": {
+  "ar": "طلب عروض مفتوح ومحدود ومفتوح مبسط: ما الفرق؟",
+  "dar": "طلب عروض مفتوح ومحدود ومفتوح مبسط: شنو الفرق؟",
+  "en": "Open, restricted and simplified open calls for tenders: what is the difference?"
+ },
+ "5712": {
+  "ar": "الإشهار: الجرائد والبوابة وآجال 21 يوما و40 يوما",
+  "dar": "الإشهار: الجرائد والبوابة وآجال 21 يوم و40 يوم",
+  "en": "Publicity: newspapers, portal, 21-day and 40-day deadlines"
+ },
+ "5713": {
+  "ar": "ملف طلب العروض: ماذا يتضمن؟",
+  "dar": "ملف طلب العروض: شنو فيه؟",
+  "en": "The call for tenders file: what does it contain?"
+ },
+ "5714": {
+  "ar": "نظام الاستشارة: الوثيقة التي تحدد قواعد اللعبة",
+  "dar": "نظام الاستشارة: الوثيقة اللي كتحدد قواعد اللعبة",
+  "en": "The consultation rules: the document that sets the rules"
+ },
+ "5715": {
+  "ar": "طلب التوضيحات: 7 أيام للطلب و3 أيام للجواب",
+  "dar": "طلب التوضيحات: 7 أيام باش تطلب و3 أيام باش يجاوبوك",
+  "en": "Requesting clarifications: 7 days to ask, 3 days to reply"
+ },
+ "5716": {
+  "ar": "الاجتماع أو زيارة الأماكن: هل يجب الحضور؟",
+  "dar": "الاجتماع ولا زيارة الأماكن: واش خاص تمشي؟",
+  "en": "The meeting or site visit: must you attend?"
+ },
+ "5717": {
+  "ar": "الإعلان التصحيحي: عندما يتغير تاريخ فتح الأظرفة",
+  "dar": "الإعلان التصحيحي: ملي كيتبدل تاريخ فتح الأظرفة",
+  "en": "The corrigendum notice: when the bid opening date changes"
+ },
+ "5718": {
+  "ar": "الحوار التنافسي والعرض التلقائي: مساران للمشاريع المبتكرة",
+  "dar": "الحوار التنافسي والعرض التلقائي: جوج طرق للمشاريع المبتكرة",
+  "en": "Competitive dialogue and unsolicited proposals: two routes for innovative projects"
+ },
+ "5719": {
+  "ar": "الشروط الأربعة للمشاركة في صفقة عمومية",
+  "dar": "الشروط الربعة باش تشارك في صفقة عمومية",
+  "en": "The 4 conditions for participating in a public contract"
+ },
+ "5720": {
+  "ar": "من يقصى تلقائيا من طلبات العروض؟",
+  "dar": "شكون اللي مقصي مباشرة من طلبات العروض؟",
+  "en": "Who is automatically excluded from calls for tenders?"
+ },
+ "5721": {
+  "ar": "الملف الإداري: الوثائق التي تسلم مع عرضك",
+  "dar": "الملف الإداري: الوثائق اللي خاص تدفع مع العرض ديالك",
+  "en": "The administrative file: documents to submit with your bid"
+ },
+ "5722": {
+  "ar": "وثائق الحاصل المقبل على الصفقة: الشهادة الجبائية وCNSS والسجل التجاري",
+  "dar": "وثائق اللي غادي يربح الصفقة: الشهادة الجبائية وCNSS والسجل التجاري",
+  "en": "Documents of the future successful bidder: tax certificate, CNSS, trade register"
+ },
+ "5723": {
+  "ar": "الملف التقني: الخدمات العادية والخدمات غير العادية",
+  "dar": "الملف التقني: الخدمات العادية والخدمات غير العادية",
+  "en": "The technical file: routine and non-routine services"
+ },
+ "5724": {
+  "ar": "التصريح بالشرف: ماذا يجب أن تصرح به؟",
+  "dar": "التصريح بالشرف: شنو خاصك تصرح بيه؟",
+  "en": "The sworn declaration: what must you declare?"
+ },
+ "5725": {
+  "ar": "كيف تبرر قدراتك المالية؟",
+  "dar": "كيفاش تبرر القدرات المالية ديالك؟",
+  "en": "How to prove your financial capacity?"
+ },
+ "5726": {
+  "ar": "التأهيل والتصنيف والاعتماد: الشهادة التي تعوض الوثائق",
+  "dar": "التأهيل والتصنيف والاعتماد: الشهادة اللي كتعوض الوثائق",
+  "en": "Qualification and classification, approval: the certificate that replaces documents"
+ },
+ "5727": {
+  "ar": "المقاولات الصغيرة جدا والصغيرة والمتوسطة والتعاونيات والمقاولون الذاتيون: حصة 30 %",
+  "dar": "المقاولات الصغيرة بزاف والصغيرة والمتوسطة والتعاونيات والمقاولين الذاتيين: حصة 30 %",
+  "en": "VSMEs, cooperatives, self-employed: the 30% reserve"
+ },
+ "5728": {
+  "ar": "هل يمكن للمقاول الذاتي أن يقدم عرضا بمفرده لصفقة عمومية؟",
+  "dar": "واش المقاول الذاتي يقدر يقدم عرض بوحدو لصفقة عمومية؟",
+  "en": "Can a self-employed person bid alone for a public contract?"
+ },
+ "5729": {
+  "ar": "المتنافسون غير المستقرين بالمغرب: ما الوثائق وما الأفضلية؟",
+  "dar": "المتنافسين اللي ما مستقرينش في المغرب: شنو الوثائق وشنو الأفضلية؟",
+  "en": "Competitors not established in Morocco: what documents, what preference?"
+ },
+ "5730": {
+  "ar": "مضمون ملف المتنافس: ماذا تضع في ظرفك؟",
+  "dar": "مضمون ملف المتنافس: شنو تحط في الظرف ديالك؟",
+  "en": "Contents of the competitor file: what to put in your envelope?"
+ },
+ "5731": {
+  "ar": "عقد الالتزام والعرض المالي: كيف تحسب الثمن؟",
+  "dar": "عقد الالتزام والعرض المالي: كيفاش تحسب الثمن؟",
+  "en": "The deed of commitment and financial offer: how to price?"
+ },
+ "5732": {
+  "ar": "العرض التقني: متى يطلب؟",
+  "dar": "العرض التقني: إمتى كيتطلب؟",
+  "en": "The technical offer: when is it required?"
+ },
+ "5733": {
+  "ar": "البدائل: اقتراح حل آخر",
+  "dar": "البدائل: تقترح حل آخر",
+  "en": "Variants: proposing another solution"
+ },
+ "5734": {
+  "ar": "الأظرفة: كيف تقدم ظرفك؟",
+  "dar": "الأظرفة: كيفاش تقدم الظرف ديالك؟",
+  "en": "Envelopes: how to present your bid?"
+ },
+ "5735": {
+  "ar": "إيداع الظرف: ثلاث طرق ولا تأخير مقبول",
+  "dar": "إيداع الظرف: ثلاثة الطرق وحتى تأخير ما مقبولش",
+  "en": "Filing the bid: three routes, and no late filing accepted"
+ },
+ "5736": {
+  "ar": "سحب ظرفك وإيداع ظرف جديد",
+  "dar": "تسحب الظرف ديالك وتحط واحد جديد",
+  "en": "Withdrawing your bid and filing a new one"
+ },
+ "5737": {
+  "ar": "الضمان المؤقت: 2 % كحد أقصى ومتى يفقد؟",
+  "dar": "الضمان المؤقت: 2 % كحد أقصى وإمتى كيضيع؟",
+  "en": "The provisional bond: 2% maximum, and when is it forfeited?"
+ },
+ "5738": {
+  "ar": "العينات والنماذج الأولية والمنشورات: متى يجب تقديمها؟",
+  "dar": "العينات والنماذج الأولية والمنشورات: إمتى خاص تقدمهم؟",
+  "en": "Samples, prototypes, brochures: when must they be provided?"
+ },
+ "5739": {
+  "ar": "أجل صلاحية العروض: 60 يوما والتمديد",
+  "dar": "أجل صلاحية العروض: 60 يوم والتمديد",
+  "en": "Bid validity period: 60 days, and extension"
+ },
+ "5740": {
+  "ar": "طلب عروض بالتخفيض أو بالزيادة أو على أساس عروض الأثمنة",
+  "dar": "طلب عروض بالتخفيض ولا بالزيادة ولا على أساس عروض الأثمنة",
+  "en": "Call for tenders with discount or mark-up, or on price offers"
+ },
+ "5741": {
+  "ar": "لجنة طلب العروض: من يجلس فيها؟",
+  "dar": "لجنة طلب العروض: شكون كيجلس فيها؟",
+  "en": "The tender commission: who sits on it?"
+ },
+ "5742": {
+  "ar": "جلسة فتح الأظرفة: علنية والوثائق الناقصة",
+  "dar": "جلسة فتح الأظرفة: علنية والوثائق الناقصة",
+  "en": "The bid opening session: public, and missing documents"
+ },
+ "5743": {
+  "ar": "ماذا يحدث إذا غاب عضو إلزامي من اللجنة؟",
+  "dar": "شنو كيوقع إلا غاب عضو إلزامي من اللجنة؟",
+  "en": "What happens if a mandatory commission member is absent?"
+ },
+ "5744": {
+  "ar": "فحص الملفين الإداري والتقني",
+  "dar": "فحص الملفين الإداري والتقني",
+  "en": "Examination of administrative and technical files"
+ },
+ "5745": {
+  "ar": "فحص العروض التقنية",
+  "dar": "فحص العروض التقنية",
+  "en": "Examination of technical offers"
+ },
+ "5746": {
+  "ar": "فتح الأظرفة المالية",
+  "dar": "فتح الأظرفة المالية",
+  "en": "Opening of financial envelopes"
+ },
+ "5747": {
+  "ar": "تقييم العروض المالية: أسباب الإقصاء",
+  "dar": "تقييم العروض المالية: أسباب الإقصاء",
+  "en": "Evaluation of financial offers: grounds for exclusion"
+ },
+ "5748": {
+  "ar": "الثمن المرجعي: الصيغة التي تحسم الفائز",
+  "dar": "الثمن المرجعي: الصيغة اللي كتحسم شكون غادي يربح",
+  "en": "The reference price: the formula that decides the winner"
+ },
+ "5749": {
+  "ar": "عرض مفرط (+20 %) وعرض منخفض بشكل غير عادي (-20 % / -25 %)",
+  "dar": "عرض مفرط (+20 %) وعرض ناقص بزاف (-20 % / -25 %)",
+  "en": "Excessive bid (+20%) and abnormally low bid (-20% / -25%)"
+ },
+ "5750": {
+  "ar": "الأثمنة الأحادية الرئيسية المفرطة أو المنخفضة بشكل غير عادي",
+  "dar": "الأثمنة الأحادية الرئيسية المفرطة ولا الناقصة بزاف",
+  "en": "Excessive or abnormally low main unit prices"
+ },
+ "5751": {
+  "ar": "الترتيب والعرض الأكثر فائدة اقتصاديا والفصل عند التساوي",
+  "dar": "الترتيب والعرض الأكثر فائدة اقتصاديا والفصل عند التساوي",
+  "en": "Ranking, the most economically advantageous offer and tie-breaking"
+ },
+ "5752": {
+  "ar": "النتائج: من يعلم ومتى وكيف؟",
+  "dar": "النتائج: شكون كيتعلم وإمتى وكيفاش؟",
+  "en": "Results: who is informed, when, how?"
+ },
+ "5753": {
+  "ar": "أجل الانتظار 15 يوما قبل المصادقة",
+  "dar": "أجل الانتظار 15 يوم قبل المصادقة",
+  "en": "The 15-day waiting period before approval"
+ },
+ "5754": {
+  "ar": "المصادقة على الصفقة وتبليغها: 60 يوما كحد أقصى",
+  "dar": "المصادقة على الصفقة وتبليغها: 60 يوم كحد أقصى",
+  "en": "Approval of the contract and its notification: 60 days maximum"
+ },
+ "5755": {
+  "ar": "ماذا يحدث إذا رفض الحاصل على الصفقة التوقيع أو تسلم المصادقة؟",
+  "dar": "شنو كيوقع إلا رفض اللي ربح الصفقة يوقع ولا يتسلم المصادقة؟",
+  "en": "What happens if the successful bidder refuses to sign or receive approval?"
+ },
+ "5756": {
+  "ar": "طلب العروض غير المثمر: عندما لا يحتفظ بأي متنافس",
+  "dar": "طلب العروض غير المثمر: ملي حتى واحد ما كيتبقى",
+  "en": "Unsuccessful call for tenders: when no one is selected"
+ },
+ "5757": {
+  "ar": "إلغاء طلب العروض: الحالات والآثار",
+  "dar": "إلغاء طلب العروض: الحالات والآثار",
+  "en": "Cancellation of the call for tenders: cases and effects"
+ },
+ "5758": {
+  "ar": "طلب العروض مع الانتقاء المسبق: مرحلتان",
+  "dar": "طلب العروض مع الانتقاء المسبق: جوج مراحل",
+  "en": "Call for tenders with pre-selection: two stages"
+ },
+ "5759": {
+  "ar": "المباراة: لتصميم مشروع",
+  "dar": "المباراة: باش تصمم مشروع",
+  "en": "The competition: to design a project"
+ },
+ "5760": {
+  "ar": "المسطرة التفاوضية: عندما تتفاوض الإدارة مباشرة",
+  "dar": "المسطرة التفاوضية: ملي كتفاوض الإدارة مباشرة",
+  "en": "The negotiated procedure: when the administration negotiates directly"
+ },
+ "5761": {
+  "ar": "سندات الطلب: المشتريات الصغيرة حتى 500 000 درهم",
+  "dar": "سندات الطلب: المشتريات الصغيرة حتى 500 000 درهم",
+  "en": "Purchase orders: small purchases up to 500,000 DH"
+ },
+ "5762": {
+  "ar": "الخدمات المعمارية: الاستشارة والمباراة",
+  "dar": "الخدمات المعمارية: الاستشارة والمباراة",
+  "en": "Architectural services: consultation and competition"
+ },
+ "5763": {
+  "ar": "الأفضلية الوطنية 15 %",
+  "dar": "الأفضلية الوطنية 15 %",
+  "en": "The 15% national preference"
+ },
+ "5764": {
+  "ar": "التشغيل المحلي حتى 20 %",
+  "dar": "التشغيل المحلي حتى 20 %",
+  "en": "Local employment up to 20%"
+ },
+ "5765": {
+  "ar": "التجمع: تجمع مشترك أو تضامني",
+  "dar": "التجمع: تجمع مشترك ولا تضامني",
+  "en": "Grouping: joint or joint and several grouping"
+ },
+ "5766": {
+  "ar": "التعاقد من الباطن: 50 % كحد أقصى ولا يشمل أبدا الحصة الرئيسية",
+  "dar": "التعاقد من الباطن: 50 % كحد أقصى وعمره ما يشمل الحصة الرئيسية",
+  "en": "Subcontracting: 50% maximum, never the main lot"
+ },
+ "5767": {
+  "ar": "صفقات الإطار والصفقات القابلة للتجديد",
+  "dar": "صفقات الإطار والصفقات القابلة للتجديد",
+  "en": "Framework contracts and renewable contracts"
+ },
+ "5768": {
+  "ar": "الصفقات ذات الأشطر المشروطة",
+  "dar": "الصفقات ذات الأشطر المشروطة",
+  "en": "Contracts with conditional tranches"
+ },
+ "5769": {
+  "ar": "الصفقات المحصصة: تقسيم الصفقة إلى حصص",
+  "dar": "الصفقات المحصصة: تقسيم الصفقة لحصص",
+  "en": "Lotted contracts: dividing the contract into lots"
+ },
+ "5770": {
+  "ar": "صفقات الدراسات: التقييم التقني والمالي",
+  "dar": "صفقات الدراسات: التقييم التقني والمالي",
+  "en": "Study contracts: technical and financial evaluation"
+ },
+ "5771": {
+  "ar": "المزادات الإلكترونية العكسية",
+  "dar": "المزادات الإلكترونية العكسية",
+  "en": "Reverse electronic auctions"
+ },
+ "5772": {
+  "ar": "المشتريات عبر الكتالوجات الإلكترونية",
+  "dar": "المشتريات عبر الكتالوجات الإلكترونية",
+  "en": "Purchases via electronic catalogues"
+ },
+ "5773": {
+  "ar": "الرقمنة: الإيداع الإلكتروني والتوقيع وقاعدة البيانات",
+  "dar": "الرقمنة: الإيداع الإلكتروني والتوقيع وقاعدة البيانات",
+  "en": "Dematerialisation: electronic filing, signature, database"
+ },
+ "5774": {
+  "ar": "متى تبدأ الصفقة؟ أمر الخدمة",
+  "dar": "إمتى كتبدا الصفقة؟ أمر الخدمة",
+  "en": "When does the contract start? The service order"
+ },
+ "5775": {
+  "ar": "الضمان النهائي: 3 % في 20 يوما",
+  "dar": "الضمان النهائي: 3 % في 20 يوم",
+  "en": "The final bond: 3% within 20 days"
+ },
+ "5776": {
+  "ar": "الاقتطاع للضمان: 10 % من كل دفعة وسقف 7 %",
+  "dar": "الاقتطاع للضمان: 10 % من كل دفعة وسقف 7 %",
+  "en": "Retention: 10% per instalment, capped at 7%"
+ },
+ "5777": {
+  "ar": "الدفعات والكشوف المؤقتة الشهرية",
+  "dar": "الدفعات والكشوف المؤقتة الشهرية",
+  "en": "Monthly instalments and provisional statements"
+ },
+ "5778": {
+  "ar": "التسبيقات: هل توجد تسبيقة للانطلاق؟",
+  "dar": "التسبيقات: واش كاينة تسبيقة للانطلاق؟",
+  "en": "Advances: is there a start-up advance?"
+ },
+ "5779": {
+  "ar": "مراجعة الأثمنة أثناء التنفيذ",
+  "dar": "مراجعة الأثمنة أثناء التنفيذ",
+  "en": "Price revision during performance"
+ },
+ "5780": {
+  "ar": "الملحقات: تعديل الصفقة أثناء التنفيذ",
+  "dar": "الملحقات: تبديل الصفقة أثناء التنفيذ",
+  "en": "Amendments: modifying the contract during performance"
+ },
+ "5781": {
+  "ar": "القوة القاهرة: 7 أيام لتبليغها",
+  "dar": "القوة القاهرة: 7 أيام باش تبلغها",
+  "en": "Force majeure: 7 days to notify it"
+ },
+ "5782": {
+  "ar": "تأجيل الأشغال: التوقيف الذي يقرره صاحب المشروع",
+  "dar": "تأجيل الأشغال: التوقيف اللي كيقررو صاحب المشروع",
+  "en": "Postponement of works: suspension decided by the contracting authority"
+ },
+ "5783": {
+  "ar": "غرامات التأخير: 1/1000 في اليوم وسقف 8 %",
+  "dar": "غرامات التأخير: 1/1000 في اليوم وسقف 8 %",
+  "en": "Late penalties: 1/1000 per day, capped at 8%"
+ },
+ "5784": {
+  "ar": "التسلم المؤقت وضمان 12 شهرا والتسلم النهائي والضمان العشري",
+  "dar": "التسلم المؤقت وضمان 12 شهر والتسلم النهائي والضمان العشري",
+  "en": "Provisional acceptance, 12-month guarantee, final acceptance, decennial liability"
+ },
+ "5785": {
+  "ar": "أجل الأداء: 60 يوما كحد أقصى",
+  "dar": "أجل الأداء: 60 يوم كحد أقصى",
+  "en": "Payment deadline: 60 days maximum"
+ },
+ "5786": {
+  "ar": "معاينة إنجاز الخدمة: 30 يوما واليوم 31",
+  "dar": "معاينة إنجاز الخدمة: 30 يوم واليوم 31",
+  "en": "Certification of service performed: 30 days, and the 31st day"
+ },
+ "5787": {
+  "ar": "الأمر بالأداء في 45 يوما والأداء من المحاسب في 15 يوما",
+  "dar": "الأمر بالأداء في 45 يوم والأداء من المحاسب في 15 يوم",
+  "en": "Authorisation within 45 days and payment by the accountant within 15 days"
+ },
+ "5788": {
+  "ar": "فوائد التأخير: حق دون إجراء ونسبة TGR + نقطة واحدة",
+  "dar": "فوائد التأخير: حق بلا إجراء ونسبة TGR + نقطة وحدة",
+  "en": "Default interest: a right without formality, TGR rate + 1 point"
+ },
+ "5789": {
+  "ar": "الآمر بالصرف لا يأمر بالفوائد: المحاسب يؤدي تلقائيا",
+  "dar": "الآمر بالصرف ما كيأمرش بالفوائد: المحاسب كيخلص تلقائيا",
+  "en": "The authorising officer does not order interest: the accountant pays automatically"
+ },
+ "5790": {
+  "ar": "تأخير الأداء لأكثر من 4 أشهر: التأجيل",
+  "dar": "تأخير الأداء لأكثر من 4 شهور: التأجيل",
+  "en": "Payment delay of more than 4 months: postponement"
+ },
+ "5791": {
+  "ar": "تأخير الأداء لأكثر من 8 أشهر: الفسخ",
+  "dar": "تأخير الأداء لأكثر من 8 شهور: الفسخ",
+  "en": "Payment delay of more than 8 months: termination"
+ },
+ "5792": {
+  "ar": "أداء الاقتطاع للضمان عند التسلم النهائي",
+  "dar": "أداء الاقتطاع للضمان عند التسلم النهائي",
+  "en": "Payment of retention upon final acceptance"
+ },
+ "5793": {
+  "ar": "الكشف النهائي والكشف العام النهائي",
+  "dar": "الكشف النهائي والكشف العام النهائي",
+  "en": "Final statement and general final statement"
+ },
+ "5794": {
+  "ar": "فسخ الصفقة: بتعويض أو دون تعويض",
+  "dar": "فسخ الصفقة: بتعويض ولا بلا تعويض",
+  "en": "Termination of the contract: with or without compensation"
+ },
+ "5795": {
+  "ar": "التنازل عن الصفقة: ممنوع إلا في حالة اندماج أو انقسام مرخص",
+  "dar": "التنازل عن الصفقة: ممنوع إلا في حالة اندماج ولا انقسام مرخص",
+  "en": "Assignment of the contract: prohibited except authorised merger or split"
+ },
+ "5796": {
+  "ar": "الشكاية إلى صاحب المشروع: 5 أيام بعد النتيجة",
+  "dar": "الشكاية لصاحب المشروع: 5 أيام بعد النتيجة",
+  "en": "Complaint to the contracting authority: 5 days after the result"
+ },
+ "5797": {
+  "ar": "إحالة الأمر إلى الوزير: 5 أيام وتوقيف 10 أيام",
+  "dar": "إحالة الأمر للوزير: 5 أيام وتوقيف 10 أيام",
+  "en": "Referral to the minister: 5 days, 10-day suspension"
+ },
+ "5798": {
+  "ar": "CNCP: اللجنة الوطنية للطلبية العمومية",
+  "dar": "CNCP: اللجنة الوطنية للطلبية العمومية",
+  "en": "CNCP: the National Public Procurement Commission"
+ },
+ "5799": {
+  "ar": "ما لا يمكن الطعن فيه",
+  "dar": "شنو اللي ما يمكنش تطعن فيه",
+  "en": "What cannot be challenged"
+ },
+ "5800": {
+  "ar": "المحكمة الإدارية: القاضي كملاذ أخير",
+  "dar": "المحكمة الإدارية: القاضي كآخر حل",
+  "en": "The administrative court: the judge as last resort"
+ },
+ "5801": {
+  "ar": "الشكايات أثناء التنفيذ: 30 يوما و45 يوما والوساطة أو التحكيم",
+  "dar": "الشكايات أثناء التنفيذ: 30 يوم و45 يوم والوساطة ولا التحكيم",
+  "en": "Complaints during performance: 30 days, 45 days, mediation or arbitration"
+ },
+ "5802": {
+  "ar": "الغش والرشوة وتضارب المصالح",
+  "dar": "الغش والرشوة وتضارب المصالح",
+  "en": "Fraud, corruption and conflict of interest"
+ },
+ "5803": {
+  "ar": "الإقصاء المؤقت أو النهائي من الصفقات العمومية",
+  "dar": "الإقصاء المؤقت ولا النهائي من الصفقات العمومية",
+  "en": "Temporary or permanent exclusion from public contracts"
+ },
+ "5804": {
+  "ar": "السر المهني وسرية المسطرة",
+  "dar": "السر المهني وسرية المسطرة",
+  "en": "Professional secrecy and confidentiality of the procedure"
+ },
+ "5805": {
+  "ar": "مراقبة وتدقيق الصفقات: عتبتا 3 ملايين ومليون درهم",
+  "dar": "مراقبة وتدقيق الصفقات: عتبات 3 ملايين ومليون درهم",
+  "en": "Control and audit of contracts: thresholds of 3 million and 1 million dirhams"
+ },
+ "5806": {
+  "ar": "التقارير والمرصد والشفافية",
+  "dar": "التقارير والمرصد والشفافية",
+  "en": "Reports, the Observatory and transparency"
+ },
+ "5807": {
+  "ar": "الثمن المرجعي: ثمن عادل أم تسوية بالمتوسط؟",
+  "dar": "الثمن المرجعي: ثمن عادل ولا تسوية بالمتوسط؟",
+  "en": "The reference price: fair price or levelling by average?"
+ },
+ "5808": {
+  "ar": "حصة 30 % للمقاولات الصغيرة جدا والصغيرة والمتوسطة: تمييز إيجابي أم إخلال بالمنافسة؟",
+  "dar": "حصة 30 % للمقاولات الصغيرة بزاف والصغيرة والمتوسطة: تمييز إيجابي ولا إخلال بالمنافسة؟",
+  "en": "The 30% reserve for VSMEs: positive discrimination or distortion of competition?"
+ },
+ "5809": {
+  "ar": "الرقمنة: الولوج الحقيقي للمقاولات الصغيرة إلى البوابة",
+  "dar": "الرقمنة: الولوج الحقيقي للمقاولات الصغيرة للبوابة",
+  "en": "Dematerialisation: real access of small businesses to the portal"
+ },
+ "5810": {
+  "ar": "العرض المنخفض بشكل غير عادي: حماية الإدارة أم المتنافس الجاد؟",
+  "dar": "العرض الناقص بزاف: حماية الإدارة ولا المتنافس الجاد؟",
+  "en": "Abnormally low bid: protecting the administration or the serious bidder?"
+ },
+ "5811": {
+  "ar": "الشكاية الإدارية قبل القاضي: مصفاة مفيدة أم عائق؟",
+  "dar": "الشكاية الإدارية قبل القاضي: مصفاة مفيدة ولا عائق؟",
+  "en": "Administrative complaint before the judge: useful filter or obstacle?"
+ },
+ "5812": {
+  "ar": "الأفضلية الوطنية 15 %: الحماية المحلية والالتزامات الدولية",
+  "dar": "الأفضلية الوطنية 15 %: الحماية المحلية والالتزامات الدولية",
+  "en": "The 15% national preference: local protection and international commitments"
+ },
+ "5813": {
+  "ar": "التعاقد من الباطن بسقف 50 %: من ينفذ الصفقة فعلا؟",
+  "dar": "التعاقد من الباطن بسقف 50 %: شكون كينفذ الصفقة بالصح؟",
+  "en": "Subcontracting capped at 50%: who really performs the contract?"
+ },
+ "5814": {
+  "ar": "مرسوم 2023: قطيعة أم استمرارية مع 2013؟",
+  "dar": "مرسوم 2023: قطيعة ولا استمرارية مع 2013؟",
+  "en": "The 2023 decree: break or continuity with 2013?"
+ }
+}

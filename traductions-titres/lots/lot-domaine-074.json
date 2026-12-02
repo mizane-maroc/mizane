@@ -1,0 +1,592 @@
+{
+ "7433": {
+  "ar": "ما هي حقوق المؤلف، وما هي المصنفات المحمية (القانون 2-00)؟",
+  "dar": "شنو هي حقوق المؤلف، وشنو هما المصنفات المحمية (القانون 2-00)؟",
+  "en": "What is copyright, and which works are protected (Law 2-00)?"
+ },
+ "7434": {
+  "ar": "من هو صاحب حقوق المؤلف، وماذا يحدث في حالة المصنف الجماعي أو المصنف المنجز بطلب؟",
+  "dar": "شكون هو صاحب حقوق المؤلف، وشنو يوقع فحالة المصنف الجماعي ولا المصنف اللي تطلب بطلب؟",
+  "en": "Who holds copyright, and what happens with a collective work or a commissioned work?"
+ },
+ "7435": {
+  "ar": "ما هي الحقوق المعنوية للمؤلف؟",
+  "dar": "شنو هما الحقوق المعنوية ديال المؤلف؟",
+  "en": "What are the author's moral rights?"
+ },
+ "7436": {
+  "ar": "ما هي الحقوق المادية (النسخ، الأداء العلني، الاقتباس)؟",
+  "dar": "شنو هما الحقوق المادية (النسخ، الأداء العلني، الاقتباس)؟",
+  "en": "What are economic rights (reproduction, public performance, adaptation)?"
+ },
+ "7437": {
+  "ar": "كم تدوم مدة الحماية، وماذا يحدث بعد انتهائها؟",
+  "dar": "شحال كتدوم مدة الحماية، وشنو كيوقع من بعد؟",
+  "en": "How long does protection last, and what happens afterwards?"
+ },
+ "7438": {
+  "ar": "ما هي الاستثناءات (الاقتباس، الاستعمال الخاص، التعليم، المحاكاة الساخرة)؟",
+  "dar": "شنو هما الاستثناءات (الاقتباس، الاستعمال الخاص، التعليم، المحاكاة الساخرة)؟",
+  "en": "What are the exceptions (quotation, private use, teaching, parody)?"
+ },
+ "7439": {
+  "ar": "كيف يمكن إثبات صفة مؤلف مصنف؟",
+  "dar": "كيفاش تقدر تثبت بلي نتا هو مؤلف المصنف؟",
+  "en": "How can you prove you are the author of a work?"
+ },
+ "7440": {
+  "ar": "ماذا أفعل إذا نسخ شخص ما مصنفي (إنذار، شكاية، BMDAV)؟",
+  "dar": "شنو ندير إلا نسخ شي واحد المصنف ديالي (إنذار، شكاية، BMDAV)؟",
+  "en": "What should I do if someone copies my work (formal notice, complaint, BMDAV)?"
+ },
+ "7441": {
+  "ar": "حقوق المؤلف على الإنترنت وشبكات التواصل الاجتماعي.",
+  "dar": "حقوق المؤلف فالإنترنت وشبكات التواصل الاجتماعي.",
+  "en": "Copyright on the internet and social networks."
+ },
+ "7442": {
+  "ar": "مصنفات الأجراء والموظفين.",
+  "dar": "المصنفات ديال الأجراء والموظفين.",
+  "en": "Works by employees and civil servants."
+ },
+ "7443": {
+  "ar": "الملك العام والمصنفات الحرة من الحقوق.",
+  "dar": "الملك العام والمصنفات اللي ما بقاوش عليها حقوق.",
+  "en": "The public domain and royalty-free works."
+ },
+ "7444": {
+  "ar": "ما هي العلامة، وماذا يمكن إيداعه كعلامة (القانون 17-97، OMPIC)؟",
+  "dar": "شنو هي العلامة، وشنو يقدر يتودع كعلامة (القانون 17-97، OMPIC)؟",
+  "en": "What is a trademark, and what can be filed as a trademark (Law 17-97, OMPIC)?"
+ },
+ "7445": {
+  "ar": "كيف يتم إيداع علامة لدى OMPIC، وما هي المراحل والوثائق؟",
+  "dar": "كيفاش كتودع علامة عند OMPIC، وشنو هما المراحل والوثائق؟",
+  "en": "How do you file a trademark with OMPIC, and what are the steps and documents?"
+ },
+ "7446": {
+  "ar": "كم يكلف إيداع علامة، وكم تدوم مدة الحماية؟",
+  "dar": "شحال كيكلف إيداع علامة، وشحال كتدوم مدة الحماية؟",
+  "en": "How much does a trademark filing cost, and how long does protection last?"
+ },
+ "7447": {
+  "ar": "ماذا أفعل إذا رفضت علامتي (الأسباب المطلقة، الطعن)؟",
+  "dar": "شنو ندير إلا ترفضات العلامة ديالي (الأسباب المطلقة، الطعن)؟",
+  "en": "What should I do if my trademark is refused (absolute grounds, appeal)?"
+ },
+ "7448": {
+  "ar": "ما هو التعرض على علامة، وكيف يتم تقديمه؟",
+  "dar": "شنو هو التعرض على علامة، وكيفاش كيتقدم؟",
+  "en": "What is opposition to a trademark, and how do you file it?"
+ },
+ "7449": {
+  "ar": "كيف يتم تجديد علامة، وماذا يحدث عند نسيان التجديد؟",
+  "dar": "كيفاش كتجدد العلامة، وشنو كيوقع إلا نسيتي التجديد؟",
+  "en": "How do you renew a trademark, and what happens if you forget?"
+ },
+ "7450": {
+  "ar": "كيف يمكن حماية العلامة على الصعيد الدولي (مدريد، OAPI، بلد ببلد)؟",
+  "dar": "كيفاش تقدر تحمي العلامة ديالك على الصعيد الدولي (مدريد، OAPI، بلد ببلد)؟",
+  "en": "How can you protect your trademark internationally (Madrid, OAPI, country by country)?"
+ },
+ "7451": {
+  "ar": "ماذا أفعل إذا استعمل شخص ما علامتي دون إذن؟",
+  "dar": "شنو ندير إلا استعمل شي واحد العلامة ديالي بلا إذن؟",
+  "en": "What should I do if someone uses my trademark without permission?"
+ },
+ "7452": {
+  "ar": "هل يمكن بيع العلامة أو منح ترخيص باستعمالها؟",
+  "dar": "واش تقدر تبيع العلامة ديالك ولا تعطي ترخيص باستعمالها؟",
+  "en": "Can you sell your trademark or license it?"
+ },
+ "7453": {
+  "ar": "العلامة والاسم التجاري واسم النطاق: من يغلب عند النزاع؟",
+  "dar": "العلامة والاسم التجاري واسم النطاق: شكون كيغلب فحالة النزاع؟",
+  "en": "Trademark, trade name and domain name: who wins in a dispute?"
+ },
+ "7454": {
+  "ar": "العلامات المشهورة والحماية دون إيداع.",
+  "dar": "العلامات المشهورة والحماية بلا إيداع.",
+  "en": "Well-known trademarks and protection without filing."
+ },
+ "7455": {
+  "ar": "ما هي براءة الاختراع، وما هي الاختراعات القابلة للبراءة؟",
+  "dar": "شنو هي براءة الاختراع، وشنو هما الاختراعات اللي تقدر تاخد براءة؟",
+  "en": "What is a patent, and which inventions are patentable?"
+ },
+ "7456": {
+  "ar": "كيف يتم إيداع براءة اختراع لدى OMPIC، وما هي المراحل والوثائق؟",
+  "dar": "كيفاش كتودع براءة اختراع عند OMPIC، وشنو هما المراحل والوثائق؟",
+  "en": "How do you file a patent with OMPIC, and what are the steps and documents?"
+ },
+ "7457": {
+  "ar": "كم تكلف براءة الاختراع، وكم تدوم مدة الحماية؟",
+  "dar": "شحال كتكلف براءة الاختراع، وشحال كتدوم مدة الحماية؟",
+  "en": "How much does a patent cost, and how long does protection last?"
+ },
+ "7458": {
+  "ar": "ما هي الجدة، وكيف يمكن التحقق من جدة اختراع؟",
+  "dar": "شنو هي الجدة، وكيفاش تقدر تتحقق بلي الاختراع جديد؟",
+  "en": "What is novelty, and how can you check that an invention is new?"
+ },
+ "7459": {
+  "ar": "براءة اختراع الأجير: لمن تعود ملكيتها؟",
+  "dar": "براءة اختراع الأجير: ديال شكون هي؟",
+  "en": "An employee's invention patent: who owns it?"
+ },
+ "7460": {
+  "ar": "كيف يمكن حماية الاختراع على الصعيد الدولي (PCT، OEB، بلد ببلد)؟",
+  "dar": "كيفاش تقدر تحمي الاختراع ديالك على الصعيد الدولي (PCT، OEB، بلد ببلد)؟",
+  "en": "How can you protect your invention internationally (PCT, EPO, country by country)?"
+ },
+ "7461": {
+  "ar": "ماذا أفعل إذا استغل شخص ما اختراعي المحمي ببراءة؟",
+  "dar": "شنو ندير إلا استغل شي واحد الاختراع ديالي المحمي ببراءة؟",
+  "en": "What should I do if someone exploits my patented invention?"
+ },
+ "7462": {
+  "ar": "ما هو الترخيص الإجباري، ومتى يمكن فرضه؟",
+  "dar": "شنو هو الترخيص الإجباري، وإمتى يقدر يتفرض؟",
+  "en": "What is a compulsory licence, and when can it be imposed?"
+ },
+ "7463": {
+  "ar": "نماذج المنفعة: هل هي حماية أبسط من البراءة؟",
+  "dar": "نماذج المنفعة: واش هي حماية ساهلة على البراءة؟",
+  "en": "Utility models: is this protection simpler than a patent?"
+ },
+ "7464": {
+  "ar": "الاختراعات غير القابلة للبراءة (الاكتشافات، المناهج، البرامج، الكائنات الحية).",
+  "dar": "الاختراعات اللي ما تقدرش تاخد براءة (الاكتشافات، المناهج، البرامج، الكائنات الحية).",
+  "en": "Non-patentable inventions (discoveries, methods, software, living matter)."
+ },
+ "7465": {
+  "ar": "كيف يمكن بيع براءة اختراع أو منح ترخيص باستغلالها؟",
+  "dar": "كيفاش تقدر تبيع براءة اختراع ولا تعطي ترخيص باستغلالها؟",
+  "en": "How can you sell a patent or license it?"
+ },
+ "7466": {
+  "ar": "ما هو الرسم أو النموذج الصناعي، وماذا يحمي؟",
+  "dar": "شنو هو الرسم ولا النموذج الصناعي، وشنو كيحمي؟",
+  "en": "What is an industrial design, and what does it protect?"
+ },
+ "7467": {
+  "ar": "كيف يتم إيداع رسم أو نموذج لدى OMPIC؟",
+  "dar": "كيفاش كيتودع رسم ولا نموذج عند OMPIC؟",
+  "en": "How do you file a design with OMPIC?"
+ },
+ "7468": {
+  "ar": "كم يكلف الإيداع، وكم تدوم مدة الحماية؟",
+  "dar": "شحال كيكلف الإيداع، وشحال كتدوم مدة الحماية؟",
+  "en": "How much does filing cost, and how long does protection last?"
+ },
+ "7469": {
+  "ar": "ما الفرق بين الرسم أو النموذج والعلامة ثلاثية الأبعاد وحقوق المؤلف؟",
+  "dar": "شنو الفرق بين الرسم ولا النموذج والعلامة ثلاثية الأبعاد وحقوق المؤلف؟",
+  "en": "What is the difference between a design, a three-dimensional trademark and copyright?"
+ },
+ "7470": {
+  "ar": "ماذا أفعل إذا نسخ شخص ما رسمي أو نموذجي؟",
+  "dar": "شنو ندير إلا نسخ شي واحد الرسم ولا النموذج ديالي؟",
+  "en": "What should I do if someone copies my design?"
+ },
+ "7471": {
+  "ar": "تصميم منتج: هل يجب إيداعه أم يكفي إنشاؤه؟",
+  "dar": "تصميم منتج: واش خاصو يتودع ولا كافي غير تصاوبو؟",
+  "en": "Product design: must it be filed, or is creating it enough?"
+ },
+ "7472": {
+  "ar": "الرسوم والنماذج في الموضة والأثاث والتغليف.",
+  "dar": "الرسوم والنماذج فالموضة والأثاث والتغليف.",
+  "en": "Designs in fashion, furniture and packaging."
+ },
+ "7473": {
+  "ar": "كيف يمكن حماية رسم أو نموذج على الصعيد الدولي (لاهاي)؟",
+  "dar": "كيفاش تقدر تحمي رسم ولا نموذج على الصعيد الدولي (لاهاي)؟",
+  "en": "How can you protect a design internationally (The Hague)?"
+ },
+ "7474": {
+  "ar": "هل يمكن تجديد رسم أو نموذج أو تمديد حمايته؟",
+  "dar": "واش تقدر تجدد رسم ولا نموذج ولا تمدد الحماية ديالو؟",
+  "en": "Can a design be renewed or extended?"
+ },
+ "7475": {
+  "ar": "الرسم أو النموذج والتزييف في الأسواق وعلى الإنترنت.",
+  "dar": "الرسم ولا النموذج والتزوير فالأسواق وفالإنترنت.",
+  "en": "Designs and counterfeiting in markets and online."
+ },
+ "7476": {
+  "ar": "ماذا أفعل إذا رفض إيداعي أو تم الطعن فيه؟",
+  "dar": "شنو ندير إلا ترفض الإيداع ديالي ولا تطعن فيه؟",
+  "en": "What should I do if my filing is refused or challenged?"
+ },
+ "7477": {
+  "ar": "ما هو التزييف في القانون المغربي، وما هي الحقوق التي يحميها؟",
+  "dar": "شنو هو التزوير فالقانون المغربي، وشنو هما الحقوق اللي كيحميها؟",
+  "en": "What is counterfeiting under Moroccan law, and which rights does it protect?"
+ },
+ "7478": {
+  "ar": "ما هي العقوبات المدنية على التزييف (التعويض، المنع، المصادرة)؟",
+  "dar": "شنو هما العقوبات المدنية على التزوير (التعويض، المنع، المصادرة)؟",
+  "en": "What are the civil sanctions for counterfeiting (damages, injunction, confiscation)?"
+ },
+ "7479": {
+  "ar": "ما هي العقوبات الجنائية على التزييف (الحبس، الغرامة)؟",
+  "dar": "شنو هما العقوبات الجنائية على التزوير (الحبس، الغرامة)؟",
+  "en": "What are the criminal sanctions for counterfeiting (imprisonment, fine)?"
+ },
+ "7480": {
+  "ar": "كيف يمكن إثبات التزييف (محضر المعاينة، الحجز على المنتجات المزيفة، الخبرة)؟",
+  "dar": "كيفاش تقدر تثبت التزوير (محضر المعاينة، الحجز على المنتجات المزورة، الخبرة)؟",
+  "en": "How can counterfeiting be proved (official report, seizure of counterfeit goods, expert assessment)?"
+ },
+ "7481": {
+  "ar": "ماذا أفعل إذا اتهمت بالتزييف ظلما؟",
+  "dar": "شنو ندير إلا تهموني بالتزوير بالباطل؟",
+  "en": "What should I do if I am wrongly accused of counterfeiting?"
+ },
+ "7482": {
+  "ar": "التزييف في الأسواق والسويقات وعلى الإنترنت: من يتدخل؟",
+  "dar": "التزوير فالأسواق والسويقات وفالإنترنت: شكون كيتدخل؟",
+  "en": "Counterfeiting in markets, souks and online: who takes action?"
+ },
+ "7483": {
+  "ar": "ما هو دور الجمارك ضد المنتجات المزيفة (الحجز، الإتلاف)؟",
+  "dar": "شنو هو الدور ديال الديوانة ضد المنتجات المزورة (الحجز، الإتلاف)؟",
+  "en": "What is the role of customs against counterfeit goods (detention, destruction)?"
+ },
+ "7484": {
+  "ar": "كيف يتم التبليغ عن المنتجات المزيفة، ولمن؟",
+  "dar": "كيفاش كتبلغ على المنتجات المزورة، ولمن؟",
+  "en": "How do you report counterfeit goods, and to whom?"
+ },
+ "7485": {
+  "ar": "تزييف الأدوية وقطع غيار السيارات والمواد الغذائية: مخاطر خاصة.",
+  "dar": "تزوير الدواء وبياسات الطوموبيلات والمواد الغذائية: مخاطر خاصة.",
+  "en": "Counterfeiting of medicines, car parts and food products: specific risks."
+ },
+ "7486": {
+  "ar": "ما هي آجال التحرك ضد المزيف (التقادم)؟",
+  "dar": "شنو هما الآجال باش تتحرك ضد المزور (التقادم)؟",
+  "en": "What are the time limits for acting against a counterfeiter (limitation period)?"
+ },
+ "7487": {
+  "ar": "التزييف والمنافسة غير المشروعة: ما الفرق، وأي طعن يختار؟",
+  "dar": "التزوير والمنافسة غير المشروعة: شنو الفرق، وشنو الطعن اللي تختار؟",
+  "en": "Counterfeiting and unfair competition: what is the difference, and which remedy should you choose?"
+ },
+ "7488": {
+  "ar": "ما هو اسم النطاق، وكيف يتم تسجيل نطاق .ma (ANRT)؟",
+  "dar": "شنو هو اسم النطاق، وكيفاش كيتسجل نطاق .ma (ANRT)؟",
+  "en": "What is a domain name, and how do you register a .ma (ANRT)?"
+ },
+ "7489": {
+  "ar": "كم يكلف اسم نطاق .ma، وكم تدوم مدة التسجيل؟",
+  "dar": "شحال كيكلف اسم نطاق .ma، وشحال كتدوم مدة التسجيل؟",
+  "en": "How much does a .ma domain name cost, and how long does registration last?"
+ },
+ "7490": {
+  "ar": "ما هو الاستيلاء على أسماء النطاقات، وكيف يمكن الدفاع ضده؟",
+  "dar": "شنو هو الاستيلاء على أسماء النطاقات، وكيفاش تقدر تدافع ضدو؟",
+  "en": "What is cybersquatting, and how can you defend against it?"
+ },
+ "7491": {
+  "ar": "أودع شخص ما اسم علامتي في نطاق .ma: ماذا أفعل (مسطرة ANRT، المحكمة)؟",
+  "dar": "شي واحد ودو اسم العلامة ديالي فنطاق .ma: شنو ندير (مسطرة ANRT، المحكمة)؟",
+  "en": "Someone has registered my brand name as a .ma: what should I do (ANRT procedure, court)?"
+ },
+ "7492": {
+  "ar": "كيف يمكن حماية اسم النطاق والعلامة على الإنترنت؟",
+  "dar": "كيفاش تقدر تحمي اسم النطاق والعلامة ديالك فالإنترنت؟",
+  "en": "How can you protect your domain name and trademark online?"
+ },
+ "7493": {
+  "ar": "شبكات التواصل الاجتماعي: ماذا أفعل إذا انتحل شخص ما اسمي أو علامتي؟",
+  "dar": "شبكات التواصل الاجتماعي: شنو ندير إلا انتحل شي واحد الاسم ولا العلامة ديالي؟",
+  "en": "Social networks: what should I do if someone impersonates my name or brand?"
+ },
+ "7494": {
+  "ar": "القرصنة والتحميل غير القانوني: ما هي المخاطر على مستعمل الإنترنت؟",
+  "dar": "القرصنة والتحميل غير القانوني: شنو هما المخاطر على مستعمل الإنترنت؟",
+  "en": "Piracy and illegal downloading: what are the risks for internet users?"
+ },
+ "7495": {
+  "ar": "كيف يمكن حذف محتوى ينتهك حقوقي (المنصات، مقدم الاستضافة)؟",
+  "dar": "كيفاش تقدر تحيد محتوى كينتهك الحقوق ديالك (المنصات، مقدم الاستضافة)؟",
+  "en": "How can you have content that infringes your rights removed (platforms, host)?"
+ },
+ "7496": {
+  "ar": "المواقع المزيفة والتصيد الاحتيالي باستعمال علامتي: سبل الانتصاف.",
+  "dar": "المواقع المزورة والتصيد الاحتيالي باستعمال العلامة ديالي: شنو تقدر تدير.",
+  "en": "Fake websites and phishing using my brand: remedies."
+ },
+ "7497": {
+  "ar": "اسم النطاق وقانون العلامات: من يغلب عند النزاع؟",
+  "dar": "اسم النطاق وقانون العلامات: شكون كيغلب فحالة النزاع؟",
+  "en": "Domain names and trademark law: who wins in a dispute?"
+ },
+ "7498": {
+  "ar": "الامتدادات .com و.net و.org: ما هي القواعد وسبل الانتصاف؟",
+  "dar": "الامتدادات .com و.net و.org: شنو هما القواعد وشنو تقدر تدير؟",
+  "en": "The .com, .net and .org extensions: what are the rules and remedies?"
+ },
+ "7499": {
+  "ar": "ما هو المؤشر الجغرافي وتسمية المنشأ (القانون 25-06)؟",
+  "dar": "شنو هو المؤشر الجغرافي وتسمية المنشأ (القانون 25-06)؟",
+  "en": "What are a geographical indication and a designation of origin (Law 25-06)?"
+ },
+ "7500": {
+  "ar": "ما هي المنتجات المغربية المحمية (الأركان، الزعفران، زيت الزيتون، الزرابي...)؟",
+  "dar": "شنو هما المنتجات المغربية المحمية (الأركان، الزعفران، زيت الزيتون، الزرابي...)؟",
+  "en": "Which Moroccan products are protected (argan, saffron, olive oil, carpets...)?"
+ },
+ "7501": {
+  "ar": "كيف يمكن الحصول على الاعتراف بمؤشر جغرافي لمنتج؟",
+  "dar": "كيفاش تقدر تاخد الاعتراف بمؤشر جغرافي للمنتج ديالك؟",
+  "en": "How can you have a geographical indication recognised for your product?"
+ },
+ "7502": {
+  "ar": "من يمكنه استعمال تسمية منشأ، وبأي شروط؟",
+  "dar": "شكون يقدر يستعمل تسمية المنشأ، وبشنو من شروط؟",
+  "en": "Who may use a designation of origin, and under what conditions?"
+ },
+ "7503": {
+  "ar": "ماذا أفعل إذا استعمل شخص ما مؤشرا جغرافيا بصفة غير صحيحة؟",
+  "dar": "شنو ندير إلا استعمل شي واحد مؤشر جغرافي بالباطل؟",
+  "en": "What should I do if someone falsely uses a geographical indication?"
+ },
+ "7504": {
+  "ar": "ما الفرق بين المؤشر الجغرافي والعلامة الجماعية وعلامة التصديق؟",
+  "dar": "شنو الفرق بين المؤشر الجغرافي والعلامة الجماعية وعلامة التصديق؟",
+  "en": "What is the difference between a geographical indication, a collective mark and a certification mark?"
+ },
+ "7505": {
+  "ar": "كيف يمكن حماية مؤشر جغرافي مغربي في الخارج؟",
+  "dar": "كيفاش تقدر تحمي مؤشر جغرافي مغربي فالخارج؟",
+  "en": "How can a Moroccan geographical indication be protected abroad?"
+ },
+ "7506": {
+  "ar": "منتجات المجال الترابي والمعارف التقليدية: أي حماية؟",
+  "dar": "منتجات البلاد والمعارف التقليدية: شنو هي الحماية؟",
+  "en": "Local products and traditional know-how: what protection is available?"
+ },
+ "7507": {
+  "ar": "العلامة المميزة ودفتر التحملات: من يراقبهما؟",
+  "dar": "العلامة المميزة ودفتر التحملات: شكون كيراقبهم؟",
+  "en": "The label and the specifications: who monitors them?"
+ },
+ "7508": {
+  "ar": "المؤشر الجغرافي والتزييف في الأسواق وعلى الإنترنت.",
+  "dar": "المؤشر الجغرافي والتزوير فالأسواق وفالإنترنت.",
+  "en": "Geographical indications and counterfeiting in markets and online."
+ },
+ "7509": {
+  "ar": "الأركان وزعفران تالوين وزيت الزيتون: أمثلة ملموسة على الحماية.",
+  "dar": "الأركان وزعفران تالوين وزيت الزيتون: أمثلة واضحة على الحماية.",
+  "en": "Argan, Taliouine saffron and olive oil: concrete examples of protection."
+ },
+ "7510": {
+  "ar": "ما هي الحقوق المجاورة لحقوق المؤلف (القانون 2-00)؟",
+  "dar": "شنو هما الحقوق المجاورة لحقوق المؤلف (القانون 2-00)؟",
+  "en": "What are the rights neighbouring copyright (Law 2-00)?"
+ },
+ "7511": {
+  "ar": "ما هي حقوق المغني أو الموسيقي أو الممثل على أدائه؟",
+  "dar": "شنو هما الحقوق ديال المغني ولا الموسيقي ولا الممثل على الأداء ديالو؟",
+  "en": "What rights does a singer, musician or actor have over their performance?"
+ },
+ "7512": {
+  "ar": "ما هي حقوق منتج التسجيلات الصوتية أو الأفلام؟",
+  "dar": "شنو هما الحقوق ديال منتج التسجيلات الصوتية ولا الأفلام؟",
+  "en": "What rights does a producer of sound recordings or films have?"
+ },
+ "7513": {
+  "ar": "ما هي حقوق هيئات البث الإذاعي والتلفزي؟",
+  "dar": "شنو هما الحقوق ديال هيئات البث الإذاعي والتلفزي؟",
+  "en": "What rights do broadcasting organisations have?"
+ },
+ "7514": {
+  "ar": "كيف يمكن للفنان قبض إتاواته (BMDAV)؟",
+  "dar": "كيفاش يقدر الفنان يقبض الإتاوات ديالو (BMDAV)؟",
+  "en": "How can an artist collect their royalties (BMDAV)?"
+ },
+ "7515": {
+  "ar": "ماذا أفعل إذا استعملت أغنيتي أو شريطي دون إذني؟",
+  "dar": "شنو ندير إلا تستعملات الأغنية ولا الفيديو ديالي بلا إذني؟",
+  "en": "What should I do if my song or video is used without my permission?"
+ },
+ "7516": {
+  "ar": "حقوق الفنانين على الإنترنت ويوتيوب ومنصات البث التدفقي.",
+  "dar": "الحقوق ديال الفنانين فالإنترنت ويوتيوب ومنصات البث التدفقي.",
+  "en": "Artists' rights on the internet, YouTube and streaming platforms."
+ },
+ "7517": {
+  "ar": "كم تدوم مدة الحقوق المجاورة؟",
+  "dar": "شحال كتدوم مدة الحقوق المجاورة؟",
+  "en": "How long do neighbouring rights last?"
+ },
+ "7518": {
+  "ar": "هل يمكن للفنان تفويت حقوقه المجاورة أو منح ترخيص بها؟",
+  "dar": "واش يقدر الفنان يفوت الحقوق المجاورة ديالو ولا يعطي ترخيص بها؟",
+  "en": "Can an artist assign or license their neighbouring rights?"
+ },
+ "7519": {
+  "ar": "حقوق المصورين والمخرجين ومبدعي الصور.",
+  "dar": "الحقوق ديال المصورين والمخرجين ومبدعي الصور.",
+  "en": "The rights of photographers, directors and image creators."
+ },
+ "7520": {
+  "ar": "الفنانون الهواة والمبدعون على شبكات التواصل الاجتماعي: ما هي حقوقهم؟",
+  "dar": "الفنانين الهواة والمبدعين فشبكات التواصل الاجتماعي: شنو هما الحقوق ديالهم؟",
+  "en": "Amateur artists and social media creators: what rights do they have?"
+ },
+ "7521": {
+  "ar": "ما هو عقد تفويت حقوق الملكية الفكرية، وماذا يجب أن يتضمن؟",
+  "dar": "شنو هو عقد تفويت حقوق الملكية الفكرية، وشنو خاصو يكون فيه؟",
+  "en": "What is an intellectual property rights assignment contract, and what must it contain?"
+ },
+ "7522": {
+  "ar": "ما هو الترخيص، وما الفرق بينه وبين التفويت؟",
+  "dar": "شنو هو الترخيص، وشنو الفرق بينو وبين التفويت؟",
+  "en": "What is a licence, and how does it differ from an assignment?"
+ },
+ "7523": {
+  "ar": "كيف يتم تحديد إتاوات الترخيص (مبلغ جزافي، نسبة مئوية، حد أدنى مضمون)؟",
+  "dar": "كيفاش كتحدد الإتاوات ديال الترخيص (مبلغ جزافي، نسبة مئوية، حد أدنى مضمون)؟",
+  "en": "How are licence royalties set (lump sum, percentage, guaranteed minimum)?"
+ },
+ "7524": {
+  "ar": "هل يجب أن يكون عقد الترخيص مكتوبا ومسجلا ليكون صحيحا؟",
+  "dar": "واش خاص عقد الترخيص يكون مكتوب ومسجل باش يكون صحيح؟",
+  "en": "Must a licence contract be written and registered to be valid?"
+ },
+ "7525": {
+  "ar": "ماذا أفعل إذا لم يؤد المرخص له الإتاوات؟",
+  "dar": "شنو ندير إلا ما خلصش المرخص ليه الإتاوات؟",
+  "en": "What should I do if the licensee does not pay the royalties?"
+ },
+ "7526": {
+  "ar": "كيف يتم فسخ عقد ترخيص أو تفويت؟",
+  "dar": "كيفاش كيتفسخ عقد الترخيص ولا التفويت؟",
+  "en": "How can a licence or assignment contract be terminated?"
+ },
+ "7527": {
+  "ar": "عقود النشر والإنتاج والتوزيع: نقاط اليقظة.",
+  "dar": "عقود النشر والإنتاج والتوزيع: شنو خاصك ترد ليه البال.",
+  "en": "Publishing, production and distribution contracts: points to watch."
+ },
+ "7528": {
+  "ar": "هل يمكن تفويت الحقوق المعنوية (حقوق المؤلف)؟",
+  "dar": "واش تقدر تفوت الحقوق المعنوية (حقوق المؤلف)؟",
+  "en": "Can moral rights be assigned (copyright)?"
+ },
+ "7529": {
+  "ar": "العقود مع شريك أجنبي: أي قانون وأي محكمة؟",
+  "dar": "العقود مع شريك أجنبي: شنو القانون وشنو المحكمة؟",
+  "en": "Contracts with a foreign partner: which law and which court?"
+ },
+ "7530": {
+  "ar": "كيف يمكن تنفيذ عقد ملكية فكرية أمام القضاء؟",
+  "dar": "كيفاش تقدر تنفذ عقد ملكية فكرية قدام القضاء؟",
+  "en": "How can an intellectual property contract be enforced in court?"
+ },
+ "7531": {
+  "ar": "الشروط التعسفية في عقود الترخيص: كيف يمكن رصدها؟",
+  "dar": "الشروط التعسفية فعقود الترخيص: كيفاش تقدر تعرفها؟",
+  "en": "Unfair terms in licence contracts: how can they be spotted?"
+ },
+ "7532": {
+  "ar": "هل تحمى البرامج بحقوق المؤلف أم ببراءة الاختراع؟",
+  "dar": "واش البرامج محمية بحقوق المؤلف ولا ببراءة الاختراع؟",
+  "en": "Is software protected by copyright or by patent?"
+ },
+ "7533": {
+  "ar": "هل قواعد البيانات محمية في المغرب؟",
+  "dar": "واش قواعد البيانات محمية فالمغرب؟",
+  "en": "Are databases protected in Morocco?"
+ },
+ "7534": {
+  "ar": "المعارف التقليدية ومعارف الجماعات: أي حماية؟",
+  "dar": "المعارف التقليدية ومعارف الجماعات: شنو هي الحماية؟",
+  "en": "Traditional know-how and community knowledge: what protection is available?"
+ },
+ "7535": {
+  "ar": "كيف يمكن حماية إبداع على الصعيد الدولي (اتفاقيتا برن وباريس، OMPI)؟",
+  "dar": "كيفاش تقدر تحمي إبداع على الصعيد الدولي (اتفاقيات برن وباريس، OMPI)؟",
+  "en": "How can a creation be protected internationally (Berne and Paris Conventions, WIPO)?"
+ },
+ "7536": {
+  "ar": "هل الإبداع المغربي محمي في الخارج دون إيداع؟",
+  "dar": "واش الإبداع المغربي محمي فالخارج بلا إيداع؟",
+  "en": "Is a Moroccan creation protected abroad without filing?"
+ },
+ "7537": {
+  "ar": "اختراعات وإبداعات الطلبة والباحثين: لمن تعود ملكيتها؟",
+  "dar": "الاختراعات والإبداعات ديال الطلبة والباحثين: ديال شكون هي؟",
+  "en": "Inventions and creations by students and researchers: who owns them?"
+ },
+ "7538": {
+  "ar": "الملكية الفكرية في شركة ناشئة: ماذا يحمى أولا؟",
+  "dar": "الملكية الفكرية فشركة ناشئة: شنو تحمي هو الأول؟",
+  "en": "Intellectual property in a start-up: what should be protected first?"
+ },
+ "7539": {
+  "ar": "ماذا أفعل إذا نسخ منافس موقعي الإلكتروني أو تطبيقي؟",
+  "dar": "شنو ندير إلا نسخ منافس الموقع ولا التطبيق ديالي؟",
+  "en": "What should I do if a competitor copies my website or app?"
+ },
+ "7540": {
+  "ar": "الصور والموسيقى والفيديوهات الحرة من الحقوق: هل يمكن فعلا استعمالها بحرية؟",
+  "dar": "الصور والموسيقى والفيديوهات الحرة من الحقوق: واش بصح تقدر تستعملها بحرية؟",
+  "en": "Royalty-free images, music and videos: can they really be used freely?"
+ },
+ "7541": {
+  "ar": "الذكاء الاصطناعي والمصنفات التي تنشئها آلة: من هو صاحب الحقوق؟",
+  "dar": "الذكاء الاصطناعي والمصنفات اللي كتصاوبها آلة: شكون هو صاحب الحقوق؟",
+  "en": "Artificial intelligence and works created by a machine: who holds the rights?"
+ },
+ "7542": {
+  "ar": "أين يمكن إيجاد مساعدة مجانية أو قليلة التكلفة لحماية الإبداع (OMPIC، BMDAV، المحامون، الجمعيات)؟",
+  "dar": "فين تقدر تلقى مساعدة مجانية ولا رخيصة باش تحمي الإبداع ديالك (OMPIC، BMDAV، المحامون، الجمعيات)؟",
+  "en": "Where can you find free or low-cost help to protect your creation (OMPIC, BMDAV, lawyers, associations)?"
+ },
+ "7543": {
+  "ar": "هل يجب اشتراط الإيداع للحماية، أم تكفي الحماية منذ الإنشاء؟",
+  "dar": "واش خاص الإيداع يكون شرط للحماية، ولا كافية الحماية من وقت الإنشاء؟",
+  "en": "Should filing be required for protection, or is protection from creation enough?"
+ },
+ "7544": {
+  "ar": "هل مدة 70 سنة بعد الوفاة تحمي الورثة لمدة طويلة أكثر من اللازم؟",
+  "dar": "واش مدة 70 عام من بعد الوفاة كتحمي الورثة بزاف ديال الوقت؟",
+  "en": "Does the 70-year period after death protect heirs for too long?"
+ },
+ "7545": {
+  "ar": "هل يحتاج المغرب إلى نموذج منفعة للاختراعات الصغيرة؟",
+  "dar": "واش المغرب محتاج نموذج منفعة للاختراعات الصغيرة؟",
+  "en": "Does Morocco need a utility model for small inventions?"
+ },
+ "7546": {
+  "ar": "هل يجب أن يبقى التزييف جنحة جنائية أم يصبح مدنيا فقط؟",
+  "dar": "واش خاص التزوير يبقى جنحة جنائية ولا يولي مدني غير؟",
+  "en": "Should counterfeiting remain a criminal offence or become only a civil matter?"
+ },
+ "7547": {
+  "ar": "هل المؤشرات الجغرافية تحمي المنتجين أم تعرقل التجارة؟",
+  "dar": "واش المؤشرات الجغرافية كتحمي المنتجين ولا كتعرقل التجارة؟",
+  "en": "Do geographical indications protect producers or hinder trade?"
+ },
+ "7548": {
+  "ar": "من يجب أن يكون صاحب حقوق مصنف أنشأه الذكاء الاصطناعي؟",
+  "dar": "شكون خاصو يكون صاحب حقوق مصنف صاوبو الذكاء الاصطناعي؟",
+  "en": "Who should hold the rights to a work created by artificial intelligence?"
+ },
+ "7549": {
+  "ar": "هل يلزم شباك موحد بين OMPIC وBMDAV للمبدعين؟",
+  "dar": "واش خاص شباك موحد بين OMPIC وBMDAV للمبدعين؟",
+  "en": "Is a single OMPIC and BMDAV help desk needed for creators?"
+ },
+ "7550": {
+  "ar": "هل حماية الملكية الفكرية تعرقل الولوج إلى الأدوية والمعارف؟",
+  "dar": "واش حماية الملكية الفكرية كتعرقل الولوج للدواء والمعارف؟",
+  "en": "Does intellectual property protection hinder access to medicines and knowledge?"
+ }
+}

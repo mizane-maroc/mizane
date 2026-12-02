@@ -1,0 +1,54 @@
+{% extends "recherche/base.html" %}
+
+{% block contenu %}
+<h1>Tableau de bord de la demande juridique (G3)</h1>
+<p class="avertissement">{{ avertissement }}</p>
+
+{% if erreur_acces %}
+<p role="alert">{{ erreur_acces }}</p>
+{% endif %}
+
+{% if tableau_bord %}
+<p>Recherches sans compte : <strong>{{ tableau_bord.recherches_sans_compte }}</strong></p>
+<p>Dossiers F8 non acceptes : <strong>{{ tableau_bord.total_dossiers_non_acceptes }}</strong></p>
+
+<h2>Agregats par ville</h2>
+<ul>
+{% for ville, stats in tableau_bord.par_ville.items %}
+<li>
+<strong>{{ ville }}</strong> :
+recherches={{ stats.recherches_total }}
+(reponses={{ stats.reponses }}, proches={{ stats.listes_proches }}, je_ne_sais_pas={{ stats.je_ne_sais_pas }}),
+dossiers_f8={{ stats.dossiers_f8_total }} (non acceptes={{ stats.dossiers_f8_non_acceptes }})
+</li>
+{% empty %}
+<li>Aucune statistique par ville.</li>
+{% endfor %}
+</ul>
+
+<h2>Agregats par domaine</h2>
+<ul>
+{% for slug, stats in tableau_bord.par_domaine.items %}
+<li>
+<strong>{{ stats.domaine_nom }}</strong> ({{ stats.domaine_slug }}) :
+recherches_selectionnees={{ stats.recherches_selectionnees }},
+idees={{ stats.idees }},
+votes={{ stats.votes }}
+</li>
+{% empty %}
+<li>Aucune statistique par domaine.</li>
+{% endfor %}
+</ul>
+
+<h2>Dossiers F8 non acceptes (indicateurs sans donnee personnelle)</h2>
+<ul>
+{% for d in tableau_bord.dossiers_f8_non_acceptes %}
+<li>
+Dossier #{{ d.dossier_id }} | Ville : {{ d.ville }} | Specialite : {{ d.specialite }} | Statut : {{ d.statut }} | Limite : {{ d.date_limite_acceptation }} | Expire : {{ d.compteur_expire }}
+</li>
+{% empty %}
+<li>Aucun dossier F8 non accepte.</li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

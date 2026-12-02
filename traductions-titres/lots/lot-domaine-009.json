@@ -1,0 +1,592 @@
+{
+ "801": {
+  "ar": "ما هو المقاول الذاتي في المغرب؟",
+  "dar": "شنو هو المقاول الذاتي في المغرب؟",
+  "en": "What is a self-employed entrepreneur (auto-entrepreneur) in Morocco?"
+ },
+ "802": {
+  "ar": "ما هي الأنشطة التي يمكن مزاولتها بصفة مقاول ذاتي؟",
+  "dar": "شنو هي الأنشطة اللي يمكن ليك تخدم بيها كمقاول ذاتي؟",
+  "en": "What activities can you carry on as a self-employed entrepreneur?"
+ },
+ "803": {
+  "ar": "من يمكنه أن يصبح مقاولا ذاتيا وما هي الشروط؟",
+  "dar": "شكون يقدر يولي مقاول ذاتي وشنو هي الشروط؟",
+  "en": "Who can become a self-employed entrepreneur and what are the conditions?"
+ },
+ "804": {
+  "ar": "ما هي الأنشطة المستثناة من نظام المقاول الذاتي؟",
+  "dar": "شنو هي الأنشطة اللي ممنوعة في نظام المقاول الذاتي؟",
+  "en": "Which activities are excluded from the self-employed entrepreneur scheme?"
+ },
+ "805": {
+  "ar": "ما هي مزايا نظام المقاول الذاتي؟",
+  "dar": "شنو هي المزايا ديال نظام المقاول الذاتي؟",
+  "en": "What are the advantages of the self-employed entrepreneur scheme?"
+ },
+ "806": {
+  "ar": "أين يمكن مزاولة النشاط وهل يمكن العمل من المنزل؟",
+  "dar": "فين يمكن ليك تخدم واش يمكن ليك تخدم من دارك؟",
+  "en": "Where can you carry on your activity and can you work from home?"
+ },
+ "807": {
+  "ar": "كيف يتم التسجيل في السجل الوطني للمقاول الذاتي؟",
+  "dar": "كيفاش كتسجل في السجل الوطني للمقاول الذاتي؟",
+  "en": "How do you register in the National Register of Self-Employed Entrepreneurs?"
+ },
+ "808": {
+  "ar": "ما هو السجل الوطني للمقاول الذاتي ومن يتولى مسكه؟",
+  "dar": "شنو هو السجل الوطني للمقاول الذاتي وشكون كيسيرو؟",
+  "en": "What is the National Register of Self-Employed Entrepreneurs and who keeps it?"
+ },
+ "809": {
+  "ar": "ما هي الالتزامات العامة للمقاول الذاتي، زيادة على الضريبة؟",
+  "dar": "شنو هي الواجبات العامة ديال المقاول الذاتي، من غير الضريبة؟",
+  "en": "What are the general obligations of a self-employed entrepreneur, beyond tax?"
+ },
+ "810": {
+  "ar": "ما هي التغطية الاجتماعية والصحية للمقاول الذاتي؟",
+  "dar": "شنو هي التغطية الاجتماعية والصحية ديال المقاول الذاتي؟",
+  "en": "What social and health coverage does a self-employed entrepreneur have?"
+ },
+ "811": {
+  "ar": "كيف يتم التشطيب من السجل، وهل يمكن إعادة التسجيل؟",
+  "dar": "كيفاش كيكون التشطيب من السجل، وواش يمكن ليك تعاود تسجل؟",
+  "en": "How does removal from the register work, and can you register again?"
+ },
+ "812": {
+  "ar": "ما هي سقوف رقم المعاملات التي لا يجب تجاوزها؟",
+  "dar": "شنو هي الحدود ديال رقم المعاملات اللي ما خاصكش تفوتها؟",
+  "en": "What are the turnover ceilings that must not be exceeded?"
+ },
+ "813": {
+  "ar": "كم يدفع المقاول الذاتي من ضريبة وكيف تحتسب؟",
+  "dar": "شحال كيخلص المقاول الذاتي ديال الضريبة وكيفاش كتحسب؟",
+  "en": "How much tax does a self-employed entrepreneur pay and how is it calculated?"
+ },
+ "814": {
+  "ar": "كيف ومتى يتم التصريح برقم المعاملات؟",
+  "dar": "كيفاش وفوقاش خاصك تصرح برقم المعاملات؟",
+  "en": "How and when do you declare your turnover?"
+ },
+ "815": {
+  "ar": "ماذا يحدث إذا لم يتم التصريح، أو تم التصريح متأخرا، أو تم التصريح بصفر؟",
+  "dar": "شنو غادي يوقع إلا ما صرحتيش، ولا صرحتي معطل، ولا صرحتي بصفر؟",
+  "en": "What happens if you do not declare, declare late, or declare zero?"
+ },
+ "816": {
+  "ar": "ماذا يحدث إذا تم تجاوز سقوف رقم المعاملات؟",
+  "dar": "شنو غادي يوقع إلا فوتي الحدود ديال رقم المعاملات؟",
+  "en": "What happens if you exceed the turnover ceilings?"
+ },
+ "817": {
+  "ar": "ماذا يحدث إذا كان العمل أساسا لصالح زبون واحد؟",
+  "dar": "شنو غادي يوقع إلا كنتي خدام غير مع كليان واحد بزاف؟",
+  "en": "What happens if you work mainly for a single client?"
+ },
+ "818": {
+  "ar": "هل يفوتر المقاول الذاتي الضريبة على القيمة المضافة؟",
+  "dar": "واش المقاول الذاتي كيزيد الضريبة على القيمة المضافة في الفاتورة؟",
+  "en": "Does a self-employed entrepreneur charge VAT?"
+ },
+ "819": {
+  "ar": "هل يعفى المقاول الذاتي من الرسم المهني؟",
+  "dar": "واش المقاول الذاتي معفي من الرسم المهني؟",
+  "en": "Is a self-employed entrepreneur exempt from the professional tax?"
+ },
+ "820": {
+  "ar": "كيف تتم الفوترة وما الذي يجب أن تتضمنه فاتورة المقاول الذاتي؟",
+  "dar": "كيفاش كتصايب الفاتورة وشنو خاص يكون فيها؟",
+  "en": "How do you invoice and what must a self-employed entrepreneur's invoice contain?"
+ },
+ "821": {
+  "ar": "ما هي الاشتراكات الاجتماعية التي يدفعها المقاول الذاتي وكيف يتم أداؤها؟",
+  "dar": "شنو هي الاشتراكات الاجتماعية اللي كيخلصها المقاول الذاتي وكيفاش كيخلصها؟",
+  "en": "What social contributions does a self-employed entrepreneur pay and how are they paid?"
+ },
+ "822": {
+  "ar": "كيف يتم التوقف عن النشاط أو تفويته أو تحويله، وما هي الوثائق التي يجب الحصول عليها؟",
+  "dar": "كيفاش توقف ولا تبيع ولا تحول النشاط ديالك، وشنو هي الوراق اللي خاصك تاخد؟",
+  "en": "How do you cease, transfer or transform your activity, and what documents must you obtain?"
+ },
+ "823": {
+  "ar": "ما هو التأمين الإجباري عن المرض للعمال غير الأجراء ومن هم المعنيون به؟",
+  "dar": "شنو هو التأمين الإجباري عن المرض ديال العمال غير الأجراء وشكون معني بيه؟",
+  "en": "What is compulsory health insurance for non-salaried workers and who is concerned?"
+ },
+ "824": {
+  "ar": "كيف ينخرط المقاول الذاتي في الصندوق الوطني للضمان الاجتماعي؟",
+  "dar": "كيفاش كينخرط المقاول الذاتي في الصندوق الوطني للضمان الاجتماعي؟",
+  "en": "How does a self-employed entrepreneur join the CNSS?"
+ },
+ "825": {
+  "ar": "كم يدفع مقابل التأمين الإجباري عن المرض: الحقوق التكميلية والتعريفة؟",
+  "dar": "شحال كتخلص على التأمين الإجباري عن المرض: الحقوق التكميلية والثمن؟",
+  "en": "How much do you pay for compulsory health insurance: the complementary duties and the scale?"
+ },
+ "826": {
+  "ar": "متى تبدأ التغطية الصحية: فترة الانتظار من ثلاثة أشهر؟",
+  "dar": "فوقاش كتبدا التغطية الصحية: فترة الانتظار ديال ثلاثة أشهر؟",
+  "en": "When does health coverage start: the three-month waiting period?"
+ },
+ "827": {
+  "ar": "ماذا يغطي التأمين الإجباري عن المرض: العلاجات، الأدوية، الاستشفاء، التعويض؟",
+  "dar": "شنو كيغطي التأمين الإجباري عن المرض: العلاج، الدوا، السبيطار، التعويض؟",
+  "en": "What does compulsory health insurance cover: care, medicines, hospitalisation, reimbursement?"
+ },
+ "828": {
+  "ar": "من هم ذوو الحقوق: الزوج والأبناء؟",
+  "dar": "شكون هما ذوو الحقوق: الزوج ولا الزوجة والوليدات؟",
+  "en": "Who are the beneficiaries: spouse and children?"
+ },
+ "829": {
+  "ar": "ماذا يحدث إذا لم يتم أداء الاشتراكات؟",
+  "dar": "شنو غادي يوقع إلا ما خلصتيش الاشتراكات؟",
+  "en": "What happens if you do not pay your contributions?"
+ },
+ "830": {
+  "ar": "ما هو معاش العمال غير الأجراء (القانون رقم 99-15)؟",
+  "dar": "شنو هو المعاش ديال العمال غير الأجراء (القانون رقم 99-15)؟",
+  "en": "What is the pension for non-salaried workers (Law No. 99-15)?"
+ },
+ "831": {
+  "ar": "في أي سن وكيف يحتسب المعاش: النقط، 65 سنة، الاستباق في 60 سنة؟",
+  "dar": "في أي عمر وكيفاش كيتحسب المعاش: النقط، 65 سنة، والتقديم في 60 سنة؟",
+  "en": "At what age and how is the pension calculated: points, 65 years, early retirement at 60?"
+ },
+ "832": {
+  "ar": "ماذا يتلقى ذوو الحقوق في حالة الوفاة: معاش ذوي الحقوق؟",
+  "dar": "شنو كياخدو ذوو الحقوق في حالة الوفاة: معاش ذوي الحقوق؟",
+  "en": "What do beneficiaries receive in the event of death: the survivors' pension?"
+ },
+ "833": {
+  "ar": "هل توجد التعويضات العائلية والمنافع الأخرى لفائدة المقاول الذاتي؟",
+  "dar": "واش كاينين التعويضات العائلية ومنافع أخرى للمقاول الذاتي؟",
+  "en": "Do family allowances and other benefits exist for the self-employed entrepreneur?"
+ },
+ "834": {
+  "ar": "متى يجب إصدار فاتورة؟",
+  "dar": "فوقاش خاصك تصايب فاتورة؟",
+  "en": "When must an invoice be issued?"
+ },
+ "835": {
+  "ar": "ما هي البيانات الإجبارية في فاتورة المقاول الذاتي؟",
+  "dar": "شنو هي المعلومات اللي خاص تكون في فاتورة المقاول الذاتي؟",
+  "en": "What mandatory information must appear on a self-employed entrepreneur's invoice?"
+ },
+ "836": {
+  "ar": "لماذا لا يفوتر المقاول الذاتي الضريبة على القيمة المضافة؟",
+  "dar": "علاش المقاول الذاتي ما كيزيدش الضريبة على القيمة المضافة؟",
+  "en": "Why does a self-employed entrepreneur not charge VAT?"
+ },
+ "837": {
+  "ar": "كيف يتم ترقيم الفواتير وتأريخها؟",
+  "dar": "كيفاش كترقم الفواتير وكتحط ليها التاريخ؟",
+  "en": "How do you number and date your invoices?"
+ },
+ "838": {
+  "ar": "هل يلزم عرض ثمن أو عقد قبل الشروع في العمل؟",
+  "dar": "واش خاصك عرض ثمن ولا عقد قبل ما تبدا الخدمة؟",
+  "en": "Do you need a quote or a contract before starting work?"
+ },
+ "839": {
+  "ar": "ما الذي يجب وضعه في عقد بسيط مع زبون؟",
+  "dar": "شنو خاصك تكتب في عقد بسيط مع الكليان؟",
+  "en": "What should you put in a simple contract with a client?"
+ },
+ "840": {
+  "ar": "ما هي آجال الأداء القانونية: 60 يوما، 120 يوما (القانون رقم 69-21)؟",
+  "dar": "شنو هي آجال الخلاص القانونية: 60 يوم، 120 يوم (القانون رقم 69-21)؟",
+  "en": "What are the legal payment periods: 60 days, 120 days (Law No. 69-21)?"
+ },
+ "841": {
+  "ar": "ماذا يجب فعله إذا أدى زبون متأخرا؟",
+  "dar": "شنو خاصك دير إلا الكليان خلص معطل؟",
+  "en": "What should you do if a client pays late?"
+ },
+ "842": {
+  "ar": "ماذا يحدث مع زبون واحد كبير: الاقتطاع من المنبع بنسبة 30 في المائة فوق 80 000 درهم؟",
+  "dar": "شنو غادي يوقع مع كليان واحد كبير: الاقتطاع ديال 30 في المائة فوق 80 000 درهم؟",
+  "en": "What happens with a single large client: the 30 percent withholding above 80,000 dirhams?"
+ },
+ "843": {
+  "ar": "كيف يتم الأداء: وسائل الأداء، التسبيق، الوصل؟",
+  "dar": "كيفاش كيكون الخلاص: وسائل الخلاص، التسبيق، الوصل؟",
+  "en": "How are you paid: payment methods, deposit, receipt?"
+ },
+ "844": {
+  "ar": "كم من الوقت يجب الاحتفاظ بالفواتير والوثائق المبررة، وكيف يتم التصريح بما تم قبضه؟",
+  "dar": "شحال خاصك تخلي الفواتير والوراق، وكيفاش كتصرح بالفلوس اللي دخلتي؟",
+  "en": "How long must you keep your invoices and supporting documents, and how do you declare what you have collected?"
+ },
+ "845": {
+  "ar": "ما هو برنامج انطلاق ومن يمكنه الاستفادة منه؟",
+  "dar": "شنو هو برنامج انطلاق وشكون يقدر يستافد منو؟",
+  "en": "What is the Intelaka programme and who can benefit from it?"
+ },
+ "846": {
+  "ar": "ما هي مبالغ ونسب ومدد قروض انطلاق؟",
+  "dar": "شنو هي المبالغ والنسب والمدة ديال قروض انطلاق؟",
+  "en": "What are the amounts, rates and durations of Intelaka loans?"
+ },
+ "847": {
+  "ar": "ما هو قرض الشرف Start-TPE وكيف يتم الحصول عليه؟",
+  "dar": "شنو هو قرض الشرف Start-TPE وكيفاش تقدر تاخدو؟",
+  "en": "What is the Start-TPE honour loan and how do you obtain it?"
+ },
+ "848": {
+  "ar": "ماذا تفعل تمويلكم وما هي ضمان انطلاق وضمان إكسبريس؟",
+  "dar": "شنو كتدير تمويلكم وشنو هما ضمان انطلاق وضمان إكسبريس؟",
+  "en": "What does Tamwilcom do and what are the Damane Intelak and Damane Express guarantees?"
+ },
+ "849": {
+  "ar": "هل ما زال برنامج فرصة موجودا في 2026؟",
+  "dar": "واش برنامج فرصة باقي خدام في 2026؟",
+  "en": "Does the Forsa programme still exist in 2026?"
+ },
+ "850": {
+  "ar": "ماذا تمول المبادرة الوطنية للتنمية البشرية لفائدة المقاول الذاتي وكيف يتم الترشح؟",
+  "dar": "شنو كتمول المبادرة الوطنية للتنمية البشرية للمقاول الذاتي وكيفاش كتدفع الطلب؟",
+  "en": "What does the INDH finance for a self-employed entrepreneur and how do you apply?"
+ },
+ "851": {
+  "ar": "ما هي المساعدات الجهوية ومساعدات المراكز الجهوية للاستثمار الموجودة؟",
+  "dar": "شنو هي المساعدات الجهوية وديال المراكز الجهوية للاستثمار اللي كاينة؟",
+  "en": "What regional aid and aid from the Regional Investment Centres exist?"
+ },
+ "852": {
+  "ar": "ماذا يقترح برنامج أنا مقاول وباقي المواكبات المجانية؟",
+  "dar": "شنو كيقترح برنامج أنا مقاول والمواكبات المجانية الأخرى؟",
+  "en": "What does the Ana Moukawil programme and the other free support schemes offer?"
+ },
+ "853": {
+  "ar": "هل يعتبر القرض الصغير حلا للمقاول الذاتي؟",
+  "dar": "واش القرض الصغير يقدر يكون حل للمقاول الذاتي؟",
+  "en": "Is microcredit a solution for a self-employed entrepreneur?"
+ },
+ "854": {
+  "ar": "ما هي مصادر التمويل الأخرى: البنوك التشاركية، التمويل الجماعي، الأموال الذاتية؟",
+  "dar": "شنو هي مصادر التمويل الأخرى: البنوك التشاركية، التمويل الجماعي، فلوسك الخاصة؟",
+  "en": "What are the other sources of financing: participatory banks, crowdfunding, own funds?"
+ },
+ "855": {
+  "ar": "كيف يتم إعداد ملف تمويل له حظوظ القبول؟",
+  "dar": "كيفاش كتصايب ملف تمويل عندو حظوظ يتقبل؟",
+  "en": "How do you prepare a financing file that has a chance of being accepted?"
+ },
+ "856": {
+  "ar": "ماذا يجب فعله عندما لا يؤدي زبون: التذكيرات الأولى؟",
+  "dar": "شنو خاصك دير ملي الكليان ما كيخلصش: التذكيرات اللولة؟",
+  "en": "What should you do when a client does not pay: the first reminders?"
+ },
+ "857": {
+  "ar": "ما هو الإعذار وكيف يتم تحريره؟",
+  "dar": "شنو هو الإعذار وكيفاش كتكتبو؟",
+  "en": "What is a formal notice to pay and how do you draft it?"
+ },
+ "858": {
+  "ar": "ما هي آجال الأداء القانونية بين المهنيين (القانون 69-21)؟",
+  "dar": "شنو هي آجال الخلاص القانونية بين المهنيين (القانون 69-21)؟",
+  "en": "What are the legal payment periods between professionals (Law 69-21)?"
+ },
+ "859": {
+  "ar": "ما هو الأمر بالأداء وكيف يتم طلبه منذ غشت 2026؟",
+  "dar": "شنو هو الأمر بالأداء وكيفاش كتطلبو من غشت 2026؟",
+  "en": "What is a payment order and how do you apply for it since August 2026?"
+ },
+ "860": {
+  "ar": "متى يتم اللجوء إلى المحكمة التجارية ومتى يتم اللجوء إلى المحكمة الابتدائية؟",
+  "dar": "فوقاش كتمشي للمحكمة التجارية وفوقاش كتمشي للمحكمة الابتدائية؟",
+  "en": "When do you go to the commercial court and when to the court of first instance?"
+ },
+ "861": {
+  "ar": "ماذا يجب فعله إذا أدى الزبون بشيك بدون مؤونة؟",
+  "dar": "شنو خاصك دير إلا الكليان خلصك بشيك بدون مؤونة؟",
+  "en": "What should you do if the client paid with a cheque without funds?"
+ },
+ "862": {
+  "ar": "ما هو الحجز التحفظي ومتى يتم استعماله؟",
+  "dar": "شنو هو الحجز التحفظي وفوقاش كتستعملو؟",
+  "en": "What is a protective seizure and when do you use it?"
+ },
+ "863": {
+  "ar": "كيف يتم تسوية نزاع عن طريق الوساطة (القانون 95-17)؟",
+  "dar": "كيفاش كتحل نزاع بالوساطة (القانون 95-17)؟",
+  "en": "How do you settle a dispute through mediation (Law 95-17)?"
+ },
+ "864": {
+  "ar": "ماذا يجب فعله إذا كان الزبون في صعوبة أو في مساطر صعوبات المقاولة؟",
+  "dar": "شنو خاصك دير إلا الكليان عندو مشاكل ولا في مساطر صعوبات المقاولة؟",
+  "en": "What should you do if the client is in difficulty or in insolvency proceedings?"
+ },
+ "865": {
+  "ar": "ما هي آجال تقادم الدين التجاري؟",
+  "dar": "شنو هي آجال التقادم ديال الدين التجاري؟",
+  "en": "What are the limitation periods for a commercial debt?"
+ },
+ "866": {
+  "ar": "كم يكلف النزاع وكيف تتم الحماية قبل التوقيع؟",
+  "dar": "شحال كيكلف النزاع وكيفاش تحمي راسك قبل ما تسني؟",
+  "en": "How much does a dispute cost and how do you protect yourself before signing?"
+ },
+ "867": {
+  "ar": "كيف تطلب بنفسك التشطيب من السجل الوطني للمقاول الذاتي عندما تتوقف عن نشاطك؟",
+  "dar": "كيفاش تطلب بوحدك التشطيب من السجل الوطني للمقاول الذاتي ملي توقف النشاط ديالك؟",
+  "en": "How do you request your own removal from the National Register of Self-Employed Entrepreneurs when you stop your activity?"
+ },
+ "868": {
+  "ar": "في أي حالات يمكن للإدارة أن تشطب عليك تلقائيا من السجل الوطني للمقاول الذاتي؟",
+  "dar": "في أي حالات تقدر الإدارة تشطب عليك بوحدها من السجل الوطني للمقاول الذاتي؟",
+  "en": "In which cases can the administration remove you automatically from the National Register of Self-Employed Entrepreneurs?"
+ },
+ "869": {
+  "ar": "توقفت عن العمل لكنك لم تطلب التشطيب: ماذا يحدث وماذا سيستمر طلبه منك؟",
+  "dar": "وقفتي الخدمة ولكن ما طلبتيش التشطيب: شنو غادي يوقع وشنو غادي يبقاو يطلبو منك؟",
+  "en": "You stopped working but did not request removal: what happens and what will you still be asked to do?"
+ },
+ "870": {
+  "ar": "ماذا يحدث إذا تجاوز رقم معاملاتك سقفي 500 000 درهم أو 200 000 درهم؟",
+  "dar": "شنو غادي يوقع إلا رقم المعاملات ديالك فات 500 000 درهم ولا 200 000 درهم؟",
+  "en": "What happens if your turnover exceeds the ceilings of 500,000 dirhams or 200,000 dirhams?"
+ },
+ "871": {
+  "ar": "كيف تقوم بآخر تصريح برقم المعاملات وتؤدي آخر ضريبة عندما تتوقف عن نشاطك؟",
+  "dar": "كيفاش كدير آخر تصريح برقم المعاملات وكتخلص آخر ضريبة ملي توقف النشاط ديالك؟",
+  "en": "How do you make your final turnover declaration and pay your final tax when you cease your activity?"
+ },
+ "872": {
+  "ar": "ماذا عليك تجاه الصندوق الوطني للضمان الاجتماعي عندما تتوقف، وماذا يصبح مصير تغطيتك الصحية (التأمين الإجباري عن المرض)؟",
+  "dar": "شنو خاصك تخلص للصندوق الوطني للضمان الاجتماعي ملي توقف، وشنو غادي يوقع للتغطية الصحية ديالك (التأمين الإجباري عن المرض)؟",
+  "en": "What do you owe the CNSS when you stop, and what happens to your health coverage (compulsory health insurance)?"
+ },
+ "873": {
+  "ar": "هل يمحو التشطيب ديونك الجبائية والاجتماعية؟",
+  "dar": "واش التشطيب كيمسح الديون ديالك ديال الضريبة والضمان الاجتماعي؟",
+  "en": "Does removal erase your tax and social debts?"
+ },
+ "874": {
+  "ar": "كيف تتم تسوية ديونك الجبائية والاجتماعية قبل التشطيب أو بعده؟",
+  "dar": "كيفاش كتسوي الديون ديالك ديال الضريبة والضمان الاجتماعي قبل التشطيب ولا بعدو؟",
+  "en": "How do you regularise your tax and social debts before or after removal?"
+ },
+ "875": {
+  "ar": "كيف يتم الطعن في تشطيب تلقائي أو في قرار للهيئة المسيرة؟",
+  "dar": "كيفاش كتطعن في تشطيب تلقائي ولا في قرار ديال الهيئة المسيرة؟",
+  "en": "How do you challenge an automatic removal or a decision of the managing body?"
+ },
+ "876": {
+  "ar": "هل يمكن إعادة التسجيل كمقاول ذاتي بعد التشطيب، وبأي شروط؟",
+  "dar": "واش يمكن ليك تعاود تسجل كمقاول ذاتي من بعد التشطيب، وبأي شروط؟",
+  "en": "Can you register again as a self-employed entrepreneur after removal, and under what conditions?"
+ },
+ "877": {
+  "ar": "ماذا يصبح مصير مخزونك وفواتيرك وزبنائك وعقودك عندما تتوقف عن نشاطك؟",
+  "dar": "شنو غادي يوقع للسلعة والفواتير والكليان والعقود ديالك ملي توقف النشاط ديالك؟",
+  "en": "What happens to your stock, invoices, clients and contracts when you cease your activity?"
+ },
+ "878": {
+  "ar": "متى يجب مغادرة نظام المقاول الذاتي للانتقال إلى شركة ذات مسؤولية محدودة أو إلى مقاولة فردية؟",
+  "dar": "فوقاش خاصك تخرج من نظام المقاول الذاتي باش تدير شركة ذات مسؤولية محدودة ولا مقاولة فردية؟",
+  "en": "When should you leave the self-employed entrepreneur scheme to move to an SARL or a sole proprietorship?"
+ },
+ "879": {
+  "ar": "ما هو الفرق بين البقاء في مقاولة فردية عادية وإنشاء شركة ذات مسؤولية محدودة؟",
+  "dar": "شنو هو الفرق بين تبقى في مقاولة فردية عادية وتدير شركة ذات مسؤولية محدودة؟",
+  "en": "What is the difference between staying as a classic sole proprietorship and creating an SARL?"
+ },
+ "880": {
+  "ar": "كيف يتم إنشاء شركة ذات مسؤولية محدودة: ما هي المراحل، بالترتيب؟",
+  "dar": "كيفاش كتدير شركة ذات مسؤولية محدودة: شنو هي المراحل، بالترتيب؟",
+  "en": "How do you create an SARL: what are the steps, in order?"
+ },
+ "881": {
+  "ar": "كم يكلف إنشاء شركة ذات مسؤولية محدودة وما هي الآجال؟",
+  "dar": "شحال كيكلف إنشاء شركة ذات مسؤولية محدودة وشنو هي الآجال؟",
+  "en": "How much does creating an SARL cost and what are the time limits?"
+ },
+ "882": {
+  "ar": "كيف يتم إنشاء مقاولة فردية عادية، مع التسجيل في السجل التجاري؟",
+  "dar": "كيفاش كتدير مقاولة فردية عادية، مع التسجيل في السجل التجاري؟",
+  "en": "How do you create a classic sole proprietorship, with registration in the trade register?"
+ },
+ "883": {
+  "ar": "كيف يتم تقديم نشاطك ومخزونك ومعداتك إلى الشركة ذات المسؤولية المحدودة؟",
+  "dar": "كيفاش كتدخل النشاط والسلعة والمعدات ديالك في الشركة ذات المسؤولية المحدودة؟",
+  "en": "How do you contribute your activity, stock and equipment to the SARL?"
+ },
+ "884": {
+  "ar": "ماذا يصبح مصير ديونك وعقودك عندما تنتقل إلى شركة ذات مسؤولية محدودة؟",
+  "dar": "شنو غادي يوقع للديون والعقود ديالك ملي تنتقل لشركة ذات مسؤولية محدودة؟",
+  "en": "What happens to your debts and contracts when you move to an SARL?"
+ },
+ "885": {
+  "ar": "ما الذي يتغير عند الانتقال إلى الشركة ذات المسؤولية المحدودة بالنسبة لضرائبك: نهاية الضريبة المحررة، الضريبة على الشركات والضريبة على القيمة المضافة؟",
+  "dar": "شنو غادي يتبدل ملي تنتقل لشركة ذات مسؤولية محدودة بالنسبة للضرائب ديالك: سالات الضريبة المحررة، الضريبة على الشركات والضريبة على القيمة المضافة؟",
+  "en": "What changes when you move to an SARL for your taxes: end of the discharging tax, corporation tax and VAT?"
+ },
+ "886": {
+  "ar": "ما الذي يتغير عند الانتقال إلى الشركة ذات المسؤولية المحدودة بالنسبة لتغطيتك الاجتماعية: نهاية نظام المقاول الذاتي، وضعية المسير؟",
+  "dar": "شنو غادي يتبدل ملي تنتقل لشركة ذات مسؤولية محدودة بالنسبة للتغطية الاجتماعية ديالك: سالا نظام المقاول الذاتي، وضعية المسير؟",
+  "en": "What changes when you move to an SARL for your social coverage: end of the self-employed scheme, status of the manager?"
+ },
+ "887": {
+  "ar": "هل يمكن العودة إلى نظام المقاول الذاتي بعد الانتقال إلى شركة ذات مسؤولية محدودة؟",
+  "dar": "واش يمكن ليك ترجع لنظام المقاول الذاتي من بعد ما درتي شركة ذات مسؤولية محدودة؟",
+  "en": "Can you return to the self-employed entrepreneur scheme after moving to an SARL?"
+ },
+ "888": {
+  "ar": "ما هي الفخاخ والأخطاء التي يجب تجنبها عند الانتقال من المقاول الذاتي إلى الشركة ذات المسؤولية المحدودة؟",
+  "dar": "شنو هما الفخاخ والأخطاء اللي خاصك تجنبها ملي تنتقل من المقاول الذاتي لشركة ذات مسؤولية محدودة؟",
+  "en": "What are the pitfalls and mistakes to avoid when moving from self-employed entrepreneur to SARL?"
+ },
+ "889": {
+  "ar": "ما هي المهنة الحرة في المغرب ومن ينتمي إليها؟",
+  "dar": "شنو هي المهنة الحرة في المغرب وشكون داخل فيها؟",
+  "en": "What is a liberal profession in Morocco and who belongs to it?"
+ },
+ "890": {
+  "ar": "ما هو الفرق بين المقاول الذاتي والمستقل والمهنة الحرة؟",
+  "dar": "شنو هو الفرق بين المقاول الذاتي والمستقل والمهنة الحرة؟",
+  "en": "What is the difference between a self-employed entrepreneur, an independent worker and a liberal profession?"
+ },
+ "891": {
+  "ar": "ما هي المهن والأنشطة المستثناة من نظام المقاول الذاتي ومن المساهمة المهنية الموحدة؟",
+  "dar": "شنو هما المهن والأنشطة اللي ممنوعة في نظام المقاول الذاتي وفي المساهمة المهنية الموحدة؟",
+  "en": "Which professions and activities are excluded from the self-employed entrepreneur scheme and from the unified professional contribution?"
+ },
+ "892": {
+  "ar": "كيف يسجل المستقل أو المهني الحر نفسه: التعريف الجبائي، التعريف الموحد للمقاولة، السجل التجاري والهيئة المهنية؟",
+  "dar": "كيفاش كيسجل المستقل ولا المهني الحر راسو: التعريف الجبائي، التعريف الموحد للمقاولة، السجل التجاري والهيئة المهنية؟",
+  "en": "How does an independent worker or liberal professional register: tax identifier, ICE, trade register and professional body?"
+ },
+ "893": {
+  "ar": "ما هي المساهمة المهنية الموحدة (CPU) وكيف تحتسب؟",
+  "dar": "شنو هي المساهمة المهنية الموحدة (CPU) وكيفاش كتحسب؟",
+  "en": "What is the unified professional contribution (CPU) and how is it calculated?"
+ },
+ "894": {
+  "ar": "متى يتم الانتقال إلى النتيجة الصافية المبسطة (RNS) أو النتيجة الصافية الحقيقية (RNR)، وكيف تحتسب الضريبة على الدخل آنذاك؟",
+  "dar": "فوقاش كتنتقل للنتيجة الصافية المبسطة (RNS) ولا النتيجة الصافية الحقيقية (RNR)، وكيفاش كتحسب الضريبة على الدخل ديك الساعة؟",
+  "en": "When do you move to the simplified net result (RNS) or the real net result (RNR), and how is income tax then calculated?"
+ },
+ "895": {
+  "ar": "كيف تعمل الضريبة على القيمة المضافة بالنسبة لمستقل أو مهني حر؟",
+  "dar": "كيفاش خدامة الضريبة على القيمة المضافة بالنسبة لمستقل ولا مهني حر؟",
+  "en": "How does VAT work for an independent worker or liberal professional?"
+ },
+ "896": {
+  "ar": "ما هي التغطية الاجتماعية للمستقل: التأمين الإجباري عن المرض (AMO) والتقاعد؟",
+  "dar": "شنو هي التغطية الاجتماعية ديال المستقل: التأمين الإجباري عن المرض (AMO) والتقاعد؟",
+  "en": "What social coverage for an independent worker: compulsory health insurance (AMO) and pension?"
+ },
+ "897": {
+  "ar": "كيف يتم التصريح والأداء: التصريح الثلاثي للمقاول الذاتي، التصريح السنوي، الآجال والغرامات؟",
+  "dar": "كيفاش كتصرح وكتخلص: التصريح الثلاثي ديال المقاول الذاتي، التصريح السنوي، الآجال والغرامات؟",
+  "en": "How do you declare and pay: the self-employed entrepreneur's quarterly declaration, the annual declaration, deadlines and penalties?"
+ },
+ "898": {
+  "ar": "ما هو العمل المأجور المقنع ومتى يخاطر المستقل بإعادة تكييفه كأجير؟",
+  "dar": "شنو هو العمل المأجور المقنع وفوقاش المستقل يقدر يولي أجير في القانون؟",
+  "en": "What is disguised employment and when does an independent worker risk being reclassified as an employee?"
+ },
+ "899": {
+  "ar": "هل يمكن الجمع بين عمل مأجور، وظيفة عمومية، تقاعد أو دراسات ونشاط مستقل؟",
+  "dar": "واش يمكن ليك تجمع بين خدمة مأجورة، وظيفة عمومية، تقاعد ولا قراية ونشاط مستقل؟",
+  "en": "Can you combine salaried employment, public service, retirement or studies with an independent activity?"
+ },
+ "900": {
+  "ar": "ما هي قواعد البيع عبر الإنترنت في المغرب: ماذا يجب أن يقول البائع وما هي حقوق الزبون؟",
+  "dar": "شنو هي قواعد البيع في الإنترنت في المغرب: شنو خاص البائع يقول وشنو هي حقوق الكليان؟",
+  "en": "What are the rules for online sales in Morocco: what must the seller say and what are the client's rights?"
+ },
+ "901": {
+  "ar": "كيف يتم فتح متجر إلكتروني وفق القانون: النظام، البيانات القانونية، المعطيات ذات الطابع الشخصي والأداء؟",
+  "dar": "كيفاش كتفتح متجر إلكتروني بالقانون: النظام، البيانات القانونية، المعطيات ذات الطابع الشخصي والخلاص؟",
+  "en": "How do you open an online shop lawfully: status, legal notices, personal data and payment?"
+ },
+ "902": {
+  "ar": "البيع على شبكات التواصل الاجتماعي وعلى منصات البيع الإلكتروني: هل تطبق القواعد نفسها؟",
+  "dar": "البيع في شبكات التواصل الاجتماعي وفي منصات البيع الإلكتروني: واش نفس القواعد كتطبق؟",
+  "en": "Selling on social networks and marketplaces: do the same rules apply?"
+ },
+ "903": {
+  "ar": "خدمات المنزل: التنظيف، حضانة الأطفال، البستنة، المساعدة المنزلية، ما هو النظام المناسب؟",
+  "dar": "خدمات الدار: التنظيف، حضانة الوليدات، البستنة، المساعدة في الدار، شنو هو النظام المناسب؟",
+  "en": "Home services: cleaning, childcare, gardening, home help, what is the right status?"
+ },
+ "904": {
+  "ar": "موصل عبر منصة: ما هو نظامه، ما هي مداخيله، ما هي مخاطره؟",
+  "dar": "موصل عبر منصة: شنو هو النظام ديالو، شنو هي المداخيل ديالو، شنو هي المخاطر؟",
+  "en": "Platform delivery rider: what status, what income, what risks?"
+ },
+ "905": {
+  "ar": "سائق النقل عبر التطبيق (VTC): هل هذا قانوني في المغرب؟",
+  "dar": "سائق النقل بالتطبيق (VTC): واش هادشي قانوني في المغرب؟",
+  "en": "App-based private hire driver (VTC): is this legal in Morocco?"
+ },
+ "906": {
+  "ar": "عمل حر عبر الإنترنت لزبناء أجانب: الفوترة، الأداء بالعملة الصعبة ومكتب الصرف؟",
+  "dar": "خدمة حرة في الإنترنت مع كليان أجانب: الفاتورة، الخلاص بالعملة الصعبة ومكتب الصرف؟",
+  "en": "Online freelancing for foreign clients: invoicing, payment in foreign currency and the Foreign Exchange Office?"
+ },
+ "907": {
+  "ar": "عامل المنصات: ما هي حقوقه، ما هي نقابته، وماذا تغير الاتفاقية رقم 193 لمنظمة العمل الدولية؟",
+  "dar": "عامل المنصات: شنو هي الحقوق ديالو، شنو هي النقابة ديالو، وشنو غادي تبدل الاتفاقية رقم 193 لمنظمة العمل الدولية؟",
+  "en": "Platform worker: what rights, what union, and what does ILO Convention No. 193 change?"
+ },
+ "908": {
+  "ar": "المسؤولية والتأمين والحوادث: من يدفع عندما يصاب مستقل أو يتسبب في ضرر؟",
+  "dar": "المسؤولية والتأمين والحوادث: شكون كيخلص ملي المستقل كيتجرح ولا كيدير ضرر؟",
+  "en": "Liability, insurance and accidents: who pays when an independent worker is injured or causes damage?"
+ },
+ "909": {
+  "ar": "نزاع مع زبون أو مع منصة: كيف يتم الإثبات، إلى من يتم التوجه، وما هي سبل الانتصاف؟",
+  "dar": "نزاع مع كليان ولا مع منصة: كيفاش كتثبت، عند شكون كتمشي، وشنو هي الحلول؟",
+  "en": "Dispute with a client or a platform: how do you prove your case, who do you turn to, and what remedies exist?"
+ },
+ "910": {
+  "ar": "كيف يتم الخروج من نظام المقاول الذاتي، تغيير النظام أو التوقف عن النشاط؟",
+  "dar": "كيفاش كتخرج من نظام المقاول الذاتي، كتبدل النظام ولا كتوقف النشاط؟",
+  "en": "How do you leave the self-employed entrepreneur scheme, change regime or cease your activity?"
+ },
+ "911": {
+  "ar": "المقاول الذاتي، منصة انطلاق نحو المقاولة أم فخ للهشاشة؟",
+  "dar": "المقاول الذاتي، بداية للمقاولة ولا فخ ديال الهشاشة؟",
+  "en": "The self-employed entrepreneur: a springboard to business or a trap of precariousness?"
+ },
+ "912": {
+  "ar": "الاقتطاع من المنبع بنسبة 30 في المائة فوق 80 000 درهم: حماية أم عقاب على التبعية؟",
+  "dar": "الاقتطاع ديال 30 في المائة فوق 80 000 درهم: حماية ولا عقاب على التبعية؟",
+  "en": "The 30 percent withholding above 80,000 dirhams: protection or punishment for dependence?"
+ },
+ "913": {
+  "ar": "المعاش الاختياري للمستقلين: حرية أم تخلي؟",
+  "dar": "المعاش الاختياري ديال المستقلين: حرية ولا تخلي؟",
+  "en": "The optional pension for independent workers: freedom or abandonment?"
+ },
+ "914": {
+  "ar": "هل يلزم نظام خاص لعمال المنصات؟",
+  "dar": "واش خاص نظام خاص لعمال المنصات؟",
+  "en": "Is a specific status needed for platform workers?"
+ },
+ "915": {
+  "ar": "هل يجب على المقاول الذاتي أداء الضريبة على القيمة المضافة؟",
+  "dar": "واش المقاول الذاتي خاصو يخلص الضريبة على القيمة المضافة؟",
+  "en": "Must a self-employed entrepreneur pay VAT?"
+ },
+ "916": {
+  "ar": "انطلاق والمساعدات العمومية: هل يخلق المال العمومي مقاولين؟",
+  "dar": "انطلاق والمساعدات العمومية: واش فلوس الدولة كتخلق مقاولين؟",
+  "en": "Intelaka and public aid: does public money create entrepreneurs?"
+ },
+ "917": {
+  "ar": "الوساطة والنزاعات الصغيرة: هل القضاء مصمم للمبالغ الصغيرة؟",
+  "dar": "الوساطة والنزاعات الصغيرة: واش القضاء مصايب للمبالغ الصغيرة؟",
+  "en": "Mediation and small disputes: is justice made for small amounts?"
+ },
+ "918": {
+  "ar": "هل يجب دمج المقاول الذاتي والمساهمة المهنية الموحدة في نظام واحد؟",
+  "dar": "واش خاصنا نجمعو المقاول الذاتي والمساهمة المهنية الموحدة في نظام واحد؟",
+  "en": "Should the self-employed entrepreneur scheme and the CPU be merged into a single regime?"
+ }
+}

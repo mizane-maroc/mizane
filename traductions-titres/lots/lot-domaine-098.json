@@ -1,0 +1,592 @@
+{
+ "9873": {
+  "ar": "هل للضحية الحق في أن تُخبَر بحقوقها وبمآل قضيتها؟",
+  "dar": "واش الضحية عندها الحق تعرف حقوقها وشنو غادي يوقع لقضيتها؟",
+  "en": "Does the victim have the right to be informed of her rights and of the outcome of her case?"
+ },
+ "9874": {
+  "ar": "من يمكنه مرافقة الضحية خلال الإجراءات؟",
+  "dar": "شكون يقدر يرافق الضحية فالإجراءات؟",
+  "en": "Who can accompany the victim during the proceedings?"
+ },
+ "9875": {
+  "ar": "ما هي تدابير الحماية التي يمكن للضحية المهددة أن تطلبها؟",
+  "dar": "شنو هي تدابير الحماية اللي تقدر تطلبها الضحية المهددة؟",
+  "en": "What protection measures can a threatened victim request?"
+ },
+ "9876": {
+  "ar": "هل للضحية التي لا تتكلم العربية أو لا تفهم الإجراءات الحق في مترجم؟",
+  "dar": "واش الضحية اللي ما كتهضرش بالعربية أو ما كتفهمش الإجراءات عندها الحق فمترجم؟",
+  "en": "Does a victim who does not speak Arabic or does not understand the proceedings have the right to an interpreter?"
+ },
+ "9877": {
+  "ar": "هل تحتاج الضحية إلى محام، وماذا يفعل من أجلها؟",
+  "dar": "واش الضحية محتاجة لمحامي، وشنو كيدير ليها؟",
+  "en": "Does the victim need a lawyer, and what does he do for her?"
+ },
+ "9878": {
+  "ar": "ما هي المساعدة القضائية، ومن يمكنه الاستفادة منها؟",
+  "dar": "شنو هي المساعدة القضائية، وشكون يقدر يستافد منها؟",
+  "en": "What is legal aid, and who can benefit from it?"
+ },
+ "9879": {
+  "ar": "ما هي القواعد الخاصة عندما تكون الضحية قاصرا؟",
+  "dar": "شنو هي القواعد الخاصة ملي كتكون الضحية قاصر؟",
+  "en": "What are the special rules when the victim is a minor?"
+ },
+ "9880": {
+  "ar": "ما هي حقوق الضحية الأجنبية في المغرب؟",
+  "dar": "شنو هي حقوق الضحية الأجنبية فالمغرب؟",
+  "en": "What rights does a foreign victim have in Morocco?"
+ },
+ "9881": {
+  "ar": "كيف تُخبَر الضحية بالقرارات المتخذة في قضيتها؟",
+  "dar": "كيفاش كتعرف الضحية بالقرارات اللي تخادو فقضيتها؟",
+  "en": "How is the victim informed of the decisions taken in her case?"
+ },
+ "9882": {
+  "ar": "كيف يمكن الانتصاب طرفا مدنيا وطلب التعويض؟",
+  "dar": "كيفاش تقدر تنتصب طرف مدني وتطلب التعويض؟",
+  "en": "How can one join as a civil party and claim compensation?"
+ },
+ "9883": {
+  "ar": "كيف يمكن الحماية من الانتقام، وما هي الجمعيات التي تساعد الضحايا؟",
+  "dar": "كيفاش تحمي راسك من الانتقام، وشنو هي الجمعيات اللي كتعاون الضحايا؟",
+  "en": "How can one be protected against reprisals, and which associations help victims?"
+ },
+ "9884": {
+  "ar": "أين توضع الشكاية: الشرطة أم الدرك أم وكيل الملك؟",
+  "dar": "فين تحط الشكاية: البوليس ولا الدرك ولا وكيل الملك؟",
+  "en": "Where should a complaint be filed: police, gendarmerie or the public prosecutor?"
+ },
+ "9885": {
+  "ar": "هل يمكن وضع شكاية عبر الإنترنت؟",
+  "dar": "واش تقدر تحط شكاية فالأنترنت؟",
+  "en": "Can a complaint be filed online?"
+ },
+ "9886": {
+  "ar": "ماذا يجب أن تتضمنه الشكاية؟",
+  "dar": "شنو خاص يكون فالشكاية؟",
+  "en": "What must a complaint contain?"
+ },
+ "9887": {
+  "ar": "هل يُسلَّم وصل عند وضع الشكاية؟",
+  "dar": "واش كيعطيوك وصل ملي كتحط الشكاية؟",
+  "en": "Is a receipt given when a complaint is filed?"
+ },
+ "9888": {
+  "ar": "هل هناك أجل لوضع الشكاية؟",
+  "dar": "واش كاين أجل باش تحط الشكاية؟",
+  "en": "Is there a time limit for filing a complaint?"
+ },
+ "9889": {
+  "ar": "ما هو البحث التمهيدي، وماذا تفعل الشرطة خلال هذا البحث؟",
+  "dar": "شنو هو البحث التمهيدي، وشنو كيدير البوليس فهاد البحث؟",
+  "en": "What is the preliminary investigation, and what does the police do during it?"
+ },
+ "9890": {
+  "ar": "ما هي الحراسة النظرية للفاعل، وكم تدوم؟",
+  "dar": "شنو هي الحراسة النظرية ديال الفاعل، وشحال كتدوم؟",
+  "en": "What is police custody of the perpetrator, and how long does it last?"
+ },
+ "9891": {
+  "ar": "كيف تتم عمليات التفتيش والخبرات؟",
+  "dar": "كيفاش كيدارو التفتيشات والخبرات؟",
+  "en": "How are searches and expert examinations carried out?"
+ },
+ "9892": {
+  "ar": "كيف يمكن للضحية تتبع بحثها؟",
+  "dar": "كيفاش تقدر الضحية تتبع البحث ديالها؟",
+  "en": "How can the victim follow her investigation?"
+ },
+ "9893": {
+  "ar": "ما هو الحفظ بدون متابعة، وكيف يمكن الطعن فيه؟",
+  "dar": "شنو هو الحفظ بلا متابعة، وكيفاش تقدر تطعن فيه؟",
+  "en": "What is dismissal without further action, and how can it be challenged?"
+ },
+ "9894": {
+  "ar": "ما هي آجال تقادم الدعوى العمومية، وماذا يُفعل إذا كان الفاعل مجهولا، شكاية ضد مجهول؟",
+  "dar": "شنو هي آجال تقادم الدعوى العمومية، وشنو تدير إلا كان الفاعل مجهول، شكاية ضد مجهول؟",
+  "en": "What are the limitation periods for public prosecution, and what should be done if the perpetrator is unknown, complaint against X?"
+ },
+ "9895": {
+  "ar": "ما هو الانتصاب طرفا مدنيا وما هي فائدته؟",
+  "dar": "شنو هو الانتصاب طرف مدني وشنو هي الفايدة ديالو؟",
+  "en": "What is joining as a civil party and what is its purpose?"
+ },
+ "9896": {
+  "ar": "ما هي شروط الانتصاب طرفا مدنيا: الضرر المباشر والشخصي؟",
+  "dar": "شنو هي شروط الانتصاب طرف مدني: الضرر المباشر والشخصي؟",
+  "en": "What are the conditions for joining as a civil party: direct and personal harm?"
+ },
+ "9897": {
+  "ar": "كيف يمكن الانتصاب طرفا مدنيا أمام قاضي التحقيق: شكاية مع الانتصاب طرفا مدنيا والإيداع؟",
+  "dar": "كيفاش تنتصب طرف مدني قدام قاضي التحقيق: شكاية مع الانتصاب طرف مدني والإيداع؟",
+  "en": "How can one join as a civil party before the investigating judge: complaint with civil party joinder and deposit?"
+ },
+ "9898": {
+  "ar": "كيف يمكن الانتصاب طرفا مدنيا أمام المحكمة الجنحية؟",
+  "dar": "كيفاش تنتصب طرف مدني قدام المحكمة الجنحية؟",
+  "en": "How can one join as a civil party before the correctional court?"
+ },
+ "9899": {
+  "ar": "هل يمكن التدخل طرفا مدنيا أثناء المحاكمة، بعد بدء التحقيق أو الجلسة؟",
+  "dar": "واش تقدر تدخل طرف مدني وسط المحاكمة، من بعد ما يبدا التحقيق أو الجلسة؟",
+  "en": "Can one intervene as a civil party during the trial, after the investigation or hearing has begun?"
+ },
+ "9900": {
+  "ar": "ما هي آثار الانتصاب طرفا مدنيا على الدعوى العمومية؟",
+  "dar": "شنو هي آثار الانتصاب طرف مدني على الدعوى العمومية؟",
+  "en": "What effects does joining as a civil party have on the public prosecution?"
+ },
+ "9901": {
+  "ar": "هل يمكن التنازل عن الانتصاب طرفا مدنيا، وما هي عواقب ذلك؟",
+  "dar": "واش تقدر تتنازل على الانتصاب طرف مدني، وشنو هي العواقب؟",
+  "en": "Can one withdraw a civil party joinder, and what are the consequences?"
+ },
+ "9902": {
+  "ar": "ما هو دور التأمين عندما تنتصب الضحية طرفا مدنيا؟",
+  "dar": "شنو هو دور التأمين ملي كتنتصب الضحية طرف مدني؟",
+  "en": "What is the role of insurance when the victim joins as a civil party?"
+ },
+ "9903": {
+  "ar": "هل يمكن لجمعية أن تنتصب طرفا مدنيا للدفاع عن الضحايا؟",
+  "dar": "واش تقدر جمعية تنتصب طرف مدني باش تدافع على الضحايا؟",
+  "en": "Can an association join as a civil party to defend victims?"
+ },
+ "9904": {
+  "ar": "ما هي آجال الانتصاب طرفا مدنيا وطلب التعويض؟",
+  "dar": "شنو هي آجال الانتصاب طرف مدني وطلب التعويض؟",
+  "en": "What are the time limits for joining as a civil party and claiming compensation?"
+ },
+ "9905": {
+  "ar": "كم يكلف الانتصاب طرفا مدنيا، وماذا يُفعل عند عدم توفر الإمكانيات؟",
+  "dar": "شحال كيكلف الانتصاب طرف مدني، وشنو تدير إلا ما عندكش الإمكانيات؟",
+  "en": "How much does joining as a civil party cost, and what should be done if one cannot afford it?"
+ },
+ "9906": {
+  "ar": "ما هو الضرر الجسدي وكيف يُقيَّم: العجز المؤقت عن العمل والعجز الدائم الجزئي والجداول الطبية؟",
+  "dar": "شنو هو الضرر الجسدي وكيفاش كيتقيم: العجز المؤقت على الخدمة والعجز الدائم الجزئي والجداول الطبية؟",
+  "en": "What is bodily harm and how is it assessed: temporary incapacity for work, permanent partial incapacity and medical scales?"
+ },
+ "9907": {
+  "ar": "ما هو الضرر المعنوي وكيف يُعوَّض عنه؟",
+  "dar": "شنو هو الضرر المعنوي وكيفاش كيتعوض عليه؟",
+  "en": "What is moral harm and how is it compensated?"
+ },
+ "9908": {
+  "ar": "ما هو الضرر المادي والاقتصادي وماذا يشمل؟",
+  "dar": "شنو هو الضرر المادي والاقتصادي وشنو كيشمل؟",
+  "en": "What is material and economic harm and what does it cover?"
+ },
+ "9909": {
+  "ar": "ما هو الضرر الجمالي وضرر الحرمان من المتعة؟",
+  "dar": "شنو هو الضرر الجمالي وضرر الحرمان من المتعة؟",
+  "en": "What are aesthetic harm and loss of amenity?"
+ },
+ "9910": {
+  "ar": "كيف يُحسب مبلغ التعويض ويُقيَّم: دور الخبرة الطبية؟",
+  "dar": "كيفاش كيتحسب مبلغ التعويض وكيتقيم: دور الخبرة الطبية؟",
+  "en": "How is the amount of compensation calculated and assessed: the role of medical expertise?"
+ },
+ "9911": {
+  "ar": "ماذا يجب على المؤمِّن أن يفعل: عرض التعويض وآجاله؟",
+  "dar": "شنو خاص يدير المؤمن: عرض التعويض والآجال ديالو؟",
+  "en": "What must the insurer do: the compensation offer and its time limits?"
+ },
+ "9912": {
+  "ar": "ما هو الصلح الودي وكيف يُوقَّع دون الوقوع في فخ؟",
+  "dar": "شنو هو الصلح الودي وكيفاش توقعو بلا ما تطيح ففخ؟",
+  "en": "What is an amicable settlement and how can it be signed without falling into a trap?"
+ },
+ "9913": {
+  "ar": "كيف يُنفَّذ حكم بالتعويض عندما لا يدفع المحكوم عليه؟",
+  "dar": "كيفاش يتنفذ حكم بالتعويض ملي المحكوم عليه ما كيخلصش؟",
+  "en": "How can a compensation judgment be enforced when the convicted person does not pay?"
+ },
+ "9914": {
+  "ar": "ماذا يُفعل للحصول على التعويض عندما لا يُعرَف الفاعل أو لا يكون مؤمَّنا؟",
+  "dar": "شنو تدير باش تتعوض ملي الفاعل ما معروفش أو ما عندوش تأمين؟",
+  "en": "What should be done to obtain compensation when the perpetrator is not identified or is not insured?"
+ },
+ "9915": {
+  "ar": "هل يمكن الجمع بين عدة تعويضات عن الضرر نفسه؟",
+  "dar": "واش تقدر تجمع بين بزاف ديال التعويضات على نفس الضرر؟",
+  "en": "Can several compensations be combined for the same harm?"
+ },
+ "9916": {
+  "ar": "هل التعويض المستلم خاضع للضريبة، وهل يجب التصريح به للضرائب؟",
+  "dar": "واش التعويض اللي خديتي خاضع للضريبة، وواش خاص تصرح بيه للضرائب؟",
+  "en": "Is compensation received taxable, and must it be declared to the tax authorities?"
+ },
+ "9917": {
+  "ar": "ما هو القانون رقم 17-99، مدونة التأمينات، بالنسبة لضحية حادثة سير؟",
+  "dar": "شنو هو القانون رقم 17-99، مدونة التأمينات، بالنسبة لضحية حادثة سير؟",
+  "en": "What is Law No. 17-99, the Insurance Code, for a road accident victim?"
+ },
+ "9918": {
+  "ar": "هل تأمين السيارات إجباري في المغرب، ومن يجب تأمينه؟",
+  "dar": "واش تأمين الطوموبيلات إجباري فالمغرب، وشكون خاصو يكون مؤمن؟",
+  "en": "Is car insurance compulsory in Morocco, and who must be insured?"
+ },
+ "9919": {
+  "ar": "ما هو محضر المعاينة الودية، ومتى يجب الاتصال بالشرطة؟",
+  "dar": "شنو هو محضر المعاينة الودية، وإمتى خاص تعيط للبوليس؟",
+  "en": "What is an amicable accident report, and when should the police be called?"
+ },
+ "9920": {
+  "ar": "كيف يُصرَّح بالحادثة لدى المؤمِّن، وفي أي أجل؟",
+  "dar": "كيفاش تصرح بالحادثة عند المؤمن، وفأي أجل؟",
+  "en": "How should the accident be reported to the insurer, and within what time limit?"
+ },
+ "9921": {
+  "ar": "كيف يقدم المؤمِّن عرضه للتعويض، وفي أي أجل؟",
+  "dar": "كيفاش كيقدم المؤمن العرض ديالو للتعويض، وفأي أجل؟",
+  "en": "How does the insurer make its compensation offer, and within what time limit?"
+ },
+ "9922": {
+  "ar": "ما هو صندوق ضمان حوادث السير، ومتى يمكنه أن يدفع؟",
+  "dar": "شنو هو صندوق ضمان حوادث السير، وإمتى يقدر يخلص؟",
+  "en": "What is the Motor Guarantee Fund, and when can it pay?"
+ },
+ "9923": {
+  "ar": "كيف يُحسب تعويض حادثة سير، جدول 1984؟",
+  "dar": "كيفاش كيتحسب تعويض حادثة سير، جدول 1984؟",
+  "en": "How is road accident compensation calculated, the 1984 scale?"
+ },
+ "9924": {
+  "ar": "ماذا يحصل عليه ذوو الحقوق عند وفاة ضحية حادثة سير؟",
+  "dar": "شنو كياخدو ذوي الحقوق ملي كتموت ضحية حادثة سير؟",
+  "en": "What do entitled persons receive when a road accident victim dies?"
+ },
+ "9925": {
+  "ar": "ما هي الخبرة الطبية، وماذا تفعل إذا لم توافق طبيب المؤمِّن؟",
+  "dar": "شنو هي الخبرة الطبية، وشنو تدير إلا ما اتافقتيش مع طبيب المؤمن؟",
+  "en": "What is medical expertise, and what should you do if you disagree with the insurer doctor?"
+ },
+ "9926": {
+  "ar": "ماذا تفعل إذا كان عرض المؤمِّن منخفضا جدا أو رفض الدفع؟",
+  "dar": "شنو تدير إلا كان عرض المؤمن ناقص بزاف أو رفض يخلص؟",
+  "en": "What should you do if the insurer offer is too low or it refuses to pay?"
+ },
+ "9927": {
+  "ar": "ما هو دور هيئة مراقبة التأمينات والاحتياط الاجتماعي بالنسبة لضحية حادثة سير؟",
+  "dar": "شنو هو دور هيئة مراقبة التأمينات والاحتياط الاجتماعي بالنسبة لضحية حادثة سير؟",
+  "en": "What is the role of ACAPS for a road accident victim?"
+ },
+ "9928": {
+  "ar": "من يمكنه الانتصاب طرفا مدنيا، وماذا يمكن طلبه من المحكمة الجنائية؟",
+  "dar": "شكون يقدر ينتصب طرف مدني، وشنو تقدر تطلب من المحكمة الجنائية؟",
+  "en": "Who can join as a civil party, and what can be claimed from the criminal court?"
+ },
+ "9929": {
+  "ar": "ماذا يُفعل إذا كان فاعل الجريمة معسرا ولا يستطيع الدفع؟",
+  "dar": "شنو تدير إلا كان فاعل الجريمة معسر وما يقدرش يخلص؟",
+  "en": "What should be done if the perpetrator is insolvent and cannot pay?"
+ },
+ "9930": {
+  "ar": "هل يوجد صندوق عمومي أو جهاز خاص لضحايا الجرائم الخطيرة؟",
+  "dar": "واش كاين صندوق عمومي أو جهاز خاص لضحايا الجرائم الخطيرة؟",
+  "en": "Is there a public fund or a special scheme for victims of serious offences?"
+ },
+ "9931": {
+  "ar": "هل يمكن لتأمينك الخاص أن يعوضك عندما تكون ضحية جريمة؟",
+  "dar": "واش التأمين ديالك يقدر يعوضك ملي كتكون ضحية جريمة؟",
+  "en": "Can your own insurance compensate you when you are the victim of an offence?"
+ },
+ "9932": {
+  "ar": "كيف يمكن الحصول على المساعدة القضائية عند عدم القدرة على دفع أتعاب محام ومصاريف القضاء؟",
+  "dar": "كيفاش تقدر تاخد المساعدة القضائية ملي ما عندكش باش تخلص محامي ومصاريف القضاء؟",
+  "en": "How can legal aid be obtained when one cannot afford a lawyer and court costs?"
+ },
+ "9933": {
+  "ar": "كيف يحمي القانون الضحايا والشهود، خاصة من التهديدات؟",
+  "dar": "كيفاش كيحمي القانون الضحايا والشهود، خصوصا من التهديدات؟",
+  "en": "How does the law protect victims and witnesses, especially against threats?"
+ },
+ "9934": {
+  "ar": "ما هو الصلح والوساطة الجنائية، وهل يمكن للضحية الرفض؟",
+  "dar": "شنو هو الصلح والوساطة الجنائية، وواش الضحية تقدر ترفض؟",
+  "en": "What are criminal conciliation and mediation, and can the victim refuse?"
+ },
+ "9935": {
+  "ar": "كيف يُنفَّذ بالقوة حكم يلزم الفاعل بتعويضك؟",
+  "dar": "كيفاش يتنفذ بالقوة حكم كيلزم الفاعل يعوضك؟",
+  "en": "How can a judgment ordering the perpetrator to compensate you be enforced by force?"
+ },
+ "9936": {
+  "ar": "ماذا يحدث للضحية عندما تُصادر أموال الفاعل؟",
+  "dar": "شنو كيوقع للضحية ملي كتصادر أموال الفاعل؟",
+  "en": "What happens to the victim when the perpetrator assets are confiscated?"
+ },
+ "9937": {
+  "ar": "ماذا يمكن للجمعيات أن تفعل لمساعدة ضحية جريمة؟",
+  "dar": "شنو تقدر تدير الجمعيات باش تعاون ضحية جريمة؟",
+  "en": "What can associations do to help a victim of an offence?"
+ },
+ "9938": {
+  "ar": "ماذا يُفعل إذا ارتُكبت الجريمة في الخارج ضدك أو من طرف مغربي؟",
+  "dar": "شنو تدير إلا ترتكبات الجريمة فالخارج ضدك أو من طرف مغربي؟",
+  "en": "What should be done if the offence was committed abroad against you or by a Moroccan?"
+ },
+ "9939": {
+  "ar": "ماذا يقول القانون 103-13 وما هو العنف ضد النساء؟",
+  "dar": "شنو كيقول القانون 103-13 وشنو هو العنف ضد النساء؟",
+  "en": "What does Law 103-13 say and what is violence against women?"
+ },
+ "9940": {
+  "ar": "العنف الزوجي: ماذا يُفعل فورا وكيف يُبلَّغ عنه؟",
+  "dar": "العنف الزوجي: شنو تدير دابا وكيفاش تبلغ عليه؟",
+  "en": "Domestic violence: what should be done immediately and how should it be reported?"
+ },
+ "9941": {
+  "ar": "العنف الجنسي: وضع شكاية، فحص طبي شرعي، آجال الإثبات؟",
+  "dar": "العنف الجنسي: تحط شكاية، فحص طبي شرعي، آجال الإثبات؟",
+  "en": "Sexual violence: filing a complaint, forensic medical examination, evidence time limits?"
+ },
+ "9942": {
+  "ar": "التحرش الجنسي: في الشارع، في العمل، عبر الإنترنت، ماذا يقول القانون؟",
+  "dar": "التحرش الجنسي: فالزنقة، فالخدمة، فالأنترنت، شنو كيقول القانون؟",
+  "en": "Sexual harassment: in the street, at work, online, what does the law say?"
+ },
+ "9943": {
+  "ar": "هل يوجد أمر حماية في المغرب لإبعاد المعتدي؟",
+  "dar": "واش كاين أمر حماية فالمغرب باش يبعدو المعتدي؟",
+  "en": "Is there a protection order in Morocco to keep the aggressor away?"
+ },
+ "9944": {
+  "ar": "الإيواء الاستعجالي ومراكز الاستماع: أين يُذهب عند مغادرة المنزل؟",
+  "dar": "الإيواء الاستعجالي ومراكز الاستماع: فين تمشي ملي خاص تخرج من الدار؟",
+  "en": "Emergency accommodation and listening centres: where to go when you must leave home?"
+ },
+ "9945": {
+  "ar": "المواكبة النفسية والاجتماعية: من يمكنه مساعدتك مجانا؟",
+  "dar": "المواكبة النفسية والاجتماعية: شكون يقدر يعاونك فابور؟",
+  "en": "Psychological and social support: who can help you free of charge?"
+ },
+ "9946": {
+  "ar": "خلايا التكفل: ماذا تفعل في المحاكم والمستشفيات والشرطة؟",
+  "dar": "خلايا التكفل: شنو كيديرو فالمحاكم والمستشفيات والبوليس؟",
+  "en": "Care units: what do they do in courts, hospitals and the police?"
+ },
+ "9947": {
+  "ar": "العنف ضد الأطفال: كيف يُبلَّغ عنه وكيف يُحمى الطفل؟",
+  "dar": "العنف ضد الأطفال: كيفاش تبلغ عليه وكيفاش كيتحمى الطفل؟",
+  "en": "Violence against children: how should it be reported and how is the child protected?"
+ },
+ "9948": {
+  "ar": "الرقم الأخضر واللجوء الاستعجالي: بمن يُتصل عند الخطر؟",
+  "dar": "الرقم الأخضر واللجوء الاستعجالي: بشكون تعيط ملي تكون فخطر؟",
+  "en": "Green number and emergency recourse: who should be called when in danger?"
+ },
+ "9949": {
+  "ar": "ماذا يحدث بعد الشكاية: المحاكمة، الجلسة السرية، الانتصاب طرفا مدنيا والتعويضات؟",
+  "dar": "شنو كيوقع من بعد الشكاية: المحاكمة، الجلسة السرية، الانتصاب طرف مدني والتعويضات؟",
+  "en": "What happens after the complaint: trial, closed hearing, civil party joinder and damages?"
+ },
+ "9950": {
+  "ar": "ماذا يقول القانون 18-12 ومن يشمله تعويض حوادث الشغل؟",
+  "dar": "شنو كيقول القانون 18-12 وشكون كيشملو تعويض حوادث الشغل؟",
+  "en": "What does Law 18-12 say and who is covered by work accident compensation?"
+ },
+ "9951": {
+  "ar": "التصريح بحادثة الشغل: من يصرح، لمن، وفي أي آجال؟",
+  "dar": "التصريح بحادثة الشغل: شكون كيصرح، لمن، وفأي آجال؟",
+  "en": "Reporting a work accident: who reports, to whom, and within what time limits?"
+ },
+ "9952": {
+  "ar": "التكفل الطبي: ما هي المصاريف المدفوعة ومن يدفعها؟",
+  "dar": "التكفل الطبي: شنو هي المصاريف اللي كتخلص وشكون كيخلصها؟",
+  "en": "Medical care: which costs are paid and by whom?"
+ },
+ "9953": {
+  "ar": "التعويضات اليومية: كم يُحصل عليه خلال التوقف عن العمل؟",
+  "dar": "التعويضات اليومية: شحال كتاخد ملي كتوقف على الخدمة؟",
+  "en": "Daily allowances: how much is received during work stoppage?"
+ },
+ "9954": {
+  "ar": "إيراد العجز الدائم: كيف يُحسب؟",
+  "dar": "إيراد العجز الدائم: كيفاش كيتحسب؟",
+  "en": "Permanent incapacity pension: how is it calculated?"
+ },
+ "9955": {
+  "ar": "الجدول ونسبة العجز: من يحدد نسبتك وكيف تطعن فيها؟",
+  "dar": "الجدول ونسبة العجز: شكون كيحدد النسبة ديالك وكيفاش تطعن فيها؟",
+  "en": "Scale and incapacity rate: who sets your rate and how can you challenge it?"
+ },
+ "9956": {
+  "ar": "الخطأ غير المغتفر للمشغل: ماذا يحدث إذا نتجت الحادثة عن خطأ جسيم؟",
+  "dar": "الخطأ غير المغتفر ديال المشغل: شنو كيوقع إلا جات الحادثة من خطأ جسيم؟",
+  "en": "Inexcusable fault of the employer: what happens if the accident results from serious fault?"
+ },
+ "9957": {
+  "ar": "الطعن ضد المشغل أو المؤمِّن: الصلح، العرض والمحكمة؟",
+  "dar": "الطعن ضد المشغل أو المؤمن: الصلح، العرض والمحكمة؟",
+  "en": "Recourse against the employer or insurer: conciliation, offer and court?"
+ },
+ "9958": {
+  "ar": "الانتكاس والتفاقم: ماذا تفعل إذا ساءت حالتك بعد الشفاء؟",
+  "dar": "الانتكاس والتفاقم: شنو تدير إلا ساءت حالتك من بعد الشفاء؟",
+  "en": "Relapse and aggravation: what should you do if your condition worsens after recovery?"
+ },
+ "9959": {
+  "ar": "الوفاة وإيراد ذوي الحقوق: ماذا يحصل عليه الزوج والأطفال؟",
+  "dar": "الوفاة وإيراد ذوي الحقوق: شنو كياخدو الزوج والأطفال؟",
+  "en": "Death and pension for entitled persons: what do the spouse and children receive?"
+ },
+ "9960": {
+  "ar": "الصندوق الوطني للضمان الاجتماعي والصندوق الوطني للتقاعد والتأمين: من يدفع ماذا عند حادثة شغل؟",
+  "dar": "الصندوق الوطني للضمان الاجتماعي والصندوق الوطني للتقاعد والتأمين: شكون كيخلص شنو عند حادثة شغل؟",
+  "en": "CNSS and CNRA: who pays what in case of a work accident?"
+ },
+ "9961": {
+  "ar": "ما هي آجال تقادم الدعوى المدنية والدعوى العمومية؟",
+  "dar": "شنو هي آجال تقادم الدعوى المدنية والدعوى العمومية؟",
+  "en": "What are the limitation periods for civil action and public prosecution?"
+ },
+ "9962": {
+  "ar": "كيف ينقطع التقادم أو يتوقف؟",
+  "dar": "كيفاش كينقطع التقادم أو كيتوقف؟",
+  "en": "How is limitation interrupted or suspended?"
+ },
+ "9963": {
+  "ar": "كيف يمكن استئناف حكم ومن يمكنه الاستئناف؟",
+  "dar": "كيفاش تقدر تستأنف حكم وشكون يقدر يستأنف؟",
+  "en": "How can a judgment be appealed and who can appeal?"
+ },
+ "9964": {
+  "ar": "ما هو الطعن بالنقض ومتى يُرفع؟",
+  "dar": "شنو هو الطعن بالنقض وإمتى كيترفع؟",
+  "en": "What is an appeal in cassation and when should it be filed?"
+ },
+ "9965": {
+  "ar": "ماذا تفعل إذا حُفظت شكايتك بدون متابعة؟",
+  "dar": "شنو تدير إلا تحفظات الشكاية ديالك بلا متابعة؟",
+  "en": "What should you do if your complaint is dismissed without further action?"
+ },
+ "9966": {
+  "ar": "كيف يمكن الطعن في قرار بعدم المتابعة؟",
+  "dar": "كيفاش تقدر تطعن فقرار بعدم المتابعة؟",
+  "en": "How can a decision of no grounds to proceed be challenged?"
+ },
+ "9967": {
+  "ar": "ما هو طلب مراجعة حكم؟",
+  "dar": "شنو هو طلب مراجعة حكم؟",
+  "en": "What is an application for review of a judgment?"
+ },
+ "9968": {
+  "ar": "هل يمكن الحصول على تعويض بعد براءة أو اعتقال احتياطي غير مبرر؟",
+  "dar": "واش تقدر تتعوض من بعد براءة أو اعتقال احتياطي بلا مبرر؟",
+  "en": "Can compensation be obtained after an acquittal or unjustified pre-trial detention?"
+ },
+ "9969": {
+  "ar": "كيف يُنفَّذ قرار بالتعويض؟",
+  "dar": "كيفاش يتنفذ قرار بالتعويض؟",
+  "en": "How can a compensation decision be enforced?"
+ },
+ "9970": {
+  "ar": "ما هي آجال دفع المؤمِّن وغرامات التأخير؟",
+  "dar": "شنو هي آجال دفع المؤمن وغرامات التأخير؟",
+  "en": "What are the insurer payment time limits and late payment penalties?"
+ },
+ "9971": {
+  "ar": "الوساطة والصلح: ما هي قيمتهما بالنسبة لضحية؟",
+  "dar": "الوساطة والصلح: شنو هي القيمة ديالهم بالنسبة لضحية؟",
+  "en": "Mediation and settlement: what are they worth for a victim?"
+ },
+ "9972": {
+  "ar": "ما هي حقوق الضحية القاصرة؟",
+  "dar": "شنو هي حقوق الضحية القاصرة؟",
+  "en": "What are the rights of a minor victim?"
+ },
+ "9973": {
+  "ar": "ما هي حقوق الضحية الأجنبية في المغرب؟",
+  "dar": "شنو هي حقوق الضحية الأجنبية فالمغرب؟",
+  "en": "What are the rights of a foreign victim in Morocco?"
+ },
+ "9974": {
+  "ar": "ما هي حقوق الضحية المغربية في الخارج؟",
+  "dar": "شنو هي حقوق الضحية المغربية فالخارج؟",
+  "en": "What are the rights of a Moroccan victim abroad?"
+ },
+ "9975": {
+  "ar": "ما هي حقوق ضحايا الكوارث الطبيعية؟",
+  "dar": "شنو هي حقوق ضحايا الكوارث الطبيعية؟",
+  "en": "What are the rights of victims of natural disasters?"
+ },
+ "9976": {
+  "ar": "ما هي حقوق ضحايا الإرهاب؟",
+  "dar": "شنو هي حقوق ضحايا الإرهاب؟",
+  "en": "What are the rights of victims of terrorism?"
+ },
+ "9977": {
+  "ar": "ما هي حقوق ضحايا الأخطاء الطبية؟",
+  "dar": "شنو هي حقوق ضحايا الأخطاء الطبية؟",
+  "en": "What are the rights of victims of medical errors?"
+ },
+ "9978": {
+  "ar": "ما هي حقوق ضحايا الجريمة المعلوماتية؟",
+  "dar": "شنو هي حقوق ضحايا الجريمة المعلوماتية؟",
+  "en": "What are the rights of victims of cybercrime?"
+ },
+ "9979": {
+  "ar": "الضحية والصحافة: حق الرد، التشهير والحياة الخاصة؟",
+  "dar": "الضحية والصحافة: حق الرد، التشهير والحياة الخاصة؟",
+  "en": "Victim and the press: right of reply, defamation and private life?"
+ },
+ "9980": {
+  "ar": "الضحية والتأمين على الحياة: من يحصل على الرأسمال وفي أي أجل؟",
+  "dar": "الضحية والتأمين على الحياة: شكون كياخد الرأسمال وفأي أجل؟",
+  "en": "Victim and life insurance: who receives the capital and within what time limit?"
+ },
+ "9981": {
+  "ar": "ماذا يحدث لحقوق الضحية المتوفاة وحقوق ورثتها؟",
+  "dar": "شنو كيوقع لحقوق الضحية اللي ماتت وحقوق الورثة ديالها؟",
+  "en": "What happens to the rights of the deceased victim and those of her heirs?"
+ },
+ "9982": {
+  "ar": "كيف يمكن الحصول على المساعدة القضائية ومساعدة الجمعيات عند كونك ضحية؟",
+  "dar": "كيفاش تقدر تاخد المساعدة القضائية ومساعدة الجمعيات ملي كتكون ضحية؟",
+  "en": "How can legal aid and help from associations be obtained when you are a victim?"
+ },
+ "9983": {
+  "ar": "العدالة التصالحية: معاقبة الفاعل أم تعويض الضحية؟",
+  "dar": "العدالة التصالحية: تعاقب الفاعل ولا تعوض الضحية؟",
+  "en": "Restorative justice: punish the perpetrator or compensate the victim?"
+ },
+ "9984": {
+  "ar": "هل التعويض الكامل ممكن، أم أن الجدول يخون الضحية؟",
+  "dar": "واش التعويض الكامل ممكن، ولا الجدول كيخون الضحية؟",
+  "en": "Is full compensation possible, or does the scale betray the victim?"
+ },
+ "9985": {
+  "ar": "هل يلزم صندوق عمومي لتعويض ضحايا الجرائم؟",
+  "dar": "واش خاص صندوق عمومي لتعويض ضحايا الجرائم؟",
+  "en": "Is a public fund needed to compensate victims of offences?"
+ },
+ "9986": {
+  "ar": "الوساطة الجنائية: مصالحة أم ضغط على الضحية؟",
+  "dar": "الوساطة الجنائية: مصالحة ولا ضغط على الضحية؟",
+  "en": "Criminal mediation: reconciliation or pressure on the victim?"
+ },
+ "9987": {
+  "ar": "الضحية في قلب المحاكمة الجنائية، أم مجرد شاهد؟",
+  "dar": "الضحية فقلب المحاكمة الجنائية، ولا غير شاهد؟",
+  "en": "The victim at the centre of the criminal trial, or a mere witness?"
+ },
+ "9988": {
+  "ar": "جدول 1984: تعويض جامد منذ أربعين سنة؟",
+  "dar": "جدول 1984: تعويض جامد من أربعين عام؟",
+  "en": "The 1984 scale: compensation frozen for forty years?"
+ },
+ "9989": {
+  "ar": "المساعدة القضائية: حق فعلي أم وعد؟",
+  "dar": "المساعدة القضائية: حق فعلي ولا وعد؟",
+  "en": "Legal aid: an effective right or a promise?"
+ },
+ "9990": {
+  "ar": "التقادم: حماية الأمن القانوني أم عرقلة الضحية؟",
+  "dar": "التقادم: يحمي الأمن القانوني ولا كيعرقل الضحية؟",
+  "en": "Limitation: protecting legal certainty or obstructing the victim?"
+ }
+}

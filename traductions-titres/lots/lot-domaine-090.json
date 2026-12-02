@@ -1,0 +1,592 @@
+{
+ "9089": {
+  "ar": "هل لي الحق في طلب المعلومات من الإدارة؟",
+  "dar": "واش عندي الحق نطلب المعلومات من الإدارة؟",
+  "en": "Do I have the right to request information from the administration?"
+ },
+ "9090": {
+  "ar": "من يمكنه طلب معلومة: هل المغاربة فقط؟",
+  "dar": "شكون يقدر يطلب معلومة: واش غير المغاربة؟",
+  "en": "Who can request information: only Moroccans?"
+ },
+ "9091": {
+  "ar": "ما الذي يمكنني طلبه بالضبط: وثائق، قرارات، ميزانيات؟",
+  "dar": "شنو نقدر نطلب بالضبط: وثائق، قرارات، ميزانيات؟",
+  "en": "What exactly can I request: documents, decisions, budgets?"
+ },
+ "9092": {
+  "ar": "إلى من أوجه طلبي: وزارة، جماعة، مؤسسة عمومية؟",
+  "dar": "لمن خاصني نوجه الطلب ديالي: وزارة، جماعة، مؤسسة عمومية؟",
+  "en": "Who should I address my request to: a ministry, a commune, a public establishment?"
+ },
+ "9093": {
+  "ar": "كيف أقدم طلبي: عبر الإنترنت، بعين المكان، بالبريد؟",
+  "dar": "كيفاش ندير الطلب ديالي: عبر الإنترنت، بعين المكان، بالبريد؟",
+  "en": "How do I make my request: online, in person, by mail?"
+ },
+ "9094": {
+  "ar": "في أي أجل يجب على الإدارة أن تجيبني؟",
+  "dar": "في شحال من الوقت خاص الإدارة تجاوبني؟",
+  "en": "Within what time limit must the administration reply to me?"
+ },
+ "9095": {
+  "ar": "وماذا إذا كان الأمر مستعجلا: حياتي أو سلامتي أو حريتي في خطر؟",
+  "dar": "وإلا كان الأمر مستعجل: حياتي ولا سلامتي ولا حريتي في خطر؟",
+  "en": "And if it is urgent: my life, my safety or my freedom are at stake?"
+ },
+ "9096": {
+  "ar": "ما الذي يمكن رفضه لي: الدفاع، الحياة الخاصة، الأسرار؟",
+  "dar": "شنو يقدرو يرفضو يعطيوه ليا: الدفاع، الحياة الخاصة، الأسرار؟",
+  "en": "What can be refused to me: defense, private life, secrets?"
+ },
+ "9097": {
+  "ar": "هل هو مجاني، أم يجب أن أدفع للحصول على معلومة؟",
+  "dar": "واش مجاني، ولا خاصني نخلص باش ناخد معلومة؟",
+  "en": "Is it free, or do I have to pay to obtain information?"
+ },
+ "9098": {
+  "ar": "ما الذي يجب على الإدارة نشره من تلقاء نفسها، دون أن أطلب؟",
+  "dar": "شنو خاص الإدارة تنشر بوحدها، بلا ما نطلب؟",
+  "en": "What must the administration publish on its own, without me asking?"
+ },
+ "9099": {
+  "ar": "ماذا أفعل إذا رفضت الإدارة أو لم تجب: لدى من أشتكي؟",
+  "dar": "شنو ندير إلا رفضات الإدارة ولا ما جاوباتش: لمن نشكي؟",
+  "en": "What should I do if the administration refuses or does not reply: who do I complain to?"
+ },
+ "9100": {
+  "ar": "ما هي الرشوة في القانون المغربي؟",
+  "dar": "شنو هي الرشوة في القانون المغربي؟",
+  "en": "What is corruption in Moroccan law?"
+ },
+ "9101": {
+  "ar": "ما الفرق بين رشوة من يأخذ ورشوة من يعطي؟",
+  "dar": "شنو الفرق بين الرشوة ديال اللي كياخد والرشوة ديال اللي كيعطي؟",
+  "en": "What is the difference between the corruption of the person who receives and that of the person who gives?"
+ },
+ "9102": {
+  "ar": "هل توجد الرشوة أيضا في القطاع الخاص، بين المقاولات؟",
+  "dar": "واش الرشوة كاينة حتى في القطاع الخاص، بين الشركات؟",
+  "en": "Does corruption also exist in the private sector, between companies?"
+ },
+ "9103": {
+  "ar": "ما هو اختلاس الأموال العمومية؟",
+  "dar": "شنو هو اختلاس الفلوس العمومية؟",
+  "en": "What is the embezzlement of public funds?"
+ },
+ "9104": {
+  "ar": "ما هو استغلال النفوذ؟",
+  "dar": "شنو هو استغلال النفوذ؟",
+  "en": "What is influence peddling?"
+ },
+ "9105": {
+  "ar": "ما هو الغدر: عندما يطالب موظف بمبلغ غير مستحق؟",
+  "dar": "شنو هو الغدر: ملي موظف كيطلب خلاص ما مستحقش؟",
+  "en": "What is concussion: when a public official demands an undue payment?"
+ },
+ "9106": {
+  "ar": "ما هي المصلحة المأخوذة بصفة غير مشروعة وتنازع المصالح؟",
+  "dar": "شنو هي المصلحة اللي كتتاخد بصفة غير مشروعة وتنازع المصالح؟",
+  "en": "What is the illegal taking of an interest and conflict of interests?"
+ },
+ "9107": {
+  "ar": "ما هي المحاباة في الصفقات العمومية؟",
+  "dar": "شنو هي المحاباة في الصفقات العمومية؟",
+  "en": "What is favoritism in public procurement?"
+ },
+ "9108": {
+  "ar": "ما هو الإثراء غير المشروع: هل يعاقب موظف اغتنى دون تفسير؟",
+  "dar": "شنو هو الإثراء غير المشروع: واش الموظف اللي اغتنى بلا تفسير كيتعاقب؟",
+  "en": "What is illicit enrichment: is an official who becomes rich without explanation punished?"
+ },
+ "9109": {
+  "ar": "هل الهدية أو الإكرامية أو لفتة الشكر رشوة؟",
+  "dar": "واش الهدية ولا البقشيش ولا لفتة الشكر رشوة؟",
+  "en": "Is a gift, a tip or a gesture of thanks corruption?"
+ },
+ "9110": {
+  "ar": "من يمكن متابعته من أجل الرشوة: موظف، منتخب، عون عمومي، شخص خاص؟",
+  "dar": "شكون يقدر يتحاكم على الرشوة: موظف، منتخب، عون عمومي، شخص خاص؟",
+  "en": "Who can be prosecuted for corruption: a civil servant, an elected official, a public agent, a private person?"
+ },
+ "9111": {
+  "ar": "أين يبلغ عن فعل رشوة في المغرب؟",
+  "dar": "فين نبلغ على فعل رشوة في المغرب؟",
+  "en": "Where do I report an act of corruption in Morocco?"
+ },
+ "9112": {
+  "ar": "كيف يبلغ لدى INPPLC وما هي قنواتها الأربع؟",
+  "dar": "كيفاش نبلغ عند INPPLC وشنو هما القنوات الأربعة ديالها؟",
+  "en": "How do I report to the INPPLC and what are its 4 channels?"
+ },
+ "9113": {
+  "ar": "هل يمكن التبليغ دون ذكر الاسم، وما قيمة التبليغ المجهول؟",
+  "dar": "واش نقدر نبلغ بلا ما نقول الاسم، وشنو قيمة التبليغ المجهول؟",
+  "en": "Can I report anonymously, and what is an anonymous report worth?"
+ },
+ "9114": {
+  "ar": "كيف أكتب تبليغا يؤخذ بجدية؟",
+  "dar": "كيفاش نكتب تبليغ يتاخد بجدية؟",
+  "en": "How do I write a report that will be taken seriously?"
+ },
+ "9115": {
+  "ar": "ما هي الأدلة التي أرفقها بتبليغ عن الرشوة؟",
+  "dar": "شنو هي الأدلة اللي نزيدها مع تبليغ على الرشوة؟",
+  "en": "What evidence should I attach to a corruption report?"
+ },
+ "9116": {
+  "ar": "ماذا يحدث بعد تبليغي لدى INPPLC؟",
+  "dar": "شنو كيوقع من بعد التبليغ ديالي عند INPPLC؟",
+  "en": "What happens after my report to the INPPLC?"
+ },
+ "9117": {
+  "ar": "كيف يبلغ عن منتخب (مستشار جماعي، برلماني)؟",
+  "dar": "كيفاش نبلغ على منتخب (مستشار جماعي، برلماني)؟",
+  "en": "How do I report an elected official (communal councillor, member of parliament)?"
+ },
+ "9118": {
+  "ar": "كيف يبلغ عن قاض؟",
+  "dar": "كيفاش نبلغ على قاضي؟",
+  "en": "How do I report a judge or a magistrate?"
+ },
+ "9119": {
+  "ar": "كيف يبلغ عن شرطي أو موظف في الضرائب أو موظف في الجمارك؟",
+  "dar": "كيفاش نبلغ على بوليسي ولا موظف في الضرائب ولا موظف في الجمارك؟",
+  "en": "How do I report a police officer, a tax officer or a customs officer?"
+ },
+ "9120": {
+  "ar": "كيف يبلغ عن طبيب أو أستاذ يطلب رشوة؟",
+  "dar": "كيفاش نبلغ على طبيب ولا أستاذ كيطلب رشوة؟",
+  "en": "How do I report a doctor or a teacher who asks for a bribe?"
+ },
+ "9121": {
+  "ar": "هل يمكن التبليغ جماعيا، وما مخاطر التبليغ الكاذب؟",
+  "dar": "واش نقدرو نبلغو جماعة، وشنو مخاطر التبليغ الكاذب؟",
+  "en": "Can several people report together, and what are the risks of a false denunciation?"
+ },
+ "9122": {
+  "ar": "هل يحمي المغرب المبلغين عن الفساد؟",
+  "dar": "واش المغرب كيحمي اللي كيبلغو على الفساد؟",
+  "en": "Does Morocco protect whistleblowers?"
+ },
+ "9123": {
+  "ar": "من تحميه المواد 82-4 إلى 82-10 من قانون المسطرة الجنائية؟",
+  "dar": "شكون كتحميه المواد 82-4 حتى 82-10 من قانون المسطرة الجنائية؟",
+  "en": "Who is protected by articles 82-4 to 82-10 of the Code of Criminal Procedure?"
+ },
+ "9124": {
+  "ar": "ما هي الجرائم التي تفتح الحق في حماية المبلغ؟",
+  "dar": "شنو هي الجرائم اللي كتفتح الحق في حماية المبلغ؟",
+  "en": "Which offenses give a whistleblower the right to protection?"
+ },
+ "9125": {
+  "ar": "ما هي تدابير الحماية الملموسة المنصوص عليها في المادة 82-7؟",
+  "dar": "شنو هي تدابير الحماية الملموسة اللي في المادة 82-7؟",
+  "en": "What are the concrete protection measures provided for in article 82-7?"
+ },
+ "9126": {
+  "ar": "كيف تطلب الحماية، ولدى من؟",
+  "dar": "كيفاش نطلب الحماية، وعند من؟",
+  "en": "How do I request protection, and who do I apply to?"
+ },
+ "9127": {
+  "ar": "هل يمكن أن تبقى هويتي سرية عندما أبلغ؟",
+  "dar": "واش تقدر الهوية ديالي تبقى سرية ملي نبلغ؟",
+  "en": "Can my identity remain secret when I report?"
+ },
+ "9128": {
+  "ar": "أنا موظف وأبلغ عن رئيسي: هل أنا محمي؟",
+  "dar": "أنا موظف وكنبلغ على الرئيس ديالي: واش أنا محمي؟",
+  "en": "I am a civil servant and I report my superior: am I protected?"
+ },
+ "9129": {
+  "ar": "ماذا أفعل إذا عوقبت في العمل بعد التبليغ؟",
+  "dar": "شنو ندير إلا تعاقبت في الخدمة من بعد ما بلغت؟",
+  "en": "What should I do if I am punished at work after reporting?"
+ },
+ "9130": {
+  "ar": "هل عائلتي محمية أيضا عندما أبلغ؟",
+  "dar": "واش العائلة ديالي محمية حتى هي ملي نبلغ؟",
+  "en": "Is my family also protected when I report?"
+ },
+ "9131": {
+  "ar": "كم تدوم الحماية، وهل يمكن تغييرها أو سحبها؟",
+  "dar": "شحال كتدوم الحماية، وواش تقدر تتبدل ولا تتسحب؟",
+  "en": "How long does protection last, and can it be changed or withdrawn?"
+ },
+ "9132": {
+  "ar": "ما هي حدود حماية المبلغين ونقاط ضعفها في المغرب؟",
+  "dar": "شنو هي حدود حماية المبلغين والنقائص ديالها في المغرب؟",
+  "en": "What are the limits and weaknesses of protection in Morocco?"
+ },
+ "9133": {
+  "ar": "من يجب عليه التصريح بممتلكاته في المغرب؟",
+  "dar": "شكون خاصو يصرح بالممتلكات ديالو في المغرب؟",
+  "en": "Who must declare their assets in Morocco?"
+ },
+ "9134": {
+  "ar": "ما الذي يصرح به بالضبط في التصريح بالممتلكات؟",
+  "dar": "شنو خاص يتصرح بيه بالضبط في التصريح بالممتلكات؟",
+  "en": "What exactly must be declared in an asset declaration?"
+ },
+ "9135": {
+  "ar": "لدى من وكيف يودع التصريح بالممتلكات؟",
+  "dar": "عند من وكيفاش يتحط التصريح بالممتلكات؟",
+  "en": "With whom and how do I file my asset declaration?"
+ },
+ "9136": {
+  "ar": "متى يجب التصريح بالممتلكات، ومتى يجب تجديد التصريح؟",
+  "dar": "فوقاش خاص التصريح بالممتلكات، وفوقاش خاص يتجدد التصريح؟",
+  "en": "When must assets be declared, and when must the declaration be renewed?"
+ },
+ "9137": {
+  "ar": "ماذا يحدث في حالة عدم التصريح بالممتلكات أو التصريح الكاذب بها؟",
+  "dar": "شنو كيوقع إلا ما تصرحش بالممتلكات ولا كان التصريح كاذب؟",
+  "en": "What happens in the event of failure to declare assets or a false asset declaration?"
+ },
+ "9138": {
+  "ar": "ما العلاقة بين التصريح بالممتلكات والإثراء غير المشروع؟",
+  "dar": "شنو العلاقة بين التصريح بالممتلكات والإثراء غير المشروع؟",
+  "en": "What is the link between asset declaration and illicit enrichment?"
+ },
+ "9139": {
+  "ar": "ما هو تنازع المصالح؟",
+  "dar": "شنو هو تنازع المصالح؟",
+  "en": "What is a conflict of interests?"
+ },
+ "9140": {
+  "ar": "ما هي الأمثلة الملموسة لتنازع المصالح، وماذا يقول القانون عن أخذ مصلحة بصفة غير مشروعة؟",
+  "dar": "شنو هي الأمثلة الملموسة ديال تنازع المصالح، وشنو كيقول القانون على أخذ مصلحة بصفة غير مشروعة؟",
+  "en": "What are concrete examples of conflict of interests, and what does the law say about the illegal taking of an interest?"
+ },
+ "9141": {
+  "ar": "ماذا أفعل عند الاشتباه في تنازع المصالح؟",
+  "dar": "شنو ندير ملي نشك في تنازع المصالح؟",
+  "en": "What should I do when I suspect a conflict of interests?"
+ },
+ "9142": {
+  "ar": "ما دور المجلس الأعلى للحسابات في مراقبة التصريحات بالممتلكات؟",
+  "dar": "شنو دور المجلس الأعلى للحسابات في مراقبة التصريحات بالممتلكات؟",
+  "en": "What is the role of the Court of Accounts in monitoring asset declarations?"
+ },
+ "9143": {
+  "ar": "هل يمكن للمواطن الاطلاع على تصريح بالممتلكات؟",
+  "dar": "واش المواطن يقدر يشوف تصريح بالممتلكات؟",
+  "en": "Can a citizen consult an asset declaration?"
+ },
+ "9144": {
+  "ar": "ما هي الصفقة العمومية، ومن يمكنه إبرامها؟",
+  "dar": "شنو هي الصفقة العمومية، وشكون يقدر يديرها؟",
+  "en": "What is a public procurement contract, and who can award one?"
+ },
+ "9145": {
+  "ar": "كيف تسند الصفقة العمومية، مرحلة بمرحلة؟",
+  "dar": "كيفاش كتسند الصفقة العمومية، مرحلة بمرحلة؟",
+  "en": "How is a public procurement contract awarded, step by step?"
+ },
+ "9146": {
+  "ar": "أين تنشر طلبات العروض، وكيف أجدها؟",
+  "dar": "فين كيتنشرو طلبات العروض، وكيفاش نلقاهم؟",
+  "en": "Where are calls for tenders published, and how do I find them?"
+ },
+ "9147": {
+  "ar": "كيف أطلع على صفقة أسندت من قبل، وأعرف الفائز بها؟",
+  "dar": "كيفاش نشوف صفقة تسندات من قبل، ونعرف شكون ربحها؟",
+  "en": "How do I consult a contract that has already been awarded, and find out who won it?"
+ },
+ "9148": {
+  "ar": "ما هي معايير إسناد الصفقة العمومية؟",
+  "dar": "شنو هي معايير إسناد الصفقة العمومية؟",
+  "en": "What are the award criteria for a public procurement contract?"
+ },
+ "9149": {
+  "ar": "كيف أطعن في إسناد صفقة عمومية، وفي أي آجال؟",
+  "dar": "كيفاش نطعن في إسناد صفقة عمومية، وفي أي آجال؟",
+  "en": "How do I challenge the award of a public procurement contract, and within what time limits?"
+ },
+ "9150": {
+  "ar": "ما هي اللجنة الوطنية للطلبيات العمومية، وكيف ألجأ إليها؟",
+  "dar": "شنو هي اللجنة الوطنية للطلبيات العمومية، وكيفاش نلجأ ليها؟",
+  "en": "What is the National Commission for Public Procurement, and how do I refer a matter to it?"
+ },
+ "9151": {
+  "ar": "كيف يبلغ عن صفقة مزورة أو محاباة؟",
+  "dar": "كيفاش نبلغ على صفقة مزورة ولا محاباة؟",
+  "en": "How do I report a rigged contract or favoritism?"
+ },
+ "9152": {
+  "ar": "ما هي الصفقة بالتراضي، ومتى تسمح المسطرة التفاوضية؟",
+  "dar": "شنو هي الصفقة بالتراضي، وفوقاش كتسمح المسطرة التفاوضية؟",
+  "en": "What is a negotiated contract, and when is the negotiated procedure allowed?"
+ },
+ "9153": {
+  "ar": "ما هي عتبات الصفقات العمومية، وما هو سند الطلب؟",
+  "dar": "شنو هي عتبات الصفقات العمومية، وشنو هو سند الطلب؟",
+  "en": "What are the thresholds for public procurement contracts, and what is a purchase order?"
+ },
+ "9154": {
+  "ar": "كيف تراقب شفافية الجماعات والمؤسسات العمومية، وما دور الخزينة؟",
+  "dar": "كيفاش كتراقب شفافية الجماعات والمؤسسات العمومية، وشنو دور الخزينة؟",
+  "en": "How is the transparency of communes and public establishments monitored, and what is the role of the Treasury?"
+ },
+ "9155": {
+  "ar": "ما هو المجلس الأعلى للحسابات وماذا يراقب؟",
+  "dar": "شنو هو المجلس الأعلى للحسابات وشنو كيراقب؟",
+  "en": "What is the Court of Accounts and what does it monitor?"
+ },
+ "9156": {
+  "ar": "هل يمكنني التبليغ عن تبذير أو اختلاس مال عمومي لدى المجلس الأعلى للحسابات؟",
+  "dar": "واش نقدر نبلغ على تبذير ولا اختلاس مال عمومي عند المجلس الأعلى للحسابات؟",
+  "en": "Can I report waste or embezzlement of public money to the Court of Accounts?"
+ },
+ "9157": {
+  "ar": "أين يمكنني قراءة تقارير المجلس الأعلى للحسابات وماذا تتضمن؟",
+  "dar": "فين نقدر نقرا تقارير المجلس الأعلى للحسابات وشنو فيها؟",
+  "en": "Where can I read the reports of the Court of Accounts and what do they contain?"
+ },
+ "9158": {
+  "ar": "من يراقب حسابات جماعتي؟",
+  "dar": "شكون كيراقب حسابات الجماعة ديالي؟",
+  "en": "Who monitors the accounts of my commune?"
+ },
+ "9159": {
+  "ar": "هل يراقب المجلس الأعلى للحسابات المؤسسات والمقاولات العمومية؟",
+  "dar": "واش المجلس الأعلى للحسابات كيراقب المؤسسات والشركات العمومية؟",
+  "en": "Does the Court of Accounts monitor public establishments and public companies?"
+ },
+ "9160": {
+  "ar": "ماذا يحدث بعد تقرير المجلس الأعلى للحسابات: متابعات، استرجاع الأموال؟",
+  "dar": "شنو كيوقع من بعد تقرير المجلس الأعلى للحسابات: متابعات، ترجيع الفلوس؟",
+  "en": "What happens after a Court of Accounts report: prosecutions, repayments?"
+ },
+ "9161": {
+  "ar": "ما الفرق بين المجلس الأعلى للحسابات وINPPLC والمفتشية العامة للمالية؟",
+  "dar": "شنو الفرق بين المجلس الأعلى للحسابات وINPPLC والمفتشية العامة للمالية؟",
+  "en": "What is the difference between the Court of Accounts, the INPPLC and the General Inspectorate of Finance?"
+ },
+ "9162": {
+  "ar": "ماذا تفعل المجالس الجهوية للحسابات؟",
+  "dar": "شنو كيديرو المجالس الجهوية للحسابات؟",
+  "en": "What do the regional courts of accounts do?"
+ },
+ "9163": {
+  "ar": "هل يتحقق المجلس الأعلى للحسابات من ميزانية الدولة وقانون المالية؟",
+  "dar": "واش المجلس الأعلى للحسابات كيتحقق من ميزانية الدولة وقانون المالية؟",
+  "en": "Does the Court of Accounts check the state budget and the finance law?"
+ },
+ "9164": {
+  "ar": "هل يمكن للمجلس الأعلى للحسابات مراقبة جمعية تتلقى مالا عموميا؟",
+  "dar": "واش المجلس الأعلى للحسابات يقدر يراقب جمعية كتاخد مال عمومي؟",
+  "en": "Can the Court of Accounts monitor an association that receives public money?"
+ },
+ "9165": {
+  "ar": "هل يساعد المجلس الأعلى للحسابات البرلمان والحكومة؟",
+  "dar": "واش المجلس الأعلى للحسابات كيعاون البرلمان والحكومة؟",
+  "en": "Does the Court of Accounts assist Parliament and the Government?"
+ },
+ "9166": {
+  "ar": "من أين يأتي مال الأحزاب السياسية؟",
+  "dar": "منين كيجي مال الأحزاب السياسية؟",
+  "en": "Where does political parties' money come from?"
+ },
+ "9167": {
+  "ar": "من يراقب حسابات الأحزاب السياسية؟",
+  "dar": "شكون كيراقب حسابات الأحزاب السياسية؟",
+  "en": "Who monitors the accounts of political parties?"
+ },
+ "9168": {
+  "ar": "ماذا يحدث إذا اختلس حزب الدعم العمومي؟",
+  "dar": "شنو كيوقع إلا حزب اختلس الدعم العمومي؟",
+  "en": "What happens if a party embezzles public support?"
+ },
+ "9169": {
+  "ar": "ما هي الشروط لكي تتلقى جمعية دعما عموميا؟",
+  "dar": "شنو هي الشروط باش جمعية تاخد دعم عمومي؟",
+  "en": "What conditions must an association meet to receive a public grant?"
+ },
+ "9170": {
+  "ar": "ماذا يجب على جمعية تتلقى دعما أن تفعل لتقديم الحساب؟",
+  "dar": "شنو خاص جمعية كتاخد دعم تدير باش تقدم الحساب؟",
+  "en": "What must an association that receives a grant do to account for it?"
+ },
+ "9171": {
+  "ar": "كيف أعرف أن جمعية شفافة: جموع عامة، حسابات، تقارير؟",
+  "dar": "كيفاش نعرف جمعية شفافة: جموع عامة، حسابات، تقارير؟",
+  "en": "How do I know if an association is transparent: general meetings, accounts, reports?"
+ },
+ "9172": {
+  "ar": "هل يمكن لجمعية تلقي مال من الخارج؟",
+  "dar": "واش جمعية تقدر تاخد مال من الخارج؟",
+  "en": "Can an association receive money from abroad?"
+ },
+ "9173": {
+  "ar": "ماذا أفعل إذا اختلست جمعية دعما؟",
+  "dar": "شنو ندير إلا جمعية اختلست دعم؟",
+  "en": "What should I do if an association embezzles a grant?"
+ },
+ "9174": {
+  "ar": "ما هي المؤسسة وكيف تراقب؟",
+  "dar": "شنو هي المؤسسة وكيفاش كتراقب؟",
+  "en": "What is a foundation and how is it monitored?"
+ },
+ "9175": {
+  "ar": "أريد تقديم تبرع أو رعاية: كيف أتحقق من أن المال يستعمل جيدا؟",
+  "dar": "بغيت ندير تبرع ولا رعاية: كيفاش نتأكد أن المال كيستعمل مزيان؟",
+  "en": "I want to make a donation or act as a patron: how do I check that the money is well used?"
+ },
+ "9176": {
+  "ar": "من يراقب مال الحملات الانتخابية؟",
+  "dar": "شكون كيراقب مال الحملات الانتخابية؟",
+  "en": "Who monitors election campaign money?"
+ },
+ "9177": {
+  "ar": "أريد التنديد علنا برشوة على مواقع التواصل الاجتماعي: ماذا يمكنني قوله دون خطر؟",
+  "dar": "بغيت نفضح رشوة علنا في مواقع التواصل الاجتماعي: شنو نقدر نقول بلا خطر؟",
+  "en": "I want to publicly denounce corruption on social media: what can I say without risk?"
+ },
+ "9178": {
+  "ar": "القذف أو الوشاية الكاذبة: أين الحد الفاصل؟",
+  "dar": "القذف ولا الوشاية الكاذبة: فين الحد الفاصل؟",
+  "en": "Defamation or false denunciation: where is the line?"
+ },
+ "9179": {
+  "ar": "ماذا يمكنني نشره دون خطر وماذا يعرضني لشكاية؟",
+  "dar": "شنو نقدر ننشر بلا خطر وشنو كيعرضني لشكاية؟",
+  "en": "What can I publish without risk and what exposes me to a complaint?"
+ },
+ "9180": {
+  "ar": "تصوير موظف أو منتخب في مكان عمومي: هل لي الحق؟",
+  "dar": "تصوير موظف ولا منتخب في بلاصة عمومية: واش عندي الحق؟",
+  "en": "Filming a public official or an elected official in public: do I have the right?"
+ },
+ "9181": {
+  "ar": "التبليغ عن الرشوة لدى وسيلة إعلام: كيف أفعل وماذا أحمي؟",
+  "dar": "التبليغ على الرشوة عند وسيلة إعلام: كيفاش ندير وشنو نحمي؟",
+  "en": "Reporting corruption to a media outlet: how do I do it and what should I protect?"
+ },
+ "9182": {
+  "ar": "كيف يحمي صحافي مصادره، وأنا كمصدر؟",
+  "dar": "كيفاش صحافي كيحمي المصادر ديالو، وأنا كمصدر؟",
+  "en": "How does a journalist protect their sources, and me as a source?"
+ },
+ "9183": {
+  "ar": "نشرت وسيلة إعلام معلومة كاذبة عني: هل لي حق الرد؟",
+  "dar": "وسيلة إعلام نشرت معلومة كاذبة عليا: واش عندي حق الرد؟",
+  "en": "A media outlet published false information about me: do I have a right of reply?"
+ },
+ "9184": {
+  "ar": "ماذا يمكن أن تفعل HACA وماذا لا يمكنها فعله؟",
+  "dar": "شنو تقدر تدير HACA وشنو ما تقدرش تدير؟",
+  "en": "What can the HACA do and what can it not do?"
+ },
+ "9185": {
+  "ar": "حرية التعبير: ماذا يضمن الفصلان 25 و28 من الدستور؟",
+  "dar": "حرية التعبير: شنو كيضمنو الفصلين 25 و28 من الدستور؟",
+  "en": "Freedom of expression: what do articles 25 and 28 of the Constitution guarantee?"
+ },
+ "9186": {
+  "ar": "ما هي حدود حرية التعبير؟",
+  "dar": "شنو هي حدود حرية التعبير؟",
+  "en": "What are the limits of freedom of expression?"
+ },
+ "9187": {
+  "ar": "نشر فيديو أو تسجيل لفعل رشوة: ما هي الاحتياطات؟",
+  "dar": "نشر فيديو ولا تسجيل ديال فعل رشوة: شنو هي الاحتياطات؟",
+  "en": "Publishing a video or recording of an act of corruption: what precautions should I take?"
+ },
+ "9188": {
+  "ar": "الرشوة في المستشفى: يطلب مني الدفع مقابل موعد أو علاج، ماذا أفعل؟",
+  "dar": "الرشوة في السبيطار: كيطلبو مني نخلص على موعد ولا علاج، شنو ندير؟",
+  "en": "Corruption in hospital: I am asked to pay for an appointment or treatment, what should I do?"
+ },
+ "9189": {
+  "ar": "الرشوة في التعليم: تسجيل، شهادة أو مباراة، ماذا أفعل؟",
+  "dar": "الرشوة في التعليم: تسجيل، شهادة ولا مباراة، شنو ندير؟",
+  "en": "Corruption in education: enrolment, a diploma or a competitive exam, what should I do?"
+ },
+ "9190": {
+  "ar": "رشوة لكاتب ضبط أو خبير أو مفوض قضائي: ماذا أفعل؟",
+  "dar": "رشوة لكاتب ضبط ولا خبير ولا مفوض قضائي: شنو ندير؟",
+  "en": "A bribe to a court clerk, an expert or a bailiff: what should I do?"
+ },
+ "9191": {
+  "ar": "الرشوة في الشرطة أو الدرك: أين أبلغ؟",
+  "dar": "الرشوة في البوليس ولا الدرك: فين نبلغ؟",
+  "en": "Corruption in the police or the gendarmerie: where do I report it?"
+ },
+ "9192": {
+  "ar": "الرشوة في الخارج أو رشوة دفعت خارج المغرب: هل يطبق القانون المغربي؟",
+  "dar": "الرشوة في الخارج ولا رشوة تعطات خارج المغرب: واش القانون المغربي كيتطبق؟",
+  "en": "Corruption abroad or a bribe paid outside Morocco: does Moroccan law apply?"
+ },
+ "9193": {
+  "ar": "ما هي الاتفاقيات الدولية لمكافحة الرشوة التي صادق عليها المغرب؟",
+  "dar": "شنو هي الاتفاقيات الدولية لمحاربة الرشوة اللي صادق عليها المغرب؟",
+  "en": "Which international anti-corruption conventions has Morocco ratified?"
+ },
+ "9194": {
+  "ar": "أنا شاهد على رشوة: ما هي الحماية، وما هي حدودها؟",
+  "dar": "أنا شاهد على رشوة: شنو هي الحماية، وشنو هي الحدود ديالها؟",
+  "en": "I am a witness to corruption: what protection is there, and what are its limits?"
+ },
+ "9195": {
+  "ar": "شراء الأصوات في الانتخابات: ما هي المخاطر وكيف يبلغ؟",
+  "dar": "شراء الأصوات في الانتخابات: شنو هي المخاطر وكيفاش نبلغ؟",
+  "en": "Vote buying in elections: what are the risks and how do I report it?"
+ },
+ "9196": {
+  "ar": "أتهم بالرشوة ظلما: كيف أدافع عن نفسي؟",
+  "dar": "كيتهموني بالرشوة ظلما: كيفاش ندافع على راسي؟",
+  "en": "I am wrongly accused of corruption: how do I defend myself?"
+ },
+ "9197": {
+  "ar": "أنا ضحية رشوة، هل يمكن تعويضي؟",
+  "dar": "أنا ضحية رشوة، واش نقدر نتعوض؟",
+  "en": "As a victim of corruption, can I be compensated?"
+ },
+ "9198": {
+  "ar": "مبلغ أجنبي أو مغربي مقيم بالخارج MRE: هل يمكنني التبليغ من الخارج؟",
+  "dar": "مبلغ أجنبي ولا مغربي مقيم بالخارج MRE: واش نقدر نبلغ من الخارج؟",
+  "en": "Foreign whistleblower or Moroccan living abroad (MRE): can I report from abroad?"
+ },
+ "9199": {
+  "ar": "هل يلزم قانون عام لحماية المبلغين، أم تكفي الحماية المجزأة؟",
+  "dar": "واش خاص قانون عام لحماية المبلغين، ولا الحماية المجزأة كافية؟",
+  "en": "Is a general whistleblower law needed, or is fragmented protection enough?"
+ },
+ "9200": {
+  "ar": "سرية هوية المبلغ في مقابل حقوق الدفاع: إلى أي حد تحمى الهوية؟",
+  "dar": "سرية هوية المبلغ مقابل حقوق الدفاع: حتى لأي حد تحمى الهوية؟",
+  "en": "Whistleblower anonymity versus the rights of the defense: how far should identity be protected?"
+ },
+ "9201": {
+  "ar": "الحق في الحصول على المعلومات: شفافية كاملة أم أسرار مشروعة؟",
+  "dar": "الحق في الحصول على المعلومات: شفافية كاملة ولا أسرار مشروعة؟",
+  "en": "Access to information: total transparency or legitimate secrets?"
+ },
+ "9202": {
+  "ar": "التصريح بالممتلكات: مراقبة حقيقية أم إجراء شكلي؟",
+  "dar": "التصريح بالممتلكات: مراقبة حقيقية ولا إجراء شكلي؟",
+  "en": "Asset declaration: real monitoring or a formality?"
+ },
+ "9203": {
+  "ar": "الرشوة: العقاب أم الوقاية؟",
+  "dar": "الرشوة: العقاب ولا الوقاية؟",
+  "en": "Corruption: punish or prevent?"
+ },
+ "9204": {
+  "ar": "الصفقات العمومية: منافسة مفتوحة أم حماية المقاولات المحلية الصغيرة؟",
+  "dar": "الصفقات العمومية: منافسة مفتوحة ولا حماية الشركات المحلية الصغيرة؟",
+  "en": "Public procurement: open competition or protection of small local companies?"
+ },
+ "9205": {
+  "ar": "هل يساعد التنديد العلني على مواقع التواصل الاجتماعي العدالة أم يعيقها؟",
+  "dar": "واش التنديد العلني في مواقع التواصل الاجتماعي كيعاون العدالة ولا كيعيقها؟",
+  "en": "Does public denunciation on social media help justice or hinder it?"
+ },
+ "9206": {
+  "ar": "المجلس الأعلى للحسابات: قاض أم مستشار؟ ما هو الأثر الحقيقي لتقاريره؟",
+  "dar": "المجلس الأعلى للحسابات: قاضي ولا مستشار؟ شنو هو الأثر الحقيقي ديال التقارير ديالو؟",
+  "en": "Court of Accounts: judge or adviser? What is the real impact of its reports?"
+ }
+}

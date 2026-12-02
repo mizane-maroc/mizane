@@ -1,0 +1,71 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Bourse avocats | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Bourse aux Jurisprudences et Tactiques</p><h1>Avocats seulement</h1><p>Publier coûte 5 crédits. Répondre est gratuit. Jamais de mise en avant payante.</p><div class="meta-row"><span class="meta-badge">{{ notes|length }} note(s) publiée(s)</span><span class="meta-badge">Crédits inclus 10, 30 ou 100</span><span class="meta-badge">Pack 50 crédits : 99 DH TTC</span></div>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+<section class="content-card">
+<h2>Gouvernance qualité</h2>
+<ul>
+{% for regle in regles_gouvernance %}
+<li>{{ regle }}</li>
+{% endfor %}
+</ul>
+<p>{{ disclaimer_bourse }}</p>
+</section>
+<section class="content-card">
+<h2>Publier une note</h2>
+{% if peut_publier %}
+<form method="post">
+{% csrf_token %}
+<label>Titre <input name="titre" maxlength="200"></label>
+<label>Juridiction <input name="juridiction" maxlength="150"></label>
+<label>Domaine <select name="domaine_id"><option value="">Aucun domaine précis</option>{% for domaine in domaines %}<option value="{{ domaine.pk }}">{{ domaine.nom }}</option>{% endfor %}</select></label>
+<label>Contenu <textarea name="contenu" rows="6"></textarea></label>
+<button type="submit">Publier, coût 5 crédits</button>
+</form>
+{% elif user.is_authenticated %}
+<p>La publication est réservée aux avocats dont le justificatif du barreau est vérifié. Ton compte n'est pas encore vérifié.</p>
+{% else %}
+<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'communaute:page_bourse' %}">Connecte-toi avec un compte avocat vérifié pour publier</a></p>
+{% endif %}
+</section>
+{% if notes %}
+<div class="role-grid">
+{% for note in notes %}
+<article class="role-card">
+<strong>{{ note.titre }}</strong>
+<span>{{ note.avocat.nom_complet }} (Barreau de {{ note.avocat.barreau }})</span>
+<span>{{ note.juridiction }}</span>
+<span>Publiée le {{ note.date_publication|date:"d/m/Y" }}. Mise à jour le {{ note.date_mise_a_jour_contenu|default:note.modifie_le|date:"d/m/Y" }}.</span>
+<span>Relecture : {{ note.get_statut_relecture_display }}</span>
+<span>{{ note.contenu|truncatechars:180 }}</span>
+<span>{{ disclaimer_bourse }}</span>
+<b>Note publiée</b>
+{% if peut_publier %}
+<form method="post">
+{% csrf_token %}
+<input type="hidden" name="action" value="signaler">
+<input type="hidden" name="note_id" value="{{ note.pk }}">
+<label>Motif <select name="motif">{% for code, libelle in motifs_signalement %}<option value="{{ code }}">{{ libelle }}</option>{% endfor %}</select></label>
+<label>Détail <input name="detail" maxlength="255"></label>
+<button type="submit">Signaler</button>
+</form>
+{% endif %}
+{% if avocat_connecte and note.avocat_id == avocat_connecte.pk %}
+<form method="post">
+{% csrf_token %}
+<input type="hidden" name="action" value="corriger">
+<input type="hidden" name="note_id" value="{{ note.pk }}">
+<label>Titre corrigé <input name="titre" value="{{ note.titre }}" maxlength="200"></label>
+<label>Contenu corrigé <textarea name="contenu" rows="4">{{ note.contenu }}</textarea></label>
+<button type="submit">Corriger ma note</button>
+</form>
+{% endif %}
+</article>
+{% endfor %}
+</div>
+{% elif peut_publier %}
+<section class="content-card"><h2>Aucune note publiée</h2><p>Les notes restent en brouillon avant publication par un avocat.</p><p><a href="{% url 'dossiers:page_cockpit_avocat_f3' %}">Ouvrir le cockpit avocat</a></p></section>
+{% else %}
+<section class="content-card"><h2>Espace privé avocats vérifiés</h2><p>Les notes de la Bourse sont visibles seulement par les avocats partenaires vérifiés.</p></section>
+{% endif %}
+{% endblock %}

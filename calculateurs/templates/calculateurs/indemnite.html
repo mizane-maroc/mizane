@@ -1,0 +1,71 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Simulateur d'indemnite de licenciement - Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Simulateur d'indemnite de licenciement</h1></section>
+<p>{{ avertissement }}</p>
+<p><a href="{% url 'index' %}">Retour aux calculateurs</a></p>
+<form method="post">
+{% csrf_token %}
+{{ formulaire.as_p }}
+<button type="submit">Calculer</button>
+</form>
+{% if resultat %}
+<h2>Resultat</h2>
+{% if not resultat.applicable %}
+<p>{{ resultat.message }}</p>
+{% else %}
+<h3>Detail par tranche (Code du travail, art. 53)</h3>
+<table>
+<tr><th>Tranche</th><th>Annees</th><th>Heures par an</th><th>Heures</th></tr>
+{% for tranche in resultat.tranches %}
+<tr><td>{{ tranche.annees }}</td><td>{{ tranche.nombre_annees }}</td><td>{{ tranche.heures_par_an }}</td><td>{{ tranche.heures }}</td></tr>
+{% endfor %}
+</table>
+<p>Total des heures : {{ resultat.total_heures }} heures</p>
+<p>Salaire horaire : {{ resultat.salaire_horaire_texte }} ({{ resultat.formule_salaire_horaire }})</p>
+{% if resultat.explication_zero %}
+<p><strong>{{ resultat.explication_zero }}</strong></p>
+{% endif %}
+<p>Indemnite de licenciement : {{ resultat.montant_indemnite_texte }}</p>
+{% if resultat.majoration %}
+<p>Majoration ({{ resultat.majoration.reference }}) : {{ resultat.majoration.montant_texte }}. {{ resultat.majoration.explication }}</p>
+<p>Total de l'indemnite : {{ resultat.total_indemnite_texte }}</p>
+{% endif %}
+{% if resultat.dommages_interets %}
+<h3>Dommages-interets ({{ resultat.dommages_interets.reference }})</h3>
+<p>{{ resultat.dommages_interets.mois }} mois de salaire : {{ resultat.dommages_interets.montant_texte }}{% if resultat.dommages_interets.plafonne %} (plafond de 36 mois atteint){% endif %}</p>
+{% if resultat.dommages_interets.avertissement %}
+<p>{{ resultat.dommages_interets.avertissement }}</p>
+{% endif %}
+{% if resultat.dommages_interets.explication %}
+<p>{{ resultat.dommages_interets.explication }}</p>
+{% endif %}
+{% endif %}
+{% if resultat.preavis %}
+<h3>Preavis ({{ resultat.preavis.reference }})</h3>
+<p>Duree : {{ resultat.preavis.duree_texte }}. Montant : {{ resultat.preavis.montant_texte }}</p>
+{% if resultat.preavis.note %}
+<p>{{ resultat.preavis.note }}</p>
+{% endif %}
+{% if resultat.preavis.explication %}
+<p>{{ resultat.preavis.explication }}</p>
+{% endif %}
+{% endif %}
+{% endif %}
+<h3>References</h3>
+<ul>
+{% for reference in resultat.references %}
+<li>{{ reference }}</li>
+{% endfor %}
+</ul>
+<h3>Avertissements</h3>
+<ul>
+{% for avertissement in resultat.avertissements %}
+<li>{{ avertissement }}</li>
+{% endfor %}
+</ul>
+{% if enregistre %}
+<p>Calcul enregistre dans ton historique.</p>
+{% endif %}
+{% endif %}
+{% endblock %}

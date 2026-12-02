@@ -1,0 +1,592 @@
+{
+ "919": {
+  "ar": "ما هي مدونة الطيران المدني وماذا تشمل؟",
+  "dar": "شنو هي مدونة الطيران المدني وشنو كتشمل؟",
+  "en": "What is the Civil Aviation Code and what does it cover?"
+ },
+ "920": {
+  "ar": "من هي «السلطة المكلفة بالطيران المدني» وما هي مهامها؟",
+  "dar": "شكون هي «السلطة المكلفة بالطيران المدني» وشنو كتدير؟",
+  "en": "Who is the \"authority in charge of civil aviation\" and what does it do?"
+ },
+ "921": {
+  "ar": "ما هي مهام ONDA وما الفرق بينها وبين DAC؟",
+  "dar": "شنو كيدير ONDA وشنو الفرق بينو وبين DAC؟",
+  "en": "What does ONDA do and how does it differ from the DAC?"
+ },
+ "922": {
+  "ar": "ما هي الاتفاقيات الدولية التي تنطبق على الطيران المغربي؟",
+  "dar": "شنو هي الاتفاقيات الدولية اللي كتطبق على الطيران المغربي؟",
+  "en": "Which international conventions apply to Moroccan aviation?"
+ },
+ "923": {
+  "ar": "هل ينطبق القانون 40-13 على الطائرات العسكرية وطائرات الدولة؟",
+  "dar": "واش القانون 40-13 كيتطبق على الطيارات العسكرية وطيارات الدولة؟",
+  "en": "Does Law 40-13 apply to military aircraft and State aircraft?"
+ },
+ "924": {
+  "ar": "ما المقصود بالمركبة الهوائية في مفهوم القانون، وهل تعد الطائرة المسيرة مركبة هوائية؟",
+  "dar": "شنو هي المركبة الهوائية فالقانون، وواش الدرون كيتعتبر مركبة هوائية؟",
+  "en": "What is an aircraft within the meaning of the law, and is a drone an aircraft?"
+ },
+ "925": {
+  "ar": "ماذا يقول القانون بشأن البيئة والضجيج حول المطارات؟",
+  "dar": "شنو كيقول القانون على البيئة والصداع حدا المطارات؟",
+  "en": "What does the law say about the environment and noise around airports?"
+ },
+ "926": {
+  "ar": "ماذا يحدث إذا حلقت طائرة فوق منزلي أو أرضي؟",
+  "dar": "شنو غادي يوقع إلا طارت طيارة فوق داري ولا الأرض ديالي؟",
+  "en": "What happens if an aircraft flies over my house or my land?"
+ },
+ "927": {
+  "ar": "هل يمكن لطائرة أن تهبط أو تقلع في مكان آخر غير المطار؟",
+  "dar": "واش الطيارة تقدر تهبط ولا تقلع من بلاصة أخرى ماشي مطار؟",
+  "en": "Can an aircraft land or take off somewhere other than an airport?"
+ },
+ "928": {
+  "ar": "ماذا أفعل إذا أردت البناء قرب مطار؟",
+  "dar": "شنو خاصني ندير إلا بغيت نبني حدا مطار؟",
+  "en": "What should I do if I want to build near an airport?"
+ },
+ "929": {
+  "ar": "هل ما زال المرسوم القديم لسنة 1962 المتعلق بالملاحة الجوية ساري المفعول؟",
+  "dar": "واش المرسوم القديم ديال 1962 على الملاحة الجوية مازال كيتطبق؟",
+  "en": "Does the old 1962 decree on air navigation still apply?"
+ },
+ "930": {
+  "ar": "كيف يتم تسجيل طائرة في المغرب؟",
+  "dar": "كيفاش كتسجل طيارة فالمغرب؟",
+  "en": "How do you register an aircraft in Morocco?"
+ },
+ "931": {
+  "ar": "ماذا يتضمن سجل تسجيل الطائرات وهل يمكن الاطلاع عليه؟",
+  "dar": "شنو فيه سجل تسجيل الطيارات وواش يمكن نشوفوه؟",
+  "en": "What does the aircraft register contain and can it be consulted?"
+ },
+ "932": {
+  "ar": "ما قيمة التسجيل في السجل بالنسبة لملكية الطائرة؟",
+  "dar": "شنو هي القيمة ديال التسجيل فالسجل بالنسبة لملكية الطيارة؟",
+  "en": "What is the legal value of registration in the register for aircraft ownership?"
+ },
+ "933": {
+  "ar": "كيف يتم بيع طائرة أو شراؤها؟",
+  "dar": "كيفاش كتباع ولا كتشري طيارة؟",
+  "en": "How do you sell or buy an aircraft?"
+ },
+ "934": {
+  "ar": "ما هي الديون المضمونة بامتياز على الطائرة؟",
+  "dar": "شنو هي الديون اللي مضمونة بامتياز على الطيارة؟",
+  "en": "Which debts are secured by a privilege over the aircraft?"
+ },
+ "935": {
+  "ar": "كيف يتم رهن طائرة؟",
+  "dar": "كيفاش كيترهن الطيارة؟",
+  "en": "How do you mortgage an aircraft?"
+ },
+ "936": {
+  "ar": "هل يمكن حجز طائرة في المغرب؟",
+  "dar": "واش يمكن يتحجز على طيارة فالمغرب؟",
+  "en": "Can an aircraft be seized in Morocco?"
+ },
+ "937": {
+  "ar": "كيف تتم عملية البيع الجبري لطائرة محجوزة؟",
+  "dar": "كيفاش كيوقع البيع الجبري ديال طيارة محجوزة؟",
+  "en": "How does the forced sale of a seized aircraft take place?"
+ },
+ "938": {
+  "ar": "ماذا يحدث إذا بيعت الطائرة وهي مرهونة؟",
+  "dar": "شنو غادي يوقع إلا تباعت الطيارة وهي مرهونة؟",
+  "en": "What happens if the aircraft is sold while it is mortgaged?"
+ },
+ "939": {
+  "ar": "هل يمكن التشطيب على طائرة من السجل المغربي؟",
+  "dar": "واش يمكن يتشطب على طيارة من السجل المغربي؟",
+  "en": "Can an aircraft be struck off the Moroccan register?"
+ },
+ "940": {
+  "ar": "ما هي العلامات التي يجب أن تحملها الطائرة؟",
+  "dar": "شنو هي العلامات اللي خاص الطيارة تحملها؟",
+  "en": "What markings must an aircraft bear?"
+ },
+ "941": {
+  "ar": "ما هي الوثائق التي يجب أن تكون على متن طائرة أثناء الطيران؟",
+  "dar": "شنو هي الوثائق اللي خاصها تكون فالطيارة وهي طايرة؟",
+  "en": "Which documents must be on board an aircraft in flight?"
+ },
+ "942": {
+  "ar": "ما هي الشروط اللازمة لكي تتمكن طائرة من الطيران في المغرب؟",
+  "dar": "شنو هي الشروط باش الطيارة تقدر تطير فالمغرب؟",
+  "en": "What are the conditions for an aircraft to be allowed to fly in Morocco?"
+ },
+ "943": {
+  "ar": "ما هي شهادة الصلاحية للملاحة وكيف يتم الحصول عليها؟",
+  "dar": "شنو هي شهادة الصلاحية للملاحة وكيفاش كناخدوها؟",
+  "en": "What is the certificate of airworthiness and how do you obtain it?"
+ },
+ "944": {
+  "ar": "من يمكنه تصميم طائرة أو صنعها أو صيانتها في المغرب؟",
+  "dar": "شكون يقدر يصمم ولا يصنع ولا يصاين طيارة فالمغرب؟",
+  "en": "Who may design, manufacture or maintain an aircraft in Morocco?"
+ },
+ "945": {
+  "ar": "كيف تراقب السلطة سلامة الطائرات؟",
+  "dar": "كيفاش كتراقب السلطة سلامة الطيارات؟",
+  "en": "How does the authority monitor aircraft safety?"
+ },
+ "946": {
+  "ar": "هل يمكن لطائرة أجنبية أن تطير في المغرب ولطائرة مغربية أن تطير في الخارج؟",
+  "dar": "واش الطيارة الأجنبية تقدر تطير فالمغرب والطيارة المغربية تطير فالخارج؟",
+  "en": "Can a foreign aircraft fly in Morocco and a Moroccan aircraft fly abroad?"
+ },
+ "947": {
+  "ar": "ماذا يحدث إذا تضررت طائرتي ولم تعد قادرة على الطيران؟",
+  "dar": "شنو غادي يوقع إلا تضررات الطيارة ديالي وما بقاتش تقدر تطير؟",
+  "en": "What happens if my aircraft is damaged and can no longer fly?"
+ },
+ "948": {
+  "ar": "هل يشمل الرهن قطع غيار الطائرة؟",
+  "dar": "واش الرهن كيشمل قطع الغيار ديال الطيارة؟",
+  "en": "Are aircraft spare parts covered by the mortgage?"
+ },
+ "949": {
+  "ar": "هل يمكن رهن طائرة في طور البناء؟",
+  "dar": "واش الطيارة اللي مازال كتصنع يمكن ترهن؟",
+  "en": "Can an aircraft under construction be mortgaged?"
+ },
+ "950": {
+  "ar": "ماذا أفعل إذا رفضت السلطة منحي الاعتماد أو سحبته مني؟",
+  "dar": "شنو ندير إلا السلطة رفضات تعطيني الاعتماد ولا حيداتو ليا؟",
+  "en": "What can I do if the authority refuses or withdraws my approval?"
+ },
+ "951": {
+  "ar": "هل المراقبات التي تقوم بها السلطة مؤدى عنها؟",
+  "dar": "واش المراقبات ديال السلطة كنخلصو عليها؟",
+  "en": "Are the authority's inspections subject to a fee?"
+ },
+ "952": {
+  "ar": "من يمكنه إحداث مطار في المغرب؟",
+  "dar": "شكون يقدر يصاوب مطار فالمغرب؟",
+  "en": "Who may create an airport in Morocco?"
+ },
+ "953": {
+  "ar": "كيف يتم الحصول على ترخيص إحداث مطار أو توسيعه؟",
+  "dar": "كيفاش كناخدو الترخيص باش نصاوبو مطار ولا نكبروه؟",
+  "en": "How do you obtain authorisation to create or expand an airport?"
+ },
+ "954": {
+  "ar": "ما هو امتياز استغلال مطار وكم تدوم مدته؟",
+  "dar": "شنو هو امتياز استغلال مطار وشحال كيدوم؟",
+  "en": "What is an airport concession and how long does it last?"
+ },
+ "955": {
+  "ar": "متى يمكن فتح مطار أو إغلاقه في وجه حركة الطيران؟",
+  "dar": "فوقاش يقدر المطار يتحل ولا يتسد قدام حركة الطيران؟",
+  "en": "When may an airport be opened or closed to air traffic?"
+ },
+ "956": {
+  "ar": "من يقدم خدمات المساعدة الأرضية (المناولة) في المطار؟",
+  "dar": "شكون كيقدم خدمات المساعدة الأرضية (المناولة) فالمطار؟",
+  "en": "Who provides ground handling services at an airport?"
+ },
+ "957": {
+  "ar": "كيف يتم تنظيم تزويد الطائرات بالوقود؟",
+  "dar": "كيفاش منظم التزويد ديال الطيارات بالوقود؟",
+  "en": "How is aircraft refuelling organised?"
+ },
+ "958": {
+  "ar": "ما هي التزامات السلامة الواقعة على مستغل المطار؟",
+  "dar": "شنو هي التزامات السلامة اللي على مستغل المطار؟",
+  "en": "What are the safety obligations of an airport operator?"
+ },
+ "959": {
+  "ar": "ما هو مخطط ارتفاقات الملاحة الجوية وكيف يتم اعتماده؟",
+  "dar": "شنو هو مخطط ارتفاقات الملاحة الجوية وكيفاش كيتصادق عليه؟",
+  "en": "What is the air navigation easement plan and how is it adopted?"
+ },
+ "960": {
+  "ar": "من يؤدي التعويض عن ارتفاقات الملاحة الجوية؟",
+  "dar": "شكون كيخلص التعويض على ارتفاقات الملاحة الجوية؟",
+  "en": "Who pays compensation for air navigation easements?"
+ },
+ "961": {
+  "ar": "هل يمكن منع منشأة تقع خارج منطقة الارتفاقات؟",
+  "dar": "واش يمكن يتمنع شي بناء خارج منطقة الارتفاقات؟",
+  "en": "Can an installation outside an easement zone be prohibited?"
+ },
+ "962": {
+  "ar": "هل يمكن لمطار أن يحتل الملك العمومي؟",
+  "dar": "واش المطار يقدر يحتل الملك العمومي؟",
+  "en": "Can an airport occupy public property?"
+ },
+ "963": {
+  "ar": "ما هي القواعد التي يجب أن تحترمها طائرة أثناء تحليقها فوق المغرب؟",
+  "dar": "شنو هي القواعد اللي خاص الطيارة تحترمها وهي طايرة فوق المغرب؟",
+  "en": "What rules must an aircraft comply with when flying over Morocco?"
+ },
+ "964": {
+  "ar": "ما هي المنطقة المحظورة أو المنظمة أو الخطرة؟",
+  "dar": "شنو هي المنطقة المحظورة ولا المنظمة ولا الخطرة؟",
+  "en": "What is a prohibited, restricted or danger area?"
+ },
+ "965": {
+  "ar": "هل يجب على طائرة عابرة فوق المغرب أن تتبع مسارا مفروضا؟",
+  "dar": "واش الطيارة اللي غير دايزة فوق المغرب خاصها تبع طريق مفروض عليها؟",
+  "en": "Must an aircraft in transit over Morocco follow a prescribed route?"
+ },
+ "966": {
+  "ar": "هل يمكن الطيران بسرعة تفوق سرعة الصوت أو نقل مواد خطرة؟",
+  "dar": "واش يمكن نطيرو بسرعة كبر من الصوت ولا نهزو مواد خطرة؟",
+  "en": "Can you fly faster than the speed of sound or carry dangerous goods?"
+ },
+ "967": {
+  "ar": "ما هي خدمات الملاحة الجوية ومن يقدمها؟",
+  "dar": "شنو هي خدمات الملاحة الجوية وشكون كيقدمها؟",
+  "en": "What are air navigation services and who provides them?"
+ },
+ "968": {
+  "ar": "ماذا يحدث في حالة الاستغاثة والبحث والإنقاذ؟",
+  "dar": "شنو كيوقع فحالة الاستغاثة والبحث والإنقاذ؟",
+  "en": "What happens in the event of distress, search and rescue?"
+ },
+ "969": {
+  "ar": "متى تعتبر طائرة مفقودة في حكم الضائعة؟",
+  "dar": "فوقاش الطيارة اللي اختفات كتعتبر ضايعة؟",
+  "en": "When is a missing aircraft considered lost?"
+ },
+ "970": {
+  "ar": "ما هو البرنامج الوطني لسلامة الطيران المدني؟",
+  "dar": "شنو هو البرنامج الوطني لسلامة الطيران المدني؟",
+  "en": "What is the national civil aviation safety programme?"
+ },
+ "971": {
+  "ar": "ما هو البرنامج الوطني لأمن الطيران المدني ومناطق الأمن في المطار؟",
+  "dar": "شنو هو البرنامج الوطني لأمن الطيران المدني ومناطق الأمن فالمطار؟",
+  "en": "What is the national aviation security programme and what are security areas at an airport?"
+ },
+ "972": {
+  "ar": "ما هي قواعد الأمن على متن الطائرة؟",
+  "dar": "شنو هي قواعد الأمن فالطيارة؟",
+  "en": "What are the security rules on board an aircraft?"
+ },
+ "973": {
+  "ar": "هل يمكن التقاط صور جوية من طائرة في المغرب؟",
+  "dar": "واش يمكن نصور تصاور جوية من الطيارة فالمغرب؟",
+  "en": "Can you take aerial photographs from an aircraft in Morocco?"
+ },
+ "974": {
+  "ar": "من هو «مستعمل الملاحة الجوية» وكيف يصبح المرء طيارا؟",
+  "dar": "شكون هو «مستعمل الملاحة الجوية» وكيفاش كيولي الواحد طيار؟",
+  "en": "Who is an \"air navigation user\" and how do you become a pilot?"
+ },
+ "975": {
+  "ar": "أين يتم التكوين في مهن الطيران؟",
+  "dar": "فين كنتكونو فمهن الطيران؟",
+  "en": "Where can you train for aviation professions?"
+ },
+ "976": {
+  "ar": "ما هي المراقبة الطبية الخاصة بالمستخدمين الملاحيين؟",
+  "dar": "شنو هي المراقبة الطبية ديال المستخدمين الملاحيين؟",
+  "en": "What medical checks are required for aircrew?"
+ },
+ "977": {
+  "ar": "ممن يتكون طاقم الطائرة ومن يقوده؟",
+  "dar": "من شنو كيتكون طاقم الطيارة وشكون كيقودو؟",
+  "en": "Who makes up an aircraft crew and who commands it?"
+ },
+ "978": {
+  "ar": "ما هي صلاحيات قائد الطائرة؟",
+  "dar": "شنو هي الصلاحيات ديال قائد الطيارة؟",
+  "en": "What are the powers of the pilot in command?"
+ },
+ "979": {
+  "ar": "ماذا يحدث في حالة ولادة أو وفاة على متن الطائرة؟",
+  "dar": "شنو كيوقع إلا وقعات ولادة ولا وفاة فالطيارة؟",
+  "en": "What happens in the event of a birth or death on board?"
+ },
+ "980": {
+  "ar": "ما هي الأخطاء الممنوعة على المستخدمين الملاحيين؟",
+  "dar": "شنو هي الأخطاء اللي ممنوعة على المستخدمين الملاحيين؟",
+  "en": "What misconduct is prohibited for aircrew?"
+ },
+ "981": {
+  "ar": "ما هي العقوبات التأديبية الخاصة بالمستخدمين الملاحيين؟",
+  "dar": "شنو هي العقوبات التأديبية ديال المستخدمين الملاحيين؟",
+  "en": "What disciplinary sanctions apply to aircrew?"
+ },
+ "982": {
+  "ar": "ما هي حدود مدة الطيران والراحة الخاصة بالأطقم؟",
+  "dar": "شنو هي حدود مدة الطيران والراحة ديال الأطقم؟",
+  "en": "What are the flight time and rest limits for crews?"
+ },
+ "983": {
+  "ar": "هل يمكن لطيار أجنبي أن يقود طائرة مغربية؟",
+  "dar": "واش الطيار الأجنبي يقدر يسوق طيارة مغربية؟",
+  "en": "Can a foreign pilot fly a Moroccan aircraft?"
+ },
+ "984": {
+  "ar": "ما هي مهام مجلس طب الطيران المدني؟",
+  "dar": "شنو كيدير مجلس طب الطيران المدني؟",
+  "en": "What does the Civil Aviation Medicine Council do?"
+ },
+ "985": {
+  "ar": "من يمكنه استغلال شركة طيران في المغرب؟",
+  "dar": "شكون يقدر يستغل شركة طيران فالمغرب؟",
+  "en": "Who may operate an airline in Morocco?"
+ },
+ "986": {
+  "ar": "هل النقل الجوي الداخلي مخصص للشركات المغربية؟",
+  "dar": "واش النقل الجوي الداخلي خاص غير بالشركات المغربية؟",
+  "en": "Is domestic air transport reserved for Moroccan airlines?"
+ },
+ "987": {
+  "ar": "ما هو عقد النقل الجوي وماذا يجب أن تتضمنه التذكرة؟",
+  "dar": "شنو هو عقد النقل الجوي وشنو خاص يكون فالتذكرة؟",
+  "en": "What is an air transport contract and what must the ticket contain?"
+ },
+ "988": {
+  "ar": "ما هي المعلومات التي يجب على الشركة أن تقدمها لي قبل الرحلة وأثناءها؟",
+  "dar": "شنو هي المعلومات اللي خاص الشركة تعطيها ليا قبل الرحلة ووسطها؟",
+  "en": "What information must the airline give me before and during the flight?"
+ },
+ "989": {
+  "ar": "هل يجب على الشركة إعطاء الأولوية للأشخاص ذوي الحركة المحدودة والأطفال غير المرافقين؟",
+  "dar": "واش خاص الشركة تعطي الأولوية للناس ذوي الحركة المحدودة والدراري اللي مسافرين بوحدهم؟",
+  "en": "Must the airline give priority to passengers with reduced mobility and unaccompanied children?"
+ },
+ "990": {
+  "ar": "ما هو استئجار الطائرة وما هو الاستئجار بدون طاقم؟",
+  "dar": "شنو هو استئجار الطيارة وشنو هو الاستئجار بلا طاقم؟",
+  "en": "What is aircraft chartering and leasing without crew?"
+ },
+ "991": {
+  "ar": "هل يمكن للشركة رفض مسافر لا يتوفر على وثيقة دخول؟",
+  "dar": "واش الشركة تقدر ترفض مسافر ما عندوش وثيقة الدخول؟",
+  "en": "Can the airline refuse a passenger who has no entry document?"
+ },
+ "992": {
+  "ar": "ماذا أفعل إذا ضاعت أمتعتي أو تضررت أو تأخرت؟",
+  "dar": "شنو ندير إلا ضاعو ليا الباكاج ولا تضررو ولا تعطل؟",
+  "en": "What should I do if my baggage is lost, damaged or delayed?"
+ },
+ "993": {
+  "ar": "هل الشركة مسؤولة إذا أصبت بجروح أثناء الرحلة؟",
+  "dar": "واش الشركة مسؤولة إلا تجرحت وسط الرحلة؟",
+  "en": "Is the airline liable if I am injured during the flight?"
+ },
+ "994": {
+  "ar": "هل يمكن للشركة أن تحد من مسؤوليتها في التذكرة؟",
+  "dar": "واش الشركة تقدر تحد من المسؤولية ديالها فالتذكرة؟",
+  "en": "Can the airline limit its liability in the ticket?"
+ },
+ "995": {
+  "ar": "ماذا يحدث إذا نقلت عدة شركات أمتعتي أو طردي؟",
+  "dar": "شنو غادي يوقع إلا بزاف ديال الشركات نقلو الباكاج ولا الطرد ديالي؟",
+  "en": "What happens if several airlines carry my baggage or my parcel?"
+ },
+ "996": {
+  "ar": "ماذا يحدث في حالة الحجز الزائد (رفض الإركاب)؟",
+  "dar": "شنو كيوقع فحالة الحجز الزائد (رفض الإركاب)؟",
+  "en": "What happens in the event of overbooking (denied boarding)?"
+ },
+ "997": {
+  "ar": "ماذا يحدث إذا ألغيت رحلتي؟",
+  "dar": "شنو غادي يوقع إلا تلغات الرحلة ديالي؟",
+  "en": "What happens if my flight is cancelled?"
+ },
+ "998": {
+  "ar": "ما هو مبلغ التعويض في حالة رفض الإركاب؟",
+  "dar": "شحال هو مبلغ التعويض فحالة رفض الإركاب؟",
+  "en": "How much compensation is payable in the event of denied boarding?"
+ },
+ "999": {
+  "ar": "ماذا يحدث إذا تأخرت رحلتي؟",
+  "dar": "شنو غادي يوقع إلا تعطلات الرحلة ديالي؟",
+  "en": "What happens if my flight is delayed?"
+ },
+ "1000": {
+  "ar": "هل ينطبق النظام الأوروبي 261/2004 على رحلتي انطلاقا من المغرب؟",
+  "dar": "واش النظام الأوروبي 261/2004 كيتطبق على الرحلة ديالي من المغرب؟",
+  "en": "Does EU Regulation 261/2004 apply to my flight from Morocco?"
+ },
+ "1001": {
+  "ar": "ماذا يحدث إذا وضعوني في درجة أدنى (التخفيض)؟",
+  "dar": "شنو غادي يوقع إلا حطوني فدرجة قل من اللي خلصت عليها (التخفيض)؟",
+  "en": "What happens if I am placed in a lower class (downgrading)?"
+ },
+ "1002": {
+  "ar": "هل يمكن للشركة أن ترفض تعويضي بسبب «ظروف استثنائية»؟",
+  "dar": "واش الشركة تقدر ترفض تعوضني بسباب «ظروف استثنائية»؟",
+  "en": "Can the airline refuse to compensate me on grounds of \"extraordinary circumstances\"?"
+ },
+ "1003": {
+  "ar": "هل يمكن للشركة أن تحد من التزاماتها بشرط في العقد؟",
+  "dar": "واش الشركة تقدر تحد من الالتزامات ديالها بشرط فالعقد؟",
+  "en": "Can the airline limit its obligations through a contract clause?"
+ },
+ "1004": {
+  "ar": "ما هي المخاطر التي تتعرض لها الشركة التي لا تحترم حقوق المسافرين؟",
+  "dar": "شنو غادي يوقع للشركة اللي ما كتحترمش حقوق المسافرين؟",
+  "en": "What penalties does an airline face if it does not respect passenger rights?"
+ },
+ "1005": {
+  "ar": "ماذا أفعل إذا لم تجب الشركة على شكايتي؟",
+  "dar": "شنو ندير إلا الشركة ما جاوباتش على الشكاية ديالي؟",
+  "en": "What should I do if the airline does not reply to my complaint?"
+ },
+ "1006": {
+  "ar": "اشتريت تذكرتي ضمن رحلة منظمة: من المسؤول؟",
+  "dar": "شريت التذكرة ديالي فرحلة منظمة: شكون المسؤول؟",
+  "en": "I bought my ticket as part of a package holiday: who is liable?"
+ },
+ "1007": {
+  "ar": "في أي أجل يجب أن أرفع دعوى ضد شركة الطيران؟",
+  "dar": "فشحال ديال الوقت خاصني نرفع دعوى ضد شركة الطيران؟",
+  "en": "Within what time limit must I take action against the airline?"
+ },
+ "1008": {
+  "ar": "من المسؤول إذا تسببت طائرة في ضرر على الأرض؟",
+  "dar": "شكون المسؤول إلا طيارة سببات ضرر فالأرض؟",
+  "en": "Who is liable if an aircraft causes damage on the ground?"
+ },
+ "1009": {
+  "ar": "هل تأمين الطيران إجباري؟",
+  "dar": "واش تأمين الطيران إجباري؟",
+  "en": "Is aviation insurance compulsory?"
+ },
+ "1010": {
+  "ar": "ماذا يحدث بعد حادث طائرة في المغرب؟",
+  "dar": "شنو كيوقع من بعد حادثة طيارة فالمغرب؟",
+  "en": "What happens after an aircraft accident in Morocco?"
+ },
+ "1011": {
+  "ar": "هل تقرير التحقيق في حادث طائرة متاح للعموم؟",
+  "dar": "واش تقرير التحقيق فحادثة طيارة متاح للعموم؟",
+  "en": "Is the investigation report on an aircraft accident public?"
+ },
+ "1012": {
+  "ar": "ماذا يحدث إذا اصطدمت طائرتان أثناء الطيران؟",
+  "dar": "شنو غادي يوقع إلا تصادمو جوج طيارات وهما طايرين؟",
+  "en": "What happens if two aircraft collide in flight?"
+ },
+ "1013": {
+  "ar": "ماذا أفعل إذا سقط شيء من طائرة على منزلي أو سيارتي؟",
+  "dar": "شنو ندير إلا طاح شي حاجة من طيارة على داري ولا الطوموبيل ديالي؟",
+  "en": "What should I do if an object falls from an aircraft onto my house or my car?"
+ },
+ "1014": {
+  "ar": "هل يمكن للسلطات توقيف الطائرة أثناء الطيران أو على الأرض؟",
+  "dar": "واش السلطات يقدرو يوقفو الطيارة وهي طايرة ولا فالأرض؟",
+  "en": "Can the authorities stop an aircraft in flight or on the ground?"
+ },
+ "1015": {
+  "ar": "ماذا أفعل إذا كنت ضحية حادث طائرة في الخارج؟",
+  "dar": "شنو ندير إلا كنت ضحية حادثة طيارة فالخارج؟",
+  "en": "What should I do if I am the victim of an aircraft accident abroad?"
+ },
+ "1016": {
+  "ar": "هل يمكن للمحققين الوصول إلى كل شيء بعد الحادث؟",
+  "dar": "واش المحققين يقدرو يوصلو لكلشي من بعد الحادثة؟",
+  "en": "Can investigators access everything after an accident?"
+ },
+ "1017": {
+  "ar": "هل الرحلة المشتراة مع فندق أو رحلة بحرية تعد رحلة منظمة؟",
+  "dar": "واش الرحلة اللي تشريات مع أوطيل ولا رحلة بحرية كتعتبر رحلة منظمة؟",
+  "en": "Is a flight bought with a hotel or a cruise a package holiday?"
+ },
+ "1018": {
+  "ar": "ما هي المحكمة المختصة في مخالفة قانون الطيران؟",
+  "dar": "شنو هي المحكمة المختصة فمخالفة قانون الطيران؟",
+  "en": "Which court has jurisdiction over an offence under aviation law?"
+ },
+ "1019": {
+  "ar": "من يعاين مخالفات قانون الطيران؟",
+  "dar": "شكون كيعاين مخالفات قانون الطيران؟",
+  "en": "Who records offences under aviation law?"
+ },
+ "1020": {
+  "ar": "هل يمكن إجراء مصالحة (دفع غرامة جزافية) عن مخالفة لقانون الطيران؟",
+  "dar": "واش يمكن ندير مصالحة (نخلص غرامة جزافية) على مخالفة قانون الطيران؟",
+  "en": "Can you settle (pay a fixed fine) for an offence under aviation law?"
+ },
+ "1021": {
+  "ar": "ما هي أهم العقوبات الجنائية في القانون 40-13؟",
+  "dar": "شنو هي أهم العقوبات الجنائية فالقانون 40-13؟",
+  "en": "What are the main criminal penalties under Law 40-13?"
+ },
+ "1022": {
+  "ar": "ما هي العقوبة التي يتعرض لها مسافر غير منضبط على متن الطائرة؟",
+  "dar": "شنو غادي يوقع لمسافر ما محترمش القواعد فالطيارة؟",
+  "en": "What penalties does an unruly passenger on board face?"
+ },
+ "1023": {
+  "ar": "هل يمكنني ممارسة السياحة الجوية أو الطيران الشراعي أو الطيران الرياضي؟",
+  "dar": "واش نقدر ندير السياحة الجوية ولا الطيران الشراعي ولا الطيران الرياضي؟",
+  "en": "Can I engage in air tourism, gliding or sport aviation?"
+ },
+ "1024": {
+  "ar": "هل يمكنني نقل حيواني في الطائرة؟",
+  "dar": "واش نقدر نهز الحيوان ديالي فالطيارة؟",
+  "en": "Can I carry my animal on a plane?"
+ },
+ "1025": {
+  "ar": "هل يمكنني نقل البضائع جوا وماذا يجب أن يتضمنه سند النقل؟",
+  "dar": "واش نقدر نهز السلعة بالطيارة وشنو خاص يكون فسند النقل؟",
+  "en": "Can I ship freight by air and what must the air waybill contain?"
+ },
+ "1026": {
+  "ar": "ما هي القواعد الخاصة بتحليق طائرة مسيرة في المغرب؟",
+  "dar": "شنو هي القواعد باش نطير درون فالمغرب؟",
+  "en": "What are the rules for flying a drone in Morocco?"
+ },
+ "1027": {
+  "ar": "ماذا أفعل إذا ألغيت رحلتي بسبب إغلاق مطار؟",
+  "dar": "شنو ندير إلا تلغات الرحلة ديالي بسباب تسد المطار؟",
+  "en": "What should I do if my flight is cancelled because an airport is closed?"
+ },
+ "1028": {
+  "ar": "أين أجد المساعدة في نزاع متعلق بالطيران؟",
+  "dar": "فين نلقى المساعدة فنزاع ديال الطيران؟",
+  "en": "Where can I find help with an aviation dispute?"
+ },
+ "1029": {
+  "ar": "هل يلزم قانون مغربي موحد لحقوق المسافر الجوي بمبالغ ثابتة مثل النظام الأوروبي 261/2004؟",
+  "dar": "واش خاص قانون مغربي موحد لحقوق المسافر الجوي بمبالغ ثابتة بحال النظام الأوروبي 261/2004؟",
+  "en": "Should Morocco have a single air passenger rights law with fixed amounts, like EU Regulation 261/2004?"
+ },
+ "1030": {
+  "ar": "هل يجب فتح النقل الجوي الداخلي أمام المنافسة الأجنبية؟",
+  "dar": "واش خاص النقل الجوي الداخلي يتفتح قدام المنافسة الأجنبية؟",
+  "en": "Should domestic air transport be opened up to foreign competition?"
+ },
+ "1031": {
+  "ar": "هل يلزم وسيط قطاعي للنقل الجوي في المغرب؟",
+  "dar": "واش خاص وسيط قطاعي للنقل الجوي فالمغرب؟",
+  "en": "Should Morocco have a sectoral mediator for air transport?"
+ },
+ "1032": {
+  "ar": "هل تحمي حدود اتفاقية مونتريال المسافرين بما فيه الكفاية؟",
+  "dar": "واش حدود اتفاقية مونتريال كتحمي المسافرين بما فيه الكفاية؟",
+  "en": "Do the Montreal Convention limits protect passengers enough?"
+ },
+ "1033": {
+  "ar": "هل يجب منع الطائرات المسيرة فوق المدن والمطارات أم تأطيرها؟",
+  "dar": "واش خاص الدرونات يتمنعو فوق المدن والمطارات ولا يتأطرو؟",
+  "en": "Should drones be banned over cities and airports, or regulated?"
+ },
+ "1034": {
+  "ar": "هل يجب أن يسبق أمن المطارات راحة المسافر؟",
+  "dar": "واش أمن المطارات خاصو يكون قبل راحة المسافر؟",
+  "en": "Should airport security take precedence over passenger comfort?"
+ },
+ "1035": {
+  "ar": "هل يجب أن يبقى التحقيق التقني مستقلا عن التحقيق القضائي؟",
+  "dar": "واش التحقيق التقني خاصو يبقى مستقل على التحقيق القضائي؟",
+  "en": "Should the technical investigation remain independent of the judicial investigation?"
+ },
+ "1036": {
+  "ar": "هل يجب خصخصة تدبير المطارات المغربية؟",
+  "dar": "واش خاص تدبير المطارات المغربية يتخصخص؟",
+  "en": "Should the management of Moroccan airports be privatised?"
+ }
+}

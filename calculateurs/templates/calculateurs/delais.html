@@ -1,0 +1,36 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Calculateur de delais - Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Calculateur de delais</h1></section>
+<p>{{ avertissement }}</p>
+<p><a href="{% url 'index' %}">Retour aux calculateurs</a></p>
+<form method="post">
+{% csrf_token %}
+{{ formulaire.as_p }}
+<button type="submit">Calculer</button>
+</form>
+{% if message %}
+<p>{{ message }}</p>
+{% endif %}
+{% if resultat %}
+<h2>Resultat</h2>
+<p>Delai : {{ resultat.delai_libelle }} ({{ resultat.duree }})</p>
+<p>Reference : {{ resultat.reference }}</p>
+<p>Date de depart : {{ resultat.date_depart_texte }}</p>
+<p>Date limite : {{ resultat.date_limite_texte }}</p>
+{% if resultat.reporte %}
+<p>{{ resultat.mention_report }}</p>
+{% endif %}
+{% if resultat.mention_depart_passe %}
+<p>{{ resultat.mention_depart_passe }}</p>
+{% endif %}
+{% if resultat.depasse %}
+<p><strong>{{ resultat.mention_depassee }}</strong></p>
+{% endif %}
+<p>{{ resultat.note_fetes_religieuses }}</p>
+<p>{{ resultat.avertissement }}</p>
+{% if enregistre %}
+<p>Calcul enregistre dans ton historique.</p>
+{% endif %}
+{% endif %}
+{% endblock %}

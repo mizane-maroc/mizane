@@ -1,0 +1,592 @@
+{
+ "1455": {
+  "ar": "ما هي حرية الأسعار والمنافسة؟",
+  "dar": "شنو هي حرية الأسعار والمنافسة؟",
+  "en": "What is freedom of prices and competition?"
+ },
+ "1456": {
+  "ar": "من يخضع لقانون المنافسة؟ هل تشمل المقاولات العمومية أيضا؟",
+  "dar": "شكون كيخصو قانون المنافسة؟ واش حتى المقاولات العمومية؟",
+  "en": "Who is covered by the competition law? Are public enterprises also covered?"
+ },
+ "1457": {
+  "ar": "من أين جاء القانونان 104-12 و20-13؟ وما هي القوانين المطبقة اليوم؟",
+  "dar": "منين جاو القانونين 104-12 و20-13؟ وشنو هي القوانين اللي خدامة اليوم؟",
+  "en": "Where do Laws 104-12 and 20-13 come from? Which laws apply today?"
+ },
+ "1458": {
+  "ar": "ما هو مجلس المنافسة؟ هل هو محكمة؟",
+  "dar": "شنو هو مجلس المنافسة؟ واش هو محكمة؟",
+  "en": "What is the Competition Council? Is it a court?"
+ },
+ "1459": {
+  "ar": "مسار المنافسة في 5 مراحل: ما الذي يجب أن أتوقعه؟",
+  "dar": "مسار المنافسة في 5 مراحل: شنو خاصني نتوقع؟",
+  "en": "The Competition pathway in 5 steps: what should I expect?"
+ },
+ "1460": {
+  "ar": "المجلس والإدارة: من يقوم بماذا؟",
+  "dar": "المجلس والإدارة: شكون كيدير شنو؟",
+  "en": "The Council and the Administration: who does what?"
+ },
+ "1461": {
+  "ar": "أنا تاجر صغير أو مقاولة صغيرة أو متوسطة: هل يخصني قانون المنافسة؟",
+  "dar": "أنا تاجر صغير ولا مقاولة صغيرة ولا متوسطة: واش كيخصني قانون المنافسة؟",
+  "en": "I am a small trader or an SME: does the competition law apply to me?"
+ },
+ "1462": {
+  "ar": "أنا مستهلك: هل يحميني قانون المنافسة؟",
+  "dar": "أنا مستهلك: واش كيحميني قانون المنافسة؟",
+  "en": "I am a consumer: does the competition law protect me?"
+ },
+ "1463": {
+  "ar": "هل الأسعار حرة فعلا في المغرب؟ وهل توجد استثناءات؟",
+  "dar": "واش الأسعار حرة بصح في المغرب؟ واش كاينين استثناءات؟",
+  "en": "Are prices really free in Morocco? Are there any exceptions?"
+ },
+ "1464": {
+  "ar": "ما هي المنتجات ذات الأسعار المقننة؟ وأين توجد القائمة؟",
+  "dar": "شنو هي المنتوجات اللي عندها أسعار مقننة؟ وفين نلقى اللائحة؟",
+  "en": "Which products have regulated prices? Where can I find the list?"
+ },
+ "1465": {
+  "ar": "هل يمكن للحكومة أن تحدد الأسعار في حالة أزمة أو ارتفاع حاد؟",
+  "dar": "واش الحكومة تقدر تحدد الأسعار في حالة أزمة ولا طلوع كبير؟",
+  "en": "Can the government set prices in the event of a crisis or a sharp increase?"
+ },
+ "1466": {
+  "ar": "ما هي المصادقة على الأسعار؟ ومن يمكنه الاستفادة منها؟",
+  "dar": "شنو هي المصادقة على الأسعار؟ وشكون يقدر يستافد منها؟",
+  "en": "What is price approval? Who can benefit from it?"
+ },
+ "1467": {
+  "ar": "هوامش الربح على المنتجات ذات الأسعار المقننة: كيف تحدد؟",
+  "dar": "هوامش الربح على المنتوجات اللي عندها أسعار مقننة: كيفاش كتحدد؟",
+  "en": "Profit margins on products with regulated prices: how are they set?"
+ },
+ "1468": {
+  "ar": "هل يجب علي التصريح بمخزوناتي من المنتجات ذات الأسعار المقننة؟",
+  "dar": "واش خاصني نصرح بالمخزون ديالي ديال المنتوجات اللي عندها أسعار مقننة؟",
+  "en": "Do I have to declare my stocks of products with regulated prices?"
+ },
+ "1469": {
+  "ar": "ما هي الزيادة غير المشروعة في الأسعار؟ وما هي المخاطر؟",
+  "dar": "شنو هي الزيادة غير المشروعة في الأسعار؟ وشنو الخطر؟",
+  "en": "What is an unlawful price increase? What are the risks?"
+ },
+ "1470": {
+  "ar": "أبيع منتجا ذا سعر مقنن فوق السعر المحدد: ما هي المخاطر؟",
+  "dar": "كنبيع منتوج عندو سعر مقنن فوق السعر المحدد: شنو الخطر؟",
+  "en": "I sell a product with a regulated price above the set price: what are the risks?"
+ },
+ "1471": {
+  "ar": "ما هو الاتفاق المحظور؟",
+  "dar": "شنو هو الاتفاق المحظور؟",
+  "en": "What is a prohibited agreement?"
+ },
+ "1472": {
+  "ar": "هل يعتد بالاتفاق الشفوي أو الضمني؟ وهل يلزم عقد مكتوب؟",
+  "dar": "واش الاتفاق الشفوي ولا الضمني كيتحسب؟ واش خاص عقد مكتوب؟",
+  "en": "Does an oral or tacit agreement count? Is a written contract required?"
+ },
+ "1473": {
+  "ar": "تقاسم الصفقات العمومية بين المنافسين: هل يعد اتفاقا محظورا؟",
+  "dar": "تقاسم الصفقات العمومية بين المنافسين: واش كيتحسب اتفاق محظور؟",
+  "en": "Sharing public procurement contracts among competitors: is that a prohibited agreement?"
+ },
+ "1474": {
+  "ar": "تحديد الأسعار معا، حتى من أجل مصلحة السوق: هل هو مسموح؟",
+  "dar": "تحديد الأسعار بجوج ولا بزاف، حتى على قبل مصلحة السوق: واش مسموح؟",
+  "en": "Setting prices together, even for the good of the market: is it allowed?"
+ },
+ "1475": {
+  "ar": "هل اتفاقي مع منافس باطل؟ ومن يمكنه التمسك بالبطلان؟",
+  "dar": "واش الاتفاق ديالي مع منافس باطل؟ وشكون يقدر يتمسك بالبطلان؟",
+  "en": "Is my agreement with a competitor void? Who can invoke nullity?"
+ },
+ "1476": {
+  "ar": "ما هي الممارسات التي تفلت من حظر الاتفاقات والتعسف؟",
+  "dar": "شنو هي الممارسات اللي ما كيشملهاش حظر الاتفاقات والتعسف؟",
+  "en": "Which practices escape the prohibition on agreements and abuses?"
+ },
+ "1477": {
+  "ar": "الاتفاقات بين المقاولات الصغيرة والمتوسطة والاتفاقات ذات الأهمية البسيطة: هل هي معفاة فعلا؟",
+  "dar": "الاتفاقات بين المقاولات الصغيرة والمتوسطة والاتفاقات ذات الأهمية البسيطة: واش معفية بصح؟",
+  "en": "Agreements between SMEs and agreements of minor importance: are they really exempt?"
+ },
+ "1478": {
+  "ar": "أنا مشارك بالفعل في اتفاق محظور: ماذا أفعل؟ وما هو الإعفاء مقابل التعاون؟",
+  "dar": "أنا مشارك ديجا في اتفاق محظور: شنو ندير؟ وشنو هو الإعفاء مقابل التعاون؟",
+  "en": "I am already taking part in a prohibited agreement: what should I do? What is leniency?"
+ },
+ "1479": {
+  "ar": "ما هي العقوبات على الاتفاق المحظور؟",
+  "dar": "شنو هي العقوبات على الاتفاق المحظور؟",
+  "en": "What are the sanctions for a prohibited agreement?"
+ },
+ "1480": {
+  "ar": "كيف يمكن إثبات الاتفاق المحظور؟ وما هي الأدلة التي يقبلها المجلس؟",
+  "dar": "كيفاش يمكن نثبت اتفاق محظور؟ وشنو هي الأدلة اللي كيقبلها المجلس؟",
+  "en": "How can a prohibited agreement be proved? What evidence does the Council accept?"
+ },
+ "1481": {
+  "ar": "ما هي وضعية الهيمنة؟ وهل كون المقاولة كبيرة ممنوع؟",
+  "dar": "شنو هي وضعية الهيمنة؟ واش كون المقاولة كبيرة ممنوع؟",
+  "en": "What is a dominant position? Is being large prohibited?"
+ },
+ "1482": {
+  "ar": "ما هي التبعية الاقتصادية؟ أعتمد على مورد واحد، هل أنا محمي؟",
+  "dar": "شنو هي التبعية الاقتصادية؟ كنعتمد على مورد واحد، واش أنا محمي؟",
+  "en": "What is economic dependence? I depend on a single supplier, am I protected?"
+ },
+ "1483": {
+  "ar": "موردي يرفض أن يبيع لي: هل يمكنني إجباره؟",
+  "dar": "المورد ديالي رفض يبيع ليا: واش نقدر نجبره؟",
+  "en": "My supplier refuses to sell to me: can I compel them to do so?"
+ },
+ "1484": {
+  "ar": "البيوع المرتبطة: هل يجبرونني على شراء منتج للحصول على منتج آخر؟",
+  "dar": "البيوع المرتبطة: واش كيجبروني نشري منتوج باش ناخد منتوج آخر؟",
+  "en": "Tied sales: am I being forced to buy one product to get another?"
+ },
+ "1485": {
+  "ar": "موردي يجعلني أدفع أكثر من منافسي: هل هذا تمييز؟",
+  "dar": "المورد ديالي كيخليني نخلص كتر من المنافس ديالي: واش هذا تمييز؟",
+  "en": "My supplier makes me pay more than my competitor: is that discrimination?"
+ },
+ "1486": {
+  "ar": "موردي قطع علاقتنا التجارية دون سبب: ماذا يمكنني أن أفعل؟",
+  "dar": "المورد ديالي قطع العلاقة التجارية ديالنا بلا سبب: شنو نقدر ندير؟",
+  "en": "My supplier ended our commercial relationship without reason: what can I do?"
+ },
+ "1487": {
+  "ar": "موردي يفرض علي سعرا أدنى لإعادة البيع: هل يجب علي الامتثال؟",
+  "dar": "المورد ديالي كيفرض عليا سعر أدنى لإعادة البيع: واش خاصني نطيع؟",
+  "en": "My supplier imposes a minimum resale price on me: must I comply?"
+ },
+ "1488": {
+  "ar": "الأسعار المنخفضة بشكل تعسفي: البيع بخسارة لإقصاء منافس، هل هو مسموح؟",
+  "dar": "الأسعار المنخفضة بشكل تعسفي: البيع بالخسارة باش نقصي منافس، واش مسموح؟",
+  "en": "Abusively low prices: is selling at a loss to eliminate a competitor allowed?"
+ },
+ "1489": {
+  "ar": "هل يمكن للمجلس أن يأمر بتعديل أو فسخ العقود التي استعملت في التعسف؟",
+  "dar": "واش المجلس يقدر يأمر بتعديل ولا فسخ العقود اللي تستعملات في التعسف؟",
+  "en": "Can the Council order the amendment or termination of the contracts used for the abuse?"
+ },
+ "1490": {
+  "ar": "أنا في وضعية قوية في سوقي: ما الذي يجب أن أنتبه إليه؟",
+  "dar": "أنا في وضعية قوية في السوق ديالي: شنو خاصني نرد ليه البال؟",
+  "en": "I hold a strong position in my market: what should I watch out for?"
+ },
+ "1491": {
+  "ar": "ما هو التركيز الاقتصادي؟ هل هو استحواذ أم اندماج؟",
+  "dar": "شنو هو التركيز الاقتصادي؟ واش استحواذ ولا اندماج؟",
+  "en": "What is an economic concentration? An acquisition or a merger?"
+ },
+ "1492": {
+  "ar": "ما هي مراقبة مقاولة؟ هل شراء 10 % من رأس المال يعد مراقبة؟",
+  "dar": "شنو هي مراقبة مقاولة؟ واش شراء 10 % من رأس المال كيتحسب مراقبة؟",
+  "en": "What is control of an enterprise? Is buying 10% of the capital control?"
+ },
+ "1493": {
+  "ar": "هل يجب علي تبليغ مجلس المنافسة بعملية الاستحواذ أو الاندماج التي أقوم بها؟",
+  "dar": "واش خاصني نبلغ مجلس المنافسة بالاستحواذ ولا الاندماج ديالي؟",
+  "en": "Do I have to notify my acquisition or merger to the Competition Council?"
+ },
+ "1494": {
+  "ar": "هل تغيرت عتبات التبليغ؟ وما هي الأرقام المعمول بها؟",
+  "dar": "واش تبدلات عتبات التبليغ؟ وشنو هي الأرقام اللي خدامة؟",
+  "en": "Have the notification thresholds changed? What are the figures in force?"
+ },
+ "1495": {
+  "ar": "متى وكيف يتم تبليغ عملية تركيز؟ وماذا يجب أن يحتوي الملف؟",
+  "dar": "إمتى وكيفاش كنبلغ عملية تركيز؟ وشنو خاص يكون في الملف؟",
+  "en": "When and how should a concentration be notified? What must the file contain?"
+ },
+ "1496": {
+  "ar": "كم تبلغ تكلفة تبليغ عملية تركيز؟",
+  "dar": "شحال كتكلف عملية تبليغ تركيز؟",
+  "en": "How much does notifying a concentration cost?"
+ },
+ "1497": {
+  "ar": "هل يمكنني إنجاز الاندماج قبل ترخيص المجلس؟",
+  "dar": "واش نقدر ننجز الاندماج قبل ترخيص المجلس؟",
+  "en": "Can I complete my merger before the Council's authorisation?"
+ },
+ "1498": {
+  "ar": "ماذا يقرر المجلس في المرحلة 1؟ وكم تستغرق؟",
+  "dar": "شنو كيقرر المجلس في المرحلة 1؟ وشحال كتاخد من الوقت؟",
+  "en": "What does the Council decide in phase 1? How long does it take?"
+ },
+ "1499": {
+  "ar": "ما هي الدراسة المعمقة (المرحلة 2) لعملية تركيز؟",
+  "dar": "شنو هي الدراسة المعمقة (المرحلة 2) ديال عملية تركيز؟",
+  "en": "What is the in-depth investigation (phase 2) of a concentration?"
+ },
+ "1500": {
+  "ar": "ماذا يقرر المجلس عند انتهاء الدراسة المعمقة؟",
+  "dar": "شنو كيقرر المجلس من بعد الدراسة المعمقة؟",
+  "en": "What does the Council decide at the end of the in-depth investigation?"
+ },
+ "1501": {
+  "ar": "هل يمكن للإدارة أن تعارض قرار المجلس بشأن عملية تركيز؟",
+  "dar": "واش الإدارة تقدر تعارض قرار المجلس على عملية تركيز؟",
+  "en": "Can the Administration oppose the Council's decision on a concentration?"
+ },
+ "1502": {
+  "ar": "أنجزت عملية تركيز دون تبليغها: ماذا يحدث؟",
+  "dar": "درت عملية تركيز بلا ما نبلغها: شنو غادي يوقع؟",
+  "en": "I completed a concentration without notifying it: what happens?"
+ },
+ "1503": {
+  "ar": "من يتكون مجلس المنافسة؟",
+  "dar": "شكون كيتكون منو مجلس المنافسة؟",
+  "en": "Who makes up the Competition Council?"
+ },
+ "1504": {
+  "ar": "كيف يعين أعضاء المجلس، ولأي مدة؟",
+  "dar": "كيفاش كيتعينو أعضاء المجلس، وشحال المدة؟",
+  "en": "How are Council members appointed, and for how long?"
+ },
+ "1505": {
+  "ar": "هل أعضاء المجلس مستقلون؟ وماذا يجب عليهم التصريح به؟",
+  "dar": "واش أعضاء المجلس مستقلين؟ وشنو خاصهم يصرحو به؟",
+  "en": "Are Council members independent? What must they declare?"
+ },
+ "1506": {
+  "ar": "هل يمكن تجريح عضو في المجلس أو مقرر؟",
+  "dar": "واش يمكن تجريح عضو في المجلس ولا مقرر؟",
+  "en": "Can a Council member or a rapporteur be challenged?"
+ },
+ "1507": {
+  "ar": "من هو مندوب الحكومة؟ وماذا يفعل في المجلس؟",
+  "dar": "شكون هو مندوب الحكومة؟ وشنو كيدير في المجلس؟",
+  "en": "Who is the Government Commissioner? What does he do at the Council?"
+ },
+ "1508": {
+  "ar": "كيف يتداول المجلس؟ هيئة جماعية أم لجنة دائمة أم أقسام؟",
+  "dar": "كيفاش كيتداول المجلس؟ هيئة جماعية ولا لجنة دائمة ولا أقسام؟",
+  "en": "How does the Council deliberate? Full board, standing committee, or sections?"
+ },
+ "1509": {
+  "ar": "من يحقق في الملفات لدى المجلس؟ وما هو المقرر العام؟",
+  "dar": "شكون كيحقق في الملفات عند المجلس؟ وشنو هو المقرر العام؟",
+  "en": "Who investigates cases at the Council? What is the General Rapporteur?"
+ },
+ "1510": {
+  "ar": "هل يقدم المجلس آراء؟ وفي أي مواضيع يمكن استشارته؟",
+  "dar": "واش المجلس كيعطي آراء؟ وفاش يمكن نستاشروه؟",
+  "en": "Does the Council give opinions? On what can it be consulted?"
+ },
+ "1511": {
+  "ar": "من يمكنه إحالة القضايا إلى مجلس المنافسة؟",
+  "dar": "شكون يقدر يرفع القضايا لمجلس المنافسة؟",
+  "en": "Who can refer a case to the Competition Council?"
+ },
+ "1512": {
+  "ar": "أنا جمعية مستهلكين: هل يمكنني إحالة القضية إلى المجلس؟",
+  "dar": "أنا جمعية مستهلكين: واش نقدر نرفع القضية للمجلس؟",
+  "en": "I am a consumer association: can I refer a case to the Council?"
+ },
+ "1513": {
+  "ar": "ماذا يجب أن تتضمن إحالتي إلى المجلس؟",
+  "dar": "شنو خاص يكون في الإحالة ديالي للمجلس؟",
+  "en": "What must my referral to the Council contain?"
+ },
+ "1514": {
+  "ar": "قضيتي تخص سوقا محلية صغيرة: المجلس أم الإدارة؟",
+  "dar": "القضية ديالي كتخص سوق محلية صغيرة: المجلس ولا الإدارة؟",
+  "en": "My case concerns a small local market: Council or Administration?"
+ },
+ "1515": {
+  "ar": "في أي أجل يقرر المجلس ما إذا كانت إحالتي مقبولة؟",
+  "dar": "في شحال من الوقت كيقرر المجلس واش الإحالة ديالي مقبولة؟",
+  "en": "Within what time does the Council decide whether my referral is admissible?"
+ },
+ "1516": {
+  "ar": "هل يوجد أجل لإحالة القضية إلى المجلس؟ كم من الوقت بعد الوقائع؟",
+  "dar": "واش كاين أجل باش نرفع القضية للمجلس؟ شحال من الوقت من بعد الوقائع؟",
+  "en": "Is there a time limit for referring a case to the Council? How long after the facts?"
+ },
+ "1517": {
+  "ar": "هل يجب علي المرور عبر محام لإحالة القضية إلى المجلس أو للدفاع عن نفسي أمامه؟",
+  "dar": "واش خاصني ندوز عند محامي باش نرفع القضية للمجلس ولا ندافع على راسي قدامو؟",
+  "en": "Do I need a lawyer to refer a case to the Council or to defend myself before it?"
+ },
+ "1518": {
+  "ar": "هل إحالتي سرية؟ وهل سيعلم العموم أنني بلغت عن منافس؟",
+  "dar": "واش الإحالة ديالي سرية؟ واش العموم غادي يعرف بلي بلغت على منافس؟",
+  "en": "Is my referral confidential? Will the public know that I reported a competitor?"
+ },
+ "1519": {
+  "ar": "من يقوم بالتحقيق في إحالتي؟ وما هو المقرر؟",
+  "dar": "شكون كيدير التحقيق في الإحالة ديالي؟ وشنو هو المقرر؟",
+  "en": "Who investigates my referral? What is a rapporteur?"
+ },
+ "1520": {
+  "ar": "كيف يتم تبليغ المآخذ؟ وكم لدي من الوقت للرد؟",
+  "dar": "كيفاش كيتبلغو المآخذ؟ وشحال عندي من الوقت باش نجاوب؟",
+  "en": "How are the objections notified? How much time do I have to respond?"
+ },
+ "1521": {
+  "ar": "هل يمكنني الاطلاع على الملف؟ وماذا عن تقرير المقرر؟",
+  "dar": "واش نقدر نطلع على الملف؟ وشنو على تقرير المقرر؟",
+  "en": "Can I consult the file? What about the rapporteur's report?"
+ },
+ "1522": {
+  "ar": "ماذا يحدث إذا أفشيت سرا من أسرار الأعمال في الملف؟",
+  "dar": "شنو غادي يوقع إلا فشيت سر من أسرار الأعمال في الملف؟",
+  "en": "What happens if I disclose a trade secret from the file?"
+ },
+ "1523": {
+  "ar": "كيف تجري الجلسة أمام المجلس؟",
+  "dar": "كيفاش كتدوز الجلسة قدام المجلس؟",
+  "en": "How does the hearing before the Council take place?"
+ },
+ "1524": {
+  "ar": "هل يمكن للمجلس أن يأمر بإجراء خبرة؟ ومن يدفع أتعاب الخبير؟",
+  "dar": "واش المجلس يقدر يأمر بخبرة؟ وشكون كيخلص الخبير؟",
+  "en": "Can the Council order an expert assessment? Who pays the expert?"
+ },
+ "1525": {
+  "ar": "متى يصدر المجلس قراره؟ وفي أي أجل بعد الجلسة؟",
+  "dar": "إمتى كيصدر المجلس القرار ديالو؟ وفي شحال من الوقت من بعد الجلسة؟",
+  "en": "When does the Council issue its decision? Within what time after the hearing?"
+ },
+ "1526": {
+  "ar": "هل يمكن للمجلس إعادة فتح التحقيق؟ وما هي الإحالة من جديد إلى التحقيق؟",
+  "dar": "واش المجلس يقدر يعاود يفتح التحقيق؟ وشنو هي الإحالة من جديد للتحقيق؟",
+  "en": "Can the Council reopen the investigation? What is referral back for investigation?"
+ },
+ "1527": {
+  "ar": "هل يمكن للمجلس إيقاف ممارسة على وجه الاستعجال، قبل البت في الموضوع؟",
+  "dar": "واش المجلس يقدر يوقف ممارسة على وجه الاستعجال، قبل ما يبت في الموضوع؟",
+  "en": "Can the Council suspend a practice urgently, before deciding on the merits?"
+ },
+ "1528": {
+  "ar": "ما هي التعهدات؟ وهل يمكن للمجلس قبولها بدل المعاقبة؟",
+  "dar": "شنو هي التعهدات؟ واش المجلس يقدر يقبلها عوض ما يعاقب؟",
+  "en": "What are commitments? Can the Council accept them instead of imposing a sanction?"
+ },
+ "1529": {
+  "ar": "ما هي التسوية؟ وهل يمكنني التفاوض على مبلغ الغرامة؟",
+  "dar": "شنو هي التسوية؟ واش نقدر نتفاوض على مبلغ الغرامة؟",
+  "en": "What is settlement? Can I negotiate the amount of the fine?"
+ },
+ "1530": {
+  "ar": "ما هي الغرامة التي تتعرض لها مقاولاتي؟ وما هو الحد الأقصى؟",
+  "dar": "شنو هي الغرامة اللي كتخاطر بها المقاولة ديالي؟ وشنو هو الحد الأقصى؟",
+  "en": "What fine does my enterprise risk? What is the maximum?"
+ },
+ "1531": {
+  "ar": "ما هي الغرامة التهديدية؟ وكم يكلف كل يوم تأخير؟",
+  "dar": "شنو هي الغرامة التهديدية؟ وشحال كيكلف كل نهار ديال التأخير؟",
+  "en": "What is a periodic penalty payment? How much does each day of delay cost?"
+ },
+ "1532": {
+  "ar": "ما هو الإعفاء مقابل التعاون؟ هل يمكنني التبليغ عن اتفاق محظور وتفادي الغرامة؟",
+  "dar": "شنو هو الإعفاء مقابل التعاون؟ واش نقدر نبلغ على اتفاق محظور ونتفادى الغرامة؟",
+  "en": "What is leniency? Can I report a prohibited agreement and avoid the fine?"
+ },
+ "1533": {
+  "ar": "هل تنشر قرارات المجلس؟ وهل يمكن للجميع قراءتها؟",
+  "dar": "واش قرارات المجلس كتنشر؟ واش كلشي يقدر يقراها؟",
+  "en": "Are the Council's decisions published? Can everyone read them?"
+ },
+ "1534": {
+  "ar": "هل يمكن للمجلس إحالة ملفي إلى وكيل الملك؟",
+  "dar": "واش المجلس يقدر يصيفط الملف ديالي لوكيل الملك؟",
+  "en": "Can the Council send my file to the King's Prosecutor?"
+ },
+ "1535": {
+  "ar": "ماذا يحدث إذا لم أحترم قرارا للمجلس؟",
+  "dar": "شنو غادي يوقع إلا ما احترمتش قرار ديال المجلس؟",
+  "en": "What happens if I do not comply with a Council decision?"
+ },
+ "1536": {
+  "ar": "كيف يتم تبليغ قرارات المجلس؟ وكيف يتم تنفيذها؟",
+  "dar": "كيفاش كيتبلغو قرارات المجلس؟ وكيفاش كيتنفذو؟",
+  "en": "How are the Council's decisions notified? And how are they enforced?"
+ },
+ "1537": {
+  "ar": "أمام أي جهة قضائية يمكنني الطعن في قرار للمجلس؟",
+  "dar": "قدام أي جهة قضائية نقدر نطعن في قرار ديال المجلس؟",
+  "en": "Before which court can I challenge a Council decision?"
+ },
+ "1538": {
+  "ar": "في أي أجل يمكنني تقديم طعن؟ وهل يوقف الطعن القرار؟",
+  "dar": "في شحال من الوقت نقدر ندير طعن؟ واش الطعن كيوقف القرار؟",
+  "en": "Within what time can I appeal? Does the appeal suspend the decision?"
+ },
+ "1539": {
+  "ar": "كيف يتم إيداع طعن ضد قرار للمجلس؟",
+  "dar": "كيفاش كنحط طعن ضد قرار ديال المجلس؟",
+  "en": "How do I file an appeal against a Council decision?"
+ },
+ "1540": {
+  "ar": "كيف تجري المسطرة أمام محكمة الاستئناف بالرباط؟",
+  "dar": "كيفاش كتدوز المسطرة قدام محكمة الاستئناف بالرباط؟",
+  "en": "How does the procedure before the Rabat Court of Appeal take place?"
+ },
+ "1541": {
+  "ar": "هل يمكنني تقديم طعن بالنقض ضد قرار محكمة الاستئناف؟",
+  "dar": "واش نقدر ندير طعن بالنقض ضد قرار محكمة الاستئناف؟",
+  "en": "Can I lodge an appeal in cassation against the Court of Appeal's judgment?"
+ },
+ "1542": {
+  "ar": "ماذا يحدث إذا ألغت المحكمة قرارا للمجلس بشأن عملية تركيز؟",
+  "dar": "شنو غادي يوقع إلا لغات المحكمة قرار ديال المجلس على عملية تركيز؟",
+  "en": "What happens if the Court annuls a Council decision on a concentration?"
+ },
+ "1543": {
+  "ar": "هل أنا ملزم بإصدار فاتورة؟ وماذا يجب أن تتضمن؟",
+  "dar": "واش أنا ملزم ندير فاتورة؟ وشنو خاص يكون فيها؟",
+  "en": "Am I required to issue an invoice? What must it contain?"
+ },
+ "1544": {
+  "ar": "هل يجب على موردي أن يبلغني بتعريفاته وشروط البيع الخاصة به؟",
+  "dar": "واش المورد ديالي خاصو يعطيني التعريفات وشروط البيع ديالو؟",
+  "en": "Must my supplier provide me with its prices and terms of sale?"
+ },
+ "1545": {
+  "ar": "هل يمكن لموردي أن يفرض علي سعرا أدنى لإعادة البيع؟",
+  "dar": "واش المورد ديالي يقدر يفرض عليا سعر أدنى لإعادة البيع؟",
+  "en": "Can my supplier impose a minimum resale price on me?"
+ },
+ "1546": {
+  "ar": "هل يمكن لموردي أن يرفض البيع لي، أو يميز ضدي، أو يفرض علي بيوعا مرتبطة؟",
+  "dar": "واش المورد ديالي يقدر يرفض يبيع ليا، ولا يميز ضدي، ولا يفرض عليا بيوع مرتبطة؟",
+  "en": "Can my supplier refuse to sell to me, discriminate against me, or impose tied sales on me?"
+ },
+ "1547": {
+  "ar": "ما هو التخزين السري؟ هل يمكنني تخزين بضائع لدي؟",
+  "dar": "شنو هو التخزين السري؟ واش نقدر نخزن سلعة عندي؟",
+  "en": "What is secret storage? Can I store goods at my premises?"
+ },
+ "1548": {
+  "ar": "هل يمكن بيع المنتجات المدعمة في أي مكان؟",
+  "dar": "واش المنتوجات المدعمة تقدر تباع في أي بلاصة؟",
+  "en": "Can subsidised products be sold anywhere?"
+ },
+ "1549": {
+  "ar": "ما هي العقوبات على مخالفة قواعد الشفافية؟",
+  "dar": "شنو هي العقوبات على مخالفة قواعد الشفافية؟",
+  "en": "What are the sanctions for breaches of the transparency rules?"
+ },
+ "1550": {
+  "ar": "ما هي الزيادات غير المشروعة في الأسعار؟ وما هي الحالات 4؟",
+  "dar": "شنو هي الزيادات غير المشروعة في الأسعار؟ وشنو هي الحالات 4؟",
+  "en": "What are unlawful price increases? What are the 4 cases?"
+ },
+ "1551": {
+  "ar": "من يمكنه التحقيق معي؟ وما هي صلاحياتهم؟",
+  "dar": "شكون يقدر يحقق معايا؟ وشنو هي الصلاحيات ديالهم؟",
+  "en": "Who can investigate me? What are their powers?"
+ },
+ "1552": {
+  "ar": "ماذا يتضمن محضر التحقيق؟ وما هي قيمته؟",
+  "dar": "شنو كيكون في محضر التحقيق؟ وشنو هي القيمة ديالو؟",
+  "en": "What does an investigation report contain? What is its value?"
+ },
+ "1553": {
+  "ar": "هل يمكن للمحققين زيارة مسكني وحجز وثائقي؟",
+  "dar": "واش المحققين يقدرو يزورو السكن ديالي ويحجزو الوثائق ديالي؟",
+  "en": "Can investigators visit my home and seize my documents?"
+ },
+ "1554": {
+  "ar": "ماذا يحدث إذا لم أستجب لاستدعاء أو لطلب وثائق؟",
+  "dar": "شنو غادي يوقع إلا ما جاوبتش على استدعاء ولا على طلب وثائق؟",
+  "en": "What happens if I do not respond to a summons or a request for documents?"
+ },
+ "1555": {
+  "ar": "هل يمكن للمحققين الاطلاع على وثائق الإدارات؟",
+  "dar": "واش المحققين يقدرو يطلعو على وثائق الإدارات؟",
+  "en": "Can investigators consult administration documents?"
+ },
+ "1556": {
+  "ar": "ماذا يحدث إذا أخفيت بضاعة محجوزة؟",
+  "dar": "شنو غادي يوقع إلا خبيت سلعة محجوزة؟",
+  "en": "What happens if I hide seized goods?"
+ },
+ "1557": {
+  "ar": "ماذا يحدث إذا خرقت إغلاقا أو منعا من المزاولة؟",
+  "dar": "شنو غادي يوقع إلا خرقت إغلاق ولا منع من المزاولة؟",
+  "en": "What happens if I breach a closure or a ban on carrying on business?"
+ },
+ "1558": {
+  "ar": "ما هي المخاطر إذا تمت عرقلة عمل المحققين؟",
+  "dar": "شنو الخطر إلا عرقلنا خدمة المحققين؟",
+  "en": "What are the risks if investigators' work is obstructed?"
+ },
+ "1559": {
+  "ar": "هل يمكن أن يسجن مسير بسبب اتفاق محظور أو تعسف؟",
+  "dar": "واش مسير يقدر يدخل للحبس على قبل اتفاق محظور ولا تعسف؟",
+  "en": "Can a manager go to prison for a prohibited agreement or an abuse?"
+ },
+ "1560": {
+  "ar": "ما هي المضاربة على الأسعار؟ وما هي العقوبات؟",
+  "dar": "شنو هي المضاربة على الأسعار؟ وشنو هي العقوبات؟",
+  "en": "What is price speculation? What are the penalties?"
+ },
+ "1561": {
+  "ar": "كيف يتم البت في المخالفات الجنائية للقانون 104-12؟",
+  "dar": "كيفاش كيتحكم في المخالفات الجنائية ديال القانون 104-12؟",
+  "en": "How are criminal offences under Law 104-12 tried?"
+ },
+ "1562": {
+  "ar": "ماذا يحدث بعد إدانة جنائية؟ وهل يتم إخبار المجلس؟",
+  "dar": "شنو غادي يوقع من بعد إدانة جنائية؟ واش المجلس كيتخبر؟",
+  "en": "What happens after a criminal conviction? Is the Council informed?"
+ },
+ "1563": {
+  "ar": "ما هي التسوية الإدارية بالنسبة للمنتجات ذات الأسعار المقننة؟",
+  "dar": "شنو هي التسوية الإدارية بالنسبة للمنتوجات اللي عندها أسعار مقننة؟",
+  "en": "What is administrative settlement for products with regulated prices?"
+ },
+ "1564": {
+  "ar": "ما هي العقوبات الإدارية بالنسبة للمنتجات ذات الأسعار المقننة؟",
+  "dar": "شنو هي العقوبات الإدارية بالنسبة للمنتوجات اللي عندها أسعار مقننة؟",
+  "en": "What are the administrative sanctions for products with regulated prices?"
+ },
+ "1565": {
+  "ar": "كيف يمكن الطعن في عقوبة إدارية؟ وما هي اللجنة المركزية؟",
+  "dar": "كيفاش نقدر نطعن في عقوبة إدارية؟ وشنو هي اللجنة المركزية؟",
+  "en": "How can an administrative sanction be challenged? What is the central commission?"
+ },
+ "1566": {
+  "ar": "هل يمكن لجمعيات المستهلكين أن تتحرك؟ وكيف تحسب آجال القانون؟",
+  "dar": "واش جمعيات المستهلكين يقدرو يتحركو؟ وكيفاش كتحسب آجال القانون؟",
+  "en": "Can consumer associations take action? And how are the time limits under the law calculated?"
+ },
+ "1567": {
+  "ar": "ما هي المنافسة غير المشروعة؟ وهل هي نفس الشيء كممارسة منافية للمنافسة؟",
+  "dar": "شنو هي المنافسة غير المشروعة؟ واش هي نفس الشي كممارسة منافية للمنافسة؟",
+  "en": "What is unfair competition? Is it the same as an anticompetitive practice?"
+ },
+ "1568": {
+  "ar": "الإشهار المضلل والتشهير، هل يدخلان في المنافسة؟",
+  "dar": "الإشهار المضلل والتشهير، واش داخلين في المنافسة؟",
+  "en": "Misleading advertising and disparagement: do they fall under competition?"
+ },
+ "1569": {
+  "ar": "هل يمكن للمجلس تعويضي؟ وكيف يمكن الحصول على تعويضات؟",
+  "dar": "واش المجلس يقدر يعوضني؟ وكيفاش نقدر ناخد تعويضات؟",
+  "en": "Can the Council compensate me? How can I obtain damages?"
+ },
+ "1570": {
+  "ar": "القطاع الذي أنتمي إليه منظم، مثلا الاتصالات أو البنوك. هل المجلس مختص؟",
+  "dar": "القطاع ديالي منظم، مثلا الاتصالات ولا البنوك. واش المجلس مختص؟",
+  "en": "My sector is regulated, for example telecoms or banking. Is the Council competent?"
+ },
+ "1571": {
+  "ar": "هل يمكن متابعة مقاولة أجنبية تبيع في المغرب؟",
+  "dar": "واش مقاولة أجنبية كتبيع في المغرب تقدر تتعرض للمتابعة؟",
+  "en": "Can a foreign enterprise selling in Morocco be prosecuted?"
+ },
+ "1572": {
+  "ar": "أنا مقاولة صغيرة أو متوسطة. ما هي قائمة التحقق الخاصة بي لعدم مخالفة القانون 104-12؟",
+  "dar": "أنا مقاولة صغيرة ولا متوسطة. شنو هي لائحة التحقق ديالي باش ما نخالفش القانون 104-12؟",
+  "en": "I am an SME. What is my checklist to avoid breaching Law 104-12?"
+ }
+}

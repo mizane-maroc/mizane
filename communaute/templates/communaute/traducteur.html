@@ -1,0 +1,87 @@
+{% extends "recherche/base.html" %}
+
+{% block contenu %}
+<h1>Traducteur d'actes</h1>
+<p class="avertissement">{{ avertissement }}</p>
+<p class="avertissement"><strong>{{ mention_obligatoire_traducteur }}</strong></p>
+
+{% if erreur_message %}
+<p role="alert">{{ erreur_message }}</p>
+{% endif %}
+
+<form method="post" enctype="multipart/form-data">
+{% csrf_token %}
+<input type="hidden" name="langue" value="{{ langue }}">
+{% if coffre_utilisateur %}
+<input type="hidden" name="coffre_id" value="{{ coffre_utilisateur.id }}">
+{% endif %}
+
+<p>
+<label for="id_texte">Texte de l'acte a analyser</label><br>
+<textarea id="id_texte" name="texte" rows="7" style="width: 100%;">{{ texte_saisi }}</textarea>
+</p>
+
+<button type="submit" name="action" value="analyser">Analyser les clauses</button>
+
+<hr>
+<h2>Actions apres analyse : Coffre-fort et alerte de délai</h2>
+<p>
+<label for="id_fichier_piece">Piece a deposer dans le Coffre-fort</label><br>
+<input id="id_fichier_piece" type="file" name="fichier_piece">
+</p>
+<p>
+<label for="id_nom_fichier">Nom de la piece</label><br>
+<input id="id_nom_fichier" type="text" name="nom_fichier" value="">
+</p>
+<p>
+<label for="id_type_delai">Type de délai</label><br>
+<input id="id_type_delai" type="text" name="type_delai" value="">
+</p>
+<p>
+<label for="id_date_limite_saisie">Date limite (AAAA-MM-JJ, optionnelle)</label><br>
+<input id="id_date_limite_saisie" type="text" name="date_limite_saisie" value="">
+</p>
+<p>
+<label for="id_libelle_alerte">Libelle de l'alerte (optionnel)</label><br>
+<input id="id_libelle_alerte" type="text" name="libelle_alerte" value="">
+</p>
+<p>
+<label for="id_avocat_id">Avocat destinataire de l'alerte</label><br>
+<select id="id_avocat_id" name="avocat_id">
+<option value="">-- Selectionner --</option>
+{% for av in avocats_disponibles %}
+<option value="{{ av.id }}">{{ av.nom_complet }}</option>
+{% endfor %}
+</select>
+</p>
+<button type="submit" name="action" value="actions_aval">Enregistrer au Coffre / Créer l'alerte de délai</button>
+</form>
+
+{% if analyse %}
+<hr>
+<h2>Resultat de l'analyse</h2>
+<p>Feu : <strong>{{ analyse.feu }}</strong></p>
+<p>{{ analyse.mention_obligatoire }}</p>
+<ul>
+{% for clause in analyse.clauses_detectees %}
+<li><strong>{{ clause.clause_detectee }}</strong> ({{ clause.feu }}) : {{ clause.alerte_fr }}</li>
+{% empty %}
+<li>Aucune clause connue reperee dans la liste de reference.</li>
+{% endfor %}
+</ul>
+{% endif %}
+
+{% if resultat_aval %}
+<hr>
+<h2>Actions effectuees</h2>
+{% if resultat_aval.piece_id %}
+<p>Piece deposee dans le Coffre (id : {{ resultat_aval.piece_id }}).</p>
+{% endif %}
+{% if resultat_aval.alerte_f4 %}
+<p>Alerte de délai créée (id : {{ resultat_aval.alerte_f4.alerte_id }}, niveau : {{ resultat_aval.alerte_f4.niveau }}, echeance : {{ resultat_aval.alerte_f4.date_limite }}).</p>
+{% if resultat_aval.alerte_f4.mention_report %}
+<p>{{ resultat_aval.alerte_f4.mention_report }}</p>
+{% endif %}
+{% endif %}
+{% endif %}
+{% endblock %}

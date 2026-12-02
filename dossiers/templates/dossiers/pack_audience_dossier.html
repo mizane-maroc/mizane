@@ -1,0 +1,169 @@
+{% extends "recherche/base.html" %}
+
+{% block contenu %}
+<h1>Pack Audience</h1>
+<p class="avertissement">{{ avertissement }}</p>
+
+{% if erreur_acces %}
+<p role="alert">{{ erreur_acces }}</p>
+{% endif %}
+
+{% if dossier %}
+<h2>Dossier : {{ dossier.titre }}</h2>
+<p>Statut : {{ dossier.statut }}</p>
+{% endif %}
+
+{% if pack %}
+<p class="avertissement">{{ pack.mention }}</p>
+{% if message_action %}<p role="status">{{ message_action }}</p>{% endif %}
+{% if erreur_action %}<p role="alert">{{ erreur_action }}</p>{% endif %}
+
+<h3>Indicateur de préparation F8</h3>
+<p>{{ pack.indicateur_preparation_f8.mention }}</p>
+<p>Pièces présentes : {{ pack.indicateur_preparation_f8.pieces_presentes_total }}. Pièces manquantes ou à vérifier : {{ pack.indicateur_preparation_f8.pieces_manquantes_total }}. Urgence : {{ pack.indicateur_preparation_f8.urgence }}.</p>
+<p>Dates clés : {{ pack.indicateur_preparation_f8.dates_cles|join:", "|default:"à confirmer" }}</p>
+<p>Prochain pas : {{ pack.indicateur_preparation_f8.prochain_pas }}</p>
+{% if pack.indicateur_preparation_f8.budget %}<p>Budget déclaré par le citoyen : {{ pack.indicateur_preparation_f8.budget.montant_mad }} DH.</p>{% endif %}
+{% if pack.indicateur_preparation_f8.provision %}<p>Accord explicite sur une provision : oui. Mizane ne détient pas l'argent.</p>{% endif %}
+
+<h3>Suivi Mahakim manuel</h3>
+<p>Suivi saisi manuellement par l'avocat. Mizane ne se connecte pas à Mahakim et ne dépose rien.</p>
+<ul>
+{% for suivi in suivis_mahakim %}<li>{{ suivi.date_statut }} | {{ suivi.statut_saisi }}{% if suivi.reference_mahakim %} | Référence : {{ suivi.reference_mahakim }}{% endif %}{% if suivi.prochaine_date %} | Prochaine date : {{ suivi.prochaine_date }}{% endif %}</li>{% empty %}<li>Aucun suivi Mahakim manuel saisi.</li>{% endfor %}
+</ul>
+{% if est_avocat_destinataire %}
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="saisir_mahakim">
+<label>Statut saisi<input name="statut_saisi" required></label>
+<label>Date du statut<input type="date" name="date_statut" required></label>
+<label>Prochaine date<input type="date" name="prochaine_date"></label>
+<label>Référence Mahakim<input name="reference_mahakim"></label>
+<label>Note<textarea name="note"></textarea></label>
+<button type="submit">Enregistrer le suivi manuel</button></form>
+{% endif %}
+
+<h3>Convention d'honoraires et reçu de provision</h3>
+<p>Mizane prépare le document. L'avocat relit, signe et reste responsable. Mizane ne détient jamais l'argent.</p>
+{% if est_avocat_destinataire %}
+<form method="post">{% csrf_token %}<input type="hidden" name="langue" value="{{ langue }}">
+<label>Type<select name="type_document"><option value="convention_honoraires">Convention d'honoraires</option><option value="recu_provision">Reçu de provision</option></select></label>
+<label>Honoraires convenus (DH)<input name="montant_honoraires_mad" inputmode="decimal"></label>
+<label>Provision visée ou reçue (DH)<input name="montant_provision_mad" inputmode="decimal"></label>
+<button type="submit" name="action" value="preparer_honoraires">Préparer pour relecture</button></form>
+{% endif %}
+<ul>
+{% for document in documents_honoraires %}
+<li>{{ document.get_type_document_display }} : {{ document.get_statut_display }}{% if document.date_signature %}, signé le {{ document.date_signature }}{% endif %}
+{% if est_avocat_destinataire and document.statut == "a_relire" %}<form method="post">{% csrf_token %}<input type="hidden" name="langue" value="{{ langue }}"><input type="hidden" name="document_id" value="{{ document.id }}"><label><input type="checkbox" name="relecture_confirmee" value="oui"> J'ai relu et je signe sous ma responsabilité</label><button type="submit" name="action" value="signer_honoraires">Marquer signé</button></form>{% endif %}
+</li>
+{% empty %}<li>Aucun document d'honoraires préparé.</li>{% endfor %}
+</ul>
+
+<h3>Dates candidates depuis un document</h3>
+<p>Extraction assistée seulement : aucune alerte critique avant confirmation explicite de l'avocat.</p>
+{% if est_avocat_destinataire %}
+<form method="post">{% csrf_token %}<input type="hidden" name="langue" value="{{ langue }}">
+<label>Texte extrait du document<textarea name="texte_source" rows="4"></textarea></label>
+<button type="submit" name="action" value="extraire_dates">Extraire les dates candidates</button></form>
+{% endif %}
+<ul>
+{% for candidate in dates_candidates %}
+<li>{{ candidate.date_candidate }} : {{ candidate.get_statut_display }}
+{% if est_avocat_destinataire and candidate.statut == "a_confirmer" %}
+<form method="post">{% csrf_token %}<input type="hidden" name="langue" value="{{ langue }}"><input type="hidden" name="candidate_id" value="{{ candidate.id }}"><label>Libellé du délai<input name="libelle"></label><button type="submit" name="action" value="confirmer_date">Confirmer et créer l'alerte</button><button type="submit" name="action" value="rejeter_date">Rejeter</button></form>
+{% endif %}
+</li>
+{% empty %}<li>Aucune date candidate.</li>{% endfor %}
+</ul>
+
+<h3>Pieces du bordereau et liste de contrôle</h3>
+<p>Total bordereau : {{ pack.checklist_f3.total_pieces_bordereau }} | Pieces liste de contrôle : {{ pack.checklist_f3.total_pieces_checklist_f3 }}</p>
+<ul>
+{% for piece in pack.checklist_f3.pieces %}
+<li>
+Piece n°{{ piece.numero }} : {{ piece.nom }} ({{ piece.source }}, {{ piece.date_depot }})
+{% if piece.est_checklist_f3 %} [Liste de contrôle]{% endif %}
+</li>
+{% empty %}
+<li>Aucune piece dans le bordereau.</li>
+{% endfor %}
+</ul>
+
+<h3>Points de contrôle restants</h3>
+<ul>
+{% for pt in pack.points_a_controler_f10 %}
+<li>{{ pt.cle }} : {{ pt.libelle }}</li>
+{% empty %}
+<li>Aucun point de contrôle en attente.</li>
+{% endfor %}
+</ul>
+
+<h3>Alertes de cohérence et de prescription</h3>
+<p>{{ pack.alertes_coherence.mention }}</p>
+<ul>
+{% for alerte in pack.alertes_coherence.alertes %}
+<li><strong>{{ alerte.libelle }}</strong> : {{ alerte.detail }} {{ alerte.action }}</li>
+{% empty %}
+<li>Aucune alerte de cohérence.</li>
+{% endfor %}
+</ul>
+
+<h3>{{ pack.fiche_preparation_audience.titre }}</h3>
+<p>{{ pack.fiche_preparation_audience.mention }}</p>
+<h4>Faits clés</h4>
+<p>{{ pack.fiche_preparation_audience.faits_cles }}</p>
+<h4>Pièces présentes</h4>
+<ul>
+{% for piece in pack.fiche_preparation_audience.pieces_presentes %}
+<li>Pièce n°{{ piece.numero }} : {{ piece.nom }}</li>
+{% empty %}
+<li>Aucune pièce présente.</li>
+{% endfor %}
+</ul>
+<h4>Pièces manquantes ou à vérifier</h4>
+<ul>
+{% for piece in pack.fiche_preparation_audience.pieces_manquantes %}
+<li>{{ piece }}</li>
+{% empty %}
+<li>Aucune pièce manquante signalée.</li>
+{% endfor %}
+</ul>
+<h4>Délais</h4>
+<ul>
+{% for delai in pack.fiche_preparation_audience.delais %}
+<li>{{ delai.libelle }} : {{ delai.detail }}</li>
+{% empty %}
+<li>Aucun délai critique signalé.</li>
+{% endfor %}
+</ul>
+<h4>Articles cités</h4>
+<ul>
+{% for article in pack.fiche_preparation_audience.articles_cites %}
+<li>{{ article }}</li>
+{% empty %}
+<li>Aucun article cité dans le dossier.</li>
+{% endfor %}
+</ul>
+<h4>Questions à poser au client</h4>
+<ul>
+{% for question in pack.fiche_preparation_audience.questions_client %}
+<li>{{ question }}</li>
+{% empty %}
+<li>Aucune question automatique.</li>
+{% endfor %}
+</ul>
+<h4>Points adverses à vérifier</h4>
+<ul>
+{% for point in pack.fiche_preparation_audience.points_adverses_a_verifier %}
+<li>{{ point.libelle }} : {{ point.action }}</li>
+{% empty %}
+<li>Aucun point adverse automatique.</li>
+{% endfor %}
+</ul>
+
+<form method="post">
+{% csrf_token %}
+<input type="hidden" name="langue" value="{{ langue }}">
+<button type="submit" name="action" value="telecharger_bundle">Generer et telecharger le bundle PDF</button>
+</form>
+{% endif %}
+{% endblock %}

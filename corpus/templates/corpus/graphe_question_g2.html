@@ -1,0 +1,48 @@
+{% extends "recherche/base.html" %}
+
+{% block contenu %}
+<h1>Graphe de liens juridiques de la question (G2)</h1>
+<p class="avertissement">{{ avertissement }}</p>
+
+{% if erreur_message %}
+<p role="alert">{{ erreur_message }}</p>
+{% endif %}
+
+{% if question and graphe %}
+<h2>Question : {{ question.intitule }}</h2>
+
+<h3>Noeuds du graphe</h3>
+<ul>
+{% for noeud in graphe.noeuds %}
+<li>[{{ noeud.type }}] {{ noeud.libelle }}</li>
+{% empty %}
+<li>Aucun noeud.</li>
+{% endfor %}
+</ul>
+
+<h3>Liens (aretes)</h3>
+<ul>
+{% for arete in graphe.aretes %}
+<li>{{ arete.source }} --({{ arete.relation }})--> {{ arete.cible }}</li>
+{% empty %}
+<li>Aucun lien.</li>
+{% endfor %}
+</ul>
+
+<h3>Pieces a preparer (point 5)</h3>
+<ul>
+{% for piece in graphe.pieces_point_5.elements %}
+<li>{{ piece }}</li>
+{% empty %}
+<li>Aucune piece indiquee au point 5.</li>
+{% endfor %}
+</ul>
+
+<h3>Catalogue des delais (4 delais, texte libre)</h3>
+<ul>
+{% for delai in graphe.catalogue_delais %}
+<li>{{ delai.libelle }} ({{ delai.duree }}) : {{ delai.reference }}</li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

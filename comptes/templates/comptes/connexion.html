@@ -1,0 +1,17 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Se connecter | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Compte Mizane</p><h1>Se connecter</h1><p>Entre ton courriel ou ton téléphone, puis ton mot de passe.</p></section>
+<section class="content-card">
+{% if erreurs %}<ul>{% for erreur in erreurs %}<li>{{ erreur }}</li>{% endfor %}</ul>{% endif %}
+<form method="post">
+{% csrf_token %}
+<input type="hidden" name="next" value="{{ next }}">
+<label>Courriel ou téléphone <input name="identifiant" required></label>
+<label>Mot de passe <input type="password" name="mot_de_passe" required></label>
+<button type="submit">Se connecter</button>
+</form>
+<p>Pas encore de compte ? <a href="{% url 'comptes:page_inscription' %}">Créer un compte</a></p>
+<p><a href="{% url 'comptes:mot_de_passe_oublie' %}">Mot de passe oublié</a></p>
+</section>
+{% endblock %}

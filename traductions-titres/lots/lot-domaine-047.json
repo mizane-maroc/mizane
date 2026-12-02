@@ -1,0 +1,592 @@
+{
+ "4629": {
+  "ar": "من يمكنه أن يصبح موظفا: الجنسية، السن، الشهادة، السجل العدلي، القدرة البدنية؟",
+  "dar": "شكون يقدر يولي موظف: الجنسية، العمر، الديبلوم، السجل العدلي، القدرة البدنية؟",
+  "en": "Who can become a civil servant: nationality, age, diploma, criminal record, physical fitness?"
+ },
+ "4630": {
+  "ar": "كيف تجري مباراة الولوج إلى الوظيفة العمومية؟",
+  "dar": "كيفاش كتدوز مباراة الدخول للوظيفة العمومية؟",
+  "en": "How does a civil service entrance competition take place?"
+ },
+ "4631": {
+  "ar": "التوظيف دون مباراة: ما هي الحالات؟",
+  "dar": "التوظيف بلا مباراة: شنو هي الحالات؟",
+  "en": "Recruitment without a competition: which cases?"
+ },
+ "4632": {
+  "ar": "ما هي فترة التدريب الاختباري، وكم تدوم، وماذا يحدث في نهايتها؟",
+  "dar": "شنو هي فترة التدريب الاختباري، شحال كتدوم، وشنو كيوقع فنهايتها؟",
+  "en": "What is the probationary period, how long does it last, and what happens at the end?"
+ },
+ "4633": {
+  "ar": "الترسيم: الشروط، القرار، الآثار.",
+  "dar": "الترسيم: الشروط، القرار، والنتائج ديالو.",
+  "en": "Tenure: conditions, decision, effects."
+ },
+ "4634": {
+  "ar": "الدرجات والأطر: كيف تنظم هيئات الموظفين؟",
+  "dar": "الدرجات والأطر: كيفاش منظمين أسلاك الموظفين؟",
+  "en": "Grades and frameworks: how are civil service corps organized?"
+ },
+ "4635": {
+  "ar": "التعيين: من يعين، وبأي قرار، وما هو الطعن في حالة الرفض؟",
+  "dar": "التعيين: شكون كيعين، وبأي قرار، وشنو هو الطعن إلا كان الرفض؟",
+  "en": "Appointment: who appoints, by what act, and what remedy in case of refusal?"
+ },
+ "4636": {
+  "ar": "التعيين في منصب: المنصب الأول، الاختيار، النقل التلقائي؟",
+  "dar": "التعيين فمنصب: المنصب اللول، الاختيار، النقل التلقائي؟",
+  "en": "Assignment: first post, choice, transfer ex officio?"
+ },
+ "4637": {
+  "ar": "المباريات الداخلية: من يمكنه اجتيازها، وشروط الأقدمية؟",
+  "dar": "المباريات الداخلية: شكون يقدر يدوزها، وشنو شروط الأقدمية؟",
+  "en": "Internal competitions: who can take them, and what seniority conditions apply?"
+ },
+ "4638": {
+  "ar": "الشهادات الأجنبية والمعادلة للولوج إلى الوظيفة العمومية.",
+  "dar": "الشهادات الأجنبية والمعادلة باش تدخل للوظيفة العمومية.",
+  "en": "Foreign diplomas and equivalence for entering the civil service."
+ },
+ "4639": {
+  "ar": "ماذا تفعل إذا استبعدت من مباراة أو من تعيين (الطعون، الآجال)؟",
+  "dar": "شنو تدير إلا تبعدتي من مباراة أو من تعيين (الطعون، الآجال)؟",
+  "en": "What to do if you are excluded from a competition or an appointment (remedies, deadlines)?"
+ },
+ "4640": {
+  "ar": "ما هي واجبات الموظف (الولاء، الطاعة، الكتمان)؟",
+  "dar": "شنو هي الواجبات ديال الموظف (الولاء، الطاعة، الكتمان)؟",
+  "en": "What are a civil servant's duties (loyalty, obedience, discretion)?"
+ },
+ "4641": {
+  "ar": "واجب التحفظ: ما يمنعه وما يسمح به.",
+  "dar": "واجب التحفظ: شنو كيمنع وشنو كيسمح بيه.",
+  "en": "The duty of reserve: what it prohibits and what it allows."
+ },
+ "4642": {
+  "ar": "الحياد السياسي والديني للموظف.",
+  "dar": "الحياد السياسي والديني ديال الموظف.",
+  "en": "The political and religious neutrality of civil servants."
+ },
+ "4643": {
+  "ar": "السر المهني للموظف.",
+  "dar": "السر المهني ديال الموظف.",
+  "en": "Professional secrecy for civil servants."
+ },
+ "4644": {
+  "ar": "واجب الإقامة والحضور في المنصب.",
+  "dar": "واجب السكن والحضور فالمنصب.",
+  "en": "The obligation of residence and presence at the post."
+ },
+ "4645": {
+  "ar": "حقوق الموظف: الأجرة، العطل، التكوين، الحماية.",
+  "dar": "الحقوق ديال الموظف: الخلصة، العطل، التكوين، الحماية.",
+  "en": "Civil servants' rights: pay, leave, training, protection."
+ },
+ "4646": {
+  "ar": "حماية الموظف من الاعتداءات والتهديدات (الحماية الوظيفية).",
+  "dar": "الحماية ديال الموظف من الاعتداءات والتهديدات (الحماية الوظيفية).",
+  "en": "Protection of civil servants against assaults and threats (functional protection)."
+ },
+ "4647": {
+  "ar": "الحق النقابي وحق الإضراب في الوظيفة العمومية.",
+  "dar": "الحق النقابي وحق الإضراب فالوظيفة العمومية.",
+  "en": "Trade union rights and the right to strike in the civil service."
+ },
+ "4648": {
+  "ar": "الحق في التكوين المستمر.",
+  "dar": "الحق فالتكوين المستمر.",
+  "en": "The right to continuing training."
+ },
+ "4649": {
+  "ar": "واجب التصريح بالممتلكات أو بالوضعية.",
+  "dar": "الواجب ديال التصريح بالممتلكات أو بالوضعية.",
+  "en": "The obligation to declare assets or situation."
+ },
+ "4650": {
+  "ar": "حالات التنافي الأساسية والجمع مع نشاط خاص.",
+  "dar": "حالات التنافي الأساسية والجمع ما بين الوظيفة ونشاط خاص.",
+  "en": "Basic incompatibilities and combining office with a private activity."
+ },
+ "4651": {
+  "ar": "كيف تتم الترقية في الرتبة؟",
+  "dar": "كيفاش كتخدم الترقية فالرتبة؟",
+  "en": "How does step advancement work?"
+ },
+ "4652": {
+  "ar": "الترقية في الدرجة: المباراة، الاختيار، الأقدمية.",
+  "dar": "الترقية فالدرجة: المباراة، الاختيار، الأقدمية.",
+  "en": "Grade advancement: competition, selection, seniority."
+ },
+ "4653": {
+  "ar": "التنقيط والتقييم: من ينقط، وما هو الطعن في نقطة؟",
+  "dar": "التنقيط والتقييم: شكون كينقط، وشنو هو الطعن فنقطة؟",
+  "en": "Appraisal and evaluation: who grades, and what remedy against a grade?"
+ },
+ "4654": {
+  "ar": "الترقية الداخلية وتغيير الإطار.",
+  "dar": "الترقية الداخلية والتبديل ديال الإطار.",
+  "en": "Internal promotion and change of framework."
+ },
+ "4655": {
+  "ar": "الحركية: النقل بطلب، النقل التلقائي.",
+  "dar": "الحركية: النقل بالطلب، النقل التلقائي.",
+  "en": "Mobility: transfer on request, transfer ex officio."
+ },
+ "4656": {
+  "ar": "الإلحاق: الشروط، المدة، الرجوع.",
+  "dar": "الإلحاق: الشروط، المدة، والرجوع.",
+  "en": "Secondment: conditions, duration, return."
+ },
+ "4657": {
+  "ar": "الاستيداع: الأسباب، المدة، الآثار على المسار المهني والمعاش.",
+  "dar": "الاستيداع: الأسباب، المدة، والآثار على المسار المهني والمعاش.",
+  "en": "Leave of absence: grounds, duration, effects on career and pension."
+ },
+ "4658": {
+  "ar": "العطلة دون أجرة والاستيداع لأسباب شخصية.",
+  "dar": "العطلة بلا خلصة والاستيداع لأسباب شخصية.",
+  "en": "Unpaid leave and leave of absence for personal convenience."
+ },
+ "4659": {
+  "ar": "الوضع رهن الإشارة لدى هيئة أخرى.",
+  "dar": "الوضع رهن الإشارة عند هيئة أخرى.",
+  "en": "Placement at the disposal of another body."
+ },
+ "4660": {
+  "ar": "ماذا تفعل إذا توقفت الترقية أو رفضت (الطعون)؟",
+  "dar": "شنو تدير إلا توقفات الترقية أو ترفضات (الطعون)؟",
+  "en": "What to do if advancement is blocked or refused (remedies)?"
+ },
+ "4661": {
+  "ar": "المسار المهني لأعوان الجماعات الترابية: الخصوصيات.",
+  "dar": "المسار المهني ديال أعوان الجماعات الترابية: الخصوصيات.",
+  "en": "The careers of local authority staff: specific features."
+ },
+ "4662": {
+  "ar": "مما تتكون أجرة الموظف (الراتب، التعويضات)؟",
+  "dar": "مناش كتكون الخلصة ديال الموظف (الراتب، التعويضات)؟",
+  "en": "What makes up a civil servant's salary (basic pay, allowances)?"
+ },
+ "4663": {
+  "ar": "السلالم والأرقام الاستدلالية: كيف تقرأ شبكة الأرقام الاستدلالية؟",
+  "dar": "السلالم والأرقام الاستدلالية: كيفاش تقرا الشبكة الاستدلالية؟",
+  "en": "Scales and indices: how to read your index grid?"
+ },
+ "4664": {
+  "ar": "التعويضات: ما هي الموجودة، ومن يستفيد منها؟",
+  "dar": "التعويضات: شنو كاين منها، وشكون كيستافد منها؟",
+  "en": "Allowances: which ones exist, and who benefits from them?"
+ },
+ "4665": {
+  "ar": "المكافآت: مكافآت المردودية، المكافآت الخاصة، الشروط.",
+  "dar": "المكافآت: مكافآت المردودية، المكافآت الخاصة، والشروط.",
+  "en": "Bonuses: performance bonuses, specific bonuses, conditions."
+ },
+ "4666": {
+  "ar": "الترقية في الرقم الاستدلالي وأثرها على الأجرة.",
+  "dar": "الترقية فالرقم الاستدلالي والأثر ديالها على الخلصة.",
+  "en": "Index advancement and its effect on salary."
+ },
+ "4667": {
+  "ar": "الساعات الإضافية في الوظيفة العمومية.",
+  "dar": "الساعات الإضافية فالوظيفة العمومية.",
+  "en": "Overtime in the civil service."
+ },
+ "4668": {
+  "ar": "الاقتطاعات من الأجرة: ما هي الاقتطاعات، وما هي السقوف؟",
+  "dar": "الاقتطاعات من الخلصة: شنو هي الاقتطاعات، وشنو هي السقوف؟",
+  "en": "Salary deductions: which deductions, and what caps?"
+ },
+ "4669": {
+  "ar": "الشهر الثالث عشر والمكافآت: هل توجد؟",
+  "dar": "الشهر الثالث عشر والمكافآت: واش كاينين؟",
+  "en": "The thirteenth month and gratuities: do they exist?"
+ },
+ "4670": {
+  "ar": "الأجرة أثناء عطلة المرض أو عطلة الأمومة.",
+  "dar": "الخلصة فوقت عطلة المرض أو عطلة الأمومة.",
+  "en": "Pay during sick leave or maternity leave."
+ },
+ "4671": {
+  "ar": "التعويضات العائلية للموظف.",
+  "dar": "التعويضات العائلية ديال الموظف.",
+  "en": "Family allowances for civil servants."
+ },
+ "4672": {
+  "ar": "ماذا تفعل في حالة خطأ في الأجرة (الطعون، الآجال)؟",
+  "dar": "شنو تدير إلا كان خطأ فالخلصة (الطعون، الآجال)؟",
+  "en": "What to do in case of a salary error (remedies, deadlines)?"
+ },
+ "4673": {
+  "ar": "العطلة السنوية: ما هي مدتها، وكيف تبرمج، وهل يمكن تأجيلها، وهل توجد تعويضات إذا لم تؤخذ؟",
+  "dar": "العطلة السنوية: شحال مدتها، وكيفاش كتبرمج، وواش تقدر تأجلها، وواش كاين تعويض إلا ما خديتيهاش؟",
+  "en": "Annual leave: how long is it, how is it scheduled, can it be postponed, and is there compensation if it is not taken?"
+ },
+ "4674": {
+  "ar": "عطلة المرض العادية: ما هي مدتها، وما هي الشهادة المطلوبة، وهل يمكن للإدارة أن تراقب؟",
+  "dar": "عطلة المرض العادية: شحال مدتها، وشنو الشهادة المطلوبة، وواش تقدر الإدارة تراقب؟",
+  "en": "Ordinary sick leave: how long, what certificate, and can the administration check?"
+ },
+ "4675": {
+  "ar": "عطلة المرض الطويلة وعطلة المدة الطويلة: ما هي الأمراض، وما هي المدد، وما هي الأجرة؟",
+  "dar": "عطلة المرض الطويلة وعطلة المدة الطويلة: شنو هي الأمراض، وشحال المدد، وشنو هي الخلصة؟",
+  "en": "Long-term sick leave and long-duration leave: which illnesses, what durations, what pay?"
+ },
+ "4676": {
+  "ar": "عطلة الأمومة: ما هي مدتها، وما هي الأجرة، وما هي الحماية من الطرد أو التشطيب؟",
+  "dar": "عطلة الأمومة: شحال مدتها، وشنو هي الخلصة، وشنو هي الحماية من الطرد أو التشطيب؟",
+  "en": "Maternity leave: how long, what pay, and what protection against dismissal or removal from the rolls?"
+ },
+ "4677": {
+  "ar": "عطلة الأبوة والعطلة الوالدية: ما هي المدد، وهل توجد عطلة والدية للموظفين؟",
+  "dar": "عطلة الأبوة والعطلة الوالدية: شحال المدد، وواش كاينة عطلة والدية للموظفين؟",
+  "en": "Paternity leave and parental leave: what durations, and does parental leave exist for civil servants?"
+ },
+ "4678": {
+  "ar": "العطل الاستثنائية: الزواج، الوفاة، الولادة، الحج، ما هي المدد وما هي الإثباتات؟",
+  "dar": "العطل الاستثنائية: الزواج، الوفاة، الولادة، الحج، شحال المدد وشنو هي الإثباتات؟",
+  "en": "Special leave: marriage, death, birth, pilgrimage, what durations and what proof?"
+ },
+ "4679": {
+  "ar": "عطلة التكوين وعطلة الدراسة: من يمكنه الاستفادة منها، وكم تدوم، وبأي شروط؟",
+  "dar": "عطلة التكوين وعطلة الدراسة: شكون يقدر يستافد منها، وشحال كتدوم، وبأي شروط؟",
+  "en": "Training leave and study leave: who can benefit, for how long, and under what conditions?"
+ },
+ "4680": {
+  "ar": "رخص الغياب: هل يمكن التغيب لبضع ساعات أو ليوم واحد، وفي أي حالات؟",
+  "dar": "رخص الغياب: واش تقدر تغيب شوية ديال الساعات أو نهار واحد، وفأي حالات؟",
+  "en": "Authorised absences: can you be absent for a few hours or a day, and in which cases?"
+ },
+ "4681": {
+  "ar": "الغياب غير المرخص: ما هي عواقبه، ومتى يصبح تركا للمنصب؟",
+  "dar": "الغياب بلا ترخيص: شنو هي العواقب ديالو، وإمتى كيولي ترك للمنصب؟",
+  "en": "Unauthorised absence: what are the consequences, and when does it become abandonment of post?"
+ },
+ "4682": {
+  "ar": "عطلة إنشاء مقاولة أو لأسباب شخصية: هل توجد، وكيف تفعل؟",
+  "dar": "عطلة إنشاء مقاولة أو لأسباب شخصية: واش كاينة، وكيفاش تدير؟",
+  "en": "Leave to start a business or for personal convenience: does it exist, and how to proceed?"
+ },
+ "4683": {
+  "ar": "ماذا تفعل إذا رفضت عطلة: ما هي الطعون، وفي أي آجال؟",
+  "dar": "شنو تدير إلا ترفضات عطلة: شنو هي الطعون، وفأي آجال؟",
+  "en": "What to do if leave is refused: what remedies, and within what deadlines?"
+ },
+ "4684": {
+  "ar": "ما هي الأخطاء التأديبية؟",
+  "dar": "شنو هي الأخطاء التأديبية؟",
+  "en": "What are disciplinary offences?"
+ },
+ "4685": {
+  "ar": "سلم العقوبات التأديبية: ما هي، وبأي ترتيب، وأيها يتطلب المجلس التأديبي؟",
+  "dar": "سلم العقوبات التأديبية: شنو هي، وبأي ترتيب، وشنو منها كيتطلب المجلس التأديبي؟",
+  "en": "The scale of disciplinary sanctions: what are they, in what order, and which require the disciplinary board?"
+ },
+ "4686": {
+  "ar": "الإنذار والتوبيخ: ما هي المسطرة، وما هي الآثار على المسار المهني؟",
+  "dar": "الإنذار والتوبيخ: شنو هي المسطرة، وشنو هي الآثار على المسار المهني؟",
+  "en": "Warning and reprimand: what procedure, and what effects on the career?"
+ },
+ "4687": {
+  "ar": "التوقيف: متى يمكن أن توقف، وكم يدوم، وهل تبقى الأجرة؟",
+  "dar": "التوقيف: إمتى تقدر توقف، وشحال كيدوم، وواش كتبقى الخلصة؟",
+  "en": "Suspension: when can you be suspended, for how long, and is pay maintained?"
+ },
+ "4688": {
+  "ar": "القهقرة والإقصاء المؤقت: ماذا يخسر الموظف، ولأي مدة؟",
+  "dar": "القهقرة والإقصاء المؤقت: شنو كيخسر الموظف، ولشحال ديال الوقت؟",
+  "en": "Demotion and temporary exclusion: what does the civil servant lose, and for how long?"
+ },
+ "4689": {
+  "ar": "العزل: العقوبة الأشد، ما هي المسطرة وما هي الآثار؟",
+  "dar": "العزل: العقوبة الأقسى، شنو هي المسطرة وشنو هي الآثار؟",
+  "en": "Dismissal: the most serious sanction, what procedure and what effects?"
+ },
+ "4690": {
+  "ar": "المجلس التأديبي: ممن يتكون، وكيف يحال إليه، وكيف تجري المسطرة؟",
+  "dar": "المجلس التأديبي: شكون كيتكون منو، وكيفاش كيتحال ليه، وكيفاش كتدوز المسطرة؟",
+  "en": "The disciplinary board: who sits on it, how is it seized, and how does the procedure unfold?"
+ },
+ "4691": {
+  "ar": "حقوق الدفاع: الاطلاع على الملف، المؤازرة، الشهود، الآجال؟",
+  "dar": "حقوق الدفاع: تشوف الملف، المؤازرة، الشهود، الآجال؟",
+  "en": "Rights of the defence: access to the file, assistance, witnesses, deadlines?"
+ },
+ "4692": {
+  "ar": "تقادم المتابعات التأديبية: هل يوجد أجل لا يمكن بعده المتابعة؟",
+  "dar": "تقادم المتابعات التأديبية: واش كاين أجل ما تقدرش من بعدو تتابع؟",
+  "en": "Limitation period for disciplinary proceedings: is there a deadline after which proceedings can no longer be brought?"
+ },
+ "4693": {
+  "ar": "الطعن في عقوبة تأديبية: الطعن الاستعطافي، الطعن التسلسلي، المحكمة الإدارية، في أي آجال؟",
+  "dar": "الطعن فعقوبة تأديبية: الطعن الاستعطافي، الطعن التسلسلي، المحكمة الإدارية، فأي آجال؟",
+  "en": "Challenging a disciplinary sanction: informal appeal, hierarchical appeal, administrative court, within what deadlines?"
+ },
+ "4694": {
+  "ar": "رد الاعتبار ومحو عقوبة من الملف: بعد كم من الوقت، وكيف تطلب؟",
+  "dar": "رد الاعتبار ومحو عقوبة من الملف: من بعد شحال ديال الوقت، وكيفاش تطلب؟",
+  "en": "Rehabilitation and removal of a sanction from the file: after how long, and how to request it?"
+ },
+ "4695": {
+  "ar": "ما هو سن تقاعد الموظف، وما هي الشروط؟",
+  "dar": "شحال هو سن التقاعد ديال الموظف، وشنو هي الشروط؟",
+  "en": "What is the retirement age for civil servants, and what are the conditions?"
+ },
+ "4696": {
+  "ar": "التقاعد المبكر للموظف: ما هي الشروط، وما هو التخفيض؟",
+  "dar": "التقاعد المبكر ديال الموظف: شنو هي الشروط، وشنو هو التخفيض؟",
+  "en": "Early retirement for civil servants: what conditions, and what reduction?"
+ },
+ "4697": {
+  "ar": "الاستقالة: ما هي المسطرة، وما هو القبول، وما هو الأجل، وما هي الآثار؟",
+  "dar": "الاستقالة: شنو هي المسطرة، وشنو هو القبول، وشنو هو الأجل، وشنو هي الآثار؟",
+  "en": "Resignation: what procedure, what acceptance, what deadline, what effects?"
+ },
+ "4698": {
+  "ar": "الاستقالة الضمنية (ترك المنصب): ما هي العواقب؟",
+  "dar": "الاستقالة الضمنية (ترك المنصب): شنو هي العواقب؟",
+  "en": "Implied resignation (abandonment of post): what are the consequences?"
+ },
+ "4699": {
+  "ar": "إنهاء المسار المهني بسبب العجز أو عدم القدرة: كيف يتم؟",
+  "dar": "إنهاء المسار المهني بسبب العجز أو عدم القدرة: كيفاش كيتم؟",
+  "en": "End of career due to disability or unfitness: how does it work?"
+ },
+ "4700": {
+  "ar": "فصل الموظف: هل هو ممكن، وفي أي حالات؟",
+  "dar": "فصل الموظف: واش ممكن، وفأي حالات؟",
+  "en": "Dismissal of a civil servant: is it possible, and in which cases?"
+ },
+ "4701": {
+  "ar": "العزل وآثاره على المعاش: ماذا تخسر؟",
+  "dar": "العزل والآثار ديالو على المعاش: شنو كتخسر؟",
+  "en": "Dismissal and its effects on the pension: what do you lose?"
+ },
+ "4702": {
+  "ar": "الإحالة التلقائية على التقاعد: ما هي، ومتى يمكن أن تقرر؟",
+  "dar": "الإحالة التلقائية على التقاعد: شنو هي، وإمتى تقدر تقرر؟",
+  "en": "Compulsory retirement: what is it, and when can it be ordered?"
+ },
+ "4703": {
+  "ar": "ما هي حقوق الموظف في نهاية مساره المهني (الأجرة، العطل غير المأخوذة، التعويضات)؟",
+  "dar": "شنو هي الحقوق ديال الموظف فنهاية المسار المهني ديالو (الخلصة، العطل اللي ما تخداتش، التعويضات)؟",
+  "en": "What are a civil servant's rights at the end of their career (pay, untaken leave, allowances)?"
+ },
+ "4704": {
+  "ar": "الوفاة أثناء الخدمة: ما هي حقوق ذوي الحقوق؟",
+  "dar": "الوفاة فوقت الخدمة: شنو هي الحقوق ديال ذوي الحقوق؟",
+  "en": "Death in service: what rights for dependants?"
+ },
+ "4705": {
+  "ar": "ماذا تفعل إذا طعنت في نهاية المسار المهني (الطعون)؟",
+  "dar": "شنو تدير إلا طعنتي فنهاية المسار المهني (الطعون)؟",
+  "en": "What to do if the end of career is challenged (remedies)?"
+ },
+ "4706": {
+  "ar": "من هم الأعوان المتعاقدون في الإدارة؟",
+  "dar": "شكون هما الأعوان المتعاقدين فالإدارة؟",
+  "en": "Who are the administration's contract staff?"
+ },
+ "4707": {
+  "ar": "عقد العون المتعاقد: ما هي المدة، وما هو التجديد، وما هو المضمون؟",
+  "dar": "العقد ديال العون المتعاقد: شحال المدة، وشنو هو التجديد، وشنو هو المضمون؟",
+  "en": "The contract staff member's contract: what duration, what renewal, what content?"
+ },
+ "4708": {
+  "ar": "ما هي حقوق المتعاقدين: الأجرة، العطل، الحماية الاجتماعية؟",
+  "dar": "شنو هي الحقوق ديال المتعاقدين: الخلصة، العطل، الحماية الاجتماعية؟",
+  "en": "What are contract staff's rights: salary, leave, social protection?"
+ },
+ "4709": {
+  "ar": "نهاية عقد عون متعاقد: عدم التجديد، الفصل، التعويضات؟",
+  "dar": "نهاية العقد ديال عون متعاقد: عدم التجديد، الفصل، التعويضات؟",
+  "en": "The end of a contract staff member's contract: non-renewal, dismissal, compensation?"
+ },
+ "4710": {
+  "ar": "ترسيم المتعاقدين: هل هو ممكن؟",
+  "dar": "ترسيم المتعاقدين: واش ممكن؟",
+  "en": "Tenure for contract staff: is it possible?"
+ },
+ "4711": {
+  "ar": "موظفو الجماعات الترابية: ما هو نظامهم؟",
+  "dar": "الموظفين ديال الجماعات الترابية: شنو هو النظام ديالهم؟",
+  "en": "Local authority civil servants: what status?"
+ },
+ "4712": {
+  "ar": "أعوان المؤسسات العمومية: ما هو نظامهم؟",
+  "dar": "الأعوان ديال المؤسسات العمومية: شنو هو النظام ديالهم؟",
+  "en": "Public establishment staff: what status?"
+ },
+ "4713": {
+  "ar": "المؤقتون والمتدربون غير المرسمين: ما هو نظامهم؟",
+  "dar": "المؤقتين والمتدربين اللي ما مرسمينش: شنو هو النظام ديالهم؟",
+  "en": "Temporary staff and non-tenured trainees: what status?"
+ },
+ "4714": {
+  "ar": "ما هو الفرق بين موظف ومتعاقد وأجير خاضع للقانون الخاص في الإدارة؟",
+  "dar": "شنو هو الفرق ما بين موظف ومتعاقد وأجير خاضع للقانون الخاص فالإدارة؟",
+  "en": "What is the difference between a civil servant, a contract staff member and a private-law employee in the administration?"
+ },
+ "4715": {
+  "ar": "متعاقدو التعليم والصحة: ما هي الخصوصيات؟",
+  "dar": "المتعاقدين ديال التعليم والصحة: شنو هي الخصوصيات؟",
+  "en": "Contract staff in education and health: what specific features?"
+ },
+ "4716": {
+  "ar": "ماذا تفعل في حالة نزاع حول العقد (الطعون، المحكمة المختصة)؟",
+  "dar": "شنو تدير إلا كان نزاع على العقد (الطعون، المحكمة المختصة)؟",
+  "en": "What to do in case of a contract dispute (remedies, competent court)?"
+ },
+ "4717": {
+  "ar": "الطعن الاستعطافي: إلى من، وكيف، وما هو الأجل؟",
+  "dar": "الطعن الاستعطافي: لشكون، وكيفاش، وشنو هو الأجل؟",
+  "en": "The informal appeal: to whom, how, and what deadline?"
+ },
+ "4718": {
+  "ar": "الطعن التسلسلي: المسطرة والآجال.",
+  "dar": "الطعن التسلسلي: كيفاش كيتم والآجال ديالو.",
+  "en": "The hierarchical appeal: procedure and deadlines."
+ },
+ "4719": {
+  "ar": "رفع الدعوى أمام المحكمة الإدارية: متى، وكيف، وما هو الأجل؟",
+  "dar": "رفع الدعوى قدام المحكمة الإدارية: إمتى، وكيفاش، وشنو هو الأجل؟",
+  "en": "Bringing a case before the administrative court: when, how, and what deadline?"
+ },
+ "4720": {
+  "ar": "دعوى الإلغاء بسبب تجاوز السلطة ضد قرار للإدارة.",
+  "dar": "دعوى الإلغاء بسبب تجاوز السلطة ضد قرار ديال الإدارة.",
+  "en": "The action for annulment for abuse of power against an administration decision."
+ },
+ "4721": {
+  "ar": "دعوى القضاء الشامل: التعويض، الإلغاء.",
+  "dar": "دعوى القضاء الشامل: التعويض والإلغاء.",
+  "en": "Full-jurisdiction proceedings: compensation, annulment."
+ },
+ "4722": {
+  "ar": "آجال الطعن: 60 يوما، نقطة الانطلاق، القطع.",
+  "dar": "آجال الطعن: 60 يوم، نقطة الانطلاق، القطع.",
+  "en": "Appeal deadlines: 60 days, starting point, interruption."
+ },
+ "4723": {
+  "ar": "وسيط المملكة: هل يمكنه مساعدة موظف؟",
+  "dar": "وسيط المملكة: واش يقدر يعاون موظف؟",
+  "en": "The Mediator of the Kingdom: can he help a civil servant?"
+ },
+ "4724": {
+  "ar": "الوساطة والصلح في الوظيفة العمومية.",
+  "dar": "الوساطة والصلح فالوظيفة العمومية.",
+  "en": "Mediation and conciliation in the civil service."
+ },
+ "4725": {
+  "ar": "الطعن أمام المجلس الأعلى للوظيفة العمومية.",
+  "dar": "الطعن قدام المجلس الأعلى للوظيفة العمومية.",
+  "en": "Appeal before the Higher Council of the Civil Service."
+ },
+ "4726": {
+  "ar": "تنفيذ قرار قضائي لصالح الموظف.",
+  "dar": "تنفيذ قرار قضائي فصالح الموظف.",
+  "en": "Enforcement of a court decision in favour of the civil servant."
+ },
+ "4727": {
+  "ar": "المساعدة القضائية لموظف في نزاع.",
+  "dar": "المساعدة القضائية لموظف فنزاع.",
+  "en": "Legal aid for a civil servant in a dispute."
+ },
+ "4728": {
+  "ar": "الجمع بين الوظائف: ماذا يقول النظام، وما هي الاستثناءات؟",
+  "dar": "الجمع بين الوظائف: شنو كيقول النظام، وشنو هي الاستثناءات؟",
+  "en": "Holding multiple jobs: what does the statute say, and what are the exceptions?"
+ },
+ "4729": {
+  "ar": "الأنشطة الخاصة المرخصة (التعليم، الخبرة، الكتابة)؟",
+  "dar": "الأنشطة الخاصة اللي مسموح بيها (التعليم، الخبرة، الكتابة)؟",
+  "en": "Authorised private activities (teaching, expertise, writing)?"
+ },
+ "4730": {
+  "ar": "حالات التنافي: الولايات الانتخابية، المهام التجارية.",
+  "dar": "حالات التنافي: الانتدابات الانتخابية، المهام التجارية.",
+  "en": "Incompatibilities: elected mandates, commercial functions."
+ },
+ "4731": {
+  "ar": "الموظف الملحق: الحقوق والواجبات.",
+  "dar": "الموظف اللي فالإلحاق: الحقوق والواجبات.",
+  "en": "The seconded civil servant: rights and obligations."
+ },
+ "4732": {
+  "ar": "الموظف الموضوع رهن إشارة منظمة دولية.",
+  "dar": "الموظف اللي تحط رهن إشارة منظمة دولية.",
+  "en": "The civil servant placed at the disposal of an international organisation."
+ },
+ "4733": {
+  "ar": "التحرش المعنوي في الوظيفة العمومية: التعريف، الطعون.",
+  "dar": "التحرش المعنوي فالوظيفة العمومية: التعريف، الطعون.",
+  "en": "Moral harassment in the civil service: definition, remedies."
+ },
+ "4734": {
+  "ar": "التحرش الجنسي في العمل: التعريف، العقوبات، حماية الضحية.",
+  "dar": "التحرش الجنسي فالخدمة: التعريف، العقوبات، حماية الضحية.",
+  "en": "Sexual harassment at work: definition, sanctions, protection of the victim."
+ },
+ "4735": {
+  "ar": "التمييز في الوظيفة العمومية: ماذا تفعل؟",
+  "dar": "التمييز فالوظيفة العمومية: شنو تدير؟",
+  "en": "Discrimination in the civil service: what to do?"
+ },
+ "4736": {
+  "ar": "الموظف المبلغ عن المخالفات: الحماية؟",
+  "dar": "الموظف اللي كيبلغ على المخالفات: الحماية؟",
+  "en": "The whistleblowing civil servant: protection?"
+ },
+ "4737": {
+  "ar": "الموظف وشبكات التواصل الاجتماعي: حرية التعبير وواجب التحفظ.",
+  "dar": "الموظف ومواقع التواصل الاجتماعي: حرية التعبير وواجب التحفظ.",
+  "en": "Civil servants and social networks: freedom of expression and duty of reserve."
+ },
+ "4738": {
+  "ar": "الموظف المغربي في الخارج (الإلحاق، التعاون).",
+  "dar": "الموظف المغربي فالخارج (الإلحاق، التعاون).",
+  "en": "The Moroccan civil servant abroad (secondment, cooperation)."
+ },
+ "4739": {
+  "ar": "هل ما زال النظام الأساسي العام لسنة 1958 مناسبا، أم يلزم نظام جديد؟",
+  "dar": "واش مازال النظام الأساسي العام ديال 1958 مناسب، ولا خاص نظام جديد؟",
+  "en": "Is the 1958 general statute still suitable, or is a new statute needed?"
+ },
+ "4740": {
+  "ar": "الجدارة مقابل الأقدمية: كيف يتم تقييم الموظفين؟",
+  "dar": "الجدارة مقابل الأقدمية: كيفاش كيتقيمو الموظفين؟",
+  "en": "Merit versus seniority: how to evaluate civil servants?"
+ },
+ "4741": {
+  "ar": "التعاقد: هل المتعاقد هو مستقبل الإدارة؟",
+  "dar": "التعاقد: واش المتعاقد هو المستقبل ديال الإدارة؟",
+  "en": "Contractualisation: is contract staff the future of the administration?"
+ },
+ "4742": {
+  "ar": "حق إضراب الموظفين: المرفق العمومي مقابل حق الإضراب.",
+  "dar": "حق الإضراب ديال الموظفين: المرفق العمومي مقابل حق الإضراب.",
+  "en": "Civil servants' right to strike: public service versus the right to strike."
+ },
+ "4743": {
+  "ar": "الوظيفة العمومية الترابية: نظام واحد أم أنظمة لكل جماعة؟",
+  "dar": "الوظيفة العمومية الترابية: نظام واحد ولا أنظمة لكل جماعة؟",
+  "en": "The territorial civil service: a single statute or statutes per local authority?"
+ },
+ "4744": {
+  "ar": "الأجرة حسب الجدارة: مكافآت الأداء مقابل الشبكة الاستدلالية.",
+  "dar": "الخلصة حسب الجدارة: مكافآت الأداء مقابل الشبكة الاستدلالية.",
+  "en": "Merit pay: performance bonuses versus the index grid."
+ },
+ "4745": {
+  "ar": "الحياد وواجب التحفظ في عصر شبكات التواصل الاجتماعي.",
+  "dar": "الحياد وواجب التحفظ فعصر مواقع التواصل الاجتماعي.",
+  "en": "Neutrality and the duty of reserve in the age of social networks."
+ },
+ "4746": {
+  "ar": "حماية الموظف المبلغ عن المخالفات: ماذا ينقص القانون المغربي؟",
+  "dar": "الحماية ديال الموظف اللي كيبلغ على المخالفات: شنو ناقص فالقانون المغربي؟",
+  "en": "Protection of whistleblowing civil servants: what is missing in Moroccan law?"
+ }
+}

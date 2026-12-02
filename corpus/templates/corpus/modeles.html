@@ -1,0 +1,27 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Modèles d'actes | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero">
+<p class="section-kicker">Modèles</p>
+<h1>Modèles d'actes vérifiés</h1>
+<p>Les modèles Mizane servent de base au rédacteur : mise en demeure, requête, conclusions et mémoire en défense. Seuls les modèles actifs et vérifiés sont affichés.</p>
+<div class="meta-row"><span class="meta-badge">{{ modeles|length }} modèle(s) actif(s)</span><span class="meta-badge">F5</span><span class="meta-badge">Textes vérifiés</span></div>
+</section>
+<div class="role-grid">
+{% for type in types %}
+<article class="role-card"><strong>{{ type.libelle }}</strong><span>Type de modèle pris en charge par le rédacteur Mizane.</span></article>
+{% endfor %}
+</div>
+<section class="content-card">
+<h2>Modèles actifs</h2>
+{% if modeles %}
+<div class="question-cards">
+{% for modele in modeles %}
+<article class="question-card"><span><strong>{{ modele.get_type_acte_display }}</strong><br>{% if langue == "ar" or langue == "dar" %}{% if modele.texte_modele_ar %}<span data-sans-traduction dir="rtl" lang="ar" style="display:block;text-align:right;direction:rtl">{{ modele.texte_modele_ar|truncatechars:220 }}</span>{% else %}<span data-sans-traduction dir="ltr" lang="fr" style="display:block;text-align:left;direction:ltr">{{ modele.texte_modele|truncatechars:220 }}</span>{% endif %}{% else %}<span data-sans-traduction dir="ltr" lang="fr" style="display:block;text-align:left;direction:ltr">{{ modele.texte_modele|truncatechars:220 }}</span>{% endif %}</span><span>{% if modele.date_verification %}Vérifié le {{ modele.date_verification|date:"d/m/Y" }}{% endif %}</span></article>
+{% endfor %}
+</div>
+{% else %}
+<p>Aucun modèle actif n'est publié pour le moment. Mizane n'affiche aucun texte de modèle non vérifié.</p>
+{% endif %}
+</section>
+{% endblock %}

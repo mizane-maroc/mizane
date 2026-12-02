@@ -1,0 +1,592 @@
+{
+ "7315": {
+  "ar": "ما هي المهنة المنظمة في المغرب؟",
+  "dar": "شنو هي المهنة المنظمة في المغرب؟",
+  "en": "What is a regulated profession in Morocco?"
+ },
+ "7316": {
+  "ar": "هيئة مهنية، ما فائدتها؟",
+  "dar": "الهيئة المهنية، علاش كتصلاح؟",
+  "en": "A professional Order, what is it for?"
+ },
+ "7317": {
+  "ar": "التقييد في الجدول: لماذا هو مفتاح كل شيء؟",
+  "dar": "التقييد في الجدول: علاش هو المفتاح ديال كلشي؟",
+  "en": "Registration on the roll: why is it the key to everything?"
+ },
+ "7318": {
+  "ar": "الترخيص الإداري والتقييد في الهيئة: شباكان مختلفان",
+  "dar": "الترخيص الإداري والتقييد في الهيئة: جوج شبابيك مختلفين",
+  "en": "Administrative authorisation and registration with the Order: two different counters"
+ },
+ "7319": {
+  "ar": "كيف تتحقق من أن مهنياً مقيد فعلاً؟",
+  "dar": "كيفاش تتأكد بلي شي مهني مقيد بالصح؟",
+  "en": "How can you check that a professional is properly registered?"
+ },
+ "7320": {
+  "ar": "هل يمكن للأجانب مزاولة مهنة منظمة في المغرب؟",
+  "dar": "واش الأجانب يقدرو يزاولو مهنة منظمة في المغرب؟",
+  "en": "Can foreigners practise a regulated profession in Morocco?"
+ },
+ "7321": {
+  "ar": "ما الذي تخاطر به إذا زاولت دون تقييد؟",
+  "dar": "شنو كتخاطر بيه إلا زاولتي بلا ما تكون مقيد؟",
+  "en": "What do you risk by practising without being registered?"
+ },
+ "7322": {
+  "ar": "أين تجد مهن العدالة المستثناة من هذا المجال؟",
+  "dar": "فين تلقى مهن العدالة اللي مستثناة من هاد المجال؟",
+  "en": "Where can you find the justice professions excluded from this domain?"
+ },
+ "7323": {
+  "ar": "من يمكنه مزاولة الطب في المغرب؟",
+  "dar": "شكون يقدر يزاول الطب في المغرب؟",
+  "en": "Who may practise medicine in Morocco?"
+ },
+ "7324": {
+  "ar": "كيف يتقيد الطبيب في جدول الهيئة؟",
+  "dar": "كيفاش كيتقيد الطبيب في جدول الهيئة؟",
+  "en": "How does a doctor register on the Order roll?"
+ },
+ "7325": {
+  "ar": "هل يمكن لطبيب فتح عيادة في أي مكان وبأي طريقة؟",
+  "dar": "واش الطبيب يقدر يحل عيادة في أي بلاصة وبأي طريقة؟",
+  "en": "Can a doctor open a practice anywhere, in any way?"
+ },
+ "7326": {
+  "ar": "هل يمكن لطبيب القطاع العام المزاولة في القطاع الخاص؟",
+  "dar": "واش طبيب القطاع العام يقدر يزاول في القطاع الخاص؟",
+  "en": "Can a public sector doctor practise privately?"
+ },
+ "7327": {
+  "ar": "من يمكنه أن يسمي نفسه اختصاصياً؟",
+  "dar": "شكون يقدر يسمي راسو اختصاصي؟",
+  "en": "Who may call themselves a specialist?"
+ },
+ "7328": {
+  "ar": "هل يمكن لطبيب أجنبي المزاولة في المغرب؟",
+  "dar": "واش طبيب أجنبي يقدر يزاول في المغرب؟",
+  "en": "Can a foreign doctor practise in Morocco?"
+ },
+ "7329": {
+  "ar": "الطبيب المعوض: من هو وما هي حدوده؟",
+  "dar": "الطبيب اللي كيعوض: شكون هو وشنو هي الحدود ديالو؟",
+  "en": "The locum doctor: who is he and what are his limits?"
+ },
+ "7330": {
+  "ar": "المصحات: من يمكنه فتح واحدة ومن يراقبها؟",
+  "dar": "المصحات: شكون يقدر يحل وحدة وشكون كيراقبها؟",
+  "en": "Clinics: who may open one and who oversees them?"
+ },
+ "7331": {
+  "ar": "كيف تنظم الهيئة الوطنية للأطباء؟",
+  "dar": "كيفاش منظمة الهيئة الوطنية للأطباء؟",
+  "en": "How is the National Order of Physicians organised?"
+ },
+ "7332": {
+  "ar": "الاشتراك السنوي في الهيئة: هل هو إجباري؟",
+  "dar": "الاشتراك السنوي ديال الهيئة: واش إجباري؟",
+  "en": "The Order annual subscription: is it compulsory?"
+ },
+ "7333": {
+  "ar": "تأمين المسؤولية المدنية للطبيب: إجباري، ولمن؟",
+  "dar": "تأمين المسؤولية المدنية ديال الطبيب: واش إجباري، ولمن؟",
+  "en": "Doctor civil liability insurance: compulsory, and for whom?"
+ },
+ "7334": {
+  "ar": "أتعاب الطبيب: معلقة، حرة، مراقبة؟",
+  "dar": "الأثمنة ديال الطبيب: واش معلقة، حرة، مراقبة؟",
+  "en": "Doctor fees: displayed, free, controlled?"
+ },
+ "7335": {
+  "ar": "لوحة الطبيب والوصفات الطبية: ما الذي يمكن كتابته فيها؟",
+  "dar": "اللوحة ديال الطبيب والوصفات: شنو يقدر يتكتب فيها؟",
+  "en": "The doctor plaque and prescriptions: what may be written on them?"
+ },
+ "7336": {
+  "ar": "السر الطبي: هل يمكن للطبيب التحدث عن صحتك؟",
+  "dar": "السر الطبي: واش الطبيب يقدر يهضر على الصحة ديالك؟",
+  "en": "Medical secrecy: can the doctor talk about your health?"
+ },
+ "7337": {
+  "ar": "الطب عن بعد: هل يمكن لطبيب علاجك عن بعد؟",
+  "dar": "الطب عن بعد: واش الطبيب يقدر يداويك عن بعد؟",
+  "en": "Telemedicine: can a doctor treat you remotely?"
+ },
+ "7338": {
+  "ar": "كيف تسير المسطرة التأديبية ضد طبيب؟",
+  "dar": "كيفاش كتدوز المسطرة التأديبية ضد طبيب؟",
+  "en": "How does the disciplinary procedure against a doctor work?"
+ },
+ "7339": {
+  "ar": "من يمكنه مزاولة الصيدلة في المغرب؟",
+  "dar": "شكون يقدر يزاول الصيدلة في المغرب؟",
+  "en": "Who may practise pharmacy in Morocco?"
+ },
+ "7340": {
+  "ar": "كيف يحصل الصيدلي على ترخيص المزاولة؟",
+  "dar": "كيفاش كيحصل الصيدلي على ترخيص المزاولة؟",
+  "en": "How does a pharmacist obtain a practice authorisation?"
+ },
+ "7341": {
+  "ar": "هل يمكن لصيدلي امتلاك عدة صيدليات؟",
+  "dar": "واش الصيدلي يقدر يكون عندو بزاف ديال الصيدليات؟",
+  "en": "Can a pharmacist own several pharmacies?"
+ },
+ "7342": {
+  "ar": "إحداث صيدلية: ما هي القواعد؟",
+  "dar": "إحداث صيدلية: شنو هي القواعد؟",
+  "en": "Opening a pharmacy: what are the rules?"
+ },
+ "7343": {
+  "ar": "مستودعات الأدوية خارج المدن: ما هي؟",
+  "dar": "مستودعات الأدوية خارج المدن: شنو هي؟",
+  "en": "Medicine depots outside towns: what are they?"
+ },
+ "7344": {
+  "ar": "المؤسسات الصيدلانية (المصانع وتجار الجملة): من يراقبها؟",
+  "dar": "المؤسسات الصيدلانية (المصانع وتجار الجملة): شكون كيراقبها؟",
+  "en": "Pharmaceutical establishments (factories and wholesalers): who oversees them?"
+ },
+ "7345": {
+  "ar": "الصيدلي المعوض: ما هي القواعد؟",
+  "dar": "الصيدلي اللي كيعوض: شنو هي القواعد؟",
+  "en": "The locum pharmacist: what are the rules?"
+ },
+ "7346": {
+  "ar": "هل يمكن للصيدلي رفض خدمتك؟",
+  "dar": "واش الصيدلي يقدر يرفض يخدمك؟",
+  "en": "Can the pharmacist refuse to serve you?"
+ },
+ "7347": {
+  "ar": "ما هو الدواء، وما هو الدواء السري؟",
+  "dar": "شنو هو الدواء، وشنو هو الدواء السري؟",
+  "en": "What is a medicine, and what is a secret medicine?"
+ },
+ "7348": {
+  "ar": "ترخيص عرض الدواء في السوق (AMM): ما هو؟",
+  "dar": "ترخيص عرض الدواء في السوق (AMM): شنو هو؟",
+  "en": "The marketing authorisation (AMM): what is it?"
+ },
+ "7349": {
+  "ar": "من يحدد ثمن الأدوية؟",
+  "dar": "شكون كيحدد الثمن ديال الأدوية؟",
+  "en": "Who sets the price of medicines?"
+ },
+ "7350": {
+  "ar": "إشهار الأدوية: ما هو الممنوع؟",
+  "dar": "الإشهار ديال الأدوية: شنو هو الممنوع؟",
+  "en": "Medicine advertising: what is prohibited?"
+ },
+ "7351": {
+  "ar": "الوصفة الطبية: ما الذي يجب على الصيدلي التحقق منه؟",
+  "dar": "الوصفة الطبية: شنو خاص الصيدلي يتحقق منو؟",
+  "en": "The prescription: what must the pharmacist check?"
+ },
+ "7352": {
+  "ar": "هل يمكن شراء الأدوية خارج صيدلية؟",
+  "dar": "واش يقدر الواحد يشري الأدوية خارج الصيدلية؟",
+  "en": "Can you buy medicines outside a pharmacy?"
+ },
+ "7353": {
+  "ar": "من يراقب الصيدليات، وما الذي يخاطر به صيدلي مخطئ؟",
+  "dar": "شكون كيراقب الصيدليات، وشنو كيخاطر بيه صيدلي غلط؟",
+  "en": "Who oversees pharmacies, and what does a pharmacist at fault risk?"
+ },
+ "7354": {
+  "ar": "هل يجب على الصيدلي حفظ السر حول أدويتك؟",
+  "dar": "واش خاص الصيدلي يحافظ على السر على الأدوية ديالك؟",
+  "en": "Must the pharmacist keep your medicines secret?"
+ },
+ "7355": {
+  "ar": "ماذا يفعل المهندس المعماري، ومتى يجب اللجوء إليه إجبارياً؟",
+  "dar": "شنو كيدير المهندس المعماري، وإمتى خاصك تمشي عندو بالضرورة؟",
+  "en": "What does an architect do, and when must you use one?"
+ },
+ "7356": {
+  "ar": "كيف تصبح مهندساً معمارياً في المغرب؟",
+  "dar": "كيفاش تولي مهندس معماري في المغرب؟",
+  "en": "How do you become an architect in Morocco?"
+ },
+ "7357": {
+  "ar": "تدريب المهندس المعماري: سنتان، كيف يسير؟",
+  "dar": "التدريب ديال المهندس المعماري: عامين، كيفاش كيدوز؟",
+  "en": "The architect internship: 2 years, how does it work?"
+ },
+ "7358": {
+  "ar": "من يعفى من تدريب المهندس المعماري؟",
+  "dar": "شكون معفي من التدريب ديال المهندس المعماري؟",
+  "en": "Who is exempt from the architect internship?"
+ },
+ "7359": {
+  "ar": "هل يمكن لمهندس معماري أجنبي المزاولة في المغرب؟",
+  "dar": "واش مهندس معماري أجنبي يقدر يزاول في المغرب؟",
+  "en": "Can a foreign architect practise in Morocco?"
+ },
+ "7360": {
+  "ar": "مهندس معماري مستقل أو أجير أو شريك: ما هي الفروق؟",
+  "dar": "مهندس معماري مستقل ولا أجير ولا شريك: شنو هي الفروق؟",
+  "en": "Independent, salaried or partner architect: what are the differences?"
+ },
+ "7361": {
+  "ar": "هل يمكن للمهندس المعماري أن يكون موظفاً ويمارس بصفة خاصة؟",
+  "dar": "واش المهندس المعماري يقدر يكون موظف ويزاول بصفة خاصة؟",
+  "en": "Can an architect be a civil servant and practise privately?"
+ },
+ "7362": {
+  "ar": "كم يكلف المهندس المعماري، وكيف تحدد أتعابه؟",
+  "dar": "بشحال كيكلف المهندس المعماري، وكيفاش كتحدد الأتعاب ديالو؟",
+  "en": "How much does an architect cost, and how are fees set?"
+ },
+ "7363": {
+  "ar": "كيف تنظم الهيئة الوطنية للمهندسين المعماريين؟",
+  "dar": "كيفاش منظمة الهيئة الوطنية للمهندسين المعماريين؟",
+  "en": "How is the National Order of Architects organised?"
+ },
+ "7364": {
+  "ar": "هل يجب على المهندس المعماري أن يكون مؤمناً؟",
+  "dar": "واش خاص المهندس المعماري يكون مؤمن؟",
+  "en": "Must the architect be insured?"
+ },
+ "7365": {
+  "ar": "المساعدة المعمارية: ما هي؟",
+  "dar": "المساعدة المعمارية: شنو هي؟",
+  "en": "Architectural assistance: what is it?"
+ },
+ "7366": {
+  "ar": "ما هي العقوبات التأديبية ضد مهندس معماري؟",
+  "dar": "شنو هي العقوبات التأديبية ضد مهندس معماري؟",
+  "en": "What are the disciplinary sanctions against an architect?"
+ },
+ "7367": {
+  "ar": "كيف تقدم شكاية ضد مهندس معماري؟",
+  "dar": "كيفاش تقدم شكاية ضد مهندس معماري؟",
+  "en": "How do you file a complaint against an architect?"
+ },
+ "7368": {
+  "ar": "ماذا تفعل إذا لم ينه المهندس المعماري مشروعك أو ارتكب أخطاء؟",
+  "dar": "شنو تدير إلا المهندس المعماري ما كملش المشروع ديالك ولا دار أخطاء؟",
+  "en": "What if the architect does not finish your project or makes mistakes?"
+ },
+ "7369": {
+  "ar": "هل يمكن للمهندس المعماري القيام بالإشهار؟",
+  "dar": "واش المهندس المعماري يقدر يدير الإشهار؟",
+  "en": "Can the architect advertise?"
+ },
+ "7370": {
+  "ar": "هل يمكن متابعة مهندس معماري قضائياً وتأديبياً في الوقت نفسه؟",
+  "dar": "واش المهندس المعماري يقدر يتتابع قضائياً وتأديبياً في نفس الوقت؟",
+  "en": "Can an architect be sued in court and disciplined at the same time?"
+ },
+ "7371": {
+  "ar": "من هو الممرض في المغرب، وما هي التخصصات؟",
+  "dar": "شكون هو الممرض في المغرب، وشنو هي التخصصات؟",
+  "en": "Who is a nurse in Morocco, and what are the specialities?"
+ },
+ "7372": {
+  "ar": "كيف يحصل الممرض على ترخيص المزاولة؟",
+  "dar": "كيفاش كيحصل الممرض على ترخيص المزاولة؟",
+  "en": "How does a nurse obtain a practice authorisation?"
+ },
+ "7373": {
+  "ar": "ممرض حر أو أجير أو في شركة: ما هي الفروق؟",
+  "dar": "ممرض حر ولا أجير ولا في شركة: شنو هي الفروق؟",
+  "en": "Self-employed, salaried or company nurse: what are the differences?"
+ },
+ "7374": {
+  "ar": "محل الممرض: المراقبة والتفتيش واللوحة والتأمين",
+  "dar": "المحل ديال الممرض: المراقبة والتفتيش واللوحة والتأمين",
+  "en": "The nurse premises: control, inspections, plaque, insurance"
+ },
+ "7375": {
+  "ar": "الممرض المعوض وتوقف المزاولة",
+  "dar": "الممرض اللي كيعوض والتوقف على المزاولة",
+  "en": "The locum nurse and interruption of practice"
+ },
+ "7376": {
+  "ar": "المزاولة غير القانونية لمهنة التمريض: ما هي العقوبات؟",
+  "dar": "المزاولة غير القانونية ديال مهنة التمريض: شنو هي العقوبات؟",
+  "en": "Illegal practice of nursing: what are the sanctions?"
+ },
+ "7377": {
+  "ar": "هل توجد هيئة للممرضين في المغرب؟",
+  "dar": "واش كاينة هيئة ديال الممرضين في المغرب؟",
+  "en": "Is there an Order of Nurses in Morocco?"
+ },
+ "7378": {
+  "ar": "هل يمكن للممرض رفض علاجك؟",
+  "dar": "واش الممرض يقدر يرفض يداويك؟",
+  "en": "Can the nurse refuse to treat you?"
+ },
+ "7379": {
+  "ar": "ماذا يفعل الخبير المحاسب؟",
+  "dar": "شنو كيدير الخبير المحاسب؟",
+  "en": "What does a chartered accountant do?"
+ },
+ "7380": {
+  "ar": "احتكار الخبير المحاسب: الشهادة ومراقبة الحسابات",
+  "dar": "الاحتكار ديال الخبير المحاسب: الشهادة ومراقبة الحسابات",
+  "en": "The chartered accountant monopoly: attestation and statutory audit"
+ },
+ "7381": {
+  "ar": "كيف تصبح خبيراً محاسباً؟",
+  "dar": "كيفاش تولي خبير محاسب؟",
+  "en": "How do you become a chartered accountant?"
+ },
+ "7382": {
+  "ar": "تدريب الخبير المحاسب: كيف يسير؟",
+  "dar": "التدريب ديال الخبير المحاسب: كيفاش كيدوز؟",
+  "en": "The chartered accountant internship: how does it work?"
+ },
+ "7383": {
+  "ar": "خبير محاسب مستقل أو أجير أو في شركة: ما هي الأشكال؟",
+  "dar": "خبير محاسب مستقل ولا أجير ولا في شركة: شنو هي الأشكال؟",
+  "en": "Independent, salaried or company chartered accountant: what forms exist?"
+ },
+ "7384": {
+  "ar": "حالات التنافي وإشهار الخبير المحاسب",
+  "dar": "حالات التنافي والإشهار ديال الخبير المحاسب",
+  "en": "Incompatibilities and advertising for chartered accountants"
+ },
+ "7385": {
+  "ar": "تأمين الخبير المحاسب ومسؤوليته",
+  "dar": "التأمين والمسؤولية ديال الخبير المحاسب",
+  "en": "Chartered accountant insurance and liability"
+ },
+ "7386": {
+  "ar": "المحاسب المعتمد: مهنة أخرى غير الخبير المحاسب",
+  "dar": "المحاسب المعتمد: مهنة أخرى ماشي هي الخبير المحاسب",
+  "en": "The approved accountant: a different profession from the chartered accountant"
+ },
+ "7387": {
+  "ar": "خبير أم معتمد: كيف تختار وكيف تتحقق؟",
+  "dar": "خبير ولا معتمد: كيفاش تختار وكيفاش تتحقق؟",
+  "en": "Chartered or approved: how to choose and how to check?"
+ },
+ "7388": {
+  "ar": "ماذا يفعل المهندس المساح الطبوغرافي؟",
+  "dar": "شنو كيدير المهندس المساح الطبوغرافي؟",
+  "en": "What does a land surveyor engineer do?"
+ },
+ "7389": {
+  "ar": "كيف تصبح مهندساً مساحاً طبوغرافياً؟",
+  "dar": "كيفاش تولي مهندس مساح طبوغرافي؟",
+  "en": "How do you become a land surveyor engineer?"
+ },
+ "7390": {
+  "ar": "الطبيب البيطري: الهيئة والتقييد والمزاولة",
+  "dar": "الطبيب البيطري: الهيئة والتقييد والمزاولة",
+  "en": "The veterinarian: Order, registration and practice"
+ },
+ "7391": {
+  "ar": "الطبيب البيطري والأدوية: ماذا يمكنه فعله؟",
+  "dar": "الطبيب البيطري والأدوية: شنو يقدر يدير؟",
+  "en": "The veterinarian and medicines: what may he do?"
+ },
+ "7392": {
+  "ar": "المرشد السياحي: صنفان ومهنة واحدة؟",
+  "dar": "المرشد السياحي: جوج أصناف ومهنة وحدة؟",
+  "en": "The tour guide: two categories, one profession?"
+ },
+ "7393": {
+  "ar": "اعتماد المرشد السياحي: الشروط والمدة",
+  "dar": "الاعتماد ديال المرشد السياحي: الشروط والمدة",
+  "en": "Tour guide accreditation: conditions and duration"
+ },
+ "7394": {
+  "ar": "بطاقة المرشد وشارتة وأثمنته",
+  "dar": "البطاقة والشارة والأثمنة ديال المرشد",
+  "en": "The guide card, badge and tariffs"
+ },
+ "7395": {
+  "ar": "شركات المرشدين والفدرالية الوطنية",
+  "dar": "الشركات ديال المرشدين والفدرالية الوطنية",
+  "en": "Guide companies and the National Federation"
+ },
+ "7396": {
+  "ar": "الشكاية من مرشد سياحي: سحب الاعتماد",
+  "dar": "الشكاية من مرشد سياحي: سحب الاعتماد",
+  "en": "Complaining about a tour guide: withdrawal of accreditation"
+ },
+ "7397": {
+  "ar": "هل الوكيل العقاري مهنة منظمة في المغرب؟",
+  "dar": "واش الوكيل العقاري مهنة منظمة في المغرب؟",
+  "en": "Is estate agent a regulated profession in Morocco?"
+ },
+ "7398": {
+  "ar": "السمسار ووكيل الأعمال: ما هو؟",
+  "dar": "السمسار ووكيل الأعمال: شنو هو؟",
+  "en": "The samsar and the business agent: what are they?"
+ },
+ "7399": {
+  "ar": "ماذا تتحقق منه قبل تكليف وكالة عقارية بعقار؟",
+  "dar": "شنو تتحقق منو قبل ما تكلف وكالة عقارية بشي عقار؟",
+  "en": "What should you check before entrusting a property to an estate agency?"
+ },
+ "7400": {
+  "ar": "الوكالة العقارية: ماذا يجب أن تتضمن؟",
+  "dar": "الوكالة العقارية: شنو خاصها تتضمن؟",
+  "en": "The real estate mandate: what must it contain?"
+ },
+ "7401": {
+  "ar": "عمولة الوكيل العقاري: حرة لكن مكتوبة",
+  "dar": "العمولة ديال الوكيل العقاري: حرة ولكن مكتوبة",
+  "en": "Estate agent commission: free, but written"
+ },
+ "7402": {
+  "ar": "العقد الرسمي إجباري لبيع عقار",
+  "dar": "العقد الرسمي إجباري باش تبيع عقار",
+  "en": "The authentic deed is compulsory to sell real estate"
+ },
+ "7403": {
+  "ar": "الوكيل العقاري ومحاربة غسل الأموال",
+  "dar": "الوكيل العقاري ومحاربة غسل الأموال",
+  "en": "Estate agents and the fight against money laundering"
+ },
+ "7404": {
+  "ar": "الكراء قصير المدة (نوع Airbnb): ما هي القواعد؟",
+  "dar": "الكراء قصير المدة (نوع Airbnb): شنو هي القواعد؟",
+  "en": "Short term rentals (Airbnb type): what are the rules?"
+ },
+ "7405": {
+  "ar": "مهن أخرى دون هيئة: ما الذي يجب معرفته؟",
+  "dar": "مهن أخرى بلا هيئة: شنو خاصك تعرف؟",
+  "en": "Other professions without an Order: what should you know?"
+ },
+ "7406": {
+  "ar": "انتحال لقب مهني: ما هو وما الذي تخاطر به؟",
+  "dar": "انتحال لقب مهني: شنو هو وشنو كتخاطر بيه؟",
+  "en": "Usurpation of title: what is it and what do you risk?"
+ },
+ "7407": {
+  "ar": "الطبيب المزيف: ما هي العقوبات؟",
+  "dar": "الطبيب المزيف: شنو هي العقوبات؟",
+  "en": "The fake doctor: what are the sanctions?"
+ },
+ "7408": {
+  "ar": "الصيدلي المزيف: ما هي العقوبات؟",
+  "dar": "الصيدلي المزيف: شنو هي العقوبات؟",
+  "en": "The fake pharmacist: what are the sanctions?"
+ },
+ "7409": {
+  "ar": "المهندس المعماري المزيف: ما هي العقوبات؟",
+  "dar": "المهندس المعماري المزيف: شنو هي العقوبات؟",
+  "en": "The fake architect: what are the sanctions?"
+ },
+ "7410": {
+  "ar": "الخبير المحاسب المزيف والمهندس المساح المزيف: ما هي العقوبات؟",
+  "dar": "الخبير المحاسب المزيف والمهندس المساح المزيف: شنو هي العقوبات؟",
+  "en": "The fake chartered accountant and fake surveyor: what are the sanctions?"
+ },
+ "7411": {
+  "ar": "الممرض المزيف والمرشد المزيف: ما هي العقوبات؟",
+  "dar": "الممرض المزيف والمرشد المزيف: شنو هي العقوبات؟",
+  "en": "The fake nurse and fake guide: what are the sanctions?"
+ },
+ "7412": {
+  "ar": "الاتفاقات التي تسمح بالمزاولة غير القانونية باطلة",
+  "dar": "الاتفاقات اللي كتسمح بالمزاولة غير القانونية باطلة",
+  "en": "Agreements that allow illegal practice are void"
+ },
+ "7413": {
+  "ar": "الإغلاق المؤقت أو النهائي: متى؟",
+  "dar": "الإغلاق المؤقت ولا النهائي: إمتى؟",
+  "en": "Temporary or definitive closure: when?"
+ },
+ "7414": {
+  "ar": "العود: العقوبات تضاعف",
+  "dar": "العود: العقوبات كتضاعف",
+  "en": "Repeat offending: penalties are doubled"
+ },
+ "7415": {
+  "ar": "كيف تقدم شكاية ضد طبيب؟",
+  "dar": "كيفاش تقدم شكاية ضد طبيب؟",
+  "en": "How do you file a complaint against a doctor?"
+ },
+ "7416": {
+  "ar": "كيف تقدم شكاية ضد صيدلي؟",
+  "dar": "كيفاش تقدم شكاية ضد صيدلي؟",
+  "en": "How do you file a complaint against a pharmacist?"
+ },
+ "7417": {
+  "ar": "كيف تقدم شكاية ضد مهندس معماري؟",
+  "dar": "كيفاش تقدم شكاية ضد مهندس معماري؟",
+  "en": "How do you file a complaint against an architect?"
+ },
+ "7418": {
+  "ar": "كيف تقدم شكاية ضد ممرض أو مرشد؟",
+  "dar": "كيفاش تقدم شكاية ضد ممرض ولا مرشد؟",
+  "en": "How do you file a complaint against a nurse or a guide?"
+ },
+ "7419": {
+  "ar": "كيف تقدم شكاية ضد خبير محاسب أو مهندس مساح طبوغرافي؟",
+  "dar": "كيفاش تقدم شكاية ضد خبير محاسب ولا مهندس مساح طبوغرافي؟",
+  "en": "How do you file a complaint against a chartered accountant or a surveyor?"
+ },
+ "7420": {
+  "ar": "كيف تقدم شكاية ضد طبيب بيطري؟",
+  "dar": "كيفاش تقدم شكاية ضد طبيب بيطري؟",
+  "en": "How do you file a complaint against a veterinarian?"
+ },
+ "7421": {
+  "ar": "جدول مقارن للعقوبات التأديبية",
+  "dar": "جدول مقارن ديال العقوبات التأديبية",
+  "en": "Comparative table of disciplinary sanctions"
+ },
+ "7422": {
+  "ar": "ما هي طرق الطعن ضد قرار تأديبي؟",
+  "dar": "شنو هي طرق الطعن ضد قرار تأديبي؟",
+  "en": "What appeals exist against a disciplinary decision?"
+ },
+ "7423": {
+  "ar": "الشكاية التأديبية لا تعوضك: ماذا تفعل لتسترجع مالك؟",
+  "dar": "الشكاية التأديبية ما كتعوضكش: شنو تدير باش تسترجع فلوسك؟",
+  "en": "A disciplinary complaint does not compensate you: what to do to get reimbursed?"
+ },
+ "7424": {
+  "ar": "تأمين المسؤولية المدنية المهنية: من يجب أن يتوفر عليه؟",
+  "dar": "تأمين المسؤولية المدنية المهنية: شكون خاصو يكون عندو؟",
+  "en": "Professional civil liability insurance: who must have it?"
+ },
+ "7425": {
+  "ar": "من يدفع عندما يرتكب مهني خطأ؟",
+  "dar": "شكون كيخلص ملي شي مهني كيدير خطأ؟",
+  "en": "Who pays when a professional makes a mistake?"
+ },
+ "7426": {
+  "ar": "الأتعاب: حرة، معلقة، متفاوض عليها؟",
+  "dar": "الأتعاب: واش حرة، معلقة، متفاوض عليها؟",
+  "en": "Fees: free, displayed, negotiated?"
+ },
+ "7427": {
+  "ar": "السر المهني: من ملزم به، وبخصوص ماذا؟",
+  "dar": "السر المهني: شكون ملزم بيه، وبخصوص شنو؟",
+  "en": "Professional secrecy: who is bound, and for what?"
+ },
+ "7428": {
+  "ar": "إشهار المهنيين: ممنوع أم مسموح؟",
+  "dar": "الإشهار ديال المهنيين: واش ممنوع ولا مسموح؟",
+  "en": "Professional advertising: prohibited or allowed?"
+ },
+ "7429": {
+  "ar": "هل يمكن لمهني رفض زبون؟",
+  "dar": "واش المهني يقدر يرفض زبون؟",
+  "en": "Can a professional refuse a client?"
+ },
+ "7430": {
+  "ar": "وفاة المهني أو عجزه: ماذا يصبح ملفك؟",
+  "dar": "الوفاة ولا العجز ديال المهني: شنو كيولي الملف ديالك؟",
+  "en": "Death or incapacity of the professional: what happens to your file?"
+ },
+ "7431": {
+  "ar": "شركات المهنيين: جدول مقارن",
+  "dar": "الشركات ديال المهنيين: جدول مقارن",
+  "en": "Professional companies: comparative table"
+ },
+ "7432": {
+  "ar": "قائمة تحقق: 10 تحققات قبل تكليف مهني منظم بملف",
+  "dar": "قائمة تحقق: 10 تحققات قبل ما تكلف مهني منظم بشي ملف",
+  "en": "Checklist: 10 checks before entrusting a file to a regulated professional"
+ }
+}

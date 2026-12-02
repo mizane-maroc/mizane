@@ -1,0 +1,552 @@
+{
+ "4207": {
+  "ar": "ما هي الحالة المدنية؟",
+  "dar": "شنو هي الحالة المدنية؟",
+  "en": "What is civil status?"
+ },
+ "4208": {
+  "ar": "ما القانون الذي ينظم الحالة المدنية اليوم؟",
+  "dar": "شنو هو القانون اللي كينظم الحالة المدنية اليوم؟",
+  "en": "What law governs civil status today?"
+ },
+ "4209": {
+  "ar": "على من يطبق القانون 36-21؟ هل يطبق على الأجانب أيضا؟",
+  "dar": "على شكون كيتطبق القانون 36-21؟ واش حتى على الأجانب؟",
+  "en": "Who does Law 36-21 apply to? Does it also apply to foreigners?"
+ },
+ "4210": {
+  "ar": "ما الوقائع التي تسجلها الحالة المدنية؟",
+  "dar": "شنو هما الوقائع اللي كتسجلهم الحالة المدنية؟",
+  "en": "What facts does civil status record?"
+ },
+ "4211": {
+  "ar": "ما قيمة رسم الحالة المدنية؟ هل له حجية؟",
+  "dar": "شنو هي القيمة ديال رسم الحالة المدنية؟ واش عندو الحجية؟",
+  "en": "What is the value of a civil status record? Is it authoritative?"
+ },
+ "4212": {
+  "ar": "المسار في 5 مراحل: ما الذي يجب أن أتوقعه؟",
+  "dar": "المسار في 5 مراحل: شنو خاصني نتوقع؟",
+  "en": "The 5-step process: what should I expect?"
+ },
+ "4213": {
+  "ar": "هل ما زالت الحالة المدنية على الورق؟",
+  "dar": "واش الحالة المدنية مازالة بالورق؟",
+  "en": "Is civil status still on paper?"
+ },
+ "4214": {
+  "ar": "ماذا أفعل إذا رفض المكتب التسجيل أو تسليمي رسما؟",
+  "dar": "شنو ندير إلا رفض المكتب يسجل ولا يعطيني رسم؟",
+  "en": "What should I do if the office refuses to register or issue me a record?"
+ },
+ "4215": {
+  "ar": "من هو ضابط الحالة المدنية؟",
+  "dar": "شكون هو ضابط الحالة المدنية؟",
+  "en": "Who is the civil status officer?"
+ },
+ "4216": {
+  "ar": "هل يمكن لضابط الحالة المدنية تفويض مهامه؟ ولمن؟",
+  "dar": "واش يقدر ضابط الحالة المدنية يفوض المهام ديالو؟ ولشكون؟",
+  "en": "Can the officer delegate his duties? To whom?"
+ },
+ "4217": {
+  "ar": "أين توجد مكاتب الحالة المدنية؟ هل يوجد مكتب في كل جماعة؟",
+  "dar": "فين كاينين مكاتب الحالة المدنية؟ واش كاين مكتب في كل جماعة؟",
+  "en": "Where are the civil status offices? Is there one in every commune?"
+ },
+ "4218": {
+  "ar": "وفي الخارج، أين يتم التصريح؟ هل تقوم القنصليات بمهام الحالة المدنية؟",
+  "dar": "وفي الخارج، فين خاص التصريح؟ واش القنصليات كيديرو الحالة المدنية؟",
+  "en": "And abroad, where should I declare? Do consulates handle civil status?"
+ },
+ "4219": {
+  "ar": "من يوفر وسائل المكاتب: الجماعة أم الدولة؟",
+  "dar": "شكون كيوفر الوسائل ديال المكاتب: الجماعة ولا الدولة؟",
+  "en": "Who provides the offices' resources: the commune or the State?"
+ },
+ "4220": {
+  "ar": "من يراقب ضباط ومكاتب الحالة المدنية؟",
+  "dar": "شكون كيراقب الضباط والمكاتب ديال الحالة المدنية؟",
+  "en": "Who supervises civil status officers and offices?"
+ },
+ "4221": {
+  "ar": "هل يفقد الضابط صفته عندما يغادر مهامه؟",
+  "dar": "واش الضابط كيفقد الصفة ديالو ملي كيسالي المهام ديالو؟",
+  "en": "Does an officer lose his status when he leaves office?"
+ },
+ "4222": {
+  "ar": "ما الذي يتعرض له ضابط أو موظف يرتكب خطأ أو يرفض بصفة غير قانونية؟",
+  "dar": "شنو كيتعرض ليه ضابط ولا موظف دار خطأ ولا رفض بلا قانون؟",
+  "en": "What does an officer or official risk if he makes a mistake or refuses unlawfully?"
+ },
+ "4223": {
+  "ar": "ما هي المنظومة الرقمية الوطنية للحالة المدنية؟",
+  "dar": "شنو هي المنظومة الرقمية الوطنية ديال الحالة المدنية؟",
+  "en": "What is the national digital civil status system?"
+ },
+ "4224": {
+  "ar": "ما هو السجل الوطني للحالة المدنية؟",
+  "dar": "شنو هو السجل الوطني ديال الحالة المدنية؟",
+  "en": "What is the National Civil Status Register?"
+ },
+ "4225": {
+  "ar": "رسمي المرقمن لا يطابق رسمي الورقي: أيهما له الحجية؟",
+  "dar": "الرسم ديالي المرقمن ما كيطابقش الرسم الورقي: شكون فيهم عندو الحجية؟",
+  "en": "My digitised record does not match my paper record: which one prevails?"
+ },
+ "4226": {
+  "ar": "من يدبر السجل الوطني؟ ما هي السلطة المركزية؟",
+  "dar": "شكون كيدبر السجل الوطني؟ شنو هي السلطة المركزية؟",
+  "en": "Who manages the National Register? What is the central authority?"
+ },
+ "4227": {
+  "ar": "هل معطياتي الشخصية محمية في السجل الوطني؟",
+  "dar": "واش المعطيات الشخصية ديالي محمية في السجل الوطني؟",
+  "en": "Is my personal data protected in the National Register?"
+ },
+ "4228": {
+  "ar": "ماذا يحدث إذا اخترق شخص ما منظومة الحالة المدنية؟",
+  "dar": "شنو كيوقع إلا اخترق شي واحد منظومة الحالة المدنية؟",
+  "en": "What happens if someone hacks the civil status system?"
+ },
+ "4229": {
+  "ar": "ما هي بوابة الحالة المدنية؟ ما الذي يمكنني فعله فيها؟",
+  "dar": "شنو هي بوابة الحالة المدنية؟ شنو نقدر ندير فيها؟",
+  "en": "What is the civil status portal? What can I do on it?"
+ },
+ "4230": {
+  "ar": "كيف يوقع الضابط رسمي؟ هل التوقيع الإلكتروني صالح؟",
+  "dar": "كيفاش كيوقع الضابط الرسم ديالي؟ واش التوقيع الإلكتروني صالح؟",
+  "en": "How does the officer sign my record? Is the electronic signature valid?"
+ },
+ "4231": {
+  "ar": "أين يصرح بالولادة أو الوفاة؟ هل في أي مكتب؟",
+  "dar": "فين خاص التصريح بالولادة ولا الوفاة؟ واش في أي مكتب؟",
+  "en": "Where should a birth or death be declared? At any office?"
+ },
+ "4232": {
+  "ar": "ما هو التصريح الأولي؟ هل يكفي؟",
+  "dar": "شنو هو التصريح الأولي؟ واش كافي؟",
+  "en": "What is the preliminary declaration? Is it enough?"
+ },
+ "4233": {
+  "ar": "من يجب عليه القيام بالتصريح الأولي: المستشفى أم الجماعة أم الأسرة؟",
+  "dar": "شكون خاصو يدير التصريح الأولي: السبيطار ولا الجماعة ولا العائلة؟",
+  "en": "Who must make the preliminary declaration: the hospital, the commune, or the family?"
+ },
+ "4234": {
+  "ar": "ماذا يحدث إذا لم يكمل أحد التصريح الأولي في الوقت المناسب؟",
+  "dar": "شنو كيوقع إلا حتى واحد ما كمل التصريح الأولي في الوقت؟",
+  "en": "What happens if no one completes the preliminary declaration in time?"
+ },
+ "4235": {
+  "ar": "ماذا أفعل إذا تعطل النظام المعلوماتي أو منعت الظروف التسجيل الإلكتروني؟",
+  "dar": "شنو ندير إلا تعطل النظام المعلوماتي ولا الظروف منعات التسجيل الإلكتروني؟",
+  "en": "What should I do if the IT system breaks down or circumstances prevent electronic registration?"
+ },
+ "4236": {
+  "ar": "بأي لغة تحرر الرسوم؟ وماذا عن الأسماء بالأمازيغية؟",
+  "dar": "بأي لغة كتكتب الرسوم؟ وشنو على الأسماء بالأمازيغية؟",
+  "en": "In what language are records drawn up? What about Amazigh names?"
+ },
+ "4237": {
+  "ar": "ما هو المعرف الرقمي المدني والاجتماعي؟ هل يمنح لي عند الولادة؟",
+  "dar": "شنو هو المعرف الرقمي المدني والاجتماعي؟ واش كيتعطى ليا عند الولادة؟",
+  "en": "What is the civil and social digital identifier? Is it given to me at birth?"
+ },
+ "4238": {
+  "ar": "شكل الرسم الإلكتروني، من يحدده؟",
+  "dar": "الشكل ديال الرسم الإلكتروني، شكون كيحددو؟",
+  "en": "Who determines the form of the electronic record?"
+ },
+ "4239": {
+  "ar": "من يجب عليه التصريح بولادة طفلي؟ وبأي ترتيب؟",
+  "dar": "شكون خاصو يصرح بولادة ولدي؟ وبأي ترتيب؟",
+  "en": "Who must declare my child's birth? In what order?"
+ },
+ "4240": {
+  "ar": "ولد طفلي في المستشفى: هل يجب علي مع ذلك الذهاب إلى المكتب؟",
+  "dar": "ولدي تزاد في السبيطار: واش خاصني مع ذلك نمشي للمكتب؟",
+  "en": "My child was born in hospital: do I still have to go to the office?"
+ },
+ "4241": {
+  "ar": "ولد طفلي في المنزل: كيف أصرح؟",
+  "dar": "ولدي تزاد في الدار: كيفاش نصرح؟",
+  "en": "My child was born at home: how do I declare?"
+ },
+ "4242": {
+  "ar": "ما الأجل المتاح لي للتصريح بولادة؟",
+  "dar": "شنو هو الأجل اللي عندي باش نصرح بولادة؟",
+  "en": "What deadline do I have to declare a birth?"
+ },
+ "4243": {
+  "ar": "هل يمكنني التصريح بالولادة بوكالة؟",
+  "dar": "واش نقدر نصرح بالولادة بوكالة؟",
+  "en": "Can I declare a birth by proxy?"
+ },
+ "4244": {
+  "ar": "ولد طفلي أثناء سفر بالباخرة أو الطائرة: أين أصرح؟",
+  "dar": "ولدي تزاد في سفر بالبابور ولا الطيارة: فين نصرح؟",
+  "en": "My child was born during a trip by boat or plane: where should I declare?"
+ },
+ "4245": {
+  "ar": "ولد طفلي في الخارج وأنا مغربي: كيف أسجله؟",
+  "dar": "ولدي تزاد في الخارج وأنا مغربي: كيفاش نسجلو؟",
+  "en": "My child was born abroad and I am Moroccan: how do I register my child?"
+ },
+ "4246": {
+  "ar": "ماذا يتضمن رسم ولادة طفلي؟",
+  "dar": "شنو كاين في رسم الولادة ديال ولدي؟",
+  "en": "What does my child's birth record contain?"
+ },
+ "4247": {
+  "ar": "كيف أختار الاسم العائلي لطفلي؟",
+  "dar": "كيفاش نختار الاسم العائلي ديال ولدي؟",
+  "en": "How do I choose my child's family name?"
+ },
+ "4248": {
+  "ar": "كيف أختار الاسم الشخصي لطفلي؟ هل توجد أسماء شخصية ممنوعة؟",
+  "dar": "كيفاش نختار الاسم الشخصي ديال ولدي؟ واش كاينين أسماء شخصية ممنوعة؟",
+  "en": "How do I choose my child's first name? Are some first names prohibited?"
+ },
+ "4249": {
+  "ar": "هل يمكنني تغيير اسمي العائلي؟ كيف؟",
+  "dar": "واش نقدر نبدل الاسم العائلي ديالي؟ كيفاش؟",
+  "en": "Can I change my family name? How?"
+ },
+ "4250": {
+  "ar": "ما هي اللجنة العليا للحالة المدنية؟",
+  "dar": "شنو هي اللجنة العليا ديال الحالة المدنية؟",
+  "en": "What is the Higher Civil Status Commission?"
+ },
+ "4251": {
+  "ar": "هل يمكنني تغيير اسمي الشخصي؟ كيف؟",
+  "dar": "واش نقدر نبدل الاسم الشخصي ديالي؟ كيفاش؟",
+  "en": "Can I change my first name? How?"
+ },
+ "4252": {
+  "ar": "اسمي العائلي اسم شريف: ما الذي يجب علي إثباته؟",
+  "dar": "الاسم العائلي ديالي اسم شريف: شنو خاصني نثبت؟",
+  "en": "My family name is a Sharifian name: what must I prove?"
+ },
+ "4253": {
+  "ar": "اسمي العائلي مركب: هل هذا مسموح به؟",
+  "dar": "الاسم العائلي ديالي مركب: واش هذا مسموح بيه؟",
+  "en": "My family name is compound: is that allowed?"
+ },
+ "4254": {
+  "ar": "هل يجب أن يكون الاسم العائلي لطفلي هو اسم الأب؟",
+  "dar": "واش خاص الاسم العائلي ديال ولدي يكون هو ديال الأب؟",
+  "en": "Must my child's family name be the father's?"
+ },
+ "4255": {
+  "ar": "ماذا يفعل لطفل ولد من أبوين مجهولين أو تخلي عنه بعد الولادة؟",
+  "dar": "شنو يدار لطفل تزاد من والدين مجهولين ولا تخلى عليه من بعد الولادة؟",
+  "en": "What should be done for a child born to unknown parents or abandoned after birth?"
+ },
+ "4256": {
+  "ar": "ماذا يفعل لطفل أبوه مجهول؟",
+  "dar": "شنو يدار لطفل الأب ديالو مجهول؟",
+  "en": "What should be done for a child whose father is unknown?"
+ },
+ "4257": {
+  "ar": "سجل طفلي دون اسم الأب: هل يمكنني إضافته لاحقا؟",
+  "dar": "ولدي تسجل بلا اسم الأب: واش نقدر نزيدو من بعد؟",
+  "en": "My child was registered without the father's name: can I add it later?"
+ },
+ "4258": {
+  "ar": "أنا أب طفل ولد خارج الزواج: هل يمكنني الاعتراف به في الحالة المدنية؟",
+  "dar": "أنا الأب ديال طفل تزاد خارج الزواج: واش نقدر نعترف بيه في الحالة المدنية؟",
+  "en": "I am the father of a child born outside marriage: can I acknowledge the child in civil status?"
+ },
+ "4259": {
+  "ar": "لدي توأم: رسم واحد أم رسم لكل طفل؟",
+  "dar": "عندي توام: رسم واحد ولا رسم لكل طفل؟",
+  "en": "I have twins: one record or one record per child?"
+ },
+ "4260": {
+  "ar": "طفلي في كفالة: ماذا يقول رسم ولادته؟",
+  "dar": "ولدي في كفالة: شنو كيقول رسم الولادة ديالو؟",
+  "en": "My child is in kafala: what does the birth record say?"
+ },
+ "4261": {
+  "ar": "ولد طفلي خنثى: كيف أصرح بجنسه؟",
+  "dar": "ولدي تزاد خنثى: كيفاش نصرح بالجنس ديالو؟",
+  "en": "My child was born intersex: how do I declare the sex?"
+ },
+ "4262": {
+  "ar": "ولد رضيعي ميتا: هل يوجد رسم ولادة؟",
+  "dar": "ولدي تزاد ميت: واش كاين رسم الولادة؟",
+  "en": "My baby was stillborn: is there a birth record?"
+ },
+ "4263": {
+  "ar": "هل زواجي مسجل في الحالة المدنية؟ كيف؟",
+  "dar": "واش الزواج ديالي مسجل في الحالة المدنية؟ كيفاش؟",
+  "en": "Is my marriage recorded in civil status? How?"
+ },
+ "4264": {
+  "ar": "من يرسل ملخص رسم زواجي إلى الحالة المدنية؟",
+  "dar": "شكون كيصيفط ملخص رسم الزواج ديالي للحالة المدنية؟",
+  "en": "Who sends the summary of my marriage record to civil status?"
+ },
+ "4265": {
+  "ar": "هل طلاقي مسجل في رسم ولادتي؟",
+  "dar": "واش الطلاق ديالي مسجل في رسم الولادة ديالي؟",
+  "en": "Is my divorce recorded in my birth record?"
+ },
+ "4266": {
+  "ar": "بيان زواجي لا يظهر في رسم ولادتي: ماذا أفعل؟",
+  "dar": "البيان ديال الزواج ديالي ما باينش في رسم الولادة ديالي: شنو ندير؟",
+  "en": "The mention of my marriage does not appear in my birth record: what should I do?"
+ },
+ "4267": {
+  "ar": "أتزوج في الخارج وفق القانون المحلي: هل سيعترف بزواجي في الحالة المدنية؟",
+  "dar": "غادي نتزوج في الخارج بالقانون المحلي: واش غادي يعترفو بالزواج ديالي في الحالة المدنية؟",
+  "en": "I am marrying abroad under local law: will my marriage be recognised in civil status?"
+ },
+ "4268": {
+  "ar": "للزواج، هل أحتاج إلى نسخة من رسم ولادتي؟",
+  "dar": "باش نتزوج، واش خاصني نسخة من رسم الولادة ديالي؟",
+  "en": "To get married, do I need a copy of my birth record?"
+ },
+ "4269": {
+  "ar": "هل يظهر تعدد الزوجات في رسم ولادتي؟",
+  "dar": "واش كيبان تعدد الزوجات في رسم الولادة ديالي؟",
+  "en": "Does polygamy appear in my birth record?"
+ },
+ "4270": {
+  "ar": "ألغي زواجي: ماذا يحدث للبيان في رسمي؟",
+  "dar": "الزواج ديالي تلغى: شنو كيوقع للبيان في الرسم ديالي؟",
+  "en": "My marriage was annulled: what happens to the mention in my record?"
+ },
+ "4271": {
+  "ar": "من يجب عليه التصريح بالوفاة؟ وبأي ترتيب؟",
+  "dar": "شكون خاصو يصرح بالوفاة؟ وبأي ترتيب؟",
+  "en": "Who must declare a death? In what order?"
+ },
+ "4272": {
+  "ar": "وقعت الوفاة في المستشفى: من يصرح؟",
+  "dar": "الوفاة وقعات في السبيطار: شكون كيصرح؟",
+  "en": "The death occurred in hospital: who declares it?"
+ },
+ "4273": {
+  "ar": "وقعت الوفاة في المنزل: ماذا أفعل؟",
+  "dar": "الوفاة وقعات في الدار: شنو ندير؟",
+  "en": "The death occurred at home: what should I do?"
+ },
+ "4274": {
+  "ar": "لا يستطيع أي قريب إكمال تصريح الوفاة: ماذا يحدث؟",
+  "dar": "حتى قريب ما يقدر يكمل تصريح الوفاة: شنو كيوقع؟",
+  "en": "No relative can complete the death declaration: what happens?"
+ },
+ "4275": {
+  "ar": "عثر على جثة مجهولة الهوية: هل يوجد رسم وفاة؟",
+  "dar": "تلقات جثة ما معروفاش الهوية ديالها: واش كاين رسم الوفاة؟",
+  "en": "An unidentified body was found: is there a death record?"
+ },
+ "4276": {
+  "ar": "وقعت الوفاة أثناء سفر بالباخرة أو الطائرة: أين يصرح؟",
+  "dar": "الوفاة وقعات في سفر بالبابور ولا الطيارة: فين خاص التصريح؟",
+  "en": "The death occurred during a trip by boat or plane: where should it be declared?"
+ },
+ "4277": {
+  "ar": "اختفى قريب: هل يمكن التصريح بوفاته؟",
+  "dar": "واحد القريب اختفى: واش يقدر يتصرح بالوفاة ديالو؟",
+  "en": "A relative has disappeared: can the death be declared?"
+ },
+ "4278": {
+  "ar": "وفاة عسكري مات في عملية: من يصرح بها؟",
+  "dar": "الوفاة ديال عسكري مات في عملية: شكون كيصرح بيها؟",
+  "en": "The death of a serviceman killed in an operation: who declares it?"
+ },
+ "4279": {
+  "ar": "كيف أحصل على نسخة من رسم ولادتي؟",
+  "dar": "كيفاش ناخد نسخة من رسم الولادة ديالي؟",
+  "en": "How do I obtain a copy of my birth record?"
+ },
+ "4280": {
+  "ar": "من غيري يمكنه الحصول على نسخة من رسمي؟",
+  "dar": "شكون آخر يقدر ياخد نسخة من الرسم ديالي؟",
+  "en": "Who else can obtain a copy of my record?"
+ },
+ "4281": {
+  "ar": "ما الفرق بين النسخة الكاملة والنسخة الموجزة؟",
+  "dar": "شنو هو الفرق بين النسخة الكاملة والنسخة الموجزة؟",
+  "en": "What is the difference between a full copy and an extract?"
+ },
+ "4282": {
+  "ar": "كم تكلف نسخة رسم؟ هل توجد تعريفة؟",
+  "dar": "بشحال نسخة الرسم؟ واش كاينة تعريفة؟",
+  "en": "How much does a copy of a record cost? Is there a fee?"
+ },
+ "4283": {
+  "ar": "هل يمكنني الحصول على نسخة من رسم وفاة قريب لأجل الإرث؟",
+  "dar": "واش نقدر ناخد نسخة من رسم الوفاة ديال قريب على قبل الإرث؟",
+  "en": "Can I obtain a copy of a relative's death record for the inheritance?"
+ },
+ "4284": {
+  "ar": "هل يمكنني الحصول على نسخة من رسم ولادة طفلي القاصر؟",
+  "dar": "واش نقدر ناخد نسخة من رسم الولادة ديال ولدي القاصر؟",
+  "en": "Can I obtain a copy of my minor child's birth record?"
+ },
+ "4285": {
+  "ar": "رسمي قديم وورقي: هل يمكنني الحصول على نسخة إلكترونية؟",
+  "dar": "الرسم ديالي قديم وورقي: واش نقدر ناخد نسخة إلكترونية؟",
+  "en": "My record is old and on paper: can I obtain an electronic copy?"
+ },
+ "4286": {
+  "ar": "هل يمكن لإدارة التحقق من رسمي مباشرة دون أن أقدم نسخة؟",
+  "dar": "واش تقدر شي إدارة تتحقق من الرسم ديالي مباشرة بلا ما نعطيها نسخة؟",
+  "en": "Can an administration check my record directly without me providing a copy?"
+ },
+ "4287": {
+  "ar": "ما هو دفتر العائلة الإلكتروني؟",
+  "dar": "شنو هو دفتر العائلة الإلكتروني؟",
+  "en": "What is the electronic family booklet?"
+ },
+ "4288": {
+  "ar": "هل دفتر عائلتي الورقي القديم ما زال صالحا؟",
+  "dar": "واش دفتر العائلة الورقي القديم ديالي مازال صالح؟",
+  "en": "Is my old paper family booklet still valid?"
+ },
+ "4289": {
+  "ar": "كيف أحصل على نسخة من دفتر عائلتي الإلكتروني؟",
+  "dar": "كيفاش ناخد نسخة من دفتر العائلة الإلكتروني ديالي؟",
+  "en": "How do I obtain a copy of my electronic family booklet?"
+ },
+ "4290": {
+  "ar": "ولد طفل للتو: هل يضاف تلقائيا إلى دفتر عائلتي؟",
+  "dar": "تزاد طفل دابا: واش كيتزاد بوحدو في دفتر العائلة ديالي؟",
+  "en": "A child has just been born: is the child added automatically to my family booklet?"
+ },
+ "4291": {
+  "ar": "بعد طلاقي، هل يبقى الزوج السابق في دفتر عائلتي؟",
+  "dar": "من بعد الطلاق ديالي، واش الزوج السابق كيبقى في دفتر العائلة ديالي؟",
+  "en": "After my divorce, does my former spouse remain in my family booklet?"
+ },
+ "4292": {
+  "ar": "بعد وفاة زوجي، ماذا يحدث لدفتر العائلة؟",
+  "dar": "من بعد الوفاة ديال الزوج ديالي، شنو كيوقع لدفتر العائلة؟",
+  "en": "After my spouse's death, what happens to the family booklet?"
+ },
+ "4293": {
+  "ar": "ولد طفلي في الخارج: هل يظهر في دفتر عائلتي المغربي؟",
+  "dar": "ولدي تزاد في الخارج: واش كيبان في دفتر العائلة المغربي ديالي؟",
+  "en": "My child was born abroad: does my child appear in my Moroccan family booklet?"
+ },
+ "4294": {
+  "ar": "من يمكنه الحصول على نسخة من دفتر عائلتي؟",
+  "dar": "شكون يقدر ياخد نسخة من دفتر العائلة ديالي؟",
+  "en": "Who can obtain a copy of my family booklet?"
+ },
+ "4295": {
+  "ar": "اسمي مكتوب خطأ بالتيفيناغ أو باللاتينية في رسمي: كيف أصححه؟",
+  "dar": "الاسم ديالي مكتوب غلط بالتيفيناغ ولا باللاتينية في الرسم ديالي: كيفاش نصححو؟",
+  "en": "My name is misspelled in Tifinagh or Latin script on my record: how do I correct it?"
+ },
+ "4296": {
+  "ar": "ما هو الخطأ المادي؟ كيف أصححه؟",
+  "dar": "شنو هو الخطأ المادي؟ كيفاش نصححو؟",
+  "en": "What is a material error? How do I have it corrected?"
+ },
+ "4297": {
+  "ar": "ما هو الخطأ الجوهري؟ من يصححه؟",
+  "dar": "شنو هو الخطأ الجوهري؟ شكون كيصححو؟",
+  "en": "What is a substantive error? Who corrects it?"
+ },
+ "4298": {
+  "ar": "رفضت السلطة المركزية تصحيح خطئي المادي: ماذا أفعل؟",
+  "dar": "السلطة المركزية رفضات تصحح الخطأ المادي ديالي: شنو ندير؟",
+  "en": "The central authority refused to correct my material error: what should I do?"
+ },
+ "4299": {
+  "ar": "صدر حكم التصحيح: من يسجله في رسمي؟",
+  "dar": "حكم التصحيح صدر: شكون كيسجلو في الرسم ديالي؟",
+  "en": "The correction judgment has been issued: who records it in my record?"
+ },
+ "4300": {
+  "ar": "هل يمكنني إضافة أو تصحيح بيان في رسم ولادة أو وفاة أجنبي توفي في المغرب؟",
+  "dar": "واش نقدر نزيد ولا نصحح بيان في رسم الولادة ولا الوفاة ديال أجنبي مات في المغرب؟",
+  "en": "Can I have a mention added or corrected in the birth or death record of a foreigner who died in Morocco?"
+ },
+ "4301": {
+  "ar": "كيف أحدث رسمي بعد زواج أو طلاق أو تغيير اسم؟",
+  "dar": "كيفاش نجدد الرسم ديالي من بعد زواج ولا طلاق ولا تغيير اسم؟",
+  "en": "How do I update my record after a marriage, divorce, or name change?"
+ },
+ "4302": {
+  "ar": "هل تحديث رسمي مجاني؟ ما الأجل؟",
+  "dar": "واش تحديث الرسم ديالي مجاني؟ شنو هو الأجل؟",
+  "en": "Is updating my record free? What is the deadline?"
+ },
+ "4303": {
+  "ar": "أنا مسجل مرتين في الحالة المدنية بنفس المعطيات: ماذا أفعل؟",
+  "dar": "أنا مسجل جوج مرات في الحالة المدنية بنفس المعطيات: شنو ندير؟",
+  "en": "I am registered twice in civil status with the same data: what should I do?"
+ },
+ "4304": {
+  "ar": "أنا مسجل مرتين بمعطيات أو هويات مختلفة: ماذا أفعل؟",
+  "dar": "أنا مسجل جوج مرات بمعطيات ولا هويات مختلفة: شنو ندير؟",
+  "en": "I am registered twice with different data or identities: what should I do?"
+ },
+ "4305": {
+  "ar": "ما الذي يتعرض له من يقدم تصريحا كاذبا للتسجيل أو إعادة التسجيل؟",
+  "dar": "شنو كيتعرض ليه اللي دار تصريح كاذب باش يتسجل ولا يعاود يتسجل؟",
+  "en": "What does one risk for making a false declaration to register or re-register?"
+ },
+ "4306": {
+  "ar": "ما الذي يتعرض له موظف يسلم رسما لمن لا حق له فيه؟",
+  "dar": "شنو كيتعرض ليه موظف عطى رسم لشي واحد ما عندوش الحق فيه؟",
+  "en": "What does an official risk if he issues a record to someone not entitled to it?"
+ },
+ "4307": {
+  "ar": "استعملت رسما مزورا في إجراء: ما الذي أتعرض له؟",
+  "dar": "استعملت رسم مزور في شي إجراء: شنو كنتعرض ليه؟",
+  "en": "I used a forged record for a procedure: what do I risk?"
+ },
+ "4308": {
+  "ar": "زور رسمي من طرف شخص آخر: ماذا أفعل؟",
+  "dar": "الرسم ديالي تزور من طرف شي واحد آخر: شنو ندير؟",
+  "en": "My record was forged by someone else: what should I do?"
+ },
+ "4309": {
+  "ar": "أعيش في الخارج: كيف أصرح بولادة طفلي؟",
+  "dar": "كنعيش في الخارج: كيفاش نصرح بولادة ولدي؟",
+  "en": "I live abroad: how do I declare my child's birth?"
+ },
+ "4310": {
+  "ar": "أعيش في الخارج: كيف أصرح بوفاة؟",
+  "dar": "كنعيش في الخارج: كيفاش نصرح بوفاة؟",
+  "en": "I live abroad: how do I declare a death?"
+ },
+ "4311": {
+  "ar": "أعيش في الخارج: كيف أحصل على نسخة من رسمي أو دفتري؟",
+  "dar": "كنعيش في الخارج: كيفاش ناخد نسخة من الرسم ديالي ولا الدفتر ديالي؟",
+  "en": "I live abroad: how do I obtain a copy of my record or my booklet?"
+ },
+ "4312": {
+  "ar": "أنا أجنبي وحصلت للتو على الجنسية المغربية: كيف أسجل نفسي في الحالة المدنية؟",
+  "dar": "أنا أجنبي ويالاه خديت الجنسية المغربية: كيفاش نسجل راسي في الحالة المدنية؟",
+  "en": "I am a foreigner and have just obtained Moroccan nationality: how do I register in civil status?"
+ },
+ "4313": {
+  "ar": "أنا أجنبي مقيم في المغرب: هل يمكن تسجيل طفلي المولود في المغرب؟",
+  "dar": "أنا أجنبي ساكن في المغرب: واش يقدر يتسجل ولدي اللي تزاد في المغرب؟",
+  "en": "I am a foreigner residing in Morocco: can my child born in Morocco be registered?"
+ },
+ "4314": {
+  "ar": "بدأ إجراء حالتي المدنية قبل دخول القانون 36-21 حيز التنفيذ: هل ما زال صالحا؟",
+  "dar": "الإجراء ديال الحالة المدنية ديالي بدا قبل ما يدخل القانون 36-21 حيز التنفيذ: واش مازال صالح؟",
+  "en": "My civil status procedure began before Law 36-21 entered into force: is it still valid?"
+ },
+ "4315": {
+  "ar": "هل النصوص القديمة التي تحيل إلى القانون 37-99 ما زالت صالحة؟",
+  "dar": "واش النصوص القديمة اللي كتحيل على القانون 37-99 مازالة صالحة؟",
+  "en": "Are the old texts referring to Law 37-99 still valid?"
+ },
+ "4316": {
+  "ar": "لم تعمم المنظومة الرقمية بعد في مكتبي: ماذا أفعل؟",
+  "dar": "المنظومة الرقمية مازال ما تعمماتش في المكتب ديالي: شنو ندير؟",
+  "en": "The digital system has not yet been deployed in my office: what should I do?"
+ }
+}

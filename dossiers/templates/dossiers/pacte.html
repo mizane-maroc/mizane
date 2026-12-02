@@ -1,0 +1,27 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Fiche de Rappel Légal | Mizane{% endblock %}
+{% block contenu %}
+<h1>Fiche de Rappel Légal</h1>
+<p>Document rédigé par le citoyen, à partir des informations vérifiées de Mizane. Ce document ne vient d'aucune autorité. Il n'a aucune valeur officielle. Il rappelle seulement ce que dit la loi, pour régler une situation à l'amiable.</p>
+<p>Sujet : {{ question.domaine.nom }}. Question {{ question.domaine.slug }} Q{{ question.numero }} : {{ question.intitule }}</p>
+
+{% if erreur %}
+<p>{{ erreur }}</p>
+{% endif %}
+
+{% if reference %}
+<p>Référence citée dans la fiche : Loi {{ reference.article.loi_numero }}, art. {{ reference.article.article_numero }} (Bulletin officiel n° {{ reference.bo_numero }} du {{ reference.bo_date|date:"d/m/Y" }}).</p>
+<p>La fiche contient un QR code qui renvoie vers le Bulletin officiel (sgg.gov.ma). Téléchargez-la, puis envoyez-la sur WhatsApp à votre propriétaire ou employeur.</p>
+<form method="post">
+{% csrf_token %}
+<p><label>Votre nom : <input type="text" name="nom_citoyen" value="{{ nom_defaut }}" maxlength="200"></label></p>
+<p><label>Destinataire (nom ou qualité) : <input type="text" name="destinataire" maxlength="200" placeholder="Exemple : mon propriétaire"></label></p>
+<p><button type="submit">Télécharger la fiche PDF</button></p>
+</form>
+{% else %}
+{% if not erreur %}
+<p>La fiche ne peut pas être générée pour cette question : aucune référence complète au Bulletin officiel (numéro et date) n'est disponible dans le corpus.</p>
+{% endif %}
+{% endif %}
+<p><a href="{% url 'parcours:detail_parcours' question_id=question.id %}">Retour au parcours</a></p>
+{% endblock %}

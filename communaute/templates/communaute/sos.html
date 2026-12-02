@@ -1,0 +1,10 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Bouton SOS | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Bouton SOS</p><h1>Urgence Droit</h1><p>{{ avertissement }}</p><div class="meta-row"><span class="meta-badge">{{ fiches|length }} fiches SOS</span><span class="meta-badge">Réflexes immédiats</span></div></section>
+<div class="role-grid">
+{% for fiche in fiches %}
+<article class="role-card"><strong>{{ fiche.titre }}</strong><span>{{ fiche.carte_courte }}</span><b>{{ fiche.code }}</b></article>
+{% endfor %}
+</div>
+{% endblock %}

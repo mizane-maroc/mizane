@@ -1,0 +1,16 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Choisir un nouveau mot de passe - Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Choisir un nouveau mot de passe</h1></section>
+{% if validlink %}
+<p>Saisissez votre nouveau mot de passe deux fois.</p>
+<form method="post">
+{% csrf_token %}
+{{ form.as_p }}
+<button type="submit">Changer le mot de passe</button>
+</form>
+{% else %}
+<p>Ce lien de reinitialisation est invalide ou a expire. Faites une nouvelle demande.</p>
+<p><a href="{% url 'comptes:mot_de_passe_oublie' %}">Demander un nouveau lien</a></p>
+{% endif %}
+{% endblock %}

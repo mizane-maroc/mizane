@@ -1,0 +1,592 @@
+{
+ "9481": {
+  "ar": "ما هو عامل المنصات في المغرب؟",
+  "dar": "شنو هو العامل ديال المنصات في المغرب؟",
+  "en": "What is a platform worker in Morocco?"
+ },
+ "9482": {
+  "ar": "هل يوجد قانون مغربي حول عمال المنصات؟",
+  "dar": "واش كاين قانون مغربي على العمال ديال المنصات؟",
+  "en": "Is there a Moroccan law on platform workers?"
+ },
+ "9483": {
+  "ar": "ما هي المنصات الموجودة في المغرب وماذا تفعل؟",
+  "dar": "شنو هي المنصات اللي كاينة في المغرب وشنو كتدير؟",
+  "en": "Which platforms exist in Morocco and what do they do?"
+ },
+ "9484": {
+  "ar": "ما الفرق بين المنصة والمشغل والوسيط؟",
+  "dar": "شنو الفرق بين المنصة والمشغل والوسيط؟",
+  "en": "What is the difference between a platform, an employer and an intermediary?"
+ },
+ "9485": {
+  "ar": "هل للعقد الموقع داخل التطبيق قيمة العقد؟",
+  "dar": "واش العقد الموقع في التطبيق كيعتبر عقد؟",
+  "en": "Does the contract signed in the application count as a contract?"
+ },
+ "9486": {
+  "ar": "ماذا يجب فعله قبل التسجيل في منصة؟",
+  "dar": "شنو خاصك تدير قبل ما تسجل في منصة؟",
+  "en": "What should you do before registering on a platform?"
+ },
+ "9487": {
+  "ar": "هل يمكن العمل لعدة منصات في الوقت نفسه؟",
+  "dar": "واش يمكن تخدم مع بزاف ديال المنصات في نفس الوقت؟",
+  "en": "Can you work for several platforms at the same time?"
+ },
+ "9488": {
+  "ar": "هل يمكن لأجنبي أن يعمل عبر منصة في المغرب؟",
+  "dar": "واش الأجنبي يقدر يخدم عبر منصة في المغرب؟",
+  "en": "Can a foreigner work through a platform in Morocco?"
+ },
+ "9489": {
+  "ar": "هل يمكن لقاصر أن يوصل الطلبات أو يقود عبر منصة؟",
+  "dar": "واش القاصر يقدر يوصل ولا يسوق عبر منصة؟",
+  "en": "Can a minor deliver or drive through a platform?"
+ },
+ "9490": {
+  "ar": "أين نجد القواعد المطبقة عندما لا يوجد قانون خاص؟",
+  "dar": "فين نلقاو القواعد اللي كتطبق ملي ما كاينش قانون خاص؟",
+  "en": "Where can you find the applicable rules when there is no dedicated law?"
+ },
+ "9491": {
+  "ar": "ماذا يحدث إذا غيرت المنصة قواعدها من يوم لآخر؟",
+  "dar": "شنو كيوقع إلا بدلات المنصة القواعد ديالها من نهار لآخر؟",
+  "en": "What happens if the platform changes its rules overnight?"
+ },
+ "9492": {
+  "ar": "ما هو الأجير حسب مدونة الشغل؟",
+  "dar": "شنو هو الأجير على حساب مدونة الشغل؟",
+  "en": "What is an employee under the Labour Code?"
+ },
+ "9493": {
+  "ar": "ما هي علاقة التبعية؟",
+  "dar": "شنو هي علاقة التبعية؟",
+  "en": "What is the subordination relationship?"
+ },
+ "9494": {
+  "ar": "ما هو العامل المستقل؟",
+  "dar": "شنو هو العامل المستقل؟",
+  "en": "What is an independent worker?"
+ },
+ "9495": {
+  "ar": "هل اسم العقد هو الحاسم: شريك، مقدم خدمة، مستقل؟",
+  "dar": "واش سمية العقد هي اللي كتحسم: شريك، مقدم خدمة، مستقل؟",
+  "en": "Does the name of the contract decide: partner, service provider, independent?"
+ },
+ "9496": {
+  "ar": "ما هي المؤشرات التي تميل نحو علاقة الأجير؟",
+  "dar": "شنو هي العلامات اللي كتميل للخدمة كأجير؟",
+  "en": "Which indicators point towards employment?"
+ },
+ "9497": {
+  "ar": "ما هي المؤشرات التي تميل نحو الاستقلال؟",
+  "dar": "شنو هي العلامات اللي كتميل للاستقلال؟",
+  "en": "Which indicators point towards independence?"
+ },
+ "9498": {
+  "ar": "ماذا تخاطر به المنصة إذا شغلت أجيرا متنكرا في صفة مستقل؟",
+  "dar": "شنو كتخاطر بيه المنصة إلا خدمات أجير متنكر كمستقل؟",
+  "en": "What does the platform risk if it employs an employee disguised as an independent worker?"
+ },
+ "9499": {
+  "ar": "ماذا يربح العامل وماذا يخسر إذا أعيد تكييفه كأجير؟",
+  "dar": "شنو كيربح العامل وشنو كيخسر إلا تعاود تكييفو كأجير؟",
+  "en": "What does the worker gain and lose if reclassified as an employee?"
+ },
+ "9500": {
+  "ar": "كيف تطلب إعادة التكييف كأجير؟",
+  "dar": "كيفاش تطلب إعادة التكييف كأجير؟",
+  "en": "How do you request reclassification as an employee?"
+ },
+ "9501": {
+  "ar": "ماذا يقول قرار أوبر الفرنسي بتاريخ 4 مارس 2020؟ (قانون فرنسي، لا يطبق في المغرب)",
+  "dar": "شنو كيقول قرار أوبر الفرنسي ديال 4 مارس 2020؟ (قانون فرنسي، ما كيتطبقش في المغرب)",
+  "en": "What does the French Uber judgment of 4 March 2020 say? (French law, not applicable in Morocco)"
+ },
+ "9502": {
+  "ar": "ماذا يقول قرار Take Eat Easy الفرنسي بتاريخ 28 نونبر 2018؟ (قانون فرنسي، لا يطبق في المغرب)",
+  "dar": "شنو كيقول قرار Take Eat Easy الفرنسي ديال 28 نونبر 2018؟ (قانون فرنسي، ما كيتطبقش في المغرب)",
+  "en": "What does the French Take Eat Easy judgment of 28 November 2018 say? (French law, not applicable in Morocco)"
+ },
+ "9503": {
+  "ar": "هل يناسب نظام المقاول الذاتي موصلي الطلبات وسائقي المنصات؟",
+  "dar": "واش نظام المقاول الذاتي كيناسب الموصّلين والسائقين ديال المنصات؟",
+  "en": "Is self-entrepreneur status suitable for platform delivery riders and drivers?"
+ },
+ "9504": {
+  "ar": "كيف تسجل كمقاول ذاتي للعمل على منصة؟",
+  "dar": "كيفاش تسجل كمقاول ذاتي باش تخدم في منصة؟",
+  "en": "How do you register as a self-entrepreneur to work on a platform?"
+ },
+ "9505": {
+  "ar": "ما هي سقوف رقم معاملات المقاول الذاتي؟",
+  "dar": "شنو هي سقوف رقم المعاملات ديال المقاول الذاتي؟",
+  "en": "What are the turnover ceilings for a self-entrepreneur?"
+ },
+ "9506": {
+  "ar": "ما هي الضرائب التي يؤديها المقاول الذاتي الذي يعمل لمنصة؟",
+  "dar": "شنو هي الضرائب اللي كيخلصها المقاول الذاتي اللي خدام مع منصة؟",
+  "en": "What taxes does a self-entrepreneur working for a platform pay?"
+ },
+ "9507": {
+  "ar": "ماذا يحدث إذا تم تجاوز السقوف لسنتين متتاليتين؟",
+  "dar": "شنو كيوقع إلا فتي السقوف عامين متتابعين؟",
+  "en": "What happens if you exceed the ceilings two years in a row?"
+ },
+ "9508": {
+  "ar": "ما هي التغطية الاجتماعية للمقاول الذاتي العامل على منصة: التأمين الإجباري الأساسي عن المرض والمعاش؟",
+  "dar": "شنو هي التغطية الاجتماعية للمقاول الذاتي اللي خدام في منصة: التأمين الإجباري الأساسي عن المرض والمعاش؟",
+  "en": "What social coverage applies to a platform self-entrepreneur: compulsory health insurance and pension?"
+ },
+ "9509": {
+  "ar": "ماذا يحدث إذا لم يتم التصريح بأي شيء خلال سنة مدنية؟",
+  "dar": "شنو كيوقع إلا ما صرحتي بوالو خلال عام مدني؟",
+  "en": "What happens if you declare nothing during a calendar year?"
+ },
+ "9510": {
+  "ar": "هل يمكن إعادة التسجيل بعد التشطيب من السجل؟",
+  "dar": "واش يمكن تعاود التسجيل من بعد التشطيب من السجل؟",
+  "en": "Can you re-register after being removed from the register?"
+ },
+ "9511": {
+  "ar": "ما هي الأنشطة المستثناة من نظام المقاول الذاتي؟",
+  "dar": "شنو هي الأنشطة اللي مستثناة من نظام المقاول الذاتي؟",
+  "en": "Which activities are excluded from self-entrepreneur status?"
+ },
+ "9512": {
+  "ar": "هل يلزم محل للعمل، وهل يمكن توطين النشاط في المنزل؟",
+  "dar": "واش خاص محل للخدمة، وواش يمكن توطن النشاط في دارك؟",
+  "en": "Do you need premises to work, and can you domicile your activity at home?"
+ },
+ "9513": {
+  "ar": "ماذا تفعل عندما تتوقف عن التوصيل أو القيادة لمنصة؟",
+  "dar": "شنو تدير ملي كتوقف التوصيل ولا السياقة لمنصة؟",
+  "en": "What should you do when you stop delivering or driving for a platform?"
+ },
+ "9514": {
+  "ar": "كيف يتقاضى موصل الطلبات أو سائق المنصة أجره؟",
+  "dar": "كيفاش كيتخلص الموصّل ولا السائق ديال المنصة؟",
+  "en": "How is a platform delivery rider or driver paid?"
+ },
+ "9515": {
+  "ar": "هل يمكن للمنصة أن تحدد تعريفة الرحلة وحدها؟",
+  "dar": "واش المنصة تقدر تحدد ثمن الرحلة بوحدها؟",
+  "en": "Can the platform set the trip fare on its own?"
+ },
+ "9516": {
+  "ar": "هل يطبق الحد الأدنى القانوني للأجر على عمال المنصات؟",
+  "dar": "واش الحد الأدنى القانوني للأجر كيتطبق على العمال ديال المنصات؟",
+  "en": "Does the minimum wage (SMIG) apply to platform workers?"
+ },
+ "9517": {
+  "ar": "هل تعود الإكراميات إلى موصل الطلبات أو السائق؟",
+  "dar": "واش الإكراميات كترجع للموصّل ولا للسائق؟",
+  "en": "Do tips belong to the delivery rider or the driver?"
+ },
+ "9518": {
+  "ar": "هل تعوض المنصة المصاريف (البنزين، الدراجة النارية، الهاتف، البيانات)؟",
+  "dar": "واش المنصة كتعوض المصاريف (ليسانس، الموطور، التيليفون، البيانات)؟",
+  "en": "Are expenses (fuel, motorcycle, phone, data) reimbursed by the platform?"
+ },
+ "9519": {
+  "ar": "هل يمكن للمنصة أن تقتطع عمولة عن كل رحلة؟",
+  "dar": "واش المنصة تقدر تقتطع عمولة على كل رحلة؟",
+  "en": "Can the platform deduct a commission on each trip?"
+ },
+ "9520": {
+  "ar": "ماذا تفعل إذا لم تؤد رحلة أو لم يؤد الزبون؟",
+  "dar": "شنو تدير إلا رحلة ما تخلصاتش ولا الزبون ما خلصش؟",
+  "en": "What should you do if a trip is not paid or the customer does not pay?"
+ },
+ "9521": {
+  "ar": "هل يمكن للمنصة أن تؤدي متأخرة؟",
+  "dar": "واش المنصة تقدر تخلص معطلة؟",
+  "en": "Can the platform pay late?"
+ },
+ "9522": {
+  "ar": "هل منح ومكافآت المنصة حق؟",
+  "dar": "واش المنح والمكافآت ديال المنصة حق؟",
+  "en": "Are platform premiums and bonuses a right?"
+ },
+ "9523": {
+  "ar": "كيف تثبت مداخيلك عندما تعمل لمنصة؟",
+  "dar": "كيفاش تثبت المداخيل ديالك ملي خدام مع منصة؟",
+  "en": "How do you prove your income when you work for a platform?"
+ },
+ "9524": {
+  "ar": "ماذا تفعل إذا خفضت المنصة التعريفات من يوم لآخر؟",
+  "dar": "شنو تدير إلا نقصات المنصة الأثمنة من نهار لآخر؟",
+  "en": "What should you do if the platform lowers fares overnight?"
+ },
+ "9525": {
+  "ar": "هل توجد مدة قصوى للعمل لموصل طلبات أو سائق منصة؟",
+  "dar": "واش كاينة مدة قصوى للخدمة للموصّل ولا السائق ديال المنصة؟",
+  "en": "Is there a maximum working time for a platform delivery rider or driver?"
+ },
+ "9526": {
+  "ar": "هل توجد ساعات إضافية لعمال المنصات؟",
+  "dar": "واش كاينة الساعات الإضافية للعمال ديال المنصات؟",
+  "en": "Does overtime exist for platform workers?"
+ },
+ "9527": {
+  "ar": "هل يمكن رفض رحلة تقترحها المنصة؟",
+  "dar": "واش يمكن ترفض رحلة اقترحاتها المنصة؟",
+  "en": "Can you refuse a trip offered by the platform?"
+ },
+ "9528": {
+  "ar": "هل قطع الاتصال أو تعطيل الحساب عقوبة؟",
+  "dar": "واش قطع الاتصال ولا تعطيل الحساب عقوبة؟",
+  "en": "Is disconnection or account deactivation a sanction?"
+ },
+ "9529": {
+  "ar": "هل يمكن أن يؤدي تقييم الزبناء إلى إقصائي؟",
+  "dar": "واش التقييم ديال الزبناء يقدر يؤدي للإقصاء ديالي؟",
+  "en": "Can customer ratings lead to my exclusion?"
+ },
+ "9530": {
+  "ar": "هل يمكن للخوارزمية أن تقرر وحدها خفض مداخيلي؟",
+  "dar": "واش الخوارزمية تقدر تقرر بوحدها تنقص المداخيل ديالي؟",
+  "en": "Can the algorithm alone decide to lower my income?"
+ },
+ "9531": {
+  "ar": "هل يمكن للمنصة أن تفرض علي أوقات ومناطق عمل؟",
+  "dar": "واش المنصة تقدر تفرض عليا أوقات ومناطق الخدمة؟",
+  "en": "Can the platform impose working hours and areas on me?"
+ },
+ "9532": {
+  "ar": "هل يوجد حق في الراحة وقطع الاتصال لعمال المنصات؟",
+  "dar": "واش كاين حق في الراحة وقطع الاتصال للعمال ديال المنصات؟",
+  "en": "Is there a right to rest and disconnection for platform workers?"
+ },
+ "9533": {
+  "ar": "ماذا أفعل إذا تم تعليق حسابي أو تعطيله؟",
+  "dar": "شنو ندير إلا تعلق الحساب ديالي ولا تعطل؟",
+  "en": "What should I do if my account is suspended or deactivated?"
+ },
+ "9534": {
+  "ar": "هل يعد تعطيل الحساب فصلا؟",
+  "dar": "واش تعطيل الحساب كيعتبر فصل؟",
+  "en": "Does deactivation amount to dismissal?"
+ },
+ "9535": {
+  "ar": "كيف تطعن في تقييم أو عقوبة من التطبيق؟",
+  "dar": "كيفاش تطعن في تقييم ولا عقوبة من التطبيق؟",
+  "en": "How do you challenge a rating or a sanction from the application?"
+ },
+ "9536": {
+  "ar": "من المسؤول عن سلامة موصل الطلبات أو السائق؟",
+  "dar": "شكون المسؤول على سلامة الموصّل ولا السائق؟",
+  "en": "Who is responsible for the safety of the delivery rider or driver?"
+ },
+ "9537": {
+  "ar": "هل يغطي القانون 18-12 المتعلق بحوادث الشغل موصل طلبات تعرض لحادث؟",
+  "dar": "واش القانون 18-12 على حوادث الشغل كيغطي الموصّل اللي دار حادث؟",
+  "en": "Is a delivery rider who has an accident covered by Law 18-12 on work accidents?"
+ },
+ "9538": {
+  "ar": "ماذا تفعل مباشرة بعد حادث سير أثناء التوصيل؟",
+  "dar": "شنو تدير مباشرة من بعد حادث سير في التوصيل؟",
+  "en": "What should you do immediately after a road accident while delivering?"
+ },
+ "9539": {
+  "ar": "من يؤدي تكاليف العلاج بعد حادث شغل؟",
+  "dar": "شكون كيخلص العلاج من بعد حادث شغل؟",
+  "en": "Who pays for care after a work accident?"
+ },
+ "9540": {
+  "ar": "هل يوجد تعويض يومي لمستقل تعرض لحادث؟",
+  "dar": "واش كاين تعويض يومي للمستقل اللي دار حادث؟",
+  "en": "Does a daily allowance exist for an independent worker who has an accident?"
+ },
+ "9541": {
+  "ar": "هل يلزم تأمين للدراجة النارية أو السيارة أو الدراجة الهوائية؟",
+  "dar": "واش خاص تأمين للموطور ولا الطوموبيل ولا البيكالا؟",
+  "en": "Do you need insurance for your motorcycle, car or bicycle?"
+ },
+ "9542": {
+  "ar": "هل يجب على المنصة تأمين موصلي طلباتها وسائقيها؟",
+  "dar": "واش خاص المنصة تأمن الموصّلين والسائقين ديالها؟",
+  "en": "Must the platform insure its delivery riders and drivers?"
+ },
+ "9543": {
+  "ar": "ماذا تفعل في حالة المرض أو التوقف عن العمل عندما تعمل لمنصة؟",
+  "dar": "شنو تدير في حالة المرض ولا التوقف على الخدمة ملي خدام مع منصة؟",
+  "en": "What should you do in case of illness or sick leave when you work for a platform?"
+ },
+ "9544": {
+  "ar": "هل تغطى الأمومة لعاملة منصة؟",
+  "dar": "واش الأمومة مغطاة للعاملة ديال المنصة؟",
+  "en": "Is maternity covered for a female platform worker?"
+ },
+ "9545": {
+  "ar": "هل تنطبق الخوذة ومدونة السير وقواعد المرور على موصلي الطلبات؟",
+  "dar": "واش الكاسك ومدونة السير وقواعد المرور كيتطبقو على الموصّلين؟",
+  "en": "Do helmets, the Highway Code and traffic rules apply to delivery riders?"
+ },
+ "9546": {
+  "ar": "ما هو الأجل للمطالبة بتعويض بعد حادث شغل؟",
+  "dar": "شنو هو الأجل باش تطالب بتعويض من بعد حادث شغل؟",
+  "en": "What is the deadline to claim compensation after a work accident?"
+ },
+ "9547": {
+  "ar": "ما هي البيانات التي تجمعها المنصة عني؟",
+  "dar": "شنو هي البيانات اللي كتجمعها المنصة عليا؟",
+  "en": "What data does the platform collect about me?"
+ },
+ "9548": {
+  "ar": "هل تحديد الموقع الجغرافي الدائم قانوني؟",
+  "dar": "واش تحديد الموقع الدائم قانوني؟",
+  "en": "Is permanent geolocation legal?"
+ },
+ "9549": {
+  "ar": "هل يجب الموافقة على تحديد الموقع الجغرافي للعمل على منصة؟",
+  "dar": "واش خاص توافق على تحديد الموقع باش تخدم في منصة؟",
+  "en": "Must you consent to geolocation to work on a platform?"
+ },
+ "9550": {
+  "ar": "كم من الوقت يمكن للمنصة الاحتفاظ بمواقعي وبياناتي؟",
+  "dar": "شحال من الوقت تقدر المنصة تحتفظ بالمواقع والبيانات ديالي؟",
+  "en": "How long can the platform keep my locations and my data?"
+ },
+ "9551": {
+  "ar": "هل يمكنني الاطلاع على بياناتي الشخصية وطلب تصحيحها؟",
+  "dar": "واش نقدر نشوف البيانات الشخصية ديالي ونطلب تصحيحها؟",
+  "en": "Can I see my personal data and have it corrected?"
+ },
+ "9552": {
+  "ar": "هل يمكنني الاعتراض على استعمال المنصة لبياناتي؟",
+  "dar": "واش نقدر نعترض على استعمال المنصة للبيانات ديالي؟",
+  "en": "Can I object to the platform using my data?"
+ },
+ "9553": {
+  "ar": "هل يمكن أن يتخذ قرار من الخوارزمية وحدها، دون إنسان؟",
+  "dar": "واش يمكن يتخاد قرار من الخوارزمية بوحدها، بلا إنسان؟",
+  "en": "Can a decision be made by the algorithm alone, without a human?"
+ },
+ "9554": {
+  "ar": "هل يجب على المنصة التصريح بمعالجاتها للبيانات لدى اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي؟",
+  "dar": "واش خاص المنصة تصرح بمعالجات البيانات ديالها عند اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي؟",
+  "en": "Must the platform declare its data processing to the CNDP?"
+ },
+ "9555": {
+  "ar": "هل يمكن إرسال بياناتي إلى الخارج؟",
+  "dar": "واش البيانات ديالي تقدر تصيفط للخارج؟",
+  "en": "Can my data be sent abroad?"
+ },
+ "9556": {
+  "ar": "ماذا تخاطر به المنصة التي تخرق القانون 09-08 المتعلق بالبيانات الشخصية؟",
+  "dar": "شنو كتخاطر بيه المنصة اللي كتخرق القانون 09-08 على البيانات الشخصية؟",
+  "en": "What does a platform that violates Law 09-08 on personal data risk?"
+ },
+ "9557": {
+  "ar": "أين تشتكي لدى اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي وماذا يمكنها أن تفعل؟",
+  "dar": "فين تشكي عند اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي وشنو تقدر تدير؟",
+  "en": "Where do you complain to the CNDP and what can it do?"
+ },
+ "9558": {
+  "ar": "من هو الزبون: المنصة أم المستهلك النهائي؟",
+  "dar": "شكون هو الزبون: المنصة ولا المستهلك النهائي؟",
+  "en": "Who is the customer: the platform or the final consumer?"
+ },
+ "9559": {
+  "ar": "هل المنصة بائع أم وسيط؟",
+  "dar": "واش المنصة بائع ولا وسيط؟",
+  "en": "Is the platform a seller or an intermediary?"
+ },
+ "9560": {
+  "ar": "هل يمكن للزبون التراجع بعد طلب على منصة؟",
+  "dar": "واش الزبون يقدر يتراجع من بعد طلب في منصة؟",
+  "en": "Can the customer withdraw after an order on a platform?"
+ },
+ "9561": {
+  "ar": "من يعوض عندما لا يصل الطلب أو يصل متأخرا؟",
+  "dar": "شكون كيعوض ملي الطلب ما كيوصلش ولا كيوصل معطل؟",
+  "en": "Who refunds when the order does not arrive or arrives late?"
+ },
+ "9562": {
+  "ar": "من المسؤول إذا كانت الوجبة باردة أو تالفة أو ناقصة؟",
+  "dar": "شكون المسؤول إلا كانت الوجبة باردة ولا خاسرة ولا ناقصة؟",
+  "en": "Who is responsible if the meal is cold, damaged or incomplete?"
+ },
+ "9563": {
+  "ar": "هل الأسعار المعروضة على المنصة ملزمة لها؟",
+  "dar": "واش الأثمنة المعروضة في المنصة كتلزم المنصة؟",
+  "en": "Do the prices displayed on the platform bind the platform?"
+ },
+ "9564": {
+  "ar": "هل جميع بنود الشروط العامة صالحة؟",
+  "dar": "واش جميع بنود الشروط العامة صالحة؟",
+  "en": "Are all clauses in the general terms valid?"
+ },
+ "9565": {
+  "ar": "ماذا تفعل إذا رفضت المنصة تعويض الزبون؟",
+  "dar": "شنو تدير إلا رفضات المنصة تعوض الزبون؟",
+  "en": "What should you do if the platform refuses to refund the customer?"
+ },
+ "9566": {
+  "ar": "هل يمكن لجمعيات المستهلكين المساعدة في نزاع مع منصة؟",
+  "dar": "واش جمعيات المستهلكين تقدر تعاون في نزاع مع منصة؟",
+  "en": "Can consumer associations help in a dispute with a platform?"
+ },
+ "9567": {
+  "ar": "هل إشهار المنصة مراقب؟",
+  "dar": "واش الإشهار ديال المنصة مراقب؟",
+  "en": "Is platform advertising controlled?"
+ },
+ "9568": {
+  "ar": "هل موصل الطلبات مسؤول تجاه الزبون؟",
+  "dar": "واش الموصّل مسؤول تجاه الزبون؟",
+  "en": "Is the delivery rider liable towards the customer?"
+ },
+ "9569": {
+  "ar": "ما هي سيارة النقل مع سائق في المغرب وما هو إطارها القانوني؟",
+  "dar": "شنو هي سيارة النقل مع سائق في المغرب وشنو هو الإطار القانوني ديالها؟",
+  "en": "What is a VTC in Morocco and what is its legal framework?"
+ },
+ "9570": {
+  "ar": "الطاكسي الصغير والطاكسي الكبير: ما هي القواعد؟",
+  "dar": "الطاكسي الصغير والطاكسي الكبير: شنو هي القواعد؟",
+  "en": "Small taxi and large taxi: what are the rules?"
+ },
+ "9571": {
+  "ar": "هل يمكن القيام بالنقل مع سائق بالسيارة الشخصية؟",
+  "dar": "واش يمكن تدير النقل مع سائق بالطوموبيل الشخصية ديالك؟",
+  "en": "Can you do VTC work with your personal car?"
+ },
+ "9572": {
+  "ar": "ماذا يخاطر به سائق دون اعتماد ولا رخصة؟",
+  "dar": "شنو كيخاطر بيه سائق بلا اعتماد ولا رخصة؟",
+  "en": "What does a driver without approval or a licence risk?"
+ },
+ "9573": {
+  "ar": "هل لموصلي الطلبات بالدراجة الهوائية أو على الأقدام نفس قواعد موصلي الطلبات بالدراجة النارية؟",
+  "dar": "واش الموصّلين بالبيكالا ولا على رجليهم عندهم نفس القواعد بحال الموصّلين بالموطور؟",
+  "en": "Do bicycle or foot delivery riders have the same rules as motorcycle delivery riders?"
+ },
+ "9574": {
+  "ar": "منصات الخدمات المنزلية (التنظيف، الإصلاحات، رعاية الأطفال): ما هو الإطار؟",
+  "dar": "منصات الخدمات في الدار (التنظيف، الإصلاحات، رعاية الأطفال): شنو هو الإطار؟",
+  "en": "Home service platforms (cleaning, odd jobs, childcare): what framework applies?"
+ },
+ "9575": {
+  "ar": "منصات العمل الحر عبر الإنترنت (التصميم، الترجمة، البرمجة): ما هو الإطار؟",
+  "dar": "منصات العمل الحر على الإنترنت (التصميم، الترجمة، البرمجة): شنو هو الإطار؟",
+  "en": "Online freelance platforms (design, translation, programming): what framework applies?"
+ },
+ "9576": {
+  "ar": "هل يمكن لسائق منصة نقل الأطفال أو الأشخاص في وضعية إعاقة؟",
+  "dar": "واش سائق المنصة يقدر ينقل الأطفال ولا الأشخاص في وضعية إعاقة؟",
+  "en": "Can a platform driver transport children or persons with disabilities?"
+ },
+ "9577": {
+  "ar": "ماذا تفعل في حالة مراقبة الشرطة أثناء رحلة؟",
+  "dar": "شنو تدير في حالة مراقبة الشرطة أثناء رحلة؟",
+  "en": "What should you do in case of a police check during a trip?"
+ },
+ "9578": {
+  "ar": "هل يمكن للمنصة العمل مع أجانب دون أوراق أو قاصرين؟",
+  "dar": "واش المنصة تقدر تخدم مع أجانب بلا أوراق ولا قاصرين؟",
+  "en": "Can the platform work with undocumented foreigners or minors?"
+ },
+ "9579": {
+  "ar": "ماذا يحدث في حالة إضراب أو مظاهرة لموصلي الطلبات والسائقين؟",
+  "dar": "شنو كيوقع في حالة إضراب ولا مظاهرة ديال الموصّلين والسائقين؟",
+  "en": "What happens in case of a strike or demonstration by delivery riders and drivers?"
+ },
+ "9580": {
+  "ar": "كيف تحتفظ بأدلتك ضد منصة؟",
+  "dar": "كيفاش تحتفظ بالأدلة ديالك ضد منصة؟",
+  "en": "How do you keep your evidence against a platform?"
+ },
+ "9581": {
+  "ar": "كيف تكتب شكاية إلى منصة؟",
+  "dar": "كيفاش تكتب شكاية لمنصة؟",
+  "en": "How do you write a complaint to a platform?"
+ },
+ "9582": {
+  "ar": "اللجوء إلى مفتشية الشغل: متى وكيف؟",
+  "dar": "اللجوء لمفتشية الشغل: وقتاش وكيفاش؟",
+  "en": "Contacting the labour inspectorate: when and how?"
+ },
+ "9583": {
+  "ar": "اللجوء إلى المحكمة: أي محكمة، وفي أي آجال؟",
+  "dar": "اللجوء للمحكمة: أي محكمة، وفي أي آجال؟",
+  "en": "Going to court: which court, and within what deadlines?"
+ },
+ "9584": {
+  "ar": "هل الوساطة ممكنة مع منصة؟",
+  "dar": "واش الوساطة ممكنة مع منصة؟",
+  "en": "Is mediation possible with a platform?"
+ },
+ "9585": {
+  "ar": "هل يمكن لمجلس المنافسة التدخل ضد منصة؟",
+  "dar": "واش مجلس المنافسة يقدر يتدخل ضد منصة؟",
+  "en": "Can the Competition Council intervene against a platform?"
+ },
+ "9586": {
+  "ar": "هل يمكن العمل جماعيا والانخراط في نقابة عندما تعمل لمنصة؟",
+  "dar": "واش يمكن العمل جماعيا والانخراط في نقابة ملي خدام مع منصة؟",
+  "en": "Can you act collectively and join a union when you work for a platform?"
+ },
+ "9587": {
+  "ar": "ماذا تفعل إذا كانت المنصة أجنبية، ومقرها خارج المغرب؟",
+  "dar": "شنو تدير إلا كانت المنصة أجنبية، والمقر ديالها خارج المغرب؟",
+  "en": "What should you do if the platform is foreign, with its headquarters outside Morocco?"
+ },
+ "9588": {
+  "ar": "ما هي الإصلاحات المعلنة لعمال المنصات؟",
+  "dar": "شنو هي الإصلاحات المعلنة للعمال ديال المنصات؟",
+  "en": "What reforms are announced for platform workers?"
+ },
+ "9589": {
+  "ar": "هل يلزم قانون مغربي خاص بعمال المنصات؟",
+  "dar": "واش خاص قانون مغربي خاص بالعمال ديال المنصات؟",
+  "en": "Is a Moroccan law on platform workers needed?"
+ },
+ "9590": {
+  "ar": "قائمة تحقق: ماذا يجب التحقق منه قبل البدء، وأثناء العمل، وفي حالة المشكل؟",
+  "dar": "قائمة تحقق: شنو خاصك تحقق منو قبل ما تبدا، وأثناء الخدمة، وفي حالة المشكل؟",
+  "en": "Checklist: what to check before starting, during, and in case of a problem?"
+ },
+ "9591": {
+  "ar": "هل يلزم وضع وسيط بين الأجير والمستقل لعمال المنصات؟",
+  "dar": "واش خاص وضع وسط بين الأجير والمستقل للعمال ديال المنصات؟",
+  "en": "Is an intermediate status between employment and independence needed for platform workers?"
+ },
+ "9592": {
+  "ar": "هل يجب أن يكون وضع الأجير هو القاعدة الافتراضية لعمال المنصات؟",
+  "dar": "واش خاص وضع الأجير يكون هو القاعدة الافتراضية للعمال ديال المنصات؟",
+  "en": "Should employment be the default rule for platform workers?"
+ },
+ "9593": {
+  "ar": "من يجب أن يؤدي الحماية الاجتماعية لعمال المنصات: المنصة، العامل، أم الدولة؟",
+  "dar": "شكون خاصو يخلص الحماية الاجتماعية ديال العمال ديال المنصات: المنصة، العامل، ولا الدولة؟",
+  "en": "Who should pay for platform workers social protection: the platform, the worker, or the State?"
+ },
+ "9594": {
+  "ar": "هل يجب أن تكون الخوارزمية شفافة وقابلة للشرح للعمال؟",
+  "dar": "واش خاص الخوارزمية تكون شفافة وقابلة للشرح للعمال؟",
+  "en": "Should the algorithm be transparent and explainable to workers?"
+ },
+ "9595": {
+  "ar": "هل تقييم الزبناء أداة تدبير أم مراقبة؟",
+  "dar": "واش التقييم ديال الزبناء أداة تدبير ولا مراقبة؟",
+  "en": "Is customer rating a management tool or surveillance?"
+ },
+ "9596": {
+  "ar": "هل يجب منع تعطيل حساب دون سبب مكتوب ولا طعن؟",
+  "dar": "واش خاص منع تعطيل حساب بلا سبب مكتوب ولا طعن؟",
+  "en": "Should account deactivation without a written reason or appeal be prohibited?"
+ },
+ "9597": {
+  "ar": "هل يجب أن يؤدي المستهلك أكثر لكي يربح موصل الطلبات أفضل؟",
+  "dar": "واش خاص المستهلك يخلص أكثر باش الموصّل يربح مزيان؟",
+  "en": "Should the consumer pay more so that the delivery rider earns better?"
+ },
+ "9598": {
+  "ar": "هل يجب أن ينسخ قانون مغربي النموذج الفرنسي أو الإسباني أم يبتكر نموذجه؟",
+  "dar": "واش خاص قانون مغربي ينسخ النموذج الفرنسي ولا الإسباني ولا يبتكر النموذج ديالو؟",
+  "en": "Should a Moroccan law copy the French or Spanish model or invent its own?"
+ }
+}

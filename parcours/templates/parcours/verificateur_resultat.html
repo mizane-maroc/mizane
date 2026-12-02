@@ -1,0 +1,27 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Vérificateur : points à contrôler | Mizane{% endblock %}
+{% block contenu %}
+<h1>Points à contrôler</h1>
+<p>Le vérificateur ne donne ni pièce ni conclusion.</p>
+<p>Sujet : {{ verification.question.intitule }} ({{ verification.question.domaine.nom }}, Q{{ verification.question.numero }}).</p>
+{% if points_a_controler %}
+<p>Liste des points à contrôler sur ton dossier :</p>
+<ol>
+{% for point in points_a_controler %}
+<li>{{ point.texte }}</li>
+{% endfor %}
+</ol>
+{% else %}
+<p>Aucun point à contrôler : chaque point a été marqué contrôlé ou sans objet.</p>
+{% endif %}
+{% if verification.question.articles.all %}
+<h2>Références du Bulletin officiel</h2>
+<ul>
+{% for article in verification.question.articles.all %}
+<li>Loi {{ article.loi_numero }}, art. {{ article.article_numero }}{% if article.bo_numero %} (BO n° {{ article.bo_numero }}){% endif %}</li>
+{% endfor %}
+</ul>
+{% endif %}
+<p>Fais vérifier par un avocat avant de signer.</p>
+<p><a href="{% url 'parcours:detail_verificateur' question_id=verification.question.id %}">Refaire la vérification</a></p>
+{% endblock %}

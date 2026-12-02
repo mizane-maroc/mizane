@@ -1,0 +1,56 @@
+{% extends "recherche/base.html" %}
+{% block contenu %}
+<section class="page-hero">
+<p class="section-kicker">Recherche Mizane</p>
+<h1>{{ t.titre }}</h1>
+<p>{{ t.sous_titre }}</p>
+<div class="meta-row"><span class="meta-badge">Darija</span><span class="meta-badge">Arabe</span><span class="meta-badge">Français</span><span class="meta-badge">Sources BO</span></div>
+</section>
+<section class="search-panel">
+<form method="get" action="{% url 'recherche:page_recherche' %}">
+<div><label for="q">{{ t.champ_question }}</label><input id="q" name="q" type="text" value="{{ question_texte }}" placeholder="{{ t.placeholder }}" required></div>
+<input type="hidden" name="langue" value="{{ langue }}">
+<button type="submit">{{ t.bouton_rechercher }}</button>
+</form>
+</section>
+{% if resultat %}
+{% if resultat.erreur_technique %}<p class="meta-badge">{{ resultat.erreur_technique }}</p>{% endif %}
+<section class="result-card">
+{% if resultat.statut == "reponse" %}
+<h2>{{ t.reponse_verifiee }}</h2>
+<p><strong>{{ t.question }} :</strong> {{ resultat.question.intitule }}</p>
+<p>{{ t.domaine }} : {{ resultat.question.domaine }}</p>
+<ol class="point-grid">
+{% for point in resultat.points %}
+<li><strong>{{ t.point }} {{ point.numero }}.</strong> {{ point.texte }}{% if point.traduction_manquante %} <em>{{ t.traduction_manquante }}</em>{% endif %}</li>
+{% endfor %}
+</ol>
+<h3>{{ t.sources }}</h3>
+{% if resultat.sources %}
+<ul class="source-list">
+{% for source in resultat.sources %}
+<li>{{ t.loi }} {{ source.loi_numero }}{% if source.loi_nom %} ({{ source.loi_nom }}){% endif %}, {{ t.article }} {{ source.article_numero }}{% if source.bo_numero %}, {{ t.bo }} {{ source.bo_numero }}{% endif %}</li>
+{% endfor %}
+</ul>
+{% else %}<p>{{ t.aucune_source }}</p>{% endif %}
+{% elif resultat.statut == "liste_proches" %}
+<h2>{{ t.proches_titre }}</h2>
+<div class="question-cards">
+{% for proche in resultat.questions_proches %}
+<article class="question-card"><a href="{% url 'recherche:detail_question' proche.id %}?langue={{ langue }}">{{ proche.intitule }}</a><span>{{ t.domaine }} : {{ proche.domaine }}</span></article>
+{% endfor %}
+</div>
+{% else %}
+<h2>{{ t.je_ne_sais_pas }}</h2>
+<p>{{ t.je_ne_sais_pas_detail }}</p>
+<h3>{{ t.domaines_proches }}</h3>
+{% if resultat.domaines_proches %}
+<ul class="source-list">
+{% for domaine in resultat.domaines_proches %}<li>{{ domaine.nom }}</li>{% endfor %}
+</ul>
+{% else %}<p>{{ t.aucun_domaine_proche }}</p>{% endif %}
+{% endif %}
+<p class="avertissement">{{ resultat.avertissement }}</p>
+</section>
+{% endif %}
+{% endblock %}

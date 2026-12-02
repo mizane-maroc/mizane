@@ -1,0 +1,18 @@
+{% extends "parcours/base.html" %}
+{% block titre %}WhatsApp guidée | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">WhatsApp guidée</p><h1>Le même parcours en 5 étapes</h1><p>Langue, orientation, délai, alerte, puis bascule vers le web mobile quand une pièce ou un paiement demande un écran. L'envoi WhatsApp réel attend la société et WhatsApp Business.</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+<section class="content-card">
+{% if user.is_authenticated %}
+<p>Étape actuelle : {{ fil.etape_courante }}</p>
+<form method="post">
+{% csrf_token %}
+<label>Ta réponse <input name="entree" placeholder="Exemple : fr"></label>
+<button type="submit">Continuer</button>
+</form>
+{% if resultat %}<h2>Message préparé</h2><p>{{ resultat.message }}</p><p>Simulation seulement : aucun message WhatsApp réel n'a été envoyé. L'envoi réel commencera après l'activation WhatsApp Business.</p>{% endif %}
+{% else %}
+<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'parcours:page_whatsapp' %}">Connecte-toi pour reprendre ton fil WhatsApp guidée</a></p>
+{% endif %}
+</section>
+{% endblock %}

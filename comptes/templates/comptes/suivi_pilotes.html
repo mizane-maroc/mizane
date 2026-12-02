@@ -1,0 +1,8 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Suivi des pilotes : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card"><h1>Suivi des avocats pilotes</h1>
+{% if not autorise %}<p>Réservé à l'administration Mizane.</p>{% else %}
+<h2>Par ville</h2>{% for ligne in par_ville %}<p>{{ ligne.ville }} : {{ ligne.total }}</p>{% endfor %}
+<h2>Par spécialité</h2>{% for ligne in par_specialite %}<p>{{ ligne.specialites__nom }} : {{ ligne.total }}</p>{% endfor %}
+{% endif %}</section>{% endblock %}

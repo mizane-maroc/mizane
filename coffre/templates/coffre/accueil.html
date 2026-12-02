@@ -1,0 +1,45 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Coffre-fort - Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Coffre-fort</h1></section>
+<p>Le coffre-fort sert uniquement a organiser tes pieces et a garder leur date de depot.</p>
+<p>Tes pieces restent dans ton coffre, sur le serveur au Maroc. Aucune piece n'est envoyee a un serveur, a un avocat ou a un tiers sans ton action explicite.</p>
+{% if coffre %}
+<p>{{ nombre_pieces }} piece(s) dans ton coffre (maximum {{ nombre_max_pieces }}).</p>
+<h2>Deposer une piece</h2>
+<p>Avant le depot : taille maximale {{ taille_max_libelle }}. Formats acceptes : {{ formats_acceptes|join:", " }}.</p>
+<form method="post" action="{% url 'coffre:deposer' %}" enctype="multipart/form-data">
+  {% csrf_token %}
+  {{ formulaire.as_p }}
+  <button type="submit">Deposer dans mon coffre</button>
+</form>
+<h2>Mes pieces</h2>
+{% if pieces %}
+<table>
+  <tr><th>Piece</th><th>Nature</th><th>Domaine</th><th>Date de depot</th><th>Taille</th><th>Format</th><th></th><th></th></tr>
+  {% for piece in pieces %}
+  <tr>
+    <td>{{ piece.nom_fichier }}</td>
+    <td>{{ piece.nature }}</td>
+    <td>{% if piece.depot_coffre %}{{ piece.depot_coffre.domaine.nom }}{% else %}Domaine non renseigne{% endif %}</td>
+    <td>{{ piece.date_depot|date:"d/m/Y H:i" }}</td>
+    <td>{{ piece.taille_octets }} octets</td>
+    <td>{{ piece.format_fichier }}</td>
+    <td><a href="{% url 'coffre:telecharger' piece.id %}">Telecharger</a></td>
+    <td>
+      <form method="post" action="{% url 'coffre:supprimer' piece.id %}">
+        {% csrf_token %}
+        <button type="submit">Retirer</button>
+      </form>
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>Ton coffre est vide pour le moment.</p>
+{% endif %}
+{% else %}
+<p>Le coffre-fort est reserve aux citoyens avec un compte.</p>
+{% endif %}
+<p>{{ avertissement }}</p>
+{% endblock %}

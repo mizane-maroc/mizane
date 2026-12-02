@@ -1,0 +1,45 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Mode crise | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mode crise</p><h1>J'ai un problème maintenant</h1><p>Trois étapes fixes, sans détour : choisir la situation, suivre les réflexes, préparer la suite.</p><p>{{ avertissement }}</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+<div class="steps-grid">
+<article><span>1</span><h3>Choisis la situation</h3><p>La liste est fixe et vérifiée.</p></article>
+<article><span>2</span><h3>Suis les réflexes</h3><p>Les gestes immédiats viennent des fiches SOS.</p></article>
+<article><span>3</span><h3>Prépare la suite</h3><p>Pièces à conserver et dossier prêt pour la suite.</p></article>
+</div>
+<div class="role-grid">
+{% for item in situations %}
+<a class="role-card" href="?code={{ item.code }}&etape=2&langue={{ langue }}"><strong>{{ item.titre }}</strong><span>{{ item.carte_courte }}</span><b>Ouvrir l'étape 2</b></a>
+{% endfor %}
+</div>
+{% if situation %}
+<section class="content-card">
+<h2>{{ situation.titre }}</h2>
+<p>{{ situation.carte_courte }}</p>
+<h3>Réflexes immédiats</h3>
+<ul>{% for reflexe in situation.reflexes %}<li>{{ reflexe }}</li>{% endfor %}</ul>
+<h3>Interdits maintenant</h3>
+<ul>{% for interdit in situation.interdits %}<li>{{ interdit }}</li>{% endfor %}</ul>
+<h3>Ancrage officiel</h3>
+<p>{{ situation.ancrage_officiel.reference_interne }}</p>
+<p>{{ situation.ancrage_officiel.verification_bo }}</p>
+<h3>Pièces à conserver</h3>
+{% if user.is_authenticated %}
+<form method="post">
+{% csrf_token %}
+<input type="hidden" name="code" value="{{ situation.code }}">
+<input type="hidden" name="etape" value="3">
+<input type="hidden" name="langue" value="{{ langue }}">
+{% for piece in situation.pieces_a_conserver %}
+<label><input type="checkbox" name="pieces" value="{{ piece }}"> {{ piece }}</label><br>
+{% endfor %}
+<button type="submit">Enregistrer l'étape 3</button>
+</form>
+{% else %}
+<ul>{% for piece in situation.pieces_a_conserver %}<li>{{ piece }}</li>{% endfor %}</ul>
+<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'communaute:page_crise' %}">Connecte-toi pour enregistrer ta session crise</a></p>
+{% endif %}
+{% if resultat %}<p>Session crise n° {{ resultat.session_id }} · étape {{ resultat.etape }} · coffre : {{ resultat.coffre.nombre_pieces }} pièce(s)</p>{% endif %}
+</section>
+{% endif %}
+{% endblock %}

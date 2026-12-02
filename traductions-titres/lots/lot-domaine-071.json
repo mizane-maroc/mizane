@@ -1,0 +1,552 @@
+{
+ "7087": {
+  "ar": "ما هو قانون المسطرة الجنائية وما الذي يشمله؟",
+  "dar": "شنو هو قانون المسطرة الجنائية وشنو كيشمل؟",
+  "en": "What is the Code of Criminal Procedure and what does it cover?"
+ },
+ "7088": {
+  "ar": "ما هي ضمانات المحاكمة العادلة في المغرب؟",
+  "dar": "شنو هي ضمانات المحاكمة العادلة في المغرب؟",
+  "en": "What are the guarantees of a fair trial in Morocco?"
+ },
+ "7089": {
+  "ar": "ما الفرق بين الدعوى العمومية والدعوى المدنية؟",
+  "dar": "شنو الفرق بين الدعوى العمومية والدعوى المدنية؟",
+  "en": "What is the difference between the public action and the civil action?"
+ },
+ "7090": {
+  "ar": "متى تنقضي الدعوى العمومية؟",
+  "dar": "إمتى كتسالي الدعوى العمومية؟",
+  "en": "When does the public action lapse?"
+ },
+ "7091": {
+  "ar": "ما هو تقادم الدعوى العمومية؟",
+  "dar": "شنو هو تقادم الدعوى العمومية؟",
+  "en": "What is the limitation period for the public action?"
+ },
+ "7092": {
+  "ar": "ما الذي يقطع التقادم أو يوقفه؟",
+  "dar": "شنو كيقطع التقادم ولا كيوقفه؟",
+  "en": "What interrupts or suspends the limitation period?"
+ },
+ "7093": {
+  "ar": "من يمكنه أن ينتصب مطالبا بالحق المدني، وهل يمكن للجمعيات ذلك؟",
+  "dar": "شكون يقدر يكون مطالب بالحق المدني، واش الجمعيات حتى هي؟",
+  "en": "Who may join as a civil party, and may associations do so?"
+ },
+ "7094": {
+  "ar": "ضد من يمكن ممارسة الدعوى المدنية؟",
+  "dar": "ضد شكون تقدر ترفع الدعوى المدنية؟",
+  "en": "Against whom may the civil action be brought?"
+ },
+ "7095": {
+  "ar": "هل يمكن الجمع بين الدعوى المدنية والدعوى العمومية أمام المحكمة نفسها؟",
+  "dar": "واش تقدر تجمع الدعوى المدنية والدعوى العمومية قدام نفس المحكمة؟",
+  "en": "Can the civil action and the public action be joined before the same court?"
+ },
+ "7096": {
+  "ar": "هل يمكن رفع الدعوى المدنية وحدها أمام القاضي المدني؟",
+  "dar": "واش تقدر ترفع الدعوى المدنية بوحدها قدام القاضي المدني؟",
+  "en": "Can the civil action alone be brought before the civil judge?"
+ },
+ "7097": {
+  "ar": "ماذا يحدث إذا انقضت الدعوى العمومية بينما الدعوى المدنية ما تزال جارية؟",
+  "dar": "شنو كيوقع إلا سالات الدعوى العمومية والدعوى المدنية باقية خدامة؟",
+  "en": "What happens if the public action lapses while the civil action is pending?"
+ },
+ "7098": {
+  "ar": "ما هي الشرطة القضائية ومن يديرها؟",
+  "dar": "شنو هي الشرطة القضائية وشكون كيسيرها؟",
+  "en": "What is the judicial police and who directs it?"
+ },
+ "7099": {
+  "ar": "هل البحث والتحقيق سريان؟",
+  "dar": "واش البحث والتحقيق سريين؟",
+  "en": "Are the investigation and the judicial inquiry secret?"
+ },
+ "7100": {
+  "ar": "ماذا يفعل وكيل الملك عندما يتلقى شكاية؟",
+  "dar": "شنو كيدير وكيل الملك ملي كتوصلو شكاية؟",
+  "en": "What does the Public Prosecutor do when he receives a complaint?"
+ },
+ "7101": {
+  "ar": "هل يجب إخبار المشتكي بمآل شكايته، وفي أي أجل؟",
+  "dar": "واش خاص يخبرو المشتكي شنو وقع لشكايتو، وفي شحال ديال الوقت؟",
+  "en": "Must the complainant be informed of the outcome of the complaint, and within what time limit?"
+ },
+ "7102": {
+  "ar": "من هو الوكيل العام للملك وماذا يفعل؟",
+  "dar": "شكون هو الوكيل العام للملك وشنو كيدير؟",
+  "en": "Who is the Prosecutor General and what does he do?"
+ },
+ "7103": {
+  "ar": "أي محكمة هي المختصة: مكان الجريمة، أو السكن، أو الإيقاف؟",
+  "dar": "أي محكمة مختصة: بلاصة الجريمة، ولا السكنى، ولا الإيقاف؟",
+  "en": "Which court has jurisdiction: the place of the offence, the domicile, or the arrest?"
+ },
+ "7104": {
+  "ar": "ما هو قاضي التحقيق ومتى يتدخل؟",
+  "dar": "شنو هو قاضي التحقيق وإمتى كيدخل؟",
+  "en": "What is the investigating judge and when does he intervene?"
+ },
+ "7105": {
+  "ar": "هل يجب على كل موظف أو شاهد أن يبلغ عن جناية؟",
+  "dar": "واش خاص كل موظف ولا شاهد يبلغ على جناية؟",
+  "en": "Must every public official or witness report a felony?"
+ },
+ "7106": {
+  "ar": "ما هو الصلح الجنائي؟",
+  "dar": "شنو هو الصلح الجنائي؟",
+  "en": "What is criminal conciliation (soulh)?"
+ },
+ "7107": {
+  "ar": "لأي جنح يمكن الصلح الجنائي؟",
+  "dar": "لأي جنح يقدر يكون الصلح الجنائي؟",
+  "en": "For which misdemeanours is criminal conciliation possible?"
+ },
+ "7108": {
+  "ar": "ماذا يحدث إذا لم تكف المراقبة القضائية خارج حالة التلبس؟",
+  "dar": "شنو كيوقع إلا ما كفاتش المراقبة القضائية خارج التلبس؟",
+  "en": "What happens if judicial supervision is not enough outside a flagrant offence?"
+ },
+ "7109": {
+  "ar": "ما هو التلبس؟",
+  "dar": "شنو هو التلبس؟",
+  "en": "What is a flagrant offence?"
+ },
+ "7110": {
+  "ar": "ماذا يجب على الشرطة القضائية أن تفعل في حالة التلبس؟",
+  "dar": "شنو خاص الشرطة القضائية تدير في حالة التلبس؟",
+  "en": "What must the judicial police do in the event of a flagrant offence?"
+ },
+ "7111": {
+  "ar": "ماذا يحدث عندما تصل النيابة العامة إلى مكان التلبس؟",
+  "dar": "شنو كيوقع ملي كتوصل النيابة العامة لبلاصة التلبس؟",
+  "en": "What happens when the public prosecutor arrives at the scene of a flagrant offence?"
+ },
+ "7112": {
+  "ar": "ماذا يحدث بعد التلبس في مادة الجنايات؟",
+  "dar": "شنو كيوقع بعد التلبس في الجنايات؟",
+  "en": "What happens after a flagrant felony?"
+ },
+ "7113": {
+  "ar": "ماذا يحدث بعد التلبس في مادة الجنح؟",
+  "dar": "شنو كيوقع بعد التلبس في الجنح؟",
+  "en": "What happens after a flagrant misdemeanour?"
+ },
+ "7114": {
+  "ar": "ما هو البحث التمهيدي؟",
+  "dar": "شنو هو البحث التمهيدي؟",
+  "en": "What is the preliminary investigation?"
+ },
+ "7115": {
+  "ar": "هل يمكن تفتيش منزل أثناء البحث التمهيدي؟",
+  "dar": "واش يقدرو يفتشو دار في البحث التمهيدي؟",
+  "en": "Can a home be searched during the preliminary investigation?"
+ },
+ "7116": {
+  "ar": "هل يمكن تفتيشك جسديا أثناء البحث؟",
+  "dar": "واش يقدرو يفتشوك جسديا في البحث؟",
+  "en": "Can you be body searched during the investigation?"
+ },
+ "7117": {
+  "ar": "كيف يجري التفتيش في حالة التلبس؟",
+  "dar": "كيفاش كيدوز التفتيش في حالة التلبس؟",
+  "en": "How is a search carried out in the event of a flagrant offence?"
+ },
+ "7118": {
+  "ar": "من يجب أن يحضر أثناء التفتيش، وفي أي ساعات؟",
+  "dar": "شكون خاصو يكون حاضر في التفتيش، وفي أي وقت؟",
+  "en": "Who must be present during a search, and at what hours?"
+ },
+ "7119": {
+  "ar": "ماذا يحدث إذا وصلت الشرطة القضائية بعد قاضي التحقيق إلى المكان؟",
+  "dar": "شنو كيوقع إلا وصلات الشرطة القضائية بعد قاضي التحقيق للبلاصة؟",
+  "en": "What happens if the judicial police arrive at the scene after the investigating judge?"
+ },
+ "7120": {
+  "ar": "ما هي الحراسة النظرية وكم يمكن أن تدوم؟",
+  "dar": "شنو هي الحراسة النظرية وشحال تقدر تبقى؟",
+  "en": "What is police custody and how long can it last?"
+ },
+ "7121": {
+  "ar": "متى يمكن وضعك رهن الحراسة النظرية؟",
+  "dar": "إمتى يقدرو يحطوك في الحراسة النظرية؟",
+  "en": "When can you be placed in police custody?"
+ },
+ "7122": {
+  "ar": "هل يمكن تمديد الحراسة النظرية؟",
+  "dar": "واش يقدرو يمددو الحراسة النظرية؟",
+  "en": "Can police custody be extended?"
+ },
+ "7123": {
+  "ar": "ما هي حقوقك أثناء الحراسة النظرية؟",
+  "dar": "شنو هي حقوقك في الحراسة النظرية؟",
+  "en": "What are your rights during police custody?"
+ },
+ "7124": {
+  "ar": "هل يتم تصوير الحراسة النظرية؟",
+  "dar": "واش كيتصور ما يقع في الحراسة النظرية؟",
+  "en": "Is police custody filmed?"
+ },
+ "7125": {
+  "ar": "متى يمكنك التحدث إلى محاميك أثناء الحراسة النظرية؟",
+  "dar": "إمتى تقدر تهضر مع المحامي ديالك في الحراسة النظرية؟",
+  "en": "When can you speak to your lawyer during police custody?"
+ },
+ "7126": {
+  "ar": "هل يجب إخبار عائلتك، وهل يمكنك رؤية طبيب؟",
+  "dar": "واش خاص يخبرو عائلتك، وواش تقدر تشوف الطبيب؟",
+  "en": "Must your family be informed, and can you see a doctor?"
+ },
+ "7127": {
+  "ar": "ما هو سجل الحراسة النظرية؟",
+  "dar": "شنو هو سجل الحراسة النظرية؟",
+  "en": "What is the police custody register?"
+ },
+ "7128": {
+  "ar": "ماذا يحدث في نهاية الحراسة النظرية؟",
+  "dar": "شنو كيوقع في آخر الحراسة النظرية؟",
+  "en": "What happens at the end of police custody?"
+ },
+ "7129": {
+  "ar": "هل تطبق الحراسة النظرية أيضا أثناء الإنابة القضائية؟",
+  "dar": "واش الحراسة النظرية كتطبق حتى في الإنابة القضائية؟",
+  "en": "Does police custody also apply during a rogatory commission?"
+ },
+ "7130": {
+  "ar": "هل يمكن وضع قاصر رهن الحراسة النظرية؟",
+  "dar": "واش يقدرو يحطو قاصر في الحراسة النظرية؟",
+  "en": "Can a minor be placed in police custody?"
+ },
+ "7131": {
+  "ar": "كيف يقوم قاضي التحقيق بالتفتيش؟",
+  "dar": "كيفاش كيدير قاضي التحقيق التفتيش؟",
+  "en": "How does the investigating judge carry out a search?"
+ },
+ "7132": {
+  "ar": "كيف تحجز الوثائق وتحفظ أثناء التحقيق؟",
+  "dar": "كيفاش كيتحجزو الوثائق وكيتحفظو في التحقيق؟",
+  "en": "How are documents seized and preserved during the judicial inquiry?"
+ },
+ "7133": {
+  "ar": "ما هو التسليم المراقب؟",
+  "dar": "شنو هو التسليم المراقب؟",
+  "en": "What is a controlled delivery?"
+ },
+ "7134": {
+  "ar": "ما هو الاختراق؟",
+  "dar": "شنو هو الاختراق؟",
+  "en": "What is infiltration?"
+ },
+ "7135": {
+  "ar": "هل يمكن التنصت على مكالماتك الهاتفية؟",
+  "dar": "واش يقدرو يتصنتو على مكالماتك؟",
+  "en": "Can your telephone calls be listened to?"
+ },
+ "7136": {
+  "ar": "كم يمكن أن يدوم التنصت الهاتفي؟",
+  "dar": "شحال يقدر يبقى التنصت على المكالمات؟",
+  "en": "How long can a telephone interception last?"
+ },
+ "7137": {
+  "ar": "ماذا يحدث لتسجيلات التنصت؟",
+  "dar": "شنو كيوقع لتسجيلات التنصت؟",
+  "en": "What happens to the interception recordings?"
+ },
+ "7138": {
+  "ar": "هل يمكن تصويرك أو تسجيلك دون علمك أثناء البحث؟",
+  "dar": "واش يقدرو يصوروك ولا يسجلوك بلا ما تعرف في البحث؟",
+  "en": "Can you be filmed or recorded without your knowledge during the investigation?"
+ },
+ "7139": {
+  "ar": "كم يمكن أن يدوم تحديد الموقع أو التقاط الأصوات والصور؟",
+  "dar": "شحال يقدر يبقى تحديد الموقع ولا التقاط الأصوات والصور؟",
+  "en": "How long can geolocation or the capture of sounds and images last?"
+ },
+ "7140": {
+  "ar": "ماذا يحدث إذا كان التفتيش أو التنصت غير قانوني؟",
+  "dar": "شنو كيوقع إلا كان التفتيش ولا التنصت ماشي قانوني؟",
+  "en": "What happens if a search or an interception is unlawful?"
+ },
+ "7141": {
+  "ar": "هل يمكن حجز ممتلكاتك وأموالك أثناء البحث؟",
+  "dar": "واش يقدرو يحجزو ممتلكاتك وفلوسك في البحث؟",
+  "en": "Can your property and money be seized during the investigation?"
+ },
+ "7142": {
+  "ar": "هل يجب على الشرطة إخبار الضحية بحقوقها؟",
+  "dar": "واش خاص الشرطة تخبر الضحية بحقوقها؟",
+  "en": "Must the police inform the victim of her rights?"
+ },
+ "7143": {
+  "ar": "كيف تحمى الضحية؟",
+  "dar": "كيفاش كتحمى الضحية؟",
+  "en": "How is the victim protected?"
+ },
+ "7144": {
+  "ar": "ما هي الحماية لضحايا الاتجار بالبشر؟",
+  "dar": "شنو هي الحماية لضحايا الاتجار بالبشر؟",
+  "en": "What protection is there for victims of human trafficking?"
+ },
+ "7145": {
+  "ar": "ما هي الحماية الفورية للنساء ضحايا العنف؟",
+  "dar": "شنو هي الحماية الفورية للنساء ضحايا العنف؟",
+  "en": "What immediate protection is there for women victims of violence?"
+ },
+ "7146": {
+  "ar": "كيف يحمى شاهد أو خبير مهدد؟",
+  "dar": "كيفاش كيحمى شاهد ولا خبير مهدد؟",
+  "en": "How is a threatened witness or expert protected?"
+ },
+ "7147": {
+  "ar": "هل يمكن إخفاء هوية شاهد، وما قيمة شهادته؟",
+  "dar": "واش يقدرو يخفيو هوية شاهد، وشنو قيمة شهادتو؟",
+  "en": "Can a witness identity be concealed, and what is the value of the testimony?"
+ },
+ "7148": {
+  "ar": "هل يمكن نشر اسم قاصر في قضية جنائية؟",
+  "dar": "واش يقدرو ينشرو اسم قاصر في قضية جنائية؟",
+  "en": "Can the name of a minor be published in a criminal case?"
+ },
+ "7149": {
+  "ar": "هل التحقيق إجباري في مادة الجنايات؟",
+  "dar": "واش التحقيق إجباري في الجنايات؟",
+  "en": "Is the judicial inquiry mandatory for felonies?"
+ },
+ "7150": {
+  "ar": "كيف تنتصب مطالبا بالحق المدني أمام قاضي التحقيق؟",
+  "dar": "كيفاش تولي مطالب بالحق المدني قدام قاضي التحقيق؟",
+  "en": "How do you join as a civil party before the investigating judge?"
+ },
+ "7151": {
+  "ar": "هل المبلغ محمي؟",
+  "dar": "واش المبلغ محمي؟",
+  "en": "Is the whistleblower protected?"
+ },
+ "7152": {
+  "ar": "هل يمكن تغيير تدابير الحماية أو أن تستمر بعد الحكم؟",
+  "dar": "واش يقدرو يبدلو تدابير الحماية ولا تبقى بعد الحكم؟",
+  "en": "Can protection measures be changed or continue after the judgment?"
+ },
+ "7153": {
+  "ar": "كيف يفتح التحقيق؟",
+  "dar": "كيفاش كيفتح التحقيق؟",
+  "en": "How is the judicial inquiry opened?"
+ },
+ "7154": {
+  "ar": "هل يحقق قاضي التحقيق في شخصيتك؟",
+  "dar": "واش قاضي التحقيق كيحقق في شخصيتك؟",
+  "en": "Does the investigating judge inquire into your personality?"
+ },
+ "7155": {
+  "ar": "كيف يستمع قاضي التحقيق إلى الشهود؟",
+  "dar": "كيفاش كيسمع قاضي التحقيق الشهود؟",
+  "en": "How does the investigating judge hear witnesses?"
+ },
+ "7156": {
+  "ar": "كيف يجري الاستنطاق الأول أمام قاضي التحقيق؟",
+  "dar": "كيفاش كيدوز الاستنطاق الأول قدام قاضي التحقيق؟",
+  "en": "How does the first interrogation before the investigating judge take place?"
+ },
+ "7157": {
+  "ar": "هل يمكن لمحاميك حضور جميع استنطاقاتك؟",
+  "dar": "واش المحامي ديالك يقدر يحضر لجميع الاستنطاقات ديالك؟",
+  "en": "Can your lawyer attend all your interrogations?"
+ },
+ "7158": {
+  "ar": "ما هي الأوامر الأربعة لقاضي التحقيق؟",
+  "dar": "شنو هي الأوامر الأربعة ديال قاضي التحقيق؟",
+  "en": "What are the four orders of the investigating judge?"
+ },
+ "7159": {
+  "ar": "ماذا يحدث إذا أحضرت بالقوة أمام قاضي التحقيق؟",
+  "dar": "شنو كيوقع إلا جابوك بالقوة قدام قاضي التحقيق؟",
+  "en": "What happens if you are brought by force before the investigating judge?"
+ },
+ "7160": {
+  "ar": "هل يمكن لقاضي التحقيق تفويض أعماله للشرطة؟",
+  "dar": "واش قاضي التحقيق يقدر يفوض أعمالو للشرطة؟",
+  "en": "Can the investigating judge delegate his acts to the police?"
+ },
+ "7161": {
+  "ar": "ما هي الخبرة أثناء التحقيق؟",
+  "dar": "شنو هي الخبرة في التحقيق؟",
+  "en": "What is an expert assessment during the judicial inquiry?"
+ },
+ "7162": {
+  "ar": "كيف ينتهي التحقيق؟",
+  "dar": "كيفاش كيسالي التحقيق؟",
+  "en": "How does the judicial inquiry end?"
+ },
+ "7163": {
+  "ar": "هل يمكن الطعن بالاستئناف في أوامر قاضي التحقيق؟",
+  "dar": "واش تقدر تستأنف أوامر قاضي التحقيق؟",
+  "en": "Can the orders of the investigating judge be appealed?"
+ },
+ "7164": {
+  "ar": "ما هي المراقبة القضائية؟",
+  "dar": "شنو هي المراقبة القضائية؟",
+  "en": "What is judicial supervision?"
+ },
+ "7165": {
+  "ar": "ما هي الالتزامات التي يمكن أن تفرضها المراقبة القضائية؟",
+  "dar": "شنو هي الالتزامات اللي تقدر تفرضها المراقبة القضائية؟",
+  "en": "What obligations can judicial supervision impose?"
+ },
+ "7166": {
+  "ar": "ما هو الاعتقال الاحتياطي؟",
+  "dar": "شنو هو الاعتقال الاحتياطي؟",
+  "en": "What is pre-trial detention?"
+ },
+ "7167": {
+  "ar": "كم يمكن أن يدوم الاعتقال الاحتياطي؟",
+  "dar": "شحال يقدر يبقى الاعتقال الاحتياطي؟",
+  "en": "How long can pre-trial detention last?"
+ },
+ "7168": {
+  "ar": "ما هو السراح المؤقت؟",
+  "dar": "شنو هو السراح المؤقت؟",
+  "en": "What is provisional release?"
+ },
+ "7169": {
+  "ar": "كيف تطلب السراح المؤقت، وفي أي أجل يجب على القاضي الرد؟",
+  "dar": "كيفاش تطلب السراح المؤقت، وفي شحال خاص القاضي يجاوب؟",
+  "en": "How do you request provisional release, and within what time must the judge reply?"
+ },
+ "7170": {
+  "ar": "من يراقب الاعتقال الاحتياطي والسراح المؤقت؟",
+  "dar": "شكون كيراقب الاعتقال الاحتياطي والسراح المؤقت؟",
+  "en": "Who supervises pre-trial detention and provisional release?"
+ },
+ "7171": {
+  "ar": "هل يمكن منعك من مغادرة التراب أو سحب جواز سفرك؟",
+  "dar": "واش يقدرو يمنعوك من الخروج من البلاد ولا يحيدو ليك جواز السفر؟",
+  "en": "Can you be banned from leaving the territory or have your passport withdrawn?"
+ },
+ "7172": {
+  "ar": "هل توجد المراقبة الإلكترونية بالسوار في المسطرة الجنائية؟",
+  "dar": "واش كاينة المراقبة الإلكترونية بالسوار في المسطرة الجنائية؟",
+  "en": "Does electronic monitoring with a bracelet exist in criminal procedure?"
+ },
+ "7173": {
+  "ar": "ماذا يحدث إذا لم تحترم المراقبة القضائية؟",
+  "dar": "شنو كيوقع إلا ما احترمتيش المراقبة القضائية؟",
+  "en": "What happens if you do not comply with judicial supervision?"
+ },
+ "7174": {
+  "ar": "هل يخصم الاعتقال الاحتياطي من عقوبتك؟",
+  "dar": "واش الاعتقال الاحتياطي كيتحسب من العقوبة ديالك؟",
+  "en": "Is pre-trial detention deducted from your sentence?"
+ },
+ "7175": {
+  "ar": "أي محكمة تحاكم أي جريمة؟",
+  "dar": "أي محكمة كتحاكم أي جريمة؟",
+  "en": "Which court tries which offence?"
+ },
+ "7176": {
+  "ar": "كيف تجري جلسة جنائية؟",
+  "dar": "كيفاش كتدوز جلسة جنائية؟",
+  "en": "How does a criminal hearing take place?"
+ },
+ "7177": {
+  "ar": "هل تحاكم المحكمة الابتدائية بقاض فرد أو بعدة قضاة؟",
+  "dar": "واش المحكمة الابتدائية كتحاكم بقاضي واحد ولا بعدة قضاة؟",
+  "en": "Does the court of first instance sit with a single judge or several judges?"
+ },
+ "7178": {
+  "ar": "ما هو السند التنفيذي والأمر الجنائي في مخالفة؟",
+  "dar": "شنو هو السند التنفيذي والأمر الجنائي في مخالفة؟",
+  "en": "What is the enforceable title and the penal order for a contravention?"
+ },
+ "7179": {
+  "ar": "ما هو الأمر الجنائي في جنحة معاقب عليها بالغرامة فقط؟",
+  "dar": "شنو هو الأمر الجنائي في جنحة معاقب عليها غير بالغرامة؟",
+  "en": "What is the penal order for a misdemeanour punishable by a fine only?"
+ },
+ "7180": {
+  "ar": "كيف تحاكم غرفة الجنايات في الجنايات؟",
+  "dar": "كيفاش كتحاكم غرفة الجنايات في الجنايات؟",
+  "en": "How does the criminal chamber try felonies?"
+ },
+ "7181": {
+  "ar": "ماذا يحدث إذا حوكمت في غيابك بحكم غيابي؟",
+  "dar": "شنو كيوقع إلا تحاكمتي في غيابك بحكم غيابي؟",
+  "en": "What happens if you are tried in your absence (judgment by default)?"
+ },
+ "7182": {
+  "ar": "هل يمكن استئناف حكم جنائي؟",
+  "dar": "واش تقدر تستأنف حكم جنائي؟",
+  "en": "Can a criminal judgment be appealed?"
+ },
+ "7183": {
+  "ar": "هل يوقف الاستئناف تنفيذ الحكم؟",
+  "dar": "واش الاستئناف كيوقف تنفيذ الحكم؟",
+  "en": "Does the appeal suspend enforcement of the judgment?"
+ },
+ "7184": {
+  "ar": "ماذا يحدث إذا كان المتهم فارا في حالة غياب؟",
+  "dar": "شنو كيوقع إلا كان المتهم هارب في حالة غياب؟",
+  "en": "What happens if the accused is on the run (contumacy)?"
+ },
+ "7185": {
+  "ar": "ماذا يمكن للمطالب بالحق المدني أن يفعل في المحاكمة؟",
+  "dar": "شنو يقدر يدير المطالب بالحق المدني في المحاكمة؟",
+  "en": "What can the civil party do at the trial?"
+ },
+ "7186": {
+  "ar": "ما هي محكمة النقض وماذا تراقب؟",
+  "dar": "شنو هي محكمة النقض وشنو كتراقب؟",
+  "en": "What is the Court of Cassation and what does it review?"
+ },
+ "7187": {
+  "ar": "كيف يطعن بالنقض وفي أي أجل؟",
+  "dar": "كيفاش كيكون الطعن بالنقض وفي أي أجل؟",
+  "en": "How do you appeal to the Court of Cassation and within what time limit?"
+ },
+ "7188": {
+  "ar": "ما هي إعادة النظر في قرار لمحكمة النقض؟",
+  "dar": "شنو هي إعادة النظر في قرار محكمة النقض؟",
+  "en": "What is the re-examination of a Court of Cassation decision?"
+ },
+ "7189": {
+  "ar": "ما هي مراجعة حكم نهائي؟",
+  "dar": "شنو هي مراجعة حكم نهائي؟",
+  "en": "What is the revision of a final judgment?"
+ },
+ "7190": {
+  "ar": "متى تتقادم العقوبة؟",
+  "dar": "إمتى كتتقادم العقوبة؟",
+  "en": "When does a sentence become time-barred?"
+ },
+ "7191": {
+  "ar": "ما هو السجل العدلي وكيف تحصل عليه؟",
+  "dar": "شنو هو السجل العدلي وكيفاش تاخدو؟",
+  "en": "What is the criminal record and how do you obtain it?"
+ },
+ "7192": {
+  "ar": "ما هو رد الاعتبار وكيف تحصل عليه؟",
+  "dar": "شنو هو رد الاعتبار وكيفاش تاخدو؟",
+  "en": "What is rehabilitation and how do you obtain it?"
+ },
+ "7193": {
+  "ar": "ما هو الإفراج المقيد بشروط؟",
+  "dar": "شنو هو الإفراج المقيد بشروط؟",
+  "en": "What is conditional release?"
+ },
+ "7194": {
+  "ar": "هل يمكنك التعويض إذا اعتقلت ظلما؟",
+  "dar": "واش تقدر تتعوض إلا تعتقلتي ظلما؟",
+  "en": "Can you be compensated if you were wrongly detained?"
+ },
+ "7195": {
+  "ar": "ماذا يحدث بعد الحكم: التنفيذ، والإكراه البدني، والعقوبات البديلة؟",
+  "dar": "شنو كيوقع بعد الحكم: التنفيذ، والإكراه البدني، والعقوبات البديلة؟",
+  "en": "What happens after the judgment: enforcement, imprisonment for debt, alternative sentences?"
+ },
+ "7196": {
+  "ar": "ماذا تفعل إذا ارتكبت الجريمة في الخارج أو إذا توبع أجنبي في المغرب؟",
+  "dar": "شنو تدير إلا وقعات الجريمة في الخارج ولا توبع أجنبي في المغرب؟",
+  "en": "What should you do if the offence was committed abroad or if a foreigner is prosecuted in Morocco?"
+ }
+}

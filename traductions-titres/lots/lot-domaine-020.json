@@ -1,0 +1,572 @@
+{
+ "1733": {
+  "ar": "ما هو البناء في المغرب، وما هي القوانين المطبقة؟",
+  "dar": "شنو هو البناء في المغرب، وشنو هي القوانين اللي كتطبق؟",
+  "en": "What is building in Morocco, and which laws apply?"
+ },
+ "1734": {
+  "ar": "أين تكون رخصة البناء إجبارية؟",
+  "dar": "فين رخصة البناء إجبارية؟",
+  "en": "Where is a building permit mandatory?"
+ },
+ "1735": {
+  "ar": "من يسلم رخصة البناء؟",
+  "dar": "شكون كيسلم رخصة البناء؟",
+  "en": "Who issues the building permit?"
+ },
+ "1736": {
+  "ar": "مسار البناء في 6 مراحل: ما الذي يجب أن أتوقعه؟",
+  "dar": "مسار البناء في 6 مراحل: شنو خاصني نتوقع؟",
+  "en": "The construction process in 6 steps: what should I expect?"
+ },
+ "1737": {
+  "ar": "البناء في المدينة، في البادية، في التجزئة: هل القواعد هي نفسها؟",
+  "dar": "البناء في المدينة، في البادية، في التجزئة: واش القواعد هي نفسها؟",
+  "en": "Building in a city, in the countryside, in a subdivision: are the rules the same?"
+ },
+ "1738": {
+  "ar": "البناء للنفس، البناء بواسطة منعش عقاري، شراء بقعة: ما الفرق؟",
+  "dar": "تبني لراسك، يبني ليك منعش عقاري، تشري بقعة: شنو الفرق؟",
+  "en": "Building for yourself, having a developer build, buying a plot: what is the difference?"
+ },
+ "1739": {
+  "ar": "أنظمة البناء: النظام العام للبناء RGC والأنظمة الجماعية، ما فائدتها؟",
+  "dar": "أنظمة البناء: النظام العام للبناء RGC والأنظمة ديال الجماعة، شنو الفايدة ديالها؟",
+  "en": "Construction regulations: the RGC and municipal regulations, what are they for?"
+ },
+ "1740": {
+  "ar": "البناء قرب البحر أو طريق أو سكة حديدية: ما هي القواعد الخاصة؟",
+  "dar": "البناء قرب البحر ولا طريق ولا سكة ديال التران: شنو هي القواعد الخاصة؟",
+  "en": "Building near the sea, a road, or a railway: what special rules apply?"
+ },
+ "1741": {
+  "ar": "بطاقة المعلومات التعميرية: ما هي، وكيف يتم الحصول عليها؟",
+  "dar": "بطاقة المعلومات التعميرية: شنو هي، وكيفاش ناخدها؟",
+  "en": "The urban planning information note: what is it, and how do I obtain it?"
+ },
+ "1742": {
+  "ar": "ما هي الوثائق اللازمة لطلب رخصة البناء؟",
+  "dar": "شنو هي الوثائق اللي خاصني باش نطلب رخصة البناء؟",
+  "en": "What documents are needed to apply for a building permit?"
+ },
+ "1743": {
+  "ar": "أين أودع طلبي، وما قيمة وصل الإيداع؟",
+  "dar": "فين نحط الطلب ديالي، وشنو القيمة ديال وصل الإيداع؟",
+  "en": "Where do I file my application, and what is the value of the receipt?"
+ },
+ "1744": {
+  "ar": "كيف يتم دراسة ملفي؟ المشاريع الكبرى والمشاريع الصغرى",
+  "dar": "كيفاش كيدرسو الملف ديالي؟ المشاريع الكبيرة والمشاريع الصغيرة",
+  "en": "How is my file examined? Large projects, small projects"
+ },
+ "1745": {
+  "ar": "إذا لم تجب الجماعة، هل تعتبر رخصتي ممنوحة؟",
+  "dar": "إلا ما جاوباتش الجماعة، واش الرخصة ديالي تعتبر تعطات؟",
+  "en": "If the municipality does not reply, is my permit granted?"
+ },
+ "1746": {
+  "ar": "رفضت رخصتي: ماذا أفعل؟",
+  "dar": "ترفضات الرخصة ديالي: شنو ندير؟",
+  "en": "My permit is refused: what should I do?"
+ },
+ "1747": {
+  "ar": "كم تدوم صلاحية رخصة البناء الخاصة بي؟",
+  "dar": "شحال كتبقى صالحة رخصة البناء ديالي؟",
+  "en": "How long is my building permit valid?"
+ },
+ "1748": {
+  "ar": "رخصة الإصلاح: لأي أشغال، وكيف يتم الحصول عليها؟",
+  "dar": "رخصة الإصلاح: لأي أشغال، وكيفاش ناخدها؟",
+  "en": "The repair permit: for which works, and how do I obtain it?"
+ },
+ "1749": {
+  "ar": "هل المهندس المعماري إجباري للبناء؟",
+  "dar": "واش المهندس المعماري إجباري باش نبني؟",
+  "en": "Is an architect mandatory to build?"
+ },
+ "1750": {
+  "ar": "ماذا يجب أن يقوم به المهندس المعماري؟ مهامه الإجبارية",
+  "dar": "شنو خاص المهندس المعماري يدير؟ المهام الإجبارية ديالو",
+  "en": "What must the architect do? His mandatory duties"
+ },
+ "1751": {
+  "ar": "كيف أتحقق من أن المهندس المعماري الخاص بي مهندس معماري حقيقي؟",
+  "dar": "كيفاش نتأكد بلي المهندس المعماري ديالي مهندس معماري بصح؟",
+  "en": "How do I verify that my architect is a real architect?"
+ },
+ "1752": {
+  "ar": "كم يكلف المهندس المعماري؟ كيف تحدد أتعابه؟",
+  "dar": "شحال كيتكلف المهندس المعماري؟ كيفاش كتحدد الأتعاب ديالو؟",
+  "en": "How much does the architect cost? How are his fees set?"
+ },
+ "1753": {
+  "ar": "هل يمكن لمهندسي المعماري أن يكون أيضا مقاولي؟",
+  "dar": "واش المهندس المعماري ديالي يقدر يكون هو المقاول ديالي حتى هو؟",
+  "en": "Can my architect also be my contractor?"
+ },
+ "1754": {
+  "ar": "المهندسون المختصون والمهندس الطبوغرافي: من يقوم بماذا؟",
+  "dar": "المهندسين المختصين والمهندس الطبوغرافي: شكون كيدير شنو؟",
+  "en": "Specialized engineers and the surveyor: who does what?"
+ },
+ "1755": {
+  "ar": "صاحب المشروع: من هو، وماذا يجب أن يقوم به؟",
+  "dar": "صاحب المشروع: شكون هو، وشنو خاصو يدير؟",
+  "en": "The project owner: who is he, and what must he do?"
+ },
+ "1756": {
+  "ar": "هل المهندس المعماري مؤمن؟ وهل ورشي مؤمن؟",
+  "dar": "واش المهندس المعماري عندو التأمين؟ واش الورش ديالي مؤمن؟",
+  "en": "Is the architect insured? And is my construction site insured?"
+ },
+ "1757": {
+  "ar": "عقد البناء: ما نوع هذا العقد؟",
+  "dar": "عقد البناء: شنو النوع ديال هاد العقد؟",
+  "en": "The construction contract: what type of contract is it?"
+ },
+ "1758": {
+  "ar": "ماذا يجب أن يتضمن عقدي مع المقاول؟",
+  "dar": "شنو خاص يكون في العقد ديالي مع المقاول؟",
+  "en": "What must my contract with the contractor contain?"
+ },
+ "1759": {
+  "ar": "هل يمكن أن يرتفع الثمن الجزافي أثناء الورش؟",
+  "dar": "واش الثمن الجزافي يقدر يزيد وسط الورش؟",
+  "en": "Can the lump sum price increase during construction?"
+ },
+ "1760": {
+  "ar": "متى يجب أن أؤدي للمقاول؟ على مراحل؟",
+  "dar": "إمتى خاصني نخلص المقاول؟ على مراحل؟",
+  "en": "When must I pay the contractor? In stages?"
+ },
+ "1761": {
+  "ar": "هل يمكنني فسخ العقد أثناء الورش؟",
+  "dar": "واش نقدر نفسخ العقد وسط الورش؟",
+  "en": "Can I terminate the contract during construction?"
+ },
+ "1762": {
+  "ar": "المقاول متأخر أو تخلى عن الورش: ماذا أفعل؟",
+  "dar": "المقاول تعطل ولا خلى الورش: شنو ندير؟",
+  "en": "The contractor is late or abandons the site: what should I do?"
+ },
+ "1763": {
+  "ar": "توقف الورش: قوة قاهرة، وفاة، إفلاس المقاول؟",
+  "dar": "وقف الورش: قوة قاهرة، موت، إفلاس المقاول؟",
+  "en": "The site stops: force majeure, death, contractor bankruptcy?"
+ },
+ "1764": {
+  "ar": "هل يمكن للعمال والمقاولين من الباطن أن يطالبوني بالمال؟",
+  "dar": "واش العمال والمقاولين من الباطن يقدرو يطالبوني بالفلوس؟",
+  "en": "Can workers and subcontractors claim money from me?"
+ },
+ "1765": {
+  "ar": "كيف يتم افتتاح الورش؟ التصريح بافتتاح الورش",
+  "dar": "كيفاش كنفتحو الورش؟ التصريح بافتتاح الورش",
+  "en": "How do I open the construction site? The opening declaration"
+ },
+ "1766": {
+  "ar": "سياج الورش ولوحته: ما الذي يجب إعلانه؟",
+  "dar": "السياج واللوحة ديال الورش: شنو خاص يتعرض؟",
+  "en": "The site fence and sign: what must be displayed?"
+ },
+ "1767": {
+  "ar": "دفتر الورش: ما هو، ومن يمسكه؟",
+  "dar": "دفتر الورش: شنو هو، وشكون كيشدو؟",
+  "en": "The site logbook: what is it, and who keeps it?"
+ },
+ "1768": {
+  "ar": "هل يجب أن تبقى التصاميم «ne varietur» في الورش؟",
+  "dar": "واش التصاميم «ne varietur» خاصها تبقى في الورش؟",
+  "en": "Must the \"ne varietur\" plans stay on site?"
+ },
+ "1769": {
+  "ar": "كيف يتم إغلاق الورش؟ التصريح بإغلاق الورش",
+  "dar": "كيفاش كنسدو الورش؟ التصريح بإغلاق الورش",
+  "en": "How do I close the construction site? The closing declaration"
+ },
+ "1770": {
+  "ar": "السلامة في الورش: من المسؤول؟",
+  "dar": "السلامة في الورش: شكون المسؤول؟",
+  "en": "Safety on the construction site: who is responsible?"
+ },
+ "1771": {
+  "ar": "أشغالي تزعج جيراني: ماذا يمكنني أن أفعل، وماذا يمكنهم أن يفعلوا؟",
+  "dar": "الأشغال ديالي كتضايق الجيران ديالي: شنو نقدر ندير، وشنو يقدرو هوما يديرو؟",
+  "en": "My works bother my neighbours: what can I do, and what can they do?"
+ },
+ "1772": {
+  "ar": "ما هي المسافات والارتفاعات التي يجب أن أحترمها خارج المدينة؟",
+  "dar": "شنو هي المسافات والعلو اللي خاصني نحترم برا المدينة؟",
+  "en": "What distances and heights must I respect outside the city?"
+ },
+ "1773": {
+  "ar": "تسلم الأشغال: ما هو، ولماذا هو مهم جدا؟",
+  "dar": "تسلم الأشغال: شنو هو، وعلاش هو مهم بزاف؟",
+  "en": "Acceptance of the works: what is it, and why is it so important?"
+ },
+ "1774": {
+  "ar": "كيف يتم التسلم؟ المعاينة والمحضر والتحفظات",
+  "dar": "كيفاش كيتم التسلم؟ المعاينة والمحضر والتحفظات",
+  "en": "How does acceptance take place? Inspection, minutes, reservations"
+ },
+ "1775": {
+  "ar": "ألاحظ عيوبا عند التسلم: ماذا يمكنني أن أطالب به؟",
+  "dar": "شفت عيوب في التسلم: شنو نقدر نطالب؟",
+  "en": "I notice defects at acceptance: what can I demand?"
+ },
+ "1776": {
+  "ar": "تسلمت مع علمي بالعيوب: هل ما زال يمكنني التحرك؟",
+  "dar": "تسلمت وأنا عارف العيوب: واش مازال نقدر نتحرك؟",
+  "en": "I accepted knowing the defects: can I still act?"
+ },
+ "1777": {
+  "ar": "أتأخر في تسلم البناء: ما هي المخاطر؟",
+  "dar": "تعطلت باش نتسلم البناء: شنو هي المخاطر؟",
+  "en": "I am late in accepting the work: what are the risks?"
+ },
+ "1778": {
+  "ar": "متى يجب أن أؤدي الباقي للمقاول؟",
+  "dar": "إمتى خاصني نخلص الباقي للمقاول؟",
+  "en": "When must I pay the balance to the contractor?"
+ },
+ "1779": {
+  "ar": "هل يمكن للمقاول أن يحتفظ ببنائي ما دمت لم أؤد له؟",
+  "dar": "واش المقاول يقدر يشد البناء ديالي حتى نخلصو؟",
+  "en": "Can the contractor keep my work as long as I have not paid him?"
+ },
+ "1780": {
+  "ar": "التسلم ورخصة السكن: ما الفرق؟",
+  "dar": "التسلم ورخصة السكن: شنو الفرق؟",
+  "en": "Acceptance and the occupancy permit: what is the difference?"
+ },
+ "1781": {
+  "ar": "عيوب الصنعة: ماذا يضمن المقاول؟",
+  "dar": "عيوب الصنعة: شنو كيضمن المقاول؟",
+  "en": "Workmanship defects: what does the contractor guarantee?"
+ },
+ "1782": {
+  "ar": "هل الشرط الذي يلغي ضمان المقاول صحيح؟",
+  "dar": "واش الشرط اللي كيحيد الضمان ديال المقاول صحيح؟",
+  "en": "Is a clause that removes the contractor's guarantee valid?"
+ },
+ "1783": {
+  "ar": "الضمان العشري: 10 سنوات لأي عيوب؟",
+  "dar": "الضمان العشري: 10 سنين لأي عيوب؟",
+  "en": "The ten-year guarantee: 10 years for which defects?"
+ },
+ "1784": {
+  "ar": "من المسؤول خلال 10 سنوات: المهندس المعماري، المهندس، المقاول؟",
+  "dar": "شكون المسؤول في 10 سنين: المهندس المعماري، المهندس، المقاول؟",
+  "en": "Who is liable for 10 years: the architect, the engineer, the contractor?"
+ },
+ "1785": {
+  "ar": "أجل 30 يوما للتحرك في إطار الضمان العشري: كيف يتم حسابه؟",
+  "dar": "الأجل ديال 30 يوم باش نتحرك في الضمان العشري: كيفاش كيتحسب؟",
+  "en": "The 30-day deadline to act under the ten-year guarantee: how is it counted?"
+ },
+ "1786": {
+  "ar": "العيوب الخفية بعد التسلم: كم من الوقت لدي للتحرك؟",
+  "dar": "العيوب الخفية من بعد التسلم: شحال عندي ديال الوقت باش نتحرك؟",
+  "en": "Hidden defects after acceptance: how much time do I have to act?"
+ },
+ "1787": {
+  "ar": "العيب ناتج عن تعليماتي الخاصة: هل يبقى المقاول مسؤولا رغم ذلك؟",
+  "dar": "العيب جا من التعليمات ديالي: واش المقاول مازال مسؤول؟",
+  "en": "The defect comes from my own instructions: is the contractor still liable?"
+ },
+ "1788": {
+  "ar": "العيب ناتج عن الأرض أو المواد التي قدمتها: من المسؤول؟",
+  "dar": "العيب جا من الأرض ولا المواد اللي عطيت: شكون المسؤول؟",
+  "en": "The defect comes from the soil or materials I supplied: who is liable?"
+ },
+ "1789": {
+  "ar": "رخصة السكن أو شهادة المطابقة: ما هي؟",
+  "dar": "رخصة السكن ولا شهادة المطابقة: شنو هي؟",
+  "en": "The occupancy permit or certificate of conformity: what is it?"
+ },
+ "1790": {
+  "ar": "كيف يتم طلب رخصة السكن؟ الملف",
+  "dar": "كيفاش كنطلب رخصة السكن؟ الملف",
+  "en": "How do I apply for the occupancy permit? The file"
+ },
+ "1791": {
+  "ar": "المعاينة: زيارة المراقبة قبل رخصة السكن",
+  "dar": "المعاينة: زيارة المراقبة قبل رخصة السكن",
+  "en": "The conformity inspection: the control visit before the occupancy permit"
+ },
+ "1792": {
+  "ar": "هل تحل شهادة المهندس المعماري محل المعاينة؟",
+  "dar": "واش شهادة المهندس المعماري كتعوض المعاينة؟",
+  "en": "Does the architect's certificate replace the conformity inspection?"
+ },
+ "1793": {
+  "ar": "رخصة السكن لا تصل: أجل 1 شهر واللجوء إلى العامل",
+  "dar": "رخصة السكن ما وصلاتش: الأجل ديال 1 شهر واللجوء للعامل",
+  "en": "The occupancy permit does not arrive: the 1-month deadline and recourse to the governor"
+ },
+ "1794": {
+  "ar": "السكن بدون رخصة السكن: ما هي المخاطر؟",
+  "dar": "تسكن بلا رخصة السكن: شنو هي المخاطر؟",
+  "en": "Living without an occupancy permit: what are the risks?"
+ },
+ "1795": {
+  "ar": "هل يمكنني تغيير استعمال بنائي بعد الرخصة؟",
+  "dar": "واش نقدر نبدل الاستعمال ديال البناية ديالي من بعد الرخصة؟",
+  "en": "Can I change the use of my building after the permit?"
+ },
+ "1796": {
+  "ar": "رخصة السكن في تجزئة: هل هناك قاعدة خاصة؟",
+  "dar": "رخصة السكن في تجزئة: واش كاينة قاعدة خاصة؟",
+  "en": "The occupancy permit in a subdivision: is there a special rule?"
+ },
+ "1797": {
+  "ar": "ما هي التجزئة؟ وما هو الإذن بالتجزئة؟",
+  "dar": "شنو هي التجزئة؟ وشنو هو الإذن بالتجزئة؟",
+  "en": "What is a subdivision? And the subdivision authorization?"
+ },
+ "1798": {
+  "ar": "كم من الوقت لدي لإنجاز تجزئتي؟",
+  "dar": "شحال عندي ديال الوقت باش نكمل التجزئة ديالي؟",
+  "en": "How much time do I have to complete my subdivision?"
+ },
+ "1799": {
+  "ar": "منسق ورش التجزئة وتوقيف الآجال",
+  "dar": "منسق ورش التجزئة وتوقيف الآجال",
+  "en": "The subdivision site coordinator and suspension of deadlines"
+ },
+ "1800": {
+  "ar": "التسلم المؤقت لأشغال تجهيز التجزئة",
+  "dar": "التسلم المؤقت لأشغال تجهيز التجزئة",
+  "en": "Provisional acceptance of subdivision infrastructure works"
+ },
+ "1801": {
+  "ar": "التسلم النهائي للتجزئة: بعد 1 سنة",
+  "dar": "التسلم النهائي للتجزئة: من بعد 1 عام",
+  "en": "Final acceptance of the subdivision: 1 year later"
+ },
+ "1802": {
+  "ar": "هل يمكن بيع بقعة قبل التسلم المؤقت للتجزئة؟",
+  "dar": "واش نقدر نبيع بقعة قبل التسلم المؤقت ديال التجزئة؟",
+  "en": "Can a plot be sold before provisional acceptance of the subdivision?"
+ },
+ "1803": {
+  "ar": "التقسيم: تقسيم أرض، هل هو حر؟",
+  "dar": "التقسيم: تقسيم أرض، واش هو حر؟",
+  "en": "Land division: dividing land, is it free?"
+ },
+ "1804": {
+  "ar": "العمليات الكبرى للتهيئة ذات المنفعة العامة: ما هي؟",
+  "dar": "العمليات الكبيرة ديال التهيئة ذات المنفعة العامة: شنو هي؟",
+  "en": "Large public-interest development operations: what are they?"
+ },
+ "1805": {
+  "ar": "البناء بدون رخصة: ما هي المخالفات في مجال التعمير؟",
+  "dar": "البناء بلا رخصة: شنو هي المخالفات في التعمير؟",
+  "en": "Building without a permit: what are the urban planning offences?"
+ },
+ "1806": {
+  "ar": "من يراقب الأوراش؟ مراقبو التعمير",
+  "dar": "شكون كيراقب الأوراش؟ مراقبو التعمير",
+  "en": "Who inspects construction sites? Urban planning inspectors"
+ },
+ "1807": {
+  "ar": "المراقب يأمر بإيقاف الأشغال: ماذا يحدث؟",
+  "dar": "المراقب كيأمر بوقف الأشغال: شنو كيوقع؟",
+  "en": "The inspector orders work to stop: what happens?"
+ },
+ "1808": {
+  "ar": "البناء بدون رخصة: الغرامة والحبس",
+  "dar": "البناء بلا رخصة: الغرامة والحبس",
+  "en": "Building without a permit: the fine and imprisonment"
+ },
+ "1809": {
+  "ar": "البناء خلافا للرخصة، إضافة طابق، تغيير الواجهة",
+  "dar": "البناء ضد الرخصة، زيادة طابق، تبديل الواجهة",
+  "en": "Building contrary to the permit, adding a floor, changing the facade"
+ },
+ "1810": {
+  "ar": "البناء على ملك الدولة أو على الأراضي الجماعية",
+  "dar": "البناء على ملك الدولة ولا على الأراضي الجماعية",
+  "en": "Building on State land or on collective lands"
+ },
+ "1811": {
+  "ar": "المشاركة: صاحب المشروع والمقاول والمهندس المعماري والمهندس",
+  "dar": "المشاركة: صاحب المشروع والمقاول والمهندس المعماري والمهندس",
+  "en": "Complicity: the project owner, the contractor, the architect and the engineer"
+ },
+ "1812": {
+  "ar": "الهدم الذي تأمر به المحكمة ومضاعفة العقوبات في حالة العود",
+  "dar": "الهدم اللي كتأمر بيه المحكمة ومضاعفة العقوبات في حالة العود",
+  "en": "Court-ordered demolition and doubled penalties in case of repeat offence"
+ },
+ "1813": {
+  "ar": "ما هي رخصة الإصلاح؟",
+  "dar": "شنو هي رخصة الإصلاح؟",
+  "en": "What is the repair permit?"
+ },
+ "1814": {
+  "ar": "بنيت بدون رخصة: هل يمكنني التسوية؟",
+  "dar": "بنيت بلا رخصة: واش نقدر ندير التسوية؟",
+  "en": "I built without a permit: can I regularize?"
+ },
+ "1815": {
+  "ar": "أجل التسوية المحدد في 2 سنوات: هل ما زال مفتوحا؟",
+  "dar": "الأجل ديال التسوية ديال 2 سنين: واش مازال مفتوح؟",
+  "en": "The 2-year regularization deadline: is it still open?"
+ },
+ "1816": {
+  "ar": "رخصة الهدم: متى يجب طلبها؟",
+  "dar": "رخصة الهدم: إمتى خاصني نطلبها؟",
+  "en": "The demolition permit: when must it be requested?"
+ },
+ "1817": {
+  "ar": "إعادة هيكلة التجزئات غير القانونية",
+  "dar": "إعادة هيكلة التجزئات غير القانونية",
+  "en": "Restructuring of irregular subdivisions"
+ },
+ "1818": {
+  "ar": "هل تنتهي رخصة البناء؟ سقوط الرخصة",
+  "dar": "واش رخصة البناء كتسالي؟ سقوط الرخصة",
+  "en": "Does the building permit expire? Lapse of the permit"
+ },
+ "1819": {
+  "ar": "ماذا أفعل إذا رفضت رخصتي؟",
+  "dar": "شنو ندير إلا ترفضات الرخصة ديالي؟",
+  "en": "What should I do if my permit is refused?"
+ },
+ "1820": {
+  "ar": "بطاقة المعلومات التعميرية: ما فائدتها؟",
+  "dar": "بطاقة المعلومات التعميرية: شنو الفايدة ديالها؟",
+  "en": "The urban planning information note: what is it for?"
+ },
+ "1821": {
+  "ar": "ما هي البناية الآيلة للسقوط؟",
+  "dar": "شنو هي البناية الآيلة للسقوط؟",
+  "en": "What is a building at risk of collapse?"
+ },
+ "1822": {
+  "ar": "بنايتي آيلة للسقوط: ماذا يجب أن أفعل على وجه الاستعجال؟",
+  "dar": "البناية ديالي آيلة للسقوط: شنو خاصني ندير بالزربة؟",
+  "en": "My building is at risk of collapse: what must I do urgently?"
+ },
+ "1823": {
+  "ar": "أنا مكتر أو جار لبناية آيلة للسقوط: هل يجب أن أبلغ عنها؟",
+  "dar": "أنا مكري ولا جار ديال بناية آيلة للسقوط: واش خاصني نبلغ عليها؟",
+  "en": "I am a tenant or neighbour of a building at risk of collapse: must I report it?"
+ },
+ "1824": {
+  "ar": "الجماعة تأمر بأشغال أو بالهدم: كيف يتم ذلك؟",
+  "dar": "الجماعة كتأمر بأشغال ولا بالهدم: كيفاش كيتم هادشي؟",
+  "en": "The municipality orders works or demolition: how does it work?"
+ },
+ "1825": {
+  "ar": "أطعن في القرار: الخبرة المضادة والطعن",
+  "dar": "كنطعن في القرار: الخبرة المضادة والطعن",
+  "en": "I challenge the decision: counter-expertise and appeal"
+ },
+ "1826": {
+  "ar": "من يؤدي ثمن الأشغال؟ الاستخلاص على نفقة المالك",
+  "dar": "شكون كيخلص الأشغال؟ الاستخلاص على حساب المالك",
+  "en": "Who pays for the works? Recovery at the owner's expense"
+ },
+ "1827": {
+  "ar": "الخطر الوشيك: الإخلاء والهدم الفوريان",
+  "dar": "الخطر الوشيك: الإخلاء والهدم الفوريين",
+  "en": "Imminent danger: immediate evacuation and demolition"
+ },
+ "1828": {
+  "ar": "رفض الأشغال أو الإخلاء: عقوبات القانون 94-12",
+  "dar": "رفض الأشغال ولا الإخلاء: العقوبات ديال القانون 94-12",
+  "en": "Refusing works or evacuation: penalties under Law 94-12"
+ },
+ "1829": {
+  "ar": "بنايتي مصنفة معلمة تاريخية: هل يمكنني هدمها أو تغييرها؟",
+  "dar": "البناية ديالي مصنفة معلمة تاريخية: واش نقدر نهدمها ولا نبدلها؟",
+  "en": "My building is listed as a historic monument: can I demolish or modify it?"
+ },
+ "1830": {
+  "ar": "البناء قرب البحر أو سكة حديدية أو طريق: المسافات",
+  "dar": "البناء قرب البحر ولا سكة ديال التران ولا طريق: المسافات",
+  "en": "Building near the sea, a railway or a road: the distances"
+ },
+ "1831": {
+  "ar": "البناء في المنطقة القروية: ظهير 1960",
+  "dar": "البناء في المنطقة القروية: ظهير 1960",
+  "en": "Building in a rural area: the 1960 dahir"
+ },
+ "1832": {
+  "ar": "كم تكلف رخصة البناء؟ الرسوم والإتاوات",
+  "dar": "شحال كتكلف رخصة البناء؟ الرسوم والإتاوات",
+  "en": "How much does a building permit cost? Taxes and fees"
+ },
+ "1833": {
+  "ar": "واجبات التسجيل والضريبة على القيمة المضافة على البناء",
+  "dar": "واجبات التسجيل والضريبة على القيمة المضافة على البناء",
+  "en": "Registration duties and VAT on construction"
+ },
+ "1834": {
+  "ar": "البناء في الملكية المشتركة: ما هي القواعد؟",
+  "dar": "البناء في الملكية المشتركة: شنو هي القواعد؟",
+  "en": "Building in co-ownership: what rules apply?"
+ },
+ "1835": {
+  "ar": "تمويل البناء: القرض العقاري",
+  "dar": "تمويل البناء: القرض العقاري",
+  "en": "Financing construction: the mortgage loan"
+ },
+ "1836": {
+  "ar": "الصفقات العمومية للأشغال: دفتر الشروط الإدارية العامة للأشغال CCAG-Travaux",
+  "dar": "الصفقات العمومية للأشغال: دفتر الشروط الإدارية العامة للأشغال CCAG-Travaux",
+  "en": "Public works contracts: the CCAG-Travaux"
+ },
+ "1837": {
+  "ar": "الطعن في رفض رخصة أو في قرار تعميري: الطعن الإداري",
+  "dar": "الطعن في رفض رخصة ولا في قرار تعميري: الطعن الإداري",
+  "en": "Challenging a permit refusal or an urban planning decision: the administrative appeal"
+ },
+ "1838": {
+  "ar": "جاري يبني بدون رخصة: ماذا يمكنني أن أفعل؟",
+  "dar": "الجار ديالي كيبني بلا رخصة: شنو نقدر ندير؟",
+  "en": "My neighbour is building without a permit: what can I do?"
+ },
+ "1839": {
+  "ar": "المقاول متأخر: هل يمكنني فسخ العقد؟",
+  "dar": "المقاول تعطل: واش نقدر نفسخ العقد؟",
+  "en": "The contractor is late: can I terminate the contract?"
+ },
+ "1840": {
+  "ar": "صاحب المشروع لا يؤدي: ماذا يمكن للمقاول أن يفعل؟",
+  "dar": "صاحب المشروع ما كيخلصش: شنو يقدر المقاول يدير؟",
+  "en": "The project owner does not pay: what can the contractor do?"
+ },
+ "1841": {
+  "ar": "الوساطة والتحكيم في نزاعات البناء",
+  "dar": "الوساطة والتحكيم في نزاعات البناء",
+  "en": "Mediation and arbitration for construction disputes"
+ },
+ "1842": {
+  "ar": "آجال التقادم: كم من الوقت لدي للتحرك؟",
+  "dar": "آجال التقادم: شحال عندي ديال الوقت باش نتحرك؟",
+  "en": "Limitation periods: how much time do I have to act?"
+ },
+ "1843": {
+  "ar": "المحكمة المختصة في نزاع بناء",
+  "dar": "المحكمة المختصة في نزاع ديال البناء",
+  "en": "The competent court for a construction dispute"
+ },
+ "1844": {
+  "ar": "الغش والنصب في البناء: القانون الجنائي",
+  "dar": "الغش والنصب في البناء: القانون الجنائي",
+  "en": "Fraud and swindling in construction: the Penal Code"
+ },
+ "1845": {
+  "ar": "تأمين الورش والبناء: هل هو إجباري؟",
+  "dar": "التأمين ديال الورش والبناء: واش هو إجباري؟",
+  "en": "Site and construction insurance: is it mandatory?"
+ },
+ "1846": {
+  "ar": "السلامة في الورش: من المسؤول؟",
+  "dar": "السلامة في الورش: شكون المسؤول؟",
+  "en": "Safety on the construction site: who is responsible?"
+ }
+}

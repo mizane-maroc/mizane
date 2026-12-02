@@ -1,0 +1,22 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Diagnostic unifié | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Diagnostic unifié</p><h1>Un seul parcours, de la première question au dossier</h1><p>Décris ton problème. Mizane oriente vers le corpus, affiche les étapes, les échéances et les pièces, sans réponse inventée.</p></section>
+<section class="content-card">
+<form method="get">
+<label>Ton problème <input name="q" value="{{ q }}" placeholder="Exemple : mon propriétaire veut me sortir sans préavis"></label>
+<button type="submit">Lancer le diagnostic</button>
+</form>
+{% if erreur %}<p class="meta-badge">{{ erreur }}</p>{% endif %}
+{% if resultat %}
+<h2>Résultat</h2>
+<p>{{ statut_lisible }}</p>
+{% if resultat.question_active %}<p>Question retenue : <a href="{% url 'recherche:detail_question' resultat.question_active.pk %}">{{ resultat.question_active.intitule }}</a></p>{% endif %}
+{% if proches %}<h3>Questions proches dans le corpus</h3><ul>{% for proche in proches %}<li><a href="{% url 'recherche:detail_question' proche.id %}">{{ proche.intitule }}</a></li>{% endfor %}</ul>{% endif %}
+{% if resultat.parcours.etapes %}<h3>Étapes du parcours</h3><ol>{% for etape in resultat.parcours.etapes %}<li>{{ etape.titre|default:etape }}</li>{% endfor %}</ol>{% endif %}
+{% if resultat.echeances %}<h3>Échéances</h3><ul>{% for e in resultat.echeances %}<li>{{ e.libelle }} : {{ e.retenue }}</li>{% endfor %}</ul>{% endif %}
+{% if resultat.articles_bo_verifies %}<h3>Articles BO vérifiés</h3><ul>{% for article in resultat.articles_bo_verifies %}<li>{{ article }}</li>{% endfor %}</ul>{% endif %}
+{% if resultat.mentions_legales %}<h3>Mentions</h3><ul>{% for mention in resultat.mentions_legales %}<li>{{ mention }}</li>{% endfor %}</ul>{% endif %}
+{% endif %}
+</section>
+{% endblock %}

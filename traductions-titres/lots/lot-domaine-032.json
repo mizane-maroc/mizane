@@ -1,0 +1,552 @@
+{
+ "3051": {
+  "ar": "ما هو الحق العيني على عقار؟",
+  "dar": "شنو هو الحق العيني على عقار؟",
+  "en": "What is a real right over immovable property?"
+ },
+ "3052": {
+  "ar": "ما هي الحقوق العينية الموجودة في المغرب؟",
+  "dar": "شناهي الحقوق العينية اللي كاينة في المغرب؟",
+  "en": "What real rights exist in Morocco?"
+ },
+ "3053": {
+  "ar": "ما معنى أن تكون مالكاً لعقار؟",
+  "dar": "شنو معناها تكون مالك ديال عقار؟",
+  "en": "What does it mean to own immovable property?"
+ },
+ "3054": {
+  "ar": "العقار بطبيعته والعقار بالتخصيص: ما الفرق بينهما؟",
+  "dar": "العقار بطبيعتو والعقار بالتخصيص: شنو الفرق بيناتهم؟",
+  "en": "Immovable property by nature and by destination: what is the difference?"
+ },
+ "3055": {
+  "ar": "الملك والرسم العقاري والأرض السلالية والحبس: ما هي أوضاع الأرض في المغرب؟",
+  "dar": "الملك والرسم العقاري والأرض السلالية والحبس: شناهي الأوضاع ديال الأرض في المغرب؟",
+  "en": "Melk, land title, collective land, habous: what are the land statuses in Morocco?"
+ },
+ "3056": {
+  "ar": "هل ملكيتي مطلقة؟ وهل يمكن نزع ملكي؟",
+  "dar": "واش الملكية ديالي مطلقة؟ واش يقدرو يحيدو ليا الملك ديالي؟",
+  "en": "Is my ownership absolute? Can my property be taken from me?"
+ },
+ "3057": {
+  "ar": "لماذا يجب أن أبرم عقداً رسمياً لبيع عقار أو شرائه؟",
+  "dar": "علاش خاصني ندير عقد رسمي باش نبيع ولا نشري عقار؟",
+  "en": "Why must I use an authentic deed to sell or buy immovable property?"
+ },
+ "3058": {
+  "ar": "ماذا يحدث إذا وقعت بيعاً عقارياً دون عقد رسمي؟",
+  "dar": "شنو غادي يوقع إلا سنيت بيع عقاري بلا عقد رسمي؟",
+  "en": "What happens if I sign a property sale without an authentic deed?"
+ },
+ "3059": {
+  "ar": "لدي نزاع حول أرضي: هل هي دعوى عينية أم شخصية؟",
+  "dar": "عندي نزاع على الأرض ديالي: واش دعوى عينية ولا شخصية؟",
+  "en": "I have a dispute over my land: is it a real or a personal action?"
+ },
+ "3060": {
+  "ar": "المسار العقاري في 5 مراحل: ما الذي يجب أن أتوقعه؟",
+  "dar": "المسار العقاري في 5 مراحل: شنو خاصني نتوقع؟",
+  "en": "The land process in 5 steps: what should I expect?"
+ },
+ "3061": {
+  "ar": "من أين جاء القانون 39-08؟ وما هي القوانين المطبقة اليوم؟",
+  "dar": "منين جا القانون 39-08؟ وشناهي القوانين اللي كتطبق اليوم؟",
+  "en": "Where does Law 39-08 come from? Which laws apply today?"
+ },
+ "3062": {
+  "ar": "ما هو التحفيظ العقاري؟",
+  "dar": "شنو هو التحفيظ العقاري؟",
+  "en": "What is land registration?"
+ },
+ "3063": {
+  "ar": "هل التحفيظ إجباري أم اختياري؟",
+  "dar": "واش التحفيظ إجباري ولا اختياري؟",
+  "en": "Is land registration mandatory or voluntary?"
+ },
+ "3064": {
+  "ar": "من يمكنه طلب التحفيظ؟",
+  "dar": "شكون يقدر يطلب التحفيظ؟",
+  "en": "Who can apply for land registration?"
+ },
+ "3065": {
+  "ar": "ما الذي يجب أن يتضمنه طلب التحفيظ الذي أقدمه؟",
+  "dar": "شنو خاص يكون في طلب التحفيظ ديالي؟",
+  "en": "What must my land registration application contain?"
+ },
+ "3066": {
+  "ar": "النشر والتحديد: كيف تسير المسطرة؟",
+  "dar": "النشر والتحديد: كيفاش كتدوز المسطرة؟",
+  "en": "Publication, boundary marking: how does the procedure work?"
+ },
+ "3067": {
+  "ar": "لا أستطيع الحضور في التحديد: ماذا يحدث؟",
+  "dar": "ما نقدرش نحضر في التحديد: شنو غادي يوقع؟",
+  "en": "I cannot attend the boundary marking: what happens?"
+ },
+ "3068": {
+  "ar": "ما هو التعرض على التحفيظ؟",
+  "dar": "شنو هو التعرض على التحفيظ؟",
+  "en": "What is an objection (taaroud) to land registration?"
+ },
+ "3069": {
+  "ar": "فاتني أجل التعرض: هل ما زال بإمكاني التعرض؟",
+  "dar": "فاتني الأجل ديال التعرض: واش مازال نقدر نتعرض؟",
+  "en": "I missed the objection deadline: can I still object?"
+ },
+ "3070": {
+  "ar": "من يقرر: المحافظ أم القاضي؟",
+  "dar": "شكون كيقرر: المحافظ ولا القاضي؟",
+  "en": "Who decides: the registrar or the judge?"
+ },
+ "3071": {
+  "ar": "المحافظ يرفض طلبي: ماذا يمكنني أن أفعل؟",
+  "dar": "المحافظ رفض الطلب ديالي: شنو نقدر ندير؟",
+  "en": "The registrar refuses my application: what can I do?"
+ },
+ "3072": {
+  "ar": "ما هو التحفيظ الإجباري في منطقة مفتوحة؟",
+  "dar": "شنو هو التحفيظ الإجباري في منطقة مفتوحة؟",
+  "en": "What is mandatory registration in an open zone?"
+ },
+ "3073": {
+  "ar": "ما الذي يحتويه الرسم العقاري؟",
+  "dar": "شنو فيه الرسم العقاري؟",
+  "en": "What does the land title contain?"
+ },
+ "3074": {
+  "ar": "هل الرسم العقاري نهائي؟ وهل يمكن الطعن فيه؟",
+  "dar": "واش الرسم العقاري نهائي؟ واش يمكن الطعن فيه؟",
+  "en": "Is the land title final? Can it be challenged?"
+ },
+ "3075": {
+  "ar": "ما هي حجية الرسم العقاري تجاه الغير؟",
+  "dar": "شناهي القيمة ديال الرسم العقاري تجاه الغير؟",
+  "en": "What is the land title worth against third parties?"
+ },
+ "3076": {
+  "ar": "فقدت نظير الرسم العقاري الخاص بي: ماذا أفعل؟",
+  "dar": "ضاع ليا نظير الرسم العقاري ديالي: شنو ندير؟",
+  "en": "I lost my duplicate land title: what should I do?"
+ },
+ "3077": {
+  "ar": "ما هي شهادة الملكية؟ وكيف أحصل عليها؟",
+  "dar": "شناهي شهادة الملكية؟ وكيفاش ناخذها؟",
+  "en": "What is a certificate of ownership? How do I obtain it?"
+ },
+ "3078": {
+  "ar": "أقسم أرضي إلى قطع: ماذا يحدث للرسوم العقارية؟",
+  "dar": "كنقسم الأرض ديالي لقطع: شنو غادي يوقع للرسوم العقارية؟",
+  "en": "I divide my land into lots: what happens to the land titles?"
+ },
+ "3079": {
+  "ar": "هل يمكنني تغيير اسم عقاري المحفظ؟",
+  "dar": "واش نقدر نبدل الاسم ديال العقار المحفظ ديالي؟",
+  "en": "Can I change the name of my registered property?"
+ },
+ "3080": {
+  "ar": "طفلي القاصر مالك: ما الذي يجب أن يتضمنه الرسم؟",
+  "dar": "ولدي القاصر مالك: شنو خاص يكون مكتوب في الرسم؟",
+  "en": "My minor child is an owner: what must the title state?"
+ },
+ "3081": {
+  "ar": "هل يطهر الرسم العقاري الحقوق القديمة غير المقيدة؟",
+  "dar": "واش الرسم العقاري كيطهر الحقوق القديمة اللي ما مقيداش؟",
+  "en": "Does the land title purge old unregistered rights?"
+ },
+ "3082": {
+  "ar": "حصلت على رسمي بالتزوير أو التدليس: ماذا يمكنني أن أفعل؟",
+  "dar": "الرسم ديالي تاخذ بالتزوير ولا بالتدليس: شنو نقدر ندير؟",
+  "en": "My title was obtained by forgery or fraud: what can I do?"
+ },
+ "3083": {
+  "ar": "ينشأ حق أثناء التحفيظ: كيف أحميه؟",
+  "dar": "تولد حق في وقت التحفيظ: كيفاش نحميه؟",
+  "en": "A right arises during registration: how do I protect it?"
+ },
+ "3084": {
+  "ar": "متى أصبح مالكاً عندما أشتري عقاراً؟",
+  "dar": "إمتى كنولي مالك ملي كنشري عقار؟",
+  "en": "When do I become owner when I buy immovable property?"
+ },
+ "3085": {
+  "ar": "هل يلزمني الوعد بالبيع العقاري؟",
+  "dar": "واش الوعد بالبيع العقاري كيلزمني؟",
+  "en": "Does a promise to sell immovable property bind me?"
+ },
+ "3086": {
+  "ar": "ما هي العقود التي يجب أن أقيدها في الرسم العقاري، وفي أي أجل؟",
+  "dar": "شناهي العقود اللي خاصني نقيدها في الرسم العقاري، وفي أي أجل؟",
+  "en": "Which deeds must I register on the land title, and within what time limit?"
+ },
+ "3087": {
+  "ar": "كيف أطلب تقييداً في الرسم العقاري؟",
+  "dar": "كيفاش نطلب التقييد في الرسم العقاري؟",
+  "en": "How do I apply for registration on the land title?"
+ },
+ "3088": {
+  "ar": "مشتريان لنفس العقار: من يفوز؟",
+  "dar": "جوج مشترين لنفس العقار: شكون غادي يربح؟",
+  "en": "Two buyers for the same property: who wins?"
+ },
+ "3089": {
+  "ar": "ما هو التقييد الاحتياطي؟",
+  "dar": "شنو هو التقييد الاحتياطي؟",
+  "en": "What is a preventive registration (pre-notation)?"
+ },
+ "3090": {
+  "ar": "كيف أطلب التشطيب على تقييد من الرسم العقاري؟",
+  "dar": "كيفاش نشطب على تقييد من الرسم العقاري؟",
+  "en": "How do I cancel a registration on the land title?"
+ },
+ "3091": {
+  "ar": "المحافظ يرفض التقييد الذي طلبته: ماذا يمكنني أن أفعل؟",
+  "dar": "المحافظ رفض التقييد ديالي: شنو نقدر ندير؟",
+  "en": "The registrar refuses my registration: what can I do?"
+ },
+ "3092": {
+  "ar": "المحافظ يرتكب خطأ: من يدفع؟",
+  "dar": "المحافظ دار غلط: شكون غادي يخلص؟",
+  "en": "The registrar makes a mistake: who pays?"
+ },
+ "3093": {
+  "ar": "أريد أن أهب عقاري لطفلي: كيف أبرم هبة عقارية؟",
+  "dar": "بغيت نعطي العقار ديالي لولدي: كيفاش ندير هبة عقارية؟",
+  "en": "I want to give my property to my child: how do I make a property donation?"
+ },
+ "3094": {
+  "ar": "أشتري أرضاً غير محفظة (ملك): ما هي القواعد؟",
+  "dar": "كنشري أرض ما محفظاش (ملك): شناهي القواعد؟",
+  "en": "I buy unregistered land (melk): what rules apply?"
+ },
+ "3095": {
+  "ar": "ما هو الرهن الرسمي؟",
+  "dar": "شنو هو الرهن الرسمي؟",
+  "en": "What is a mortgage?"
+ },
+ "3096": {
+  "ar": "كيف أنشئ رهناً رسمياً اتفاقياً؟",
+  "dar": "كيفاش ندير رهن رسمي اتفاقي؟",
+  "en": "How do I create a conventional mortgage?"
+ },
+ "3097": {
+  "ar": "ما هو الرهن الرسمي الجبري؟",
+  "dar": "شنو هو الرهن الرسمي الجبري؟",
+  "en": "What is a forced mortgage?"
+ },
+ "3098": {
+  "ar": "الرهن الرسمي على قرض أو حساب جار: كيف يعمل؟",
+  "dar": "الرهن الرسمي على قرض ولا حساب جاري: كيفاش كيخدم؟",
+  "en": "Mortgage for a loan or a current account: how does it work?"
+ },
+ "3099": {
+  "ar": "رهنت منزلي: هل ما زال بإمكاني استعماله وبيعه؟",
+  "dar": "رهنت الدار ديالي: واش مازال نقدر نستعملها ونبيعها؟",
+  "en": "I mortgaged my house: can I still use it and sell it?"
+ },
+ "3100": {
+  "ar": "هل يمكن للبنك أن يحتفظ بمنزلي إذا لم أدفع؟",
+  "dar": "واش البنك يقدر ياخذ الدار ديالي إلا ما خلصتش؟",
+  "en": "Can the bank keep my house if I do not pay?"
+ },
+ "3101": {
+  "ar": "عدة دائنين على عقاري: من يُدفع له أولاً؟",
+  "dar": "بزاف ديال الدائنين على العقار ديالي: شكون غادي يتخلص الأول؟",
+  "en": "Several creditors over my property: who is paid first?"
+ },
+ "3102": {
+  "ar": "اشتريت منزلاً مرهوناً: هل يمكن للبنك أن يأخذه مني؟",
+  "dar": "شريت دار مرهونة: واش البنك يقدر يحيدها ليا؟",
+  "en": "I bought a mortgaged house: can the bank take it from me?"
+ },
+ "3103": {
+  "ar": "عقاري مرهون وأريد بيعه: ما هي القواعد؟",
+  "dar": "العقار ديالي مرهون وبغيت نبيعو: شناهي القواعد؟",
+  "en": "My property is mortgaged and I want to sell it: what are the rules?"
+ },
+ "3104": {
+  "ar": "ما هو الرهن الحيازي العقاري؟ وبم يختلف عن الرهن الرسمي؟",
+  "dar": "شنو هو الرهن الحيازي العقاري؟ وشنو الفرق بينو وبين الرهن الرسمي؟",
+  "en": "What is a possessory property pledge (rahn)? How is it different from a mortgage?"
+ },
+ "3105": {
+  "ar": "كيف ينقضي الرهن الرسمي وكيف يُشطب عليه؟",
+  "dar": "كيفاش كيسالي الرهن الرسمي وكيفاش كنشطب عليه؟",
+  "en": "How do I extinguish a mortgage and cancel it?"
+ },
+ "3106": {
+  "ar": "ما هو حق الارتفاق؟",
+  "dar": "شنو هو حق الارتفاق؟",
+  "en": "What is an easement?"
+ },
+ "3107": {
+  "ar": "أرضي ليس لها منفذ إلى الطريق: هل لي حق المرور؟",
+  "dar": "الأرض ديالي ما عندهاش طريق للطريق العمومية: واش عندي حق المرور؟",
+  "en": "My land has no access to the road: do I have a right of way?"
+ },
+ "3108": {
+  "ar": "ماء جاري يمر عبر أرضي: ما هي حقوقي؟",
+  "dar": "الماء ديال جاري كيدوز من الأرض ديالي: شناهي الحقوق ديالي؟",
+  "en": "My neighbour's water crosses my land: what are my rights?"
+ },
+ "3109": {
+  "ar": "أريد تمرير ماء الري عبر أرض جاري: هل هذا ممكن؟",
+  "dar": "بغيت ندوز ماء السقي من الأرض ديال جاري: واش ممكن؟",
+  "en": "I want to run irrigation water through my neighbour's land: is that possible?"
+ },
+ "3110": {
+  "ar": "مياه الأمطار والمياه المستعملة: من يجب أن يتلقاها؟",
+  "dar": "ماء الشتا والماء المستعمل: شكون خاصو يستقبلهم؟",
+  "en": "Rainwater and wastewater: who must receive them?"
+ },
+ "3111": {
+  "ar": "هل يمكن أن يزول حق الارتفاق؟ وهل يمكن نقله؟",
+  "dar": "واش حق الارتفاق يقدر يزول؟ واش يمكن نبدلو بلاصتو؟",
+  "en": "Can an easement disappear? Can it be moved?"
+ },
+ "3112": {
+  "ar": "جاري يسبب لي إزعاجاً: ماذا يقول القانون؟",
+  "dar": "جاري كيدير ليا الإزعاج: شنو كيقول القانون؟",
+  "en": "My neighbour is causing me a disturbance: what does the law say?"
+ },
+ "3113": {
+  "ar": "الحائط بيني وبين جاري: لمن يعود؟",
+  "dar": "الحيط اللي بيني وبين جاري: ديال شكون؟",
+  "en": "The wall between my neighbour and me: who owns it?"
+ },
+ "3114": {
+  "ar": "الطريق الخاص الذي أتقاسمه مع جيراني: ما هي القواعد؟",
+  "dar": "الطريق الخاص اللي كنتقاسمو مع جيراني: شناهي القواعد؟",
+  "en": "The private path I share with my neighbours: what rules apply?"
+ },
+ "3115": {
+  "ar": "بناية جاري مهددة بالانهيار: ماذا أفعل في حالة الاستعجال؟",
+  "dar": "البناية ديال جاري مهددة تطيح: شنو ندير في الاستعجال؟",
+  "en": "My neighbour's building threatens to collapse: what should I do urgently?"
+ },
+ "3116": {
+  "ar": "لدي حق ارتفاق: ماذا يحدث إذا قُسمت أرضي أو أرض جاري؟",
+  "dar": "عندي حق ارتفاق: شنو غادي يوقع إلا تقسمات الأرض ديالي ولا ديال جاري؟",
+  "en": "I have an easement: what happens if my land or my neighbour's is divided?"
+ },
+ "3117": {
+  "ar": "ما هو الشياع؟",
+  "dar": "شنو هو الشياع؟",
+  "en": "What is co-ownership in indivision (chiya3)?"
+ },
+ "3118": {
+  "ar": "كيف تُقسم الملكية المشاعة بالتراضي؟",
+  "dar": "كيفاش نقسمو الملك المشاع بالتراضي؟",
+  "en": "How do I divide co-owned property amicably?"
+ },
+ "3119": {
+  "ar": "هل يمكن للمحكمة أن تجبرني على القسمة؟ وماذا إذا تعذرت قسمة العقار؟",
+  "dar": "واش المحكمة تقدر تجبرني على القسمة؟ وشنو إلا العقار ما يقدرش يتقسم؟",
+  "en": "Can the court force me to divide? And if the property cannot be divided?"
+ },
+ "3120": {
+  "ar": "تعرضت للغبن في قسمة بالتراضي: هل يمكنني إبطالها؟",
+  "dar": "تغبنت في قسمة بالتراضي: واش نقدر نبطلها؟",
+  "en": "I was wronged in an amicable division: can I annul it?"
+ },
+ "3121": {
+  "ar": "من يجب استدعاؤه إلى القسمة؟ وماذا عن الدائنين المرتهنين؟",
+  "dar": "شكون خاصو يتعيط ليه في القسمة؟ وشنو على الدائنين المرتهنين؟",
+  "en": "Who must be called to the division? And the mortgage creditors?"
+ },
+ "3122": {
+  "ar": "ما هي آثار القسمة بعد إنجازها؟",
+  "dar": "شناهي الآثار ديال القسمة من بعد ما تسالات؟",
+  "en": "What are the effects of the division once done?"
+ },
+ "3123": {
+  "ar": "ما هي المهايأة؟",
+  "dar": "شناهي المهايأة؟",
+  "en": "What is the division of enjoyment (mouhayat)?"
+ },
+ "3124": {
+  "ar": "ما هي الشفعة؟",
+  "dar": "شناهي الشفعة؟",
+  "en": "What is pre-emption (choufaa)?"
+ },
+ "3125": {
+  "ar": "لدي حق الشفعة: ما هي الآجال والمسطرة؟",
+  "dar": "عندي حق الشفعة: شناهي الآجال والمسطرة؟",
+  "en": "I have a right of pre-emption: what are the time limits and procedure?"
+ },
+ "3126": {
+  "ar": "مارست الشفعة: ما هي آثارها؟ ومتى تسقط؟",
+  "dar": "مارست الشفعة: شناهي الآثار ديالها؟ وإمتى كتسقط؟",
+  "en": "I exercised pre-emption: what are its effects? And when does it lapse?"
+ },
+ "3127": {
+  "ar": "ما هي المغارسة؟",
+  "dar": "شناهي المغارسة؟",
+  "en": "What is mougharassa (planting for a share of the produce)?"
+ },
+ "3128": {
+  "ar": "ما هو حق الانتفاع؟",
+  "dar": "شنو هو حق الانتفاع؟",
+  "en": "What is usufruct?"
+ },
+ "3129": {
+  "ar": "ما هي واجبات المنتفع؟",
+  "dar": "شناهي الواجبات ديال المنتفع؟",
+  "en": "What are the duties of the usufructuary?"
+ },
+ "3130": {
+  "ar": "متى ينتهي حق الانتفاع؟",
+  "dar": "إمتى كيسالي حق الانتفاع؟",
+  "en": "When does usufruct end?"
+ },
+ "3131": {
+  "ar": "ما هي العمرى؟",
+  "dar": "شناهي العمرى؟",
+  "en": "What is omra?"
+ },
+ "3132": {
+  "ar": "ما هو حق الاستعمال؟",
+  "dar": "شنو هو حق الاستعمال؟",
+  "en": "What is the right of use?"
+ },
+ "3133": {
+  "ar": "ما هو حق السطحية؟",
+  "dar": "شنو هو حق السطحية؟",
+  "en": "What is the right of superficies?"
+ },
+ "3134": {
+  "ar": "ما هو الكراء الطويل الأمد؟",
+  "dar": "شنو هو الكراء الطويل الأمد؟",
+  "en": "What is a long-term lease?"
+ },
+ "3135": {
+  "ar": "بنيت على أرض غيري: ما هي الزينة؟",
+  "dar": "بنيت على أرض ديال واحد آخر: شناهي الزينة؟",
+  "en": "I built on someone else's land: what is zina?"
+ },
+ "3136": {
+  "ar": "هل يمكنني البناء فوق منزل جاري؟",
+  "dar": "واش نقدر نبني فوق الدار ديال جاري؟",
+  "en": "Can I build above my neighbour's house?"
+ },
+ "3137": {
+  "ar": "ما هو العقار الحبس؟ وهل يمكن تملكه؟",
+  "dar": "شنو هو العقار الحبس؟ واش يمكن نتملكوه؟",
+  "en": "What is habous property? Can one own it?"
+ },
+ "3138": {
+  "ar": "هل يمكن إنشاء حق عيني غير منصوص عليه في القانون؟",
+  "dar": "واش يمكن نديرو حق عيني ما كاينش في القانون؟",
+  "en": "Can one create a real right that is not in the law?"
+ },
+ "3139": {
+  "ar": "ما هي الحيازة المكسبة للملكية؟",
+  "dar": "شناهي الحيازة اللي كتكسب الملكية؟",
+  "en": "What is possession that acquires ownership?"
+ },
+ "3140": {
+  "ar": "كم يلزم من الوقت للحيازة لتصبح مالكاً؟",
+  "dar": "شحال ديال الوقت خاص الحيازة باش تولي مالك؟",
+  "en": "How long must one possess to become owner?"
+ },
+ "3141": {
+  "ar": "متى لا تُعتد الحيازة؟",
+  "dar": "إمتى الحيازة ما كتحسبش؟",
+  "en": "When does possession not count?"
+ },
+ "3142": {
+  "ar": "ماذا يحدث عندما تكتمل الحيازة؟",
+  "dar": "شنو كيوقع ملي كتكمل الحيازة؟",
+  "en": "What happens when possession is complete?"
+ },
+ "3143": {
+  "ar": "ما هي الأموال التي لا يمكن أبداً اكتسابها بالحيازة؟",
+  "dar": "شناهي الأموال اللي ما يمكنش أبداً نكتسبوها بالحيازة؟",
+  "en": "Which properties can never be acquired by possession?"
+ },
+ "3144": {
+  "ar": "كيف أثبت حيازتي وأدافع عنها؟",
+  "dar": "كيفاش نثبت الحيازة ديالي وندافع عليها؟",
+  "en": "How do I prove my possession and defend it?"
+ },
+ "3145": {
+  "ar": "الأراضي الموات وإحياؤها: ما هي القواعد؟",
+  "dar": "الأراضي الموات والإحياء ديالها: شناهي القواعد؟",
+  "en": "Ownerless lands and their reclamation (ihya): what rules apply?"
+ },
+ "3146": {
+  "ar": "أزرع أرض غيري: ما هي حقوقي؟",
+  "dar": "كنزرع أرض ديال واحد آخر: شناهي الحقوق ديالي؟",
+  "en": "I farm someone else's land: what are my rights?"
+ },
+ "3147": {
+  "ar": "بنيت على أرض غيري: ماذا يحدث لبنائي؟",
+  "dar": "بنيت على أرض ديال واحد آخر: شنو غادي يوقع للبنيان ديالي؟",
+  "en": "I built on someone else's land: what happens to my building?"
+ },
+ "3148": {
+  "ar": "الطمي والجزر وتغيرات مجاري المياه: لمن تعود؟",
+  "dar": "الطمي والجزر والتغيرات ديال مجاري الماء: ديال شكون؟",
+  "en": "Alluvion, islands and changes in watercourses: who owns them?"
+ },
+ "3149": {
+  "ar": "أملك ملكاً منذ سنوات: كيف أحفظه؟",
+  "dar": "عندي ملك من سنين: كيفاش نحفظو؟",
+  "en": "I have owned melk land for years: how do I register it?"
+ },
+ "3150": {
+  "ar": "هل يمكن للبنك بيع منزلي المرهون دون حكم؟",
+  "dar": "واش البنك يقدر يبيع الدار ديالي المرهونة بلا حكم؟",
+  "en": "Can the bank sell my mortgaged house without a judgment?"
+ },
+ "3151": {
+  "ar": "كيف يجري البيع الجبري لعقاري؟",
+  "dar": "كيفاش كيدوز البيع الجبري ديال العقار ديالي؟",
+  "en": "How does the forced sale of my property proceed?"
+ },
+ "3152": {
+  "ar": "اشتريت في المزاد: متى أصبح مالكاً؟",
+  "dar": "شريت في المزاد: إمتى كنولي مالك؟",
+  "en": "I bought at auction: when do I become owner?"
+ },
+ "3153": {
+  "ar": "أنا مكتر لعقار محجوز: ماذا يحدث لكرائي؟",
+  "dar": "أنا كاري عقار محجوز: شنو غادي يوقع للكراء ديالي؟",
+  "en": "I am tenant of a seized property: what happens to my lease?"
+ },
+ "3154": {
+  "ar": "الدولة تنزع ملكية أرضي المرهونة: ماذا يحدث للرهن الرسمي؟",
+  "dar": "الدولة نزعات الملكية ديال الأرض ديالي المرهونة: شنو غادي يوقع للرهن الرسمي؟",
+  "en": "The State expropriates my mortgaged land: what happens to the mortgage?"
+ },
+ "3155": {
+  "ar": "أرضي أرض سلالية: هل يمكنني شراءها أو تحفيظها؟",
+  "dar": "الأرض ديالي أرض سلالية: واش نقدر نشريها ولا نحفظها؟",
+  "en": "My land is collective land: can I buy it or register it?"
+ },
+ "3156": {
+  "ar": "أشتري أرضاً غير محفظة: هل يمكنني رهنها رسمياً؟",
+  "dar": "كنشري أرض ما محفظاش: واش نقدر نرهنها رسمياً؟",
+  "en": "I buy unregistered land: can I mortgage it?"
+ },
+ "3157": {
+  "ar": "كم يكلف شراء عقار من حيث الرسوم والمصاريف؟",
+  "dar": "شحال كيكلف شراء عقار في الرسوم والمصاريف؟",
+  "en": "How much does a property purchase cost in duties and fees?"
+ },
+ "3158": {
+  "ar": "ما هي العقوبات على الغش في المادة العقارية؟",
+  "dar": "شناهي العقوبات على الغش في العقار؟",
+  "en": "What are the sanctions for land fraud?"
+ },
+ "3159": {
+  "ar": "ما هي آجال الطعن في المادة العقارية؟",
+  "dar": "شناهي آجال الطعن في العقار؟",
+  "en": "What are the time limits for appeals in land matters?"
+ },
+ "3160": {
+  "ar": "لدي نزاع عقاري: أمام من، ومع من؟",
+  "dar": "عندي نزاع عقاري: قدام شكون، ومع شكون؟",
+  "en": "I have a land dispute: before whom, and with whom?"
+ }
+}

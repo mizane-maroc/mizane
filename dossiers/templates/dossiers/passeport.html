@@ -1,0 +1,29 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Passeport familial | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Passeport Juridique Familial et MRE</p><h1>Ton dossier prêt avant le problème</h1><p>Personne de confiance, famille, patrimoine et situation familiale. Le passeport reste dans ton espace personnel avant transmission choisie.</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+{% if passeport %}
+<section class="content-card"><h2>État actuel</h2><p>Statut : {{ passeport.get_statut_display }}</p><p>Personne de confiance : {{ passeport.personne_confiance_nom }}</p><p>Éléments de patrimoine : {{ passeport.inventaire_patrimoine|length }}</p><p>Membres de famille : {{ passeport.membres_famille|length }}</p></section>
+{% endif %}
+<section class="content-card">
+<h2>Remplir le passeport</h2>
+{% if user.is_authenticated and citoyen %}
+<form method="post">
+{% csrf_token %}
+<label>Personne de confiance, nom <input name="personne_confiance_nom" value="{{ passeport.personne_confiance_nom }}"></label>
+<label>Personne de confiance, contact <input name="personne_confiance_contact" value="{{ passeport.personne_confiance_contact }}"></label>
+<label>Membres de famille, un par ligne <textarea name="membres_famille" rows="4">{% for membre in passeport.membres_famille %}{{ membre }}
+{% endfor %}</textarea></label>
+<label>Inventaire du patrimoine, un élément par ligne <textarea name="inventaire_patrimoine" rows="5">{% for element in passeport.inventaire_patrimoine %}{{ element }}
+{% endfor %}</textarea></label>
+<label>Situation familiale <textarea name="situation_familiale" rows="3">{{ passeport.situation_familiale.note }}</textarea></label>
+<button type="submit" name="action" value="brouillon">Enregistrer le brouillon</button>
+<button type="submit" name="action" value="pret">Enregistrer et marquer prêt</button>
+</form>
+{% elif user.is_authenticated %}
+<p>Cette page est réservée aux comptes citoyens.</p>
+{% else %}
+<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'dossiers:page_passeport' %}">Connecte-toi pour créer ton passeport</a></p>
+{% endif %}
+</section>
+{% endblock %}

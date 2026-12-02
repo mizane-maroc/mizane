@@ -1,0 +1,12 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Checklist papiers MRE : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card">
+  <h1>Checklist des papiers par pays de résidence</h1>
+  <form method="get"><select name="pays">{% for p in pays_liste %}<option value="{{ p }}"{% if p == pays %} selected{% endif %}>{{ p }}</option>{% endfor %}</select><button type="submit">Voir</button></form>
+  <ul>{% for papier in papiers %}<li>{{ papier }}</li>{% endfor %}</ul>
+  <h2>Consulat et procuration</h2>
+  <ul>{% for point in checklist_consulat_procuration %}<li>{{ point }}</li>{% endfor %}</ul>
+  <p>Liste de préparation : vérifie toujours la liste exacte auprès du consulat et de l'administration concernée. Aucune wakala prête à signer n'est générée.</p>
+</section>
+{% endblock %}

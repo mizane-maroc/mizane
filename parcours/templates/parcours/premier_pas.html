@@ -1,0 +1,9 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Premier pas avocat : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card">
+  <h1>Premier pas avant le rendez-vous avocat</h1>
+  {% for parcours in parcours_liste %}<p><a href="?parcours={{ parcours.id }}">{{ parcours.question.intitule }}</a></p>{% empty %}<p>Connecte-toi et démarre un parcours pour préparer ton premier rendez-vous.</p>{% endfor %}
+  {% if synthese %}<pre>{{ synthese }}</pre>{% endif %}
+</section>
+{% endblock %}

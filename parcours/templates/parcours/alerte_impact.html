@@ -1,0 +1,24 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Alerte d'impact | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Alerte d'impact</p><h1>Quand la loi change, ton dossier est prévenu</h1><p>Choisis les domaines à suivre. Mizane prépare l'alerte seulement après validation de la veille au Bulletin officiel.</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+<section class="content-card">
+{% if user.is_authenticated %}
+<ul>
+{% for ligne in lignes %}
+<li>
+<strong>{{ ligne.domaine.nom }}</strong>
+{% if ligne.actif %}<span>Suivi actif</span>{% else %}<span>Suivi inactif</span>{% endif %}
+<form method="post">
+{% csrf_token %}
+<input type="hidden" name="domaine_id" value="{{ ligne.domaine.pk }}">
+{% if ligne.actif %}<button type="submit" name="actif" value="0">Arrêter le suivi</button>{% else %}<button type="submit" name="actif" value="1">Suivre ce domaine</button>{% endif %}
+</form>
+</li>
+{% endfor %}
+</ul>
+{% else %}
+<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'parcours:page_alerte_impact' %}">Connecte-toi pour suivre tes domaines</a></p>
+{% endif %}
+</section>
+{% endblock %}

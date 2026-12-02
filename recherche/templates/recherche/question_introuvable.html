@@ -1,0 +1,6 @@
+{% extends "recherche/base.html" %}
+{% block contenu %}
+<h1>{{ t.question_introuvable }}</h1>
+<p>{{ t.question_introuvable_detail }}</p>
+<p><a href="{% url 'recherche:page_recherche' %}?langue={{ langue }}">{{ t.retour_recherche }}</a></p>
+{% endblock %}

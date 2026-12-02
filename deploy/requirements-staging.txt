@@ -1,0 +1,9 @@
+# Dependances supplementaires pour le staging (Genious, VPS Maroc).
+# Ce fichier complete requirements.txt, qui ne contient pas de serveur
+# d'application. Installer avec :
+#   /srv/mizane/venv/bin/pip install -r deploy/requirements-staging.txt
+-r ../requirements.txt
+
+# Serveur d'application WSGI (production). Version 23.0.0, a verifier
+# au moment de l'installation si une version plus recente existe.
+gunicorn==23.0.0

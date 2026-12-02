@@ -1,0 +1,11 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Réception dossiers MRE : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card">
+  <h1>Réception des dossiers MRE</h1>
+  {% if not avocat %}<p>Réservé aux comptes avocats connectés.</p>{% endif %}
+  {% for dossier in dossiers %}
+  <article class="domain-card"><strong>{{ dossier.titre }}</strong><span>{{ dossier.citoyen.utilisateur.email }}</span><span>{{ dossier.statut }}</span></article>
+  {% empty %}{% if avocat %}<p>Aucun dossier MRE reçu.</p>{% endif %}{% endfor %}
+</section>
+{% endblock %}

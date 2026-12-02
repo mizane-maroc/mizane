@@ -1,0 +1,61 @@
+{% extends "recherche/base.html" %}
+
+{% block contenu %}
+<main class="container">
+    <p><a href="{% url 'page_validation_bo' %}">Retour a la liste</a></p>
+
+    <h1>Brouillon BO #{{ veille.id }}</h1>
+    <p>Loi : {{ loi_numero }}</p>
+    <p>Article : {{ article_numero }}</p>
+    <p>BO detecte : {{ bo_numero_detecte }}</p>
+    <p>Nature : {{ nature }}</p>
+    <p>Statut : {{ veille.statut }}</p>
+
+    {% if message_erreur %}
+        <div role="alert">{{ message_erreur }}</div>
+    {% endif %}
+
+    {% if resultat_action %}
+        <div role="status">
+            <p>Statut : {{ resultat_action.statut }}</p>
+            {% if resultat_action.effet %}
+                <p>Resultat : {{ resultat_action.effet }}</p>
+            {% endif %}
+            {% if resultat_action.motif %}
+                <p>Motif : {{ resultat_action.motif }}</p>
+            {% endif %}
+        </div>
+    {% endif %}
+
+    <section>
+        <h2>Ancien texte</h2>
+        <pre>{{ ancien_texte }}</pre>
+    </section>
+
+    <section>
+        <h2>Nouveau texte</h2>
+        <pre>{{ nouveau_texte }}</pre>
+    </section>
+
+    <section>
+        <h2>Lignes du diff</h2>
+        <pre>{% for ligne in lignes_diff %}{{ ligne }}
+{% endfor %}</pre>
+    </section>
+
+    <section>
+        <h2>Decision du validateur</h2>
+        <form method="post">
+            {% csrf_token %}
+            <button type="submit" name="action" value="valider">Valider</button>
+        </form>
+
+        <form method="post">
+            {% csrf_token %}
+            <label for="id_motif">Motif du refus</label>
+            <input id="id_motif" type="text" name="motif" value="">
+            <button type="submit" name="action" value="refuser">Refuser</button>
+        </form>
+    </section>
+</main>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Trouver un avocat | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero">
+<p class="section-kicker">Trouver un avocat</p>
+<h1>Avocats vérifiés</h1>
+<p>Liste neutre, par ordre alphabétique. Seuls les avocats dont le justificatif d'inscription au barreau est vérifié sont affichés.</p>
+<div class="meta-row"><span class="meta-badge">{{ avocats|length }} avocat(s)</span><span class="meta-badge">Ordre alphabétique</span><span class="meta-badge">Aucun classement payant</span></div>
+</section>
+<form class="form-card" method="get">
+<label>Spécialité exacte<input type="text" name="specialite" value="{{ specialite }}"></label>
+<label><input type="checkbox" name="mre" value="1"{% if filtre_mre %} checked{% endif %}> Habitué aux dossiers MRE, fait déclaré sans classement</label>
+<button type="submit">Filtrer</button>
+</form>
+{% if avocats %}
+<div class="role-grid">
+{% for avocat in avocats %}
+<article class="role-card"><strong>{{ avocat.nom_complet }}</strong><span>{{ avocat.ville }} · {{ avocat.barreau }}</span><span>{% for specialite in avocat.specialites.all %}{{ specialite.nom }}{% if not forloop.last %}, {% endif %}{% endfor %}</span><b>Justificatif vérifié</b>{% if avocat.habitue_dossiers_mre %}<span>Habitué aux dossiers MRE</span>{% endif %}</article>
+{% endfor %}
+</div>
+{% else %}
+<section class="content-card"><h2>Aucun avocat partenaire affiché</h2><p>Aucun avocat vérifié ne correspond pour le moment. Mizane n'affiche aucun profil non vérifié. En attendant, consulte l'annuaire officiel du barreau de ta ville. Les avocats de cet annuaire officiel ne sont pas partenaires Mizane et ne reçoivent pas de dossier F8 par Mizane.</p></section>
+{% endif %}
+{% endblock %}

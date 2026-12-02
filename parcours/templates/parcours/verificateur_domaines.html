@@ -1,0 +1,15 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Vérificateur : choisir un sujet | Mizane{% endblock %}
+{% block contenu %}
+<h1>Vérificateur de document avant signature</h1>
+<p>Le vérificateur ne donne ni pièce ni conclusion.</p>
+<p>Choisis le sujet de ton document : les points de contrôle viennent de la réponse vérifiée du corpus sur ce sujet. Le résultat est une liste de points à contrôler, rien de plus. Fais vérifier par un avocat avant de signer.</p>
+<ul>
+{% for domaine in domaines %}
+<li><a href="{% url 'parcours:questions_domaine' slug=domaine.slug %}">{{ domaine.nom }}</a></li>
+{% empty %}
+<li>Aucun domaine pour le moment.</li>
+{% endfor %}
+</ul>
+<p>Pour vérifier un sujet, ouvre sa liste de questions, puis le lien de vérification sur la question choisie.</p>
+{% endblock %}

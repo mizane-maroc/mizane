@@ -1,0 +1,592 @@
+{
+ "3735": {
+  "ar": "من يمكنه التصويت في المغرب؟",
+  "dar": "شكون يقدر يصوت في المغرب؟",
+  "en": "Who can vote in Morocco?"
+ },
+ "3736": {
+  "ar": "ماذا تقول المواد 2 و11 و30 من الدستور عن التصويت؟",
+  "dar": "شنو كتقول المواد 2 و11 و30 من الدستور على التصويت؟",
+  "en": "What do Articles 2, 11 and 30 of the Constitution say about voting?"
+ },
+ "3737": {
+  "ar": "ما هي اللوائح الانتخابية العامة ولماذا التسجيل فيها إلزامي؟",
+  "dar": "شنو هي اللوائح الانتخابية العامة وعلاش التسجيل فيها ضروري؟",
+  "en": "What are the general electoral lists and why is registration mandatory?"
+ },
+ "3738": {
+  "ar": "كيف يتم التسجيل في اللوائح الانتخابية العامة؟",
+  "dar": "كيفاش كيتسجل الواحد في اللوائح الانتخابية العامة؟",
+  "en": "How do you register on the general electoral lists?"
+ },
+ "3739": {
+  "ar": "ما هي شروط التسجيل: السن والإقامة لمدة ثلاثة أشهر والبطاقة الوطنية للتعريف؟",
+  "dar": "شنو خاص باش يتسجل الواحد: السن والسكنى ثلاثة شهور والبطاقة الوطنية؟",
+  "en": "What is required to register: age, three months of residence and national identity card?"
+ },
+ "3740": {
+  "ar": "هل توجد بطاقة ناخب في المغرب؟",
+  "dar": "واش كاينة بطاقة ديال الناخب في المغرب؟",
+  "en": "Is there a voter card in Morocco?"
+ },
+ "3741": {
+  "ar": "كيف تتم مراجعة اللوائح الانتخابية وكيف يمكن التحقق من التسجيل؟",
+  "dar": "كيفاش كتراجع اللوائح الانتخابية وكيفاش يقدر الواحد يتحقق من التسجيل ديالو؟",
+  "en": "How are the electoral lists revised and how can you check your registration?"
+ },
+ "3742": {
+  "ar": "كيف يمكن الطعن في تسجيل أو في شطب من اللوائح؟",
+  "dar": "كيفاش يقدر الواحد يطعن في التسجيل ولا في التشطيب من اللوائح؟",
+  "en": "How can you challenge a registration or a removal from the lists?"
+ },
+ "3743": {
+  "ar": "من لا يمكنه التصويت: المحكوم عليهم والمحجور عليهم قضائيا والأشخاص المحرومون من حق التصويت؟",
+  "dar": "شكون ما يقدرش يصوت: المحكوم عليهم والمحجور عليهم والأشخاص المحرومين من حق التصويت؟",
+  "en": "Who cannot vote: convicted persons, persons under judicial interdiction and persons deprived of the right to vote?"
+ },
+ "3744": {
+  "ar": "هل يمكن للعسكريين وأعوان القوة العمومية التصويت؟",
+  "dar": "واش العسكريين وأعوان القوة العمومية يقدرو يصوتو؟",
+  "en": "Can military personnel and public force agents vote?"
+ },
+ "3745": {
+  "ar": "الموظفون والمغاربة المقيمون بالخارج والأشخاص الذين يغيرون سكناهم: أين يتم التسجيل وأين يتم التصويت؟",
+  "dar": "الموظفين والمغاربة اللي ساكنين في الخارج والناس اللي كيبدلو السكنى: فين كيتسجلو وفين كيصوتو؟",
+  "en": "Civil servants, Moroccans residing abroad and people who move: where to register and where to vote?"
+ },
+ "3746": {
+  "ar": "ما هو مجلس النواب؟",
+  "dar": "شنو هو مجلس النواب؟",
+  "en": "What is the House of Representatives?"
+ },
+ "3747": {
+  "ar": "كم عدد مقاعد مجلس النواب وكيف يتم توزيعها؟",
+  "dar": "شحال عدد المقاعد ديال مجلس النواب وكيفاش كتوزع؟",
+  "en": "How many seats does the House of Representatives have and how are they distributed?"
+ },
+ "3748": {
+  "ar": "ما هي الدوائر الانتخابية المحلية والدوائر الانتخابية الجهوية؟",
+  "dar": "شنو هي الدوائر الانتخابية المحلية والدوائر الانتخابية الجهوية؟",
+  "en": "What are local electoral districts and regional electoral districts?"
+ },
+ "3749": {
+  "ar": "كيف يعمل الاقتراع باللائحة وفق التمثيل النسبي؟",
+  "dar": "كيفاش كيخدم الاقتراع باللائحة بالتمثيل النسبي؟",
+  "en": "How does list voting with proportional representation work?"
+ },
+ "3750": {
+  "ar": "ما هو القاسم الانتخابي وكيف يتم حسابه منذ سنة 2021؟",
+  "dar": "شنو هو القاسم الانتخابي وكيفاش كيتحسب من 2021؟",
+  "en": "What is the electoral quotient and how is it calculated since 2021?"
+ },
+ "3751": {
+  "ar": "ماذا وقع للعتبة الانتخابية المحددة في 3 في المائة؟",
+  "dar": "شنو وقع للعتبة الانتخابية ديال 3 في المائة؟",
+  "en": "What happened to the 3 percent electoral threshold?"
+ },
+ "3752": {
+  "ar": "ماذا وقع للائحة الوطنية المكونة من 90 مقعدا الخاصة بالنساء والشباب؟",
+  "dar": "شنو وقع للائحة الوطنية ديال 90 مقعد ديال النساء والشباب؟",
+  "en": "What happened to the national list of 90 seats for women and youth?"
+ },
+ "3753": {
+  "ar": "من يمكنه الترشح لعضوية مجلس النواب وفي أي سن؟",
+  "dar": "شكون يقدر يترشح لمجلس النواب وبأي سن؟",
+  "en": "Who can run for deputy and at what age?"
+ },
+ "3754": {
+  "ar": "ماذا يفعل النائب وماذا تعني ولايته؟",
+  "dar": "شنو كيدير النائب وشنو كتعني الولاية ديالو؟",
+  "en": "What does a deputy do and what does his mandate mean?"
+ },
+ "3755": {
+  "ar": "ما هي مدة ولاية النائب وكيف يمكن حل المجلس؟",
+  "dar": "شحال كتدوم الولاية ديال النائب وكيفاش يقدر يتحل المجلس؟",
+  "en": "How long is a deputy's term and how can the House be dissolved?"
+ },
+ "3756": {
+  "ar": "ماذا حدث في الانتخابات التشريعية ليوم 8 شتنبر 2021 وماذا غير إصلاح سنة 2021؟",
+  "dar": "شنو وقع في الانتخابات التشريعية ديال 8 شتنبر 2021 وشنو بدل إصلاح 2021؟",
+  "en": "What happened in the legislative elections of 8 September 2021 and what did the 2021 reform change?"
+ },
+ "3757": {
+  "ar": "ما هي القوانين التي تنظم الانتخابات المحلية في المغرب، وماذا يقول القانون التنظيمي 59-11؟",
+  "dar": "شنو هي القوانين اللي كتنظم الانتخابات المحلية في المغرب، وشنو كيقول القانون التنظيمي 59-11؟",
+  "en": "Which laws organise local elections in Morocco, and what does Organic Law 59-11 say?"
+ },
+ "3758": {
+  "ar": "من يمكنه التصويت ومن يمكنه الترشح في الانتخابات المحلية؟",
+  "dar": "شكون يقدر يصوت وشكون يقدر يترشح في الانتخابات المحلية؟",
+  "en": "Who can vote and who can run in local elections?"
+ },
+ "3759": {
+  "ar": "كيف يتم انتخاب المستشارين الجماعيين: بالاقتراع الفردي أم بالاقتراع باللائحة؟",
+  "dar": "كيفاش كيتنتاخبو المستشارين الجماعيين: بالاقتراع الفردي ولا بالاقتراع باللائحة؟",
+  "en": "How are municipal councillors elected: single-member voting or list voting?"
+ },
+ "3760": {
+  "ar": "كم عدد مقاعد المجلس الجماعي حسب عدد السكان؟",
+  "dar": "شحال عدد المقاعد ديال المجلس الجماعي على حساب عدد السكان؟",
+  "en": "How many seats does a municipal council have depending on the population?"
+ },
+ "3761": {
+  "ar": "ما هو مجلس المقاطعة وكيف يتم انتخابه؟",
+  "dar": "شنو هو مجلس المقاطعة وكيفاش كيتنتاخب؟",
+  "en": "What is a district council and how is it elected?"
+ },
+ "3762": {
+  "ar": "كيف يتم انتخاب المستشارين الإقليميين ومستشاري العمالات، وكم عددهم؟",
+  "dar": "كيفاش كيتنتاخبو المستشارين الإقليميين ومستشاري العمالات، وشحال العدد ديالهم؟",
+  "en": "How are provincial and prefectural councillors elected, and how many are there?"
+ },
+ "3763": {
+  "ar": "كيف يتم انتخاب المجالس الجهوية وكم عدد أعضائها؟",
+  "dar": "كيفاش كيتنتاخبو المجالس الجهوية وشحال عدد الأعضاء ديالهم؟",
+  "en": "How are regional councils elected and how many members do they have?"
+ },
+ "3764": {
+  "ar": "كيف يتم انتخاب رئيس مجلس جماعي أو إقليمي أو جهوي؟",
+  "dar": "كيفاش كيتنتاخب رئيس مجلس جماعي ولا إقليمي ولا جهوي؟",
+  "en": "How is the president of a municipal, provincial or regional council elected?"
+ },
+ "3765": {
+  "ar": "ماذا يفعل رئيس المجلس وماذا يفعل المكتب؟",
+  "dar": "شنو كيدير رئيس المجلس وشنو كيدير المكتب؟",
+  "en": "What does the council president do and what does the bureau do?"
+ },
+ "3766": {
+  "ar": "ما هو دور الوالي والعامل تجاه المجالس المنتخبة؟",
+  "dar": "شنو هو الدور ديال الوالي والعامل قدام المجالس المنتخبة؟",
+  "en": "What is the role of the wali and the governor in relation to elected councils?"
+ },
+ "3767": {
+  "ar": "ماذا حدث في الانتخابات المحلية ليوم 8 شتنبر 2021؟",
+  "dar": "شنو وقع في الانتخابات المحلية ديال 8 شتنبر 2021؟",
+  "en": "What happened in the local elections of 8 September 2021?"
+ },
+ "3768": {
+  "ar": "ما هي الغرف المهنية وما هي الأصناف الأربعة؟",
+  "dar": "شنو هي الغرف المهنية وشنو هي الأصناف الأربعة؟",
+  "en": "What are professional chambers and what are the four categories?"
+ },
+ "3769": {
+  "ar": "ما هو القانون الذي يحكم كل غرفة: الفلاحة والتجارة والصناعة التقليدية والصيد البحري؟",
+  "dar": "شنو هو القانون اللي كيحكم كل غرفة: الفلاحة والتجارة والصناعة التقليدية والصيد البحري؟",
+  "en": "Which law governs each chamber: agriculture, trade, crafts, fishing?"
+ },
+ "3770": {
+  "ar": "من يصوت في الانتخابات المهنية ومن يمكنه الترشح؟",
+  "dar": "شكون كيصوت في الانتخابات المهنية وشكون يقدر يترشح؟",
+  "en": "Who votes in professional elections and who can run?"
+ },
+ "3771": {
+  "ar": "كيف يتم انتخاب أعضاء الغرف المهنية؟",
+  "dar": "كيفاش كيتنتاخبو الأعضاء ديال الغرف المهنية؟",
+  "en": "How are members of professional chambers elected?"
+ },
+ "3772": {
+  "ar": "كم تدوم ولاية عضو الغرفة المهنية؟",
+  "dar": "شحال كتدوم الولاية ديال عضو الغرفة المهنية؟",
+  "en": "How long does the term of a professional chamber member last?"
+ },
+ "3773": {
+  "ar": "ماذا تفعل الغرف المهنية من أجل أعضائها؟",
+  "dar": "شنو كتدير الغرف المهنية للأعضاء ديالها؟",
+  "en": "What do professional chambers do for their members?"
+ },
+ "3774": {
+  "ar": "كيف يتم انتخاب رئيس غرفة مهنية وماذا يفعل المكتب؟",
+  "dar": "كيفاش كيتنتاخب رئيس غرفة مهنية وشنو كيدير المكتب؟",
+  "en": "How is the president of a professional chamber elected and what does the bureau do?"
+ },
+ "3775": {
+  "ar": "ما هي العلاقة بين الغرف المهنية ومجلس المستشارين؟",
+  "dar": "شنو هي العلاقة بين الغرف المهنية ومجلس المستشارين؟",
+  "en": "What is the link between professional chambers and the House of Councillors?"
+ },
+ "3776": {
+  "ar": "هل يخص القانون التنظيمي 30-11 الغرف المهنية؟",
+  "dar": "واش القانون التنظيمي 30-11 كيخص الغرف المهنية؟",
+  "en": "Does Organic Law 30-11 concern professional chambers?"
+ },
+ "3777": {
+  "ar": "ماذا حدث في الانتخابات المهنية ليوم 6 غشت 2021؟",
+  "dar": "شنو وقع في الانتخابات المهنية ديال 6 غشت 2021؟",
+  "en": "What happened in the professional elections of 6 August 2021?"
+ },
+ "3778": {
+  "ar": "ماذا تفعل إذا أردت التصويت أو الترشح أو الطعن في انتخاب مهني؟",
+  "dar": "شنو تدير إلا بغيتي تصوت ولا تترشح ولا تطعن في انتخاب مهني؟",
+  "en": "What should you do if you want to vote, run for office or challenge a professional election?"
+ },
+ "3779": {
+  "ar": "من يمكنه الترشح لمجلس النواب: السن والجنسية والتسجيل؟",
+  "dar": "شكون يقدر يترشح لمجلس النواب: السن والجنسية والتسجيل؟",
+  "en": "Who can run for the House of Representatives: age, nationality, registration?"
+ },
+ "3780": {
+  "ar": "كيف يتم إيداع الترشيح: الآجال والملف والضمانة المحددة في 5000 درهم؟",
+  "dar": "كيفاش كيتحط الترشيح: الآجال والملف والضمانة ديال 5000 درهم؟",
+  "en": "How do you file your candidacy: deadlines, file, deposit of 5,000 dirhams?"
+ },
+ "3781": {
+  "ar": "لوائح الترشيح ووكيل اللائحة والممثل: كيف تتكون اللائحة؟",
+  "dar": "لوائح الترشيح ووكيل اللائحة والممثل: كيفاش كتكون اللائحة؟",
+  "en": "Candidate lists, head of list and representative: how is a list composed?"
+ },
+ "3782": {
+  "ar": "المناصفة للنساء ومكانة الشباب: ما هي القواعد المطبقة على اللوائح؟",
+  "dar": "المناصفة ديال النساء والمكانة ديال الشباب: شنو هي القواعد على اللوائح؟",
+  "en": "Women's parity and the place of youth: what rules apply to lists?"
+ },
+ "3783": {
+  "ar": "حالات عدم الأهلية للترشح: من لا يمكنه الترشح لمجلس النواب؟",
+  "dar": "حالات عدم الأهلية للترشح: شكون ما يقدرش يترشح لمجلس النواب؟",
+  "en": "Ineligibilities: who cannot run for the House of Representatives?"
+ },
+ "3784": {
+  "ar": "حالات التنافي والجمع بين المناصب: هل يمكن أن يكون الشخص نائبا وشيئا آخر في الوقت نفسه؟",
+  "dar": "حالات التنافي والجمع بين المناصب: واش يقدر الواحد يكون نائب وحاجة أخرى في نفس الوقت؟",
+  "en": "Incompatibilities and holding multiple offices: can you be a deputy and something else at the same time?"
+ },
+ "3785": {
+  "ar": "الحملة الانتخابية: كم تدوم، وماذا يمكن فعله خلالها؟",
+  "dar": "الحملة الانتخابية: شحال كتدوم، وشنو يقدر الواحد يدير فيها؟",
+  "en": "Electoral campaign: how long does it last, and what can be done during it?"
+ },
+ "3786": {
+  "ar": "وسائل الإعلام ومواقع التواصل الاجتماعي والسمعي البصري العمومي: ما هي القواعد خلال الحملة؟",
+  "dar": "وسائل الإعلام ومواقع التواصل الاجتماعي والسمعي البصري العمومي: شنو هي القواعد وقت الحملة؟",
+  "en": "Media, social networks and public audiovisual services: what rules apply during the campaign?"
+ },
+ "3787": {
+  "ar": "تمويل الحملة: ما هو سقف المصاريف الانتخابية، وماذا يشمل؟",
+  "dar": "تمويل الحملة: شنو هو سقف المصاريف الانتخابية، وشنو كيشمل؟",
+  "en": "Campaign financing: what is the spending ceiling, and what does it include?"
+ },
+ "3788": {
+  "ar": "حساب الحملة والمجلس الأعلى للحسابات: من يراقب، وما هي العقوبات؟",
+  "dar": "حساب الحملة والمجلس الأعلى للحسابات: شكون كيراقب، وشنو هي العقوبات؟",
+  "en": "Campaign account and the Court of Accounts: who controls, and what are the sanctions?"
+ },
+ "3789": {
+  "ar": "استعمال الوسائل العمومية: ما هي المخاطر التي يواجهها مرشح يستعمل وسائل الدولة؟",
+  "dar": "استعمال الوسائل العمومية: شنو كيخاطر مرشح كيستعمل وسائل الدولة؟",
+  "en": "Use of public resources: what does a candidate who uses State resources risk?"
+ },
+ "3790": {
+  "ar": "مكاتب التصويت: من يتكون منها، ومن يرأسها؟",
+  "dar": "مكاتب التصويت: شكون كيكون فيها، وشكون كيرأسها؟",
+  "en": "Polling stations: who sits on them, and who chairs them?"
+ },
+ "3791": {
+  "ar": "سير عملية التصويت: بطاقة التعريف والمعزل والصندوق والحبر الذي لا يمحى؟",
+  "dar": "كيفاش كيدوز التصويت: بطاقة التعريف والمعزل والصندوق والحبر اللي ما كيتمحاش؟",
+  "en": "How voting takes place: identity card, voting booth, ballot box, indelible ink?"
+ },
+ "3792": {
+  "ar": "التصويت بالوكالة: من يمكنه التصويت مكانك، وكيف؟",
+  "dar": "التصويت بالوكالة: شكون يقدر يصوت في بلاصتك، وكيفاش؟",
+  "en": "Proxy voting: who can vote for you, and how?"
+ },
+ "3793": {
+  "ar": "فرز الأصوات: كيف يتم عد الأصوات، وهل يمكن الحضور؟",
+  "dar": "فرز الأصوات: كيفاش كيتحسبو الأصوات، وواش يقدر الواحد يحضر؟",
+  "en": "Counting: how are votes counted, and can you attend?"
+ },
+ "3794": {
+  "ar": "النتائج: الإعلان والتعليق والمحضر، كيف يمكن التحقق؟",
+  "dar": "النتائج: الإعلان والتعليق والمحضر، كيفاش يقدر الواحد يتحقق؟",
+  "en": "Results: proclamation, posting and minutes, how can you verify?"
+ },
+ "3795": {
+  "ar": "الصوت الأبيض والصوت الملغى: ما هو الفرق، وماذا يحدث لهما؟",
+  "dar": "الصوت الأبيض والصوت الملغى: شنو هو الفرق، وشنو كيوقع ليهم؟",
+  "en": "Blank vote and null vote: what is the difference, and what happens to them?"
+ },
+ "3796": {
+  "ar": "حوادث يوم التصويت: الغش والهاتف والأسلحة والاضطرابات، ماذا تفعل؟",
+  "dar": "حوادث نهار التصويت: الغش والهاتف والأسلحة والاضطرابات، شنو تدير؟",
+  "en": "Incidents on voting day: fraud, phone, weapons, disturbances, what should you do?"
+ },
+ "3797": {
+  "ar": "الصمت الانتخابي: متى يجب أن تتوقف الحملة، وما هي مخاطر الاستمرار؟",
+  "dar": "الصمت الانتخابي: فوقاش خاص الحملة توقف، وشنو كيخاطر اللي كمل؟",
+  "en": "Electoral silence: when must the campaign stop, and what do you risk by continuing?"
+ },
+ "3798": {
+  "ar": "دور الملاحظين: من يمكنه ملاحظة الانتخابات، وماذا يمكنهم فعله؟",
+  "dar": "الدور ديال الملاحظين: شكون يقدر يلاحظ الانتخابات، وشنو يقدرو يديرو؟",
+  "en": "Role of observers: who can observe elections, and what can they do?"
+ },
+ "3799": {
+  "ar": "مندوبو اللوائح وممثلو المرشحين: ما هي حقوقهم في مكتب التصويت؟",
+  "dar": "مندوبين اللوائح وممثلين المرشحين: شنو هي الحقوق ديالهم في مكتب التصويت؟",
+  "en": "List delegates and candidates' representatives: what are their rights in the polling station?"
+ },
+ "3800": {
+  "ar": "ماذا تفعل إذا رفض تصويتك، أو لم يكن اسمك في اللائحة، أو أردت الطعن في الاقتراع؟",
+  "dar": "شنو تدير إلا ترفض التصويت ديالك، ولا ما كانش اسمك في اللائحة، ولا بغيتي تطعن في الاقتراع؟",
+  "en": "What should you do if you are refused the vote, if your name is not on the list, or if you want to challenge the ballot?"
+ },
+ "3801": {
+  "ar": "من يمكنه الطعن في انتخاب نائب وأمام أي محكمة؟",
+  "dar": "شكون يقدر يطعن في انتخاب نائب وقدام أي محكمة؟",
+  "en": "Who can challenge the election of a deputy and before which court?"
+ },
+ "3802": {
+  "ar": "ما هو أجل الطعن في انتخاب تشريعي أمام المحكمة الدستورية؟",
+  "dar": "شنو هو الأجل باش تطعن في انتخاب تشريعي قدام المحكمة الدستورية؟",
+  "en": "What is the deadline to challenge a legislative election before the Constitutional Court?"
+ },
+ "3803": {
+  "ar": "كيف تسير المسطرة أمام المحكمة الدستورية وفي أي أجل تبت؟",
+  "dar": "كيفاش كتدوز المسطرة قدام المحكمة الدستورية وبأي أجل كتحكم؟",
+  "en": "How does the procedure before the Constitutional Court work and within what deadline does it decide?"
+ },
+ "3804": {
+  "ar": "من يمكنه الطعن في انتخاب محلي وأمام أي محكمة؟",
+  "dar": "شكون يقدر يطعن في انتخاب محلي وقدام أي محكمة؟",
+  "en": "Who can challenge a local election and before which court?"
+ },
+ "3805": {
+  "ar": "ما هو أجل الطعن في انتخاب محلي وكيف تبت المحكمة؟",
+  "dar": "شنو هو الأجل باش تطعن في انتخاب محلي وكيفاش كتحكم المحكمة؟",
+  "en": "What is the deadline to challenge a local election and how does the court decide?"
+ },
+ "3806": {
+  "ar": "لأي أسباب يمكن إلغاء انتخاب؟",
+  "dar": "علاش يقدر يتلغى انتخاب؟",
+  "en": "For what reasons can an election be annulled?"
+ },
+ "3807": {
+  "ar": "ماذا يحدث بعد إلغاء انتخاب: الانتخابات الجزئية والتعويض؟",
+  "dar": "شنو كيوقع من بعد ما كيتلغى انتخاب: الانتخابات الجزئية والتعويض؟",
+  "en": "What happens after an election is annulled: by-elections and replacement?"
+ },
+ "3808": {
+  "ar": "كيف يمكن الطعن في نتائج الفرز وقرارات مكاتب التصويت؟",
+  "dar": "كيفاش يقدر الواحد يطعن في نتائج الفرز وقرارات مكاتب التصويت؟",
+  "en": "How can you challenge counting results and polling station decisions?"
+ },
+ "3809": {
+  "ar": "ما هي العقوبات الجنائية للغش الانتخابي، خاصة شراء الأصوات؟",
+  "dar": "شنو هي العقوبات الجنائية ديال الغش الانتخابي، خاصة شراء الأصوات؟",
+  "en": "What are the criminal penalties for electoral fraud, in particular vote buying?"
+ },
+ "3810": {
+  "ar": "ما هو دور النيابة العامة في المنازعات الانتخابية؟",
+  "dar": "شنو هو الدور ديال النيابة العامة في المنازعات الانتخابية؟",
+  "en": "What is the role of the public prosecutor's office in electoral disputes?"
+ },
+ "3811": {
+  "ar": "ما هي آجال تقادم المخالفات الانتخابية؟",
+  "dar": "شنو هي آجال التقادم ديال المخالفات الانتخابية؟",
+  "en": "What are the limitation periods for electoral offences?"
+ },
+ "3812": {
+  "ar": "ما هو الحزب السياسي في المغرب وماذا يقول الدستور؟",
+  "dar": "شنو هو الحزب السياسي في المغرب وشنو كيقول الدستور؟",
+  "en": "What is a political party in Morocco and what does the Constitution say?"
+ },
+ "3813": {
+  "ar": "ما هي شروط تأسيس حزب سياسي؟",
+  "dar": "شنو هي الشروط باش يتأسس حزب سياسي؟",
+  "en": "What are the conditions for creating a political party?"
+ },
+ "3814": {
+  "ar": "ما هي مراحل التصريح والمؤتمر التأسيسي لحزب؟",
+  "dar": "شنو هي المراحل ديال التصريح والمؤتمر التأسيسي ديال حزب؟",
+  "en": "What are the steps of the declaration and the founding congress of a party?"
+ },
+ "3815": {
+  "ar": "كيف يتم تمويل الأحزاب السياسية من طرف الدولة؟",
+  "dar": "كيفاش كيتمولوا الأحزاب السياسية من عند الدولة؟",
+  "en": "How are political parties funded by the State?"
+ },
+ "3816": {
+  "ar": "كيف يمكن للأحزاب أن تمول نفسها بموارد خاصة؟",
+  "dar": "كيفاش يقدرو الأحزاب يمولو راسهم بموارد خاصة؟",
+  "en": "How can parties fund themselves through private resources?"
+ },
+ "3817": {
+  "ar": "كيف يراقب المجلس الأعلى للحسابات حسابات الأحزاب؟",
+  "dar": "كيفاش كيراقب المجلس الأعلى للحسابات الحسابات ديال الأحزاب؟",
+  "en": "How does the Court of Accounts control parties' accounts?"
+ },
+ "3818": {
+  "ar": "ما هي العقوبات التي يمكن أن يتعرض لها حزب لا يقدم حساباته؟",
+  "dar": "شنو هي العقوبات اللي يقدر يتعرض ليها حزب ما قدمش الحسابات ديالو؟",
+  "en": "What sanctions can a party that does not present its accounts face?"
+ },
+ "3819": {
+  "ar": "كيف يمكن حل حزب سياسي أو توقيفه؟",
+  "dar": "كيفاش يقدر يتحل حزب سياسي ولا يتوقف؟",
+  "en": "How can a political party be dissolved or suspended?"
+ },
+ "3820": {
+  "ar": "كيف يزكي حزب مرشحيه ويقدم لوائحه؟",
+  "dar": "كيفاش كيزكي حزب المرشحين ديالو وكيقدم اللوائح ديالو؟",
+  "en": "How does a party select its candidates and present its lists?"
+ },
+ "3821": {
+  "ar": "هل يمكن للأحزاب أن تتحالف وتشكل تحالفات؟",
+  "dar": "واش يقدرو الأحزاب يتحالفو ويشكلو تحالفات؟",
+  "en": "Can parties form alliances and coalitions?"
+ },
+ "3822": {
+  "ar": "كيف يتم تعيين رئيس الحكومة وتشكيل الحكومة بعد الانتخابات؟",
+  "dar": "كيفاش كيتعين رئيس الحكومة وكتتشكل الحكومة من بعد الانتخابات؟",
+  "en": "How is the Head of Government appointed and the government formed after elections?"
+ },
+ "3823": {
+  "ar": "كيف يتسجل مغربي مقيم بالخارج في اللوائح الانتخابية العامة؟",
+  "dar": "كيفاش كيتسجل مغربي ساكن في الخارج في اللوائح الانتخابية العامة؟",
+  "en": "How does a Moroccan residing abroad register on the general electoral lists?"
+ },
+ "3824": {
+  "ar": "كيف يعمل التصويت بالوكالة بالنسبة لمغربي مقيم بالخارج، ومن يمكنه أن يكون وكيلا؟",
+  "dar": "كيفاش كيخدم التصويت بالوكالة بالنسبة لمغربي ساكن في الخارج، وشكون يقدر يكون وكيل؟",
+  "en": "How does proxy voting work for a Moroccan residing abroad, and who can be the proxy holder?"
+ },
+ "3825": {
+  "ar": "هل يمكن التصويت في القنصليات، وما هو الفرق بين الاستفتاء والانتخابات التشريعية؟",
+  "dar": "واش يقدر الواحد يصوت في القنصليات، وشنو هو الفرق بين الاستفتاء والانتخابات التشريعية؟",
+  "en": "Can you vote in consulates, and what is the difference between a referendum and legislative elections?"
+ },
+ "3826": {
+  "ar": "هل المغاربة المقيمون بالخارج ممثلون في البرلمان، وأين وصل هذا النقاش في سنة 2026؟",
+  "dar": "واش المغاربة اللي ساكنين في الخارج ممثلين في البرلمان، وفين وصل هاد النقاش في 2026؟",
+  "en": "Are Moroccans residing abroad represented in Parliament, and where does this debate stand in 2026?"
+ },
+ "3827": {
+  "ar": "هل يمكن لمغربي مقيم بالخارج التصويت والترشح في الانتخابات المحلية؟",
+  "dar": "واش مغربي ساكن في الخارج يقدر يصوت ويترشح في الانتخابات المحلية؟",
+  "en": "Can a Moroccan residing abroad vote and run in local elections?"
+ },
+ "3828": {
+  "ar": "هل يجب على مغربي مقيم بالخارج عاد نهائيا إلى المغرب نقل تسجيله، وكيف؟",
+  "dar": "واش مغربي ساكن في الخارج ورجع نهائيا للمغرب خاصو ينقل التسجيل ديالو، وكيفاش؟",
+  "en": "Must a Moroccan residing abroad who returns permanently to Morocco transfer his registration, and how?"
+ },
+ "3829": {
+  "ar": "هل تمنع الجنسية المزدوجة التصويت أو الترشح في المغرب؟",
+  "dar": "واش الجنسية المزدوجة كتمنع التصويت ولا الترشح في المغرب؟",
+  "en": "Does dual nationality prevent voting or running for office in Morocco?"
+ },
+ "3830": {
+  "ar": "هل يمكن لطالب أو عامل مغربي في إقامة مؤقتة بالخارج التصويت؟",
+  "dar": "واش طالب ولا عامل مغربي في إقامة مؤقتة في الخارج يقدر يصوت؟",
+  "en": "Can a Moroccan student or worker temporarily staying abroad vote?"
+ },
+ "3831": {
+  "ar": "كيف يمكن التحقق من التسجيل والطعن في رفض أو شطب، وماذا تفعل في حالة خطأ؟",
+  "dar": "كيفاش يقدر الواحد يتحقق من التسجيل ويطعن في الرفض ولا التشطيب، وشنو يدير إلا كان خطأ؟",
+  "en": "How can you check your registration, challenge a rejection or removal, and what should you do in case of error?"
+ },
+ "3832": {
+  "ar": "هل يمكن لمغربي مقيم بالخارج الترشح لمجلس النواب، وبأي شروط؟",
+  "dar": "واش مغربي ساكن في الخارج يقدر يترشح لمجلس النواب، وبأي شروط؟",
+  "en": "Can a Moroccan residing abroad run for the House of Representatives, and under what conditions?"
+ },
+ "3833": {
+  "ar": "متى يفقد مغربي مقيم بالخارج حق التصويت، ومتى يشطب اسمه من اللوائح؟",
+  "dar": "فوقاش كيضيع مغربي ساكن في الخارج حق التصويت، وفوقاش كيتشطب الاسم ديالو من اللوائح؟",
+  "en": "When does a Moroccan residing abroad lose the right to vote, and when is his name removed from the lists?"
+ },
+ "3834": {
+  "ar": "ما هو الاستفتاء في المغرب، وفي أي حالات يتم اللجوء إليه؟",
+  "dar": "شنو هو الاستفتاء في المغرب، وبأي حالات كيتلجأ ليه؟",
+  "en": "What is a referendum in Morocco, and in which cases is it used?"
+ },
+ "3835": {
+  "ar": "كيف يسير الاستفتاء، من ظهير الدعوة إلى إعلان النتائج؟",
+  "dar": "كيفاش كيدوز الاستفتاء، من ظهير الدعوة حتى إعلان النتائج؟",
+  "en": "How does a referendum proceed, from the dahir convening it to the proclamation of results?"
+ },
+ "3836": {
+  "ar": "هل يتطلب الاستفتاء نصابا، وما هي آثاره بعد الموافقة عليه؟",
+  "dar": "واش الاستفتاء كيتطلب نصاب، وشنو هي الآثار ديالو من بعد ما كيتم الموافقة عليه؟",
+  "en": "Does a referendum require a quorum, and what are its effects once approved?"
+ },
+ "3837": {
+  "ar": "ما هي الانتخابات الجزئية، ومتى يتم تنظيم تعويض بدون تصويت؟",
+  "dar": "شنو هي الانتخابات الجزئية، وفوقاش كيتنظم تعويض بلا تصويت؟",
+  "en": "What are by-elections, and when is a replacement organised without a vote?"
+ },
+ "3838": {
+  "ar": "ما هي أسباب شغور مقعد نائب، ومن يعاين الشغور؟",
+  "dar": "شنو هي أسباب شغور مقعد نائب، وشكون كيعاين الشغور؟",
+  "en": "What are the causes of a deputy's seat becoming vacant, and who records the vacancy?"
+ },
+ "3839": {
+  "ar": "ما هو الغش الانتخابي، وما هي الطرق لمعاقبته؟",
+  "dar": "شنو هو الغش الانتخابي، وشنو هي الطرق باش يتعاقب؟",
+  "en": "What is electoral fraud, and what are the ways to punish it?"
+ },
+ "3840": {
+  "ar": "ما هي العقوبات على شراء الأصوات والتصويت المتعدد والعنف وباقي أنواع الغش؟",
+  "dar": "شنو هي العقوبات على شراء الأصوات والتصويت المتعدد والعنف وباقي أنواع الغش؟",
+  "en": "What are the penalties for vote buying, multiple voting, violence and other fraud?"
+ },
+ "3841": {
+  "ar": "ماذا يحدث للانتخابات في حالة الاستثناء أو حالة الحصار أو حالة الطوارئ، وهل يمكن تأجيل انتخاب؟",
+  "dar": "شنو كيوقع للانتخابات في حالة الاستثناء ولا حالة الحصار ولا حالة الطوارئ، وواش يقدر يتأجل انتخاب؟",
+  "en": "What happens to elections in a state of exception, state of siege or state of emergency, and can an election be postponed?"
+ },
+ "3842": {
+  "ar": "كيف يصوت الأشخاص في وضعية إعاقة والأشخاص المسنون والأشخاص المرضى؟",
+  "dar": "كيفاش كيصوتو الأشخاص في وضعية إعاقة والناس الكبار في السن والناس المرضى؟",
+  "en": "How do persons with disabilities, elderly persons and sick persons vote?"
+ },
+ "3843": {
+  "ar": "ما هو دور وسائل الإعلام خلال الحملة، وماذا يقول القانون عن استطلاعات الرأي؟",
+  "dar": "شنو هو الدور ديال وسائل الإعلام وقت الحملة، وشنو كيقول القانون على استطلاعات الرأي؟",
+  "en": "What is the role of the media during the campaign, and what does the law say about opinion polls?"
+ },
+ "3844": {
+  "ar": "من يمكنه ملاحظة الانتخابات في المغرب، وماذا يمكن للملاحظ فعله؟",
+  "dar": "شكون يقدر يلاحظ الانتخابات في المغرب، وشنو يقدر يدير الملاحظ؟",
+  "en": "Who can observe elections in Morocco, and what can an observer do?"
+ },
+ "3845": {
+  "ar": "الاقتراع النسبي أم الاقتراع بالأغلبية: أي نمط اقتراع لأي ديمقراطية؟",
+  "dar": "الاقتراع النسبي ولا الاقتراع بالأغلبية: أي نمط اقتراع لأي ديمقراطية؟",
+  "en": "Proportional voting or majority voting: which voting system for which democracy?"
+ },
+ "3846": {
+  "ar": "القاسم الانتخابي المحسوب على أساس المسجلين: أكثر عدلا أم أكثر تعقيدا؟",
+  "dar": "القاسم الانتخابي المحسوب على المسجلين: أكثر عدلا ولا أكثر تعقيدا؟",
+  "en": "The electoral quotient calculated on registered voters: fairer or more complicated?"
+ },
+ "3847": {
+  "ar": "الامتناع عن التصويت: هل يجب جعل التصويت إلزاميا؟",
+  "dar": "الامتناع عن التصويت: واش خاص التصويت يولي إلزامي؟",
+  "en": "Abstention: should voting be made compulsory?"
+ },
+ "3848": {
+  "ar": "حصص النساء والشباب: تمييز إيجابي أم مناصفة حقيقية؟",
+  "dar": "حصص النساء والشباب: تمييز إيجابي ولا مناصفة حقيقية؟",
+  "en": "Quotas for women and youth: positive discrimination or real parity?"
+ },
+ "3849": {
+  "ar": "التمويل العمومي للأحزاب: مساعدة للديمقراطية أم ريع؟",
+  "dar": "التمويل العمومي للأحزاب: مساعدة للديمقراطية ولا ريع؟",
+  "en": "Public funding of parties: aid to democracy or rent?"
+ },
+ "3850": {
+  "ar": "تصويت المغاربة المقيمين بالخارج: هل يجب أن يكون هناك نواب للخارج؟",
+  "dar": "تصويت المغاربة اللي ساكنين في الخارج: واش خاص يكونو نواب ديال الخارج؟",
+  "en": "Voting by Moroccans residing abroad: should there be deputies for abroad?"
+ },
+ "3851": {
+  "ar": "ملاحظة الانتخابات: من يراقب المراقبين؟",
+  "dar": "ملاحظة الانتخابات: شكون كيراقب المراقبين؟",
+  "en": "Election observation: who watches the watchers?"
+ },
+ "3852": {
+  "ar": "الاستفتاء والديمقراطية المباشرة: هل يمكن للشعب أن يقرر في كل شيء؟",
+  "dar": "الاستفتاء والديمقراطية المباشرة: واش يقدر الشعب يقرر في كلشي؟",
+  "en": "Referendum and direct democracy: can the people decide everything?"
+ }
+}

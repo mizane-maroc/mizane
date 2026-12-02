@@ -1,0 +1,9 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Radar de délais : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card">
+  <h1>Radar de délais</h1>
+  {% for dossier in dossiers %}<p><a href="?dossier={{ dossier.id }}">{{ dossier.titre }}</a> · <a href="?dossier={{ dossier.id }}&format=ics">Exporter iCalendar</a></p>{% empty %}<p>Aucun dossier. Crée un dossier pour voir ses délais.</p>{% endfor %}
+  {% if radar %}<pre>{{ radar }}</pre>{% endif %}
+</section>
+{% endblock %}

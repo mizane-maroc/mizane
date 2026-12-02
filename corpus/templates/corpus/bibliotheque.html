@@ -1,0 +1,31 @@
+{% extends "parcours/base.html" %}
+{% block titre %}{{ biblio.titre_page }}{% endblock %}
+{% block contenu %}
+<section class="content-card">
+  <h1>{{ biblio.titre }}</h1>
+  <p>{{ biblio.description }}</p>
+  <form method="get">
+    <input type="hidden" name="langue" value="{{ langue }}">
+    <input type="search" name="q" value="{{ recherche }}" placeholder="{{ biblio.placeholder }}">
+    <select name="domaine">
+      <option value="">{{ biblio.tous_domaines }}</option>
+      {% for domaine in domaines %}<option value="{{ domaine.slug }}"{% if domaine.slug == domaine_slug %} selected{% endif %}>{{ domaine.nom_affiche }} ({{ domaine.nombre_articles }})</option>{% endfor %}
+    </select>
+    <button type="submit">{{ biblio.chercher }}</button>
+  </form>
+  <p>{{ total_articles }} {{ biblio.articles }}</p>
+  <div class="domain-grid">
+    {% for article in articles %}
+    <article class="domain-card">
+      <strong>{{ biblio.loi }} {{ article.loi_numero }}, {{ biblio.article }} {{ article.article_numero }}</strong>
+      <span>{{ article.loi_nom }}</span>
+      <span>BO {{ article.bo_numero }}{% if article.bo_date %}, {{ article.bo_date }}{% endif %}{% if article.bo_page %}, {{ biblio.page }} {{ article.bo_page }}{% endif %}</span>
+      {% if article.domaine %}<span>{{ article.domaine.nom_affiche }}</span>{% endif %}
+      <a href="{% url 'page_article_version_diff_g1' article.id %}">{{ biblio.voir_texte }}</a>
+    </article>
+    {% empty %}
+    <p>{{ biblio.aucun }}</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

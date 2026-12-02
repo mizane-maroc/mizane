@@ -1,0 +1,67 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Mon compte | Mizane{% endblock %}
+{% block contenu %}
+<style>
+.compte-liste{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.compte-lien{display:block;padding:.7rem .9rem;border:1px solid var(--bordure,#e3ddd2);border-radius:.8rem;background:#fff}
+.compte-lien a{font-weight:700;text-decoration:none}
+.compte-desc{display:block;margin-top:.25rem;color:#5b554a;font-size:.92rem}
+.compte-badge{display:inline-block;margin-top:.35rem;font-size:.82rem;font-weight:700}
+</style>
+{% if espace_avocat %}
+<section class="page-hero"><p class="section-kicker">Espace avocat</p><h1>{{ profil.profil.nom_complet|default:profil.email }}</h1><p>Palier {{ espace_avocat.palier }}. Courriel : {{ profil.email }}.</p></section>
+<section class="content-card">
+<h2>Tableau de bord avocat</h2>
+<ul>
+<li>Palier actif : {{ espace_avocat.palier }}</li>
+<li>Justificatif du barreau : {% if espace_avocat.justificatif_verifie %}vérifié{% else %}en attente de vérification{% endif %}</li>
+<li>Dossiers F8 reçus : {{ espace_avocat.dossiers_total }}</li>
+<li>Crédits Bourse inclus : {{ espace_avocat.credits_bourse }} par mois</li>
+</ul>
+<p><a href="{% url 'dossiers:page_cockpit_avocat_f3' %}">Ouvrir le tableau de bord avocat</a></p>
+</section>
+<section class="content-card">
+<h2>Tes fonctionnalités selon ton palier</h2>
+<ul class="compte-liste">
+{% for fonctionnalite in espace_avocat.fonctionnalites %}
+<li class="compte-lien">
+{% if fonctionnalite.accessible %}<a href="{{ fonctionnalite.url }}">{{ fonctionnalite.titre }}</a>{% else %}{{ fonctionnalite.titre }}{% endif %}
+<span class="compte-desc">{{ fonctionnalite.description }}</span>
+{% if fonctionnalite.accessible %}<b class="compte-badge">Accès ouvert</b>{% else %}<b class="compte-badge">Palier {{ fonctionnalite.palier_min }} requis</b>{% endif %}
+</li>
+{% endfor %}
+</ul>
+<p><a href="{% url 'parcours:abonnement' %}">Voir les paliers et mon abonnement</a></p>
+<form method="post" action="{% url 'comptes:page_deconnexion' %}">
+{% csrf_token %}
+<button type="submit">Se déconnecter</button>
+</form>
+</section>
+{% elif espace_citoyen %}
+<section class="page-hero"><p class="section-kicker">{% if espace_citoyen.est_mre %}Espace MRE{% else %}Espace citoyen{% endif %}</p><h1>{{ profil.profil.nom_complet|default:profil.email }}</h1><p>Courriel : {{ profil.email }}.</p></section>
+{% for categorie in espace_citoyen.categories %}
+<section class="content-card">
+<h2>{{ categorie.titre }}</h2>
+<ul class="compte-liste">
+{% for fonctionnalite in categorie.fonctionnalites %}
+<li class="compte-lien"><a href="{{ fonctionnalite.url }}">{{ fonctionnalite.titre }}</a><span class="compte-desc">{{ fonctionnalite.description }}</span></li>
+{% endfor %}
+</ul>
+</section>
+{% endfor %}
+<section class="content-card">
+<form method="post" action="{% url 'comptes:page_deconnexion' %}">
+{% csrf_token %}
+<button type="submit">Se déconnecter</button>
+</form>
+</section>
+{% else %}
+<section class="page-hero"><p class="section-kicker">Mon compte</p><h1>{{ profil.profil.nom_complet|default:profil.email }}</h1><p>Rôle : {{ profil.role }}. Courriel : {{ profil.email }}.</p></section>
+<section class="content-card">
+<form method="post" action="{% url 'comptes:page_deconnexion' %}">
+{% csrf_token %}
+<button type="submit">Se déconnecter</button>
+</form>
+</section>
+{% endif %}
+{% endblock %}

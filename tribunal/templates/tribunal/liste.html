@@ -1,0 +1,26 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Tribunaux enregistres - Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Tribunaux enregistres</h1></section>
+<p>{{ nombre_total }} tribunal(aux) enregistre(s), dont {{ nombre_verifies }} verifie(s).</p>
+{% if tribunaux %}
+<table>
+  <tr><th>Type</th><th>Ville</th><th>Adresse</th><th>Telephone</th><th>Source de verification</th><th>Verifie</th></tr>
+  {% for tribunal in tribunaux %}
+  <tr>
+    <td>{{ tribunal.get_type_tribunal_display }}</td>
+    <td>{{ tribunal.ville }}</td>
+    <td>{{ tribunal.adresse_affichee }}</td>
+    <td>{{ tribunal.telephone }}</td>
+    <td>{{ tribunal.source_verification }}</td>
+    <td>{% if tribunal.verifie %}Oui{% else %}Non{% endif %}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>Aucun tribunal enregistre pour le moment.</p>
+<p>La base demarre vide : aucune adresse n'est inventee. Les adresses des tribunaux doivent etre fournies et verifiees avant le lancement, par la commande d'import admin (fichier CSV avec source de verification obligatoire).</p>
+{% endif %}
+<p><a href="{% url 'tribunal:accueil' %}">Retour au GPS tribunal</a></p>
+<p>{{ avertissement }}</p>
+{% endblock %}

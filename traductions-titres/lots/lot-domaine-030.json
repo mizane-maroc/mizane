@@ -1,0 +1,592 @@
+{
+ "2823": {
+  "ar": "ما هو التصريح الجمركي، ومن يجب أن يقوم به، ومتى؟",
+  "dar": "شنو هو التصريح في الديوانة، وشكون خاصو يديرو، وإمتى؟",
+  "en": "What is the customs declaration, who must file it, and when?"
+ },
+ "2824": {
+  "ar": "كيف يتم تعشير بضاعة مستوردة، مرحلة بمرحلة؟",
+  "dar": "كيفاش كيدوز التعشير ديال سلعة مستوردة، مرحلة بمرحلة؟",
+  "en": "How does customs clearance of imported goods work, step by step?"
+ },
+ "2825": {
+  "ar": "ما هي الأنظمة الجمركية (الوضع للاستهلاك، العبور، المستودع، القبول المؤقت، التحسين الفعال والسلبي)؟",
+  "dar": "شنو هي الأنظمة ديال الديوانة (الوضع للاستهلاك، العبور، المستودع، القبول المؤقت، التحسين الفعال والسلبي)؟",
+  "en": "What are the customs regimes (release for consumption, transit, warehousing, temporary admission, inward and outward processing)?"
+ },
+ "2826": {
+  "ar": "ما هو التصنيف التعريفي (رمز النظام المنسق SH) ولماذا يحدد الرسوم؟",
+  "dar": "شنو هو التصنيف التعريفي (الكود SH) وعلاش هو اللي كيحدد الرسوم؟",
+  "en": "What is tariff classification (HS code) and why does it determine the duties?"
+ },
+ "2827": {
+  "ar": "كيف يتم التصريح بالقيمة لدى الجمارك، وما هي الوثائق المبررة؟",
+  "dar": "كيفاش كنصرح بالقيمة عند الديوانة، وشنو هي الوثائق اللي كتبررها؟",
+  "en": "How do I declare the customs value, and what supporting documents are needed?"
+ },
+ "2828": {
+  "ar": "ما هو التصريح الجمركي عبر الإنترنت (BADR) ومن يمكنه استعماله؟",
+  "dar": "شنو هو التصريح في الديوانة عبر الإنترنت (BADR) وشكون يقدر يستعملو؟",
+  "en": "What is the online customs declaration (BADR) and who can use it?"
+ },
+ "2829": {
+  "ar": "ما هي آجال التعشير وماذا يجب فعله في حالة التوقف؟",
+  "dar": "شنو هي آجال التعشير وشنو ندير إلا تحبسات السلعة؟",
+  "en": "What are the customs clearance deadlines and what should I do if clearance is blocked?"
+ },
+ "2830": {
+  "ar": "ما هو القبول المؤقت، ولمن، ولأي مدة؟",
+  "dar": "شنو هو القبول المؤقت، ولمن، وشحال ديال الوقت؟",
+  "en": "What is temporary admission, for whom, and for how long?"
+ },
+ "2831": {
+  "ar": "العبور الجمركي: كيف يتم عبور المغرب دون أداء الرسوم؟",
+  "dar": "العبور في الديوانة: كيفاش نعبر المغرب بلا ما نخلص الرسوم؟",
+  "en": "Customs transit: how to cross Morocco without paying duties?"
+ },
+ "2832": {
+  "ar": "ما هو المستودع تحت مراقبة الجمارك ومن يمكنه التخزين فيه؟",
+  "dar": "شنو هو المستودع تحت الديوانة وشكون يقدر يخزن فيه؟",
+  "en": "What is a bonded warehouse and who can store goods there?"
+ },
+ "2833": {
+  "ar": "ماذا يجب فعله إذا رفضت الجمارك التعشير أو احتجزت البضاعة؟",
+  "dar": "شنو ندير إلا رفضات الديوانة تعشر ولا شدات السلعة؟",
+  "en": "What should I do if customs refuses clearance or holds the goods?"
+ },
+ "2834": {
+  "ar": "كيف تحسب الرسوم الجمركية عند الاستيراد؟",
+  "dar": "كيفاش كيتحسبو رسوم الديوانة في الاستيراد؟",
+  "en": "How are customs duties on imports calculated?"
+ },
+ "2835": {
+  "ar": "الضريبة على القيمة المضافة عند الاستيراد: النسبة، الوعاء، من يؤديها، ومتى؟",
+  "dar": "الضريبة على القيمة المضافة في الاستيراد: شحال النسبة، على شنو كتحسب، شكون كيخلصها، وإمتى؟",
+  "en": "Import VAT: rate, taxable base, who pays it, and when?"
+ },
+ "2836": {
+  "ar": "ما هي المنتجات المعفاة من الرسوم الجمركية (اتفاقيات التبادل الحر)؟",
+  "dar": "شنو هي المنتجات المعفية من رسوم الديوانة (اتفاقيات التبادل الحر)؟",
+  "en": "Which products are exempt from customs duties (free trade agreements)?"
+ },
+ "2837": {
+  "ar": "اتفاقيات التبادل الحر للمغرب: الاتحاد الأوروبي، الولايات المتحدة، تركيا، الدول العربية، منطقة التجارة الحرة القارية الإفريقية ZLECAf، ما أثرها على الرسوم؟",
+  "dar": "اتفاقيات التبادل الحر ديال المغرب: الاتحاد الأوروبي، أمريكا، تركيا، الدول العربية، منطقة التجارة الحرة القارية الإفريقية ZLECAf، شنو الأثر ديالها على الرسوم؟",
+  "en": "Morocco's free trade agreements: EU, United States, Turkey, Arab countries, AfCFTA, what effect on duties?"
+ },
+ "2838": {
+  "ar": "ما هي الضريبة شبه الجبائية عند الاستيراد والضرائب الأخرى (الضريبة الداخلية على الاستهلاك)؟",
+  "dar": "شنو هي الضريبة شبه الجبائية في الاستيراد والضرائب الأخرى (الضريبة الداخلية على الاستهلاك)؟",
+  "en": "What is the parafiscal tax on imports and the other taxes (domestic consumption tax)?"
+ },
+ "2839": {
+  "ar": "كيف يتم الحصول على شهادة المنشأ ولماذا تخفض الرسوم؟",
+  "dar": "كيفاش ناخد شهادة المنشأ وعلاش كتنقص الرسوم؟",
+  "en": "How do I obtain a certificate of origin and why does it reduce duties?"
+ },
+ "2840": {
+  "ar": "رسوم مكافحة الإغراق وتدابير الوقاية: متى تطبق؟",
+  "dar": "رسوم مكافحة الإغراق وتدابير الوقاية: إمتى كتطبق؟",
+  "en": "Anti-dumping duties and safeguard measures: when do they apply?"
+ },
+ "2841": {
+  "ar": "ماذا يجب فعله إذا اعتبرت الرسوم المحسوبة مرتفعة جدا (المنازعة في التصفية)؟",
+  "dar": "شنو ندير إلا بانو ليا الرسوم المحسوبة غالية بزاف (المنازعة في التصفية)؟",
+  "en": "What should I do if I consider the calculated duties too high (challenging the assessment)?"
+ },
+ "2842": {
+  "ar": "تسهيلات أداء الرسوم (ائتمان الرفع، الكفالة)؟",
+  "dar": "تسهيلات خلاص الرسوم (ائتمان الرفع، الكفالة)؟",
+  "en": "Payment facilities for duties (removal credit, guarantee)?"
+ },
+ "2843": {
+  "ar": "الرسوم الجمركية على السيارات المستوردة: كيف تحسب؟",
+  "dar": "رسوم الديوانة على الطوموبيلات المستوردة: كيفاش كتحسب؟",
+  "en": "Customs duties on imported vehicles: how are they calculated?"
+ },
+ "2844": {
+  "ar": "الضريبة على المنتجات المستوردة عبر البريد أو الطرود: العتبات والنسب؟",
+  "dar": "الضريبة على المنتجات المستوردة بالبريد ولا بالكوليات: العتبات والنسب؟",
+  "en": "Tax on products imported by post or parcel: thresholds and rates?"
+ },
+ "2845": {
+  "ar": "ما هي المراقبات التي يمكن للجمارك القيام بها (الزيارة، التحقق، المراقبة البعدية)؟",
+  "dar": "شنو هي المراقبات اللي تقدر الديوانة تدير (الزيارة، التحقق، المراقبة من بعد)؟",
+  "en": "What controls can customs carry out (inspection, verification, post-clearance control)?"
+ },
+ "2846": {
+  "ar": "الزيارة الجمركية للأمتعة والسيارات: ما هي الحقوق، وما هي الحدود؟",
+  "dar": "الزيارة ديال الديوانة للأمتعة والطوموبيلات: شنو هي الحقوق، وشنو هي الحدود؟",
+  "en": "Customs inspection of luggage and vehicles: what rights, what limits?"
+ },
+ "2847": {
+  "ar": "ما هو الغش الجمركي وما هي العقوبات؟",
+  "dar": "شنو هو الغش في الديوانة وشنو هي العقوبات؟",
+  "en": "What is customs fraud and what are the penalties?"
+ },
+ "2848": {
+  "ar": "التهريب: التعريف، العقوبات الجنائية والغرامات؟",
+  "dar": "التهريب: شنو هو، العقوبات الجنائية والغرامات؟",
+  "en": "Smuggling: definition, criminal penalties and fines?"
+ },
+ "2849": {
+  "ar": "الحجز الجمركي: متى يمكن للجمارك أن تحجز، وماذا يحدث للبضاعة؟",
+  "dar": "الحجز ديال الديوانة: إمتى تقدر الديوانة تحجز، وشنو كيوقع للسلعة؟",
+  "en": "Customs seizure: when can customs seize goods, and what happens to the goods?"
+ },
+ "2850": {
+  "ar": "الغرامات الجمركية: الجداول، الزيادات، المصالحة؟",
+  "dar": "الغرامات ديال الديوانة: الجداول، الزيادات، المصالحة؟",
+  "en": "Customs fines: scales, increases, settlement?"
+ },
+ "2851": {
+  "ar": "التصريح الكاذب بالقيمة أو بالمنشأ: المخاطر والعقوبات؟",
+  "dar": "التصريح الكاذب بالقيمة ولا بالمنشأ: المخاطر والعقوبات؟",
+  "en": "False declaration of value or origin: risks and penalties?"
+ },
+ "2852": {
+  "ar": "جنحة الصرف والغش في العملات: العقوبات؟",
+  "dar": "جنحة الصرف والغش في العملات: العقوبات؟",
+  "en": "Exchange offences and currency fraud: penalties?"
+ },
+ "2853": {
+  "ar": "ماذا يجب فعله إذا تمت مراقبتك في الجمارك (الحقوق، الطعن، المحامي)؟",
+  "dar": "شنو ندير إلا وقفاتني الديوانة للمراقبة (الحقوق، الطعن، المحامي)؟",
+  "en": "What should I do if I am checked by customs (rights, remedies, lawyer)?"
+ },
+ "2854": {
+  "ar": "تقادم المخالفات الجمركية: كم من الوقت يمكن للجمارك أن تعود؟",
+  "dar": "تقادم المخالفات ديال الديوانة: شحال ديال الوقت تقدر الديوانة ترجع؟",
+  "en": "Limitation period for customs offences: how long can customs come back?"
+ },
+ "2855": {
+  "ar": "البضائع المحظورة: ما هي الواردات الممنوعة في المغرب؟",
+  "dar": "السلع المحظورة: شنو هي الواردات الممنوعة في المغرب؟",
+  "en": "Prohibited goods: which imports are banned in Morocco?"
+ },
+ "2856": {
+  "ar": "ما هو مكتب الصرف وماذا ينظم؟",
+  "dar": "شنو هو مكتب الصرف وشنو كينظم؟",
+  "en": "What is the Exchange Office and what does it regulate?"
+ },
+ "2857": {
+  "ar": "المنحة السياحية: المبلغ، الشروط، كيف يتم الحصول عليها؟",
+  "dar": "المنحة السياحية: شحال المبلغ، الشروط، كيفاش ناخدها؟",
+  "en": "The tourist allowance: amount, conditions, how to obtain it?"
+ },
+ "2858": {
+  "ar": "منحة الدراسة في الخارج ومنحة العلاجات الطبية؟",
+  "dar": "منحة القراية في الخارج ومنحة العلاج الطبي؟",
+  "en": "The allowance for studies abroad and the allowance for medical care?"
+ },
+ "2859": {
+  "ar": "منحة التجارة الإلكترونية والمشتريات عبر الإنترنت بالعملات: السقف والقواعد؟",
+  "dar": "منحة التجارة الإلكترونية والشراء عبر الإنترنت بالعملات: السقف والقواعد؟",
+  "en": "The e-commerce allowance and online purchases in foreign currency: ceiling and rules?"
+ },
+ "2860": {
+  "ar": "تحويلات الأموال إلى الخارج: ما هي الحدود، وما هي المبررات؟",
+  "dar": "تحويل الفلوس للخارج: شنو هي الحدود، وشنو هي المبررات؟",
+  "en": "Money transfers abroad: what limits, what justifications?"
+ },
+ "2861": {
+  "ar": "الحسابات بالعملات في المغرب: من يمكنه فتحها، وما هي القواعد؟",
+  "dar": "الحسابات بالعملات في المغرب: شكون يقدر يفتحها، وشنو هي القواعد؟",
+  "en": "Foreign currency accounts in Morocco: who can open them, what rules apply?"
+ },
+ "2862": {
+  "ar": "إعادة العملات إلى الوطن: من يجب أن يعيدها، وفي أي آجال؟",
+  "dar": "رجوع العملات للمغرب: شكون خاصو يرجعها، وفي أي آجال؟",
+  "en": "Repatriation of foreign currency: who must repatriate, within what deadlines?"
+ },
+ "2863": {
+  "ar": "المغاربة المقيمون بالخارج MRE والصرف: الحسابات القابلة للتحويل، التحويلات، المزايا؟",
+  "dar": "المغاربة المقيمين في الخارج MRE والصرف: الحسابات القابلة للتحويل، التحويلات، المزايا؟",
+  "en": "Moroccans living abroad (MRE) and exchange: convertible accounts, transfers, benefits?"
+ },
+ "2864": {
+  "ar": "العملات نقدا في الحدود: التصريح الإجباري، العتبات؟",
+  "dar": "العملات كاش في الحدود: التصريح الإجباري، العتبات؟",
+  "en": "Cash foreign currency at the border: mandatory declaration, thresholds?"
+ },
+ "2865": {
+  "ar": "العقوبات على مخالفة نظام الصرف؟",
+  "dar": "العقوبات على مخالفة نظام الصرف؟",
+  "en": "Penalties for breaching exchange regulations?"
+ },
+ "2866": {
+  "ar": "الاستثمارات الأجنبية في المغرب: الصرف، إعادة الأرباح إلى الوطن؟",
+  "dar": "الاستثمارات الأجنبية في المغرب: الصرف، رجوع الأرباح للخارج؟",
+  "en": "Foreign investment in Morocco: exchange, repatriation of profits?"
+ },
+ "2867": {
+  "ar": "ما هي البضائع التي تحتاج إلى رخصة استيراد؟",
+  "dar": "شنو هي السلع اللي خاصها رخصة الاستيراد؟",
+  "en": "Which goods require an import licence?"
+ },
+ "2868": {
+  "ar": "المعايير ومراقبة مطابقة المنتجات المستوردة (IMANOR، شهادة المطابقة)؟",
+  "dar": "المعايير ومراقبة المطابقة ديال المنتجات المستوردة (IMANOR، شهادة المطابقة)؟",
+  "en": "Standards and conformity control of imported products (IMANOR, certificate of conformity)?"
+ },
+ "2869": {
+  "ar": "المنتجات الممنوعة أو المنظمة عند الاستيراد (اللائحة، الأسباب)؟",
+  "dar": "المنتجات الممنوعة ولا المنظمة في الاستيراد (اللائحة، الأسباب)؟",
+  "en": "Products banned or regulated on import (list, reasons)?"
+ },
+ "2870": {
+  "ar": "استيراد الأدوية والمنتجات الغذائية ومواد التجميل: قواعد خاصة؟",
+  "dar": "استيراد الدواء والمنتجات الغذائية ومواد التجميل: قواعد خاصة؟",
+  "en": "Importing medicines, food products and cosmetics: special rules?"
+ },
+ "2871": {
+  "ar": "استيراد السيارات المستعملة: الشروط، العمر، الرسوم؟",
+  "dar": "استيراد الطوموبيلات المستعملة: الشروط، العمر، الرسوم؟",
+  "en": "Importing used vehicles: conditions, age, duties?"
+ },
+ "2872": {
+  "ar": "استيراد المعدات المهنية والتجهيزات: الأنظمة والتسهيلات؟",
+  "dar": "استيراد المعدات المهنية والتجهيزات: الأنظمة والتسهيلات؟",
+  "en": "Importing professional equipment: regimes and facilities?"
+ },
+ "2873": {
+  "ar": "المراقبة الصحية والنباتية في الحدود؟",
+  "dar": "المراقبة الصحية والنباتية في الحدود؟",
+  "en": "Sanitary and phytosanitary control at the borders?"
+ },
+ "2874": {
+  "ar": "الاستيراد المؤقت للمعدات (المعارض، العروض، التصوير)؟",
+  "dar": "الاستيراد المؤقت ديال المعدات (المعارض، العروض، التصوير)؟",
+  "en": "Temporary import of equipment (trade fairs, exhibitions, filming)?"
+ },
+ "2875": {
+  "ar": "ماذا يجب فعله إذا توقفت البضاعة المستوردة في الميناء أو المطار؟",
+  "dar": "شنو ندير إلا تحبسات السلعة المستوردة في الميناء ولا المطار؟",
+  "en": "What should I do if imported goods are blocked at the port or airport?"
+ },
+ "2876": {
+  "ar": "واردات الخواص: العتبات، الرسوم، الإجراءات؟",
+  "dar": "الواردات ديال الخواص: العتبات، الرسوم، الإجراءات؟",
+  "en": "Imports by individuals: thresholds, duties, formalities?"
+ },
+ "2877": {
+  "ar": "استيراد المنتجات الخاضعة لحصة أو لترخيص خاص؟",
+  "dar": "استيراد المنتجات اللي خاضعة لحصة ولا لترخيص خاص؟",
+  "en": "Importing products subject to quota or special authorization?"
+ },
+ "2878": {
+  "ar": "كيف يتم تصدير بضاعة من المغرب، مرحلة بمرحلة؟",
+  "dar": "كيفاش نصدر سلعة من المغرب، مرحلة بمرحلة؟",
+  "en": "How to export goods from Morocco, step by step?"
+ },
+ "2879": {
+  "ar": "حوافز التصدير: استرداد الرسوم، الإعفاءات، المساعدات؟",
+  "dar": "حوافز التصدير: استرداد الرسوم، الإعفاءات، المساعدات؟",
+  "en": "Export incentives: drawback, exemptions, aid?"
+ },
+ "2880": {
+  "ar": "استرداد الرسوم: تعويض الرسوم على المدخلات المستوردة، الشروط؟",
+  "dar": "استرداد الرسوم: تعويض الرسوم على المدخلات المستوردة، الشروط؟",
+  "en": "Drawback: refund of duties on imported inputs, conditions?"
+ },
+ "2881": {
+  "ar": "المناطق الحرة ومناطق التسريع الصناعي: المزايا الجمركية؟",
+  "dar": "المناطق الحرة ومناطق التسريع الصناعي: المزايا ديال الديوانة؟",
+  "en": "Free zones and industrial acceleration zones: customs benefits?"
+ },
+ "2882": {
+  "ar": "شهادة المنشأ للتصدير: كيف يتم الحصول عليها، وما فائدتها؟",
+  "dar": "شهادة المنشأ للتصدير: كيفاش ناخدها، وشنو الفايدة ديالها؟",
+  "en": "The certificate of origin for export: how to obtain it, what is it for?"
+ },
+ "2883": {
+  "ar": "المراقبات عند التصدير: ما هي المنتجات المراقبة أو الممنوعة؟",
+  "dar": "المراقبات في التصدير: شنو هي المنتجات المراقبة ولا الممنوعة؟",
+  "en": "Export controls: which products are controlled or banned?"
+ },
+ "2884": {
+  "ar": "تصدير المنتجات الحرفية والفلاحية: القواعد والتسهيلات؟",
+  "dar": "تصدير المنتجات الحرفية والفلاحية: القواعد والتسهيلات؟",
+  "en": "Exporting craft and agricultural products: rules and facilities?"
+ },
+ "2885": {
+  "ar": "إعادة عائدات الصادرات إلى الوطن: الآجال والتزامات الصرف؟",
+  "dar": "رجوع فلوس الصادرات للمغرب: الآجال والتزامات الصرف؟",
+  "en": "Repatriation of export proceeds: deadlines and exchange obligations?"
+ },
+ "2886": {
+  "ar": "المصدرون المعتمدون وصفة المتعامل الاقتصادي المعتمد (OEA)؟",
+  "dar": "المصدرين المعتمدين وصفة المتعامل الاقتصادي المعتمد (OEA)؟",
+  "en": "Approved exporters and Authorized Economic Operator (AEO) status?"
+ },
+ "2887": {
+  "ar": "التصدير المؤقت (المعارض، الإصلاحات، الإرجاع)؟",
+  "dar": "التصدير المؤقت (المعارض، الإصلاحات، الإرجاع)؟",
+  "en": "Temporary export (fairs, repairs, returns)?"
+ },
+ "2888": {
+  "ar": "ماذا يجب فعله في حالة نزاع مع مشتر أجنبي (عدم الأداء، رفض البضاعة)؟",
+  "dar": "شنو ندير إلا وقع نزاع مع مشتري أجنبي (ما خلصش، رفض السلعة)؟",
+  "en": "What should I do in a dispute with a foreign buyer (non-payment, refusal of goods)?"
+ },
+ "2889": {
+  "ar": "الإعفاء الجمركي للمسافرين: ما هي المبالغ، وما هي المنتجات؟",
+  "dar": "الإعفاء ديال الديوانة للمسافرين: شحال المبالغ، وشنو هي المنتجات؟",
+  "en": "Travellers' customs allowance: what amounts, what products?"
+ },
+ "2890": {
+  "ar": "أمتعة المسافرين: ما هو المسموح، وما هو الخاضع للضريبة؟",
+  "dar": "الأمتعة ديال المسافرين: شنو المسموح، وشنو اللي عليه الضريبة؟",
+  "en": "Travellers' luggage: what is allowed, what is taxed?"
+ },
+ "2891": {
+  "ar": "العملات نقدا في السفر: التصريح، العتبات، العقوبات؟",
+  "dar": "العملات كاش في السفر: التصريح، العتبات، العقوبات؟",
+  "en": "Cash foreign currency when travelling: declaration, thresholds, penalties?"
+ },
+ "2892": {
+  "ar": "السجائر والكحول والعطور: الكميات المسموحة في الإعفاء؟",
+  "dar": "الكارو والكحول والعطور: الكميات المسموحة في الإعفاء؟",
+  "en": "Cigarettes, alcohol and perfumes: quantities allowed duty-free?"
+ },
+ "2893": {
+  "ar": "الهدايا والأغراض الشخصية: الإعفاء والحدود؟",
+  "dar": "الهدايا والأغراض الشخصية: الإعفاء والحدود؟",
+  "en": "Gifts and personal effects: allowance and limits?"
+ },
+ "2894": {
+  "ar": "الأدوية في السفر: الكميات، الوصفات، المراقبات؟",
+  "dar": "الدواء في السفر: الكميات، الوصفات، المراقبات؟",
+  "en": "Medicines when travelling: quantities, prescriptions, controls?"
+ },
+ "2895": {
+  "ar": "الحيوانات الأليفة في السفر: الإجراءات الجمركية والصحية؟",
+  "dar": "الحيوانات الأليفة في السفر: الإجراءات ديال الديوانة والصحة؟",
+  "en": "Pets when travelling: customs and health formalities?"
+ },
+ "2896": {
+  "ar": "الذهب والمجوهرات والأشياء الثمينة في السفر: التصريح والرسوم؟",
+  "dar": "الذهب والمجوهرات والأشياء الثمينة في السفر: التصريح والرسوم؟",
+  "en": "Gold, jewellery and valuables when travelling: declaration and duties?"
+ },
+ "2897": {
+  "ar": "الأجهزة الإلكترونية والمشتريات في الخارج: الرسوم الواجب أداؤها؟",
+  "dar": "الأجهزة الإلكترونية والشراء في الخارج: الرسوم اللي خاص تخلص؟",
+  "en": "Electronic devices and purchases abroad: duties to pay?"
+ },
+ "2898": {
+  "ar": "المرور في الجمارك في المطار والميناء: السير، الصفوف، المراقبات؟",
+  "dar": "الدوزان في الديوانة في المطار والميناء: كيفاش كيدوز، الصفوف، المراقبات؟",
+  "en": "Going through customs at the airport and port: process, queues, controls?"
+ },
+ "2899": {
+  "ar": "ماذا يجب فعله إذا فرضت الجمارك ضريبة على غرض شخصي أو هدية؟",
+  "dar": "شنو ندير إلا فرضات الديوانة ضريبة على غرض شخصي ولا هدية؟",
+  "en": "What should I do if customs taxes a personal item or a gift?"
+ },
+ "2900": {
+  "ar": "كيف يتم الطعن في قرار للجمارك (الشكاية، التظلم الاستعطافي)؟",
+  "dar": "كيفاش نطعن في قرار ديال الديوانة (الشكاية، التظلم الاستعطافي)؟",
+  "en": "How to challenge a customs decision (complaint, administrative appeal)?"
+ },
+ "2901": {
+  "ar": "لجنة الطعن الجمركي: التشكيلة، الإحالة، الآجال؟",
+  "dar": "لجنة الطعن ديال الديوانة: التشكيلة، الإحالة، الآجال؟",
+  "en": "The customs appeals commission: composition, referral, deadlines?"
+ },
+ "2902": {
+  "ar": "الطعن أمام المحكمة: أي قضاء، أي آجال، أي مسطرة؟",
+  "dar": "الطعن قدام المحكمة: أي قضاء، أي آجال، أي مسطرة؟",
+  "en": "Appeal before the court: which jurisdiction, what deadlines, what procedure?"
+ },
+ "2903": {
+  "ar": "المصالحة الجمركية: التفاوض على غرامة، الشروط والآثار؟",
+  "dar": "المصالحة ديال الديوانة: التفاوض على غرامة، الشروط والآثار؟",
+  "en": "Customs settlement: negotiating a fine, conditions and effects?"
+ },
+ "2904": {
+  "ar": "الطعن ضد حجز أو مصادرة؟",
+  "dar": "الطعن ضد حجز ولا مصادرة؟",
+  "en": "Challenging a seizure or confiscation?"
+ },
+ "2905": {
+  "ar": "الوسيط والطرق الأخرى لتسوية النزاعات الجمركية؟",
+  "dar": "الوسيط والطرق الأخرى لتسوية النزاعات ديال الديوانة؟",
+  "en": "The mediator and other ways to settle customs disputes?"
+ },
+ "2906": {
+  "ar": "آجال الطعن ضد تصفية أو تبليغ بالرسوم؟",
+  "dar": "آجال الطعن ضد تصفية ولا تبليغ بالرسوم؟",
+  "en": "Deadlines to challenge an assessment or a duty notification?"
+ },
+ "2907": {
+  "ar": "مساعدة محام أو وكيل عبور في حالة نزاع جمركي؟",
+  "dar": "المساعدة ديال محامي ولا وكيل عبور في حالة نزاع ديال الديوانة؟",
+  "en": "Assistance from a lawyer or a customs broker in a customs dispute?"
+ },
+ "2908": {
+  "ar": "استرجاع الرسوم المؤداة دون وجه حق: المسطرة والآجال؟",
+  "dar": "استرجاع الرسوم اللي تخلصات بلا حق: المسطرة والآجال؟",
+  "en": "Refund of duties unduly paid: procedure and deadlines?"
+ },
+ "2909": {
+  "ar": "التعويضات ضد إدارة الجمارك؟",
+  "dar": "التعويضات ضد إدارة الديوانة؟",
+  "en": "Damages against the customs administration?"
+ },
+ "2910": {
+  "ar": "ماذا يجب فعله إذا لم تجب الجمارك على شكاية؟",
+  "dar": "شنو ندير إلا ما جاوباتش الديوانة على شكاية؟",
+  "en": "What should I do if customs does not reply to a complaint?"
+ },
+ "2911": {
+  "ar": "المشتريات عبر الإنترنت في الخارج: ما هي الرسوم والضرائب عند الوصول إلى المغرب؟",
+  "dar": "الشراء عبر الإنترنت في الخارج: شنو هي الرسوم والضرائب عند الوصول للمغرب؟",
+  "en": "Online purchases abroad: what duties and taxes on arrival in Morocco?"
+ },
+ "2912": {
+  "ar": "عتبة إعفاء الطرود البريدية: المبلغ، الشروط؟",
+  "dar": "عتبة إعفاء الكوليات البريدية: المبلغ، الشروط؟",
+  "en": "The duty-free threshold for postal parcels: amount, conditions?"
+ },
+ "2913": {
+  "ar": "التصريح الجمركي لطرد: من يقوم به، البريد أم المرسل إليه؟",
+  "dar": "التصريح في الديوانة ديال كولي: شكون كيديرو، البريد ولا المرسل إليه؟",
+  "en": "Customs declaration for a parcel: who files it, the post office or the recipient?"
+ },
+ "2914": {
+  "ar": "الرسوم على المشتريات عبر الإنترنت: كيف تحسب، ومن يؤديها؟",
+  "dar": "الرسوم على الشراء عبر الإنترنت: كيفاش كتحسب، وشكون كيخلصها؟",
+  "en": "Duties on online purchases: how are they calculated, who pays them?"
+ },
+ "2915": {
+  "ar": "الطرود المتوقفة في الجمارك: لماذا، وكيف يتم تحريرها؟",
+  "dar": "الكوليات المحبوسة في الديوانة: علاش، وكيفاش نحررها؟",
+  "en": "Parcels blocked at customs: why, and how to unblock them?"
+ },
+ "2916": {
+  "ar": "منصات التجارة الإلكترونية والضريبة على القيمة المضافة عند الاستيراد؟",
+  "dar": "منصات التجارة الإلكترونية والضريبة على القيمة المضافة في الاستيراد؟",
+  "en": "E-commerce platforms and import VAT?"
+ },
+ "2917": {
+  "ar": "الإرجاع والتعويضات: الرسوم المؤداة، كيف يتم استرجاعها؟",
+  "dar": "الإرجاع والتعويضات: الرسوم اللي تخلصات، كيفاش نسترجعها؟",
+  "en": "Returns and refunds: duties paid, how to recover them?"
+ },
+ "2918": {
+  "ar": "المشتريات عبر الإنترنت للأدوية أو مواد التجميل أو المنتجات المنظمة؟",
+  "dar": "الشراء عبر الإنترنت ديال الدواء ولا مواد التجميل ولا المنتجات المنظمة؟",
+  "en": "Online purchases of medicines, cosmetics or regulated products?"
+ },
+ "2919": {
+  "ar": "الرسوم على الطرود بين الخواص (الهدايا، الأغراض الشخصية)؟",
+  "dar": "الرسوم على الكوليات بين الخواص (الهدايا، الأغراض الشخصية)؟",
+  "en": "Duties on parcels between individuals (gifts, personal effects)?"
+ },
+ "2920": {
+  "ar": "آجال تعشير الطرود والتتبع؟",
+  "dar": "آجال تعشير الكوليات والتتبع؟",
+  "en": "Parcel clearance deadlines and tracking?"
+ },
+ "2921": {
+  "ar": "ماذا يجب فعله إذا ضاع الطرد أو تضرر أو فرضت عليه ضريبة خطأ؟",
+  "dar": "شنو ندير إلا ضاع الكولي ولا تضرر ولا تفرضات عليه ضريبة بالغلط؟",
+  "en": "What should I do if the parcel is lost, damaged or wrongly taxed?"
+ },
+ "2922": {
+  "ar": "استيراد سيارة من طرف مغربي مقيم بالخارج MRE: الشروط، الرسوم، الإعفاء؟",
+  "dar": "استيراد طوموبيل من طرف مغربي مقيم في الخارج MRE: الشروط، الرسوم، الإعفاء؟",
+  "en": "Importing a vehicle by an MRE: conditions, duties, allowance?"
+ },
+ "2923": {
+  "ar": "العودة النهائية لمغربي مقيم بالخارج MRE: الإعفاء على الأغراض الشخصية والسيارة؟",
+  "dar": "الرجوع النهائي ديال مغربي مقيم في الخارج MRE: الإعفاء على الأغراض الشخصية والطوموبيل؟",
+  "en": "Definitive return of an MRE: allowance on personal effects and the vehicle?"
+ },
+ "2924": {
+  "ar": "الأغراض الشخصية لانتقال دولي: الإعفاء والإجراءات؟",
+  "dar": "الأغراض الشخصية ديال انتقال دولي: الإعفاء والإجراءات؟",
+  "en": "Personal effects of an international move: allowance and formalities?"
+ },
+ "2925": {
+  "ar": "السيارات في القبول المؤقت للسياح والمغاربة المقيمين بالخارج MRE؟",
+  "dar": "الطوموبيلات في القبول المؤقت للسياح والمغاربة المقيمين في الخارج MRE؟",
+  "en": "Vehicles under temporary admission for tourists and MREs?"
+ },
+ "2926": {
+  "ar": "الهبات والمساعدات الإنسانية: الإعفاءات الجمركية؟",
+  "dar": "الهبات والمساعدات الإنسانية: الإعفاءات ديال الديوانة؟",
+  "en": "Donations and humanitarian aid: customs exemptions?"
+ },
+ "2927": {
+  "ar": "الدبلوماسيون والمنظمات الدولية: الامتيازات الجمركية؟",
+  "dar": "الدبلوماسيين والمنظمات الدولية: الامتيازات ديال الديوانة؟",
+  "en": "Diplomats and international organizations: customs privileges?"
+ },
+ "2928": {
+  "ar": "سكان الحدود والمشتريات في سبتة ومليلية: القواعد والحدود؟",
+  "dar": "سكان الحدود والشراء في سبتة ومليلية: القواعد والحدود؟",
+  "en": "Border residents and purchases in Ceuta and Melilla: rules and limits?"
+ },
+ "2929": {
+  "ar": "البضائع في العبور نحو بلد ثالث عبر المغرب؟",
+  "dar": "السلع في العبور لبلد ثالث عبر المغرب؟",
+  "en": "Goods in transit to a third country via Morocco?"
+ },
+ "2930": {
+  "ar": "منتجات التبغ والكحول المستوردة من طرف الخواص: الحدود والعقوبات؟",
+  "dar": "منتجات التبغ والكحول المستوردة من طرف الخواص: الحدود والعقوبات؟",
+  "en": "Tobacco and alcohol products imported by individuals: limits and penalties?"
+ },
+ "2931": {
+  "ar": "الآثار والأعمال الفنية والتراث: تصدير مراقب؟",
+  "dar": "الآثار والأعمال الفنية والتراث: تصدير مراقب؟",
+  "en": "Antiquities, works of art and heritage: controlled export?"
+ },
+ "2932": {
+  "ar": "التركات والميراث في الخارج: العملات، الأموال، الإجراءات الجمركية؟",
+  "dar": "التركات والميراث في الخارج: العملات، الأموال، الإجراءات ديال الديوانة؟",
+  "en": "Estates and inheritances abroad: foreign currency, assets, customs formalities?"
+ },
+ "2933": {
+  "ar": "الجمارك، حماية أم محصل؟",
+  "dar": "الديوانة، حماية ولا محصل؟",
+  "en": "Customs, protection or tax collector?"
+ },
+ "2934": {
+  "ar": "تحرير كلي للصرف أم مراقبة مكتب الصرف؟",
+  "dar": "تحرير كلي للصرف ولا مراقبة مكتب الصرف؟",
+  "en": "Total liberalization of exchange or control by the Exchange Office?"
+ },
+ "2935": {
+  "ar": "اتفاقيات التبادل الحر: للمواطنين أم للمقاولات الكبرى؟",
+  "dar": "اتفاقيات التبادل الحر: للمواطنين ولا للمقاولات الكبيرة؟",
+  "en": "Free trade agreements: for citizens or for large companies?"
+ },
+ "2936": {
+  "ar": "إعفاء المسافرين والمغاربة المقيمين بالخارج MRE: حق أم امتياز؟",
+  "dar": "إعفاء المسافرين والمغاربة المقيمين في الخارج MRE: حق ولا امتياز؟",
+  "en": "The allowance for travellers and MREs: a right or a favour?"
+ },
+ "2937": {
+  "ar": "المصالحة الجمركية: عدالة متفاوض عليها أم مكافأة للغش؟",
+  "dar": "المصالحة ديال الديوانة: عدالة متفاوض عليها ولا مكافأة للغش؟",
+  "en": "Customs settlement: negotiated justice or a reward for fraud?"
+ },
+ "2938": {
+  "ar": "التجارة الإلكترونية عبر الحدود: فرض الضريبة من أول درهم أم حماية المشتري الصغير؟",
+  "dar": "التجارة الإلكترونية عبر الحدود: فرض الضريبة من أول درهم ولا حماية المشتري الصغير؟",
+  "en": "Cross-border e-commerce: tax from the first dirham or protect the small buyer?"
+ },
+ "2939": {
+  "ar": "المناطق الحرة: محرك للتنمية أم جيب جبائي؟",
+  "dar": "المناطق الحرة: محرك للتنمية ولا جيب جبائي؟",
+  "en": "Free zones: engine of development or tax enclave?"
+ },
+ "2940": {
+  "ar": "الجمارك والذكاء الاصطناعي: المراقبة الآلية (BADR، الاستهداف) وحقوق المواطنين؟",
+  "dar": "الديوانة والذكاء الاصطناعي: المراقبة الآلية (BADR، الاستهداف) وحقوق المواطنين؟",
+  "en": "Customs and artificial intelligence: automated control (BADR, targeting) and citizens' rights?"
+ }
+}

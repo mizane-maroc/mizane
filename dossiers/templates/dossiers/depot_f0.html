@@ -1,0 +1,58 @@
+{% extends "recherche/base.html" %}
+
+{% block contenu %}
+<h1>Dépôt de document</h1>
+<p class="avertissement">{{ avertissement }}</p>
+
+{% if erreur_formulaire %}
+<p role="alert">{{ erreur_formulaire }}</p>
+{% endif %}
+
+<form method="post" enctype="multipart/form-data">
+{% csrf_token %}
+<input type="hidden" name="action" value="extraire">
+<input type="hidden" name="langue" value="{{ langue }}">
+<p>
+<label for="id_fichier">Fichier a lire (PDF, image ou texte)</label><br>
+<input id="id_fichier" type="file" name="fichier">
+</p>
+<button type="submit">Extraire le texte</button>
+</form>
+
+{% if resultat_extraction %}
+<hr>
+<h2>Verification et confirmation du texte</h2>
+<p>{{ resultat_extraction.message }}</p>
+
+<form method="post">
+{% csrf_token %}
+<input type="hidden" name="action" value="confirmer">
+<input type="hidden" name="langue" value="{{ langue }}">
+<input type="hidden" name="extraction_succes" value="{% if resultat_extraction.succes %}1{% else %}0{% endif %}">
+<input type="hidden" name="extraction_methode" value="{{ resultat_extraction.methode|default:'' }}">
+<input type="hidden" name="extraction_extension" value="{{ resultat_extraction.extension }}">
+<p>
+<label for="id_texte_extrait">Texte extrait ou saisie manuelle</label><br>
+<textarea id="id_texte_extrait" name="texte_extrait" rows="8" style="width: 100%;">{{ texte_edite }}</textarea>
+</p>
+<p>
+<label>
+<input type="checkbox" name="confirmer_texte" value="1">
+Je confirme l'exactitude de ce texte avant toute analyse (traducteur d'actes).
+</label>
+</p>
+<button type="submit">Confirmer le texte pour le Traducteur</button>
+</form>
+{% endif %}
+
+{% if validation_f1 and not validation_f1.autorise_chainage_f1 %}
+<p role="alert">{{ validation_f1.message }}</p>
+{% endif %}
+
+{% if texte_confirme_valide %}
+<hr>
+<h2>Texte confirme pret pour le Traducteur</h2>
+<p>{{ texte_confirme_session }}</p>
+<p><a href="/communaute/traducteur/">Passer au Traducteur</a></p>
+{% endif %}
+{% endblock %}

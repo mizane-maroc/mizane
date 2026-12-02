@@ -1,0 +1,55 @@
+{% extends "recherche/base.html" %}
+
+{% block contenu %}
+<h1>Verification publique du QR code BO</h1>
+<p class="avertissement">{{ avertissement }}</p>
+<p>Cette page publique verifie uniquement les informations de publication au Bulletin officiel (aucune donnee personnelle ni numero de dossier).</p>
+
+<form method="get">
+<input type="hidden" name="langue" value="{{ langue }}">
+<p>
+<label for="id_bo_numero">Numero du Bulletin officiel</label><br>
+<input id="id_bo_numero" type="text" name="bo_numero" value="{{ bo_numero }}">
+</p>
+<p>
+<label for="id_bo_date">Date du Bulletin officiel (AAAA-MM-JJ)</label><br>
+<input id="id_bo_date" type="text" name="bo_date" value="{{ bo_date }}">
+</p>
+<p>
+<label for="id_loi_numero">Numero de loi (optionnel)</label><br>
+<input id="id_loi_numero" type="text" name="loi_numero" value="{{ loi_numero }}">
+</p>
+<p>
+<label for="id_article_numero">Numero d'article (optionnel)</label><br>
+<input id="id_article_numero" type="text" name="article_numero" value="{{ article_numero }}">
+</p>
+<p>
+<label for="id_url_bo">URL officielle du Bulletin officiel (optionnel)</label><br>
+<input id="id_url_bo" type="text" name="url_bo" value="{{ url_bo }}">
+</p>
+<button type="submit">Verifier la reference BO</button>
+</form>
+
+{% if erreur_date %}
+<p role="alert">{{ erreur_date }}</p>
+{% endif %}
+
+{% if resultat %}
+<hr>
+<h2>Resultat de verification publique</h2>
+{% if resultat.valide %}
+<p>Statut : <strong>Reference BO valide</strong></p>
+<p>Bulletin officiel n° : {{ resultat.bo_numero }}</p>
+{% if resultat.bo_date %}<p>Date du BO : {{ resultat.bo_date }}</p>{% endif %}
+{% if resultat.loi_numero %}<p>Loi : {{ resultat.loi_numero }}</p>{% endif %}
+{% if resultat.article_numero %}<p>Article : {{ resultat.article_numero }}</p>{% endif %}
+{% if resultat.statut_article %}<p>Statut de l'article : {{ resultat.statut_article }}</p>{% endif %}
+{% if resultat.url_bo %}<p>Lien officiel : <a href="{{ resultat.url_bo }}">{{ resultat.url_bo }}</a></p>{% endif %}
+{% if qr_image_base64 %}
+<p><img src="data:image/png;base64,{{ qr_image_base64 }}" alt="QR code Bulletin officiel"></p>
+{% endif %}
+{% else %}
+<p role="alert">Reference non verifiee : {{ resultat.motif_refus }}</p>
+{% endif %}
+{% endif %}
+{% endblock %}

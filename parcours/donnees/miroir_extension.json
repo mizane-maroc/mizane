@@ -1,0 +1,366 @@
+[
+ {
+  "adversaire": "père",
+  "arguments": [
+   {
+    "argument": "Le père peut soutenir qu'aucune des quatre exceptions de l'article 175 ne s'applique : l'enfant a dépassé sept ans et sa séparation d'avec sa mère ne lui cause pas de préjudice particulier, il n'est atteint ni d'une maladie ni d'un handicap qui rende sa garde difficile pour un autre que sa mère, le nouveau mari n'est ni un parent de l'enfant à mariage prohibé ni son représentant légal, et la mère n'est pas la représentante légale de l'enfant. Hors de ces cas, la garde confiée à la mère suppose qu'elle ne soit pas remariée, et le remariage la ferait donc tomber.",
+    "article_numero": "175",
+    "loi_numero": "70-3",
+    "ordre": 1,
+    "preuve": "L'acte de naissance de l'enfant pour son âge, les certificats médicaux s'il est malade ou handicapé, tout document montrant le lien entre le nouveau mari et l'enfant (parent à mariage prohibé ou représentant légal), et les pièces qui établissent que la séparation causerait un préjudice à l'enfant (suivi médical ou psychologique, scolarité)."
+   },
+   {
+    "argument": "Le père peut demander au tribunal de revoir l'attribution de la garde en invoquant l'intérêt de l'enfant : l'article 170 permet au tribunal de modifier la garde selon cet intérêt, indépendamment du seul fait du remariage. Il mettra en avant le nouveau foyer, l'éloignement, sa propre disponibilité ou les conditions de vie qu'il offre à l'enfant.",
+    "article_numero": "170",
+    "loi_numero": "70-3",
+    "ordre": 2,
+    "preuve": "Tout ce qui établit la stabilité de l'enfant chez sa mère : certificats de scolarité, attestations de suivi médical, preuves de la continuité de son cadre de vie, et les écrits qui montrent l'implication quotidienne de la mère dans sa vie."
+   },
+   {
+    "argument": "Le père peut chercher à écarter la déchéance prévue par l'article 176 : il soutiendra qu'il n'a appris la consommation du mariage que récemment, ou qu'un cas de force majeure l'a empêché d'agir, de sorte que son silence n'a pas duré un an depuis qu'il a su et que son droit de demander la garde n'est pas éteint.",
+    "article_numero": "176",
+    "loi_numero": "70-3",
+    "ordre": 3,
+    "preuve": "La date exacte du remariage et celle à laquelle le père en a eu connaissance : acte de mariage, échanges écrits datés, témoignages, et tout élément permettant de calculer si l'année de silence prévue par l'article 176 est écoulée ou non."
+   }
+  ],
+  "domaine": "famille",
+  "numero": 16
+ },
+ {
+  "adversaire": "cohéritier",
+  "arguments": [
+   {
+    "argument": "Le cohéritier qui bloque peut exiger que le choix du liquidateur respecte l'article 375 : le tribunal désigne la personne choisie d'un commun accord par les héritiers et, faute d'accord, il les oblige à le choisir parmi les héritiers dans la mesure du possible, après avoir entendu leurs observations et leurs réserves. Il peut ainsi contester la désignation d'un liquidateur extérieur ou du candidat proposé par les autres héritiers, et prolonger la procédure en multipliant les réserves.",
+    "article_numero": "375",
+    "loi_numero": "70-3",
+    "ordre": 1,
+    "preuve": "L'acte d'hérédité complet, la liste de tous les héritiers, et les écrits qui montrent tes propositions de liquidateur et les refus ou les silences du cohéritier (lettres recommandées avec accusés de réception, messages datés)."
+   },
+   {
+    "argument": "Le cohéritier peut retourner la situation contre l'héritier qui agit : l'article 376 interdit à un héritier de gérer seul les biens de la succession avant la liquidation, sauf en cas d'urgence. Si l'héritier demandeur a perçu des loyers, vendu un bien ou utilisé les fonds du défunt, le cohéritier peut exiger qu'il rende compte de sa gestion et contester ces actes.",
+    "article_numero": "376",
+    "loi_numero": "70-3",
+    "ordre": 2,
+    "preuve": "Les justificatifs de tout acte accompli sur les biens de la succession avant le partage : motif de l'urgence, sommes perçues et leur emploi, relevés bancaires du défunt, et l'accord écrit des autres héritiers quand il existe."
+   },
+   {
+    "argument": "Si le liquidateur en place arrange le cohéritier qui bloque, celui-ci peut s'opposer à son remplacement : l'article 380 ne permet de substituer un nouveau liquidateur à l'ancien que lorsque des motifs justifient cette décision. Il soutiendra que le liquidateur n'a commis aucune faute et que la demande de remplacement n'est pas fondée.",
+    "article_numero": "380",
+    "loi_numero": "70-3",
+    "ordre": 3,
+    "preuve": "Les preuves concrètes de l'inaction ou des manquements du liquidateur : dates écoulées sans acte de liquidation, courriers restés sans réponse, demandes des héritiers ignorées, et tout document qui montre le blocage réel de la liquidation."
+   }
+  ],
+  "domaine": "successions",
+  "numero": 31
+ },
+ {
+  "adversaire": "syndic",
+  "arguments": [
+   {
+    "argument": "Le syndic peut soutenir que le dossier de l'injonction de payer est complet et régulier : le procès-verbal de l'assemblée générale qui approuve le montant des charges de l'année concernée, le relevé de compte de tes dettes approuvé par le syndic, le certificat de propriété prouvant ta quote-part dans les parties communes, et l'attestation justifiant la mise en demeure prévue à l'article 25. Sur la base de ces quatre documents, le président du tribunal de première instance prononce l'injonction sans procès ordinaire.",
+    "article_numero": "25",
+    "loi_numero": "18-0",
+    "ordre": 1,
+    "preuve": "Ta copie des quatre pièces : vérifie que le montant des charges a bien été approuvé en assemblée générale, que le relevé correspond à ta quote-part, et rassemble la preuve de tes paiements (reçus, virements) pour contester le montant réclamé."
+   },
+   {
+    "argument": "Le syndic peut rappeler que cette procédure déroge aux règles ordinaires du code de procédure civile, dont l'article 155 : le président statue sur la base des seuls documents énumérés, sans ouvrir un débat au fond sur l'ensemble du litige. Tes contestations générales sur la gestion de l'immeuble ne bloquent donc pas la délivrance de l'injonction.",
+    "article_numero": "155",
+    "loi_numero": "58-25",
+    "ordre": 2,
+    "preuve": "Une contestation écrite et chiffrée du montant réclamé, préparée dès la réception de la mise en demeure, avec le détail charge par charge de ce que tu reconnais devoir et de ce que tu contestes, pièces à l'appui."
+   },
+   {
+    "argument": "Le syndic peut faire exécuter l'injonction immédiatement : elle est assortie de l'exécution provisoire, de sorte que l'opposition ou l'appel ne suspendent pas son exécution. Il peut donc engager les voies d'exécution sur tes biens pendant que tu contestes l'ordonnance.",
+    "article_numero": "25",
+    "loi_numero": "18-0",
+    "ordre": 3,
+    "preuve": "La date exacte de signification de l'ordonnance, pour calculer tes délais d'opposition ou d'appel, et les justificatifs de tout paiement effectué après l'ordonnance pour faire cesser l'exécution."
+   }
+  ],
+  "domaine": "copropriete",
+  "numero": 89
+ },
+ {
+  "adversaire": "administration",
+  "arguments": [
+   {
+    "argument": "L'administration peut soutenir qu'il s'agit d'un abandon de poste : si le fonctionnaire n'a pas repris son service dans les sept jours qui suivent la notification de la mise en demeure, ou dans les soixante jours qui suivent la suspension de sa rémunération lorsque la mise en demeure n'a pas pu être notifiée, le chef d'administration peut prononcer directement sa révocation, sans consultation préalable du conseil de discipline.",
+    "article_numero": "75",
+    "loi_numero": "46-24",
+    "ordre": 1,
+    "preuve": "La mise en demeure et son accusé de réception, la preuve du dernier domicile que tu avais déclaré à l'administration, les justificatifs de tes absences (certificats médicaux, demandes de congé), et les dates exactes de la notification et de la suspension de la rémunération."
+   },
+   {
+    "argument": "L'administration peut qualifier les faits reprochés de faute grave et retenir la sanction la plus lourde de l'échelle de l'article 66, la révocation, plutôt qu'une sanction moindre comme la rétrogradation ou l'exclusion temporaire. Elle présentera la gravité des faits comme incompatible avec le maintien du fonctionnaire dans les cadres.",
+    "article_numero": "66",
+    "loi_numero": "1-58-8",
+    "ordre": 2,
+    "preuve": "Ton dossier individuel complet, les rapports et procès-verbaux relatifs aux faits reprochés, tes observations écrites, et tout élément qui nuance la gravité des faits (ancienneté, notations, absence de sanctions antérieures)."
+   },
+   {
+    "argument": "L'administration peut soutenir que les effets de la révocation sont automatiques et totaux : cessation définitive des fonctions, radiation des cadres et perte de la qualité de fonctionnaire. Elle présentera la mesure comme définitive pour décourager tout recours.",
+    "article_numero": "76",
+    "loi_numero": "46-24",
+    "ordre": 3,
+    "preuve": "La décision de révocation et sa notification écrite, l'avis motivé du conseil de discipline, ton relevé de carrière auprès de la caisse de retraite, et une demande écrite à l'administration sur le sort exact de tes droits à pension."
+   }
+  ],
+  "domaine": "fonction-publique",
+  "numero": 61
+ },
+ {
+  "adversaire": "administration fiscale",
+  "arguments": [
+   {
+    "argument": "L'administration fiscale peut soutenir que ton silence vaut acceptation : si tu n'as pas répondu dans les trente jours à la première lettre de notification du redressement, ton absence de réponse est assimilée à une acceptation tacite. Elle peut alors taxer sur la base notifiée, sans avoir à examiner des justifications présentées tardivement.",
+    "article_numero": "220",
+    "loi_numero": "CGI",
+    "ordre": 1,
+    "preuve": "Les deux lettres de notification avec leurs accusés de réception, ta réponse écrite avec la preuve de son envoi dans les trente jours, et les pièces justificatives classées par redressement et par période d'imposition."
+   },
+   {
+    "argument": "Si l'entreprise est en cessation d'activité, en fusion ou en liquidation judiciaire, l'administration peut passer par la procédure accélérée de l'article 221 : tu gardes trente jours pour répondre à chaque notification, mais elle peut émettre l'impôt dès la deuxième lettre, sans attendre l'issue de tes recours devant les commissions.",
+    "article_numero": "221",
+    "loi_numero": "CGI",
+    "ordre": 2,
+    "preuve": "Les documents sur la situation de l'entreprise (cessation, fusion, liquidation ou sauvegarde), les dates de chaque notification et de tes réponses, et la preuve de la saisine de la commission locale de taxation dans les trente jours si tu contestes la base retenue."
+   },
+   {
+    "argument": "L'administration peut soutenir que son redressement n'est pas prescrit : la première notification interrompt le délai de prescription, comme le prévoit l'article 232, de sorte qu'elle peut maintenir le redressement sur les périodes notifiées même anciennes, dans la limite des montants figurant dans la notification.",
+    "article_numero": "232",
+    "loi_numero": "CGI",
+    "ordre": 3,
+    "preuve": "La chronologie complète du dossier : dates de dépôt de tes déclarations, date de fin du contrôle, date de réception de la première notification, pour vérifier si la prescription était déjà acquise avant l'interruption."
+   }
+  ],
+  "domaine": "fiscal",
+  "numero": 33
+ },
+ {
+  "adversaire": "vendeur",
+  "arguments": [
+   {
+    "argument": "Le vendeur peut soutenir que ta rétractation est tardive : le délai est de sept jours francs à compter de la réception du bien, ou de l'acceptation de l'offre pour une prestation de services. Passé ce délai, il peut refuser la reprise du produit et le remboursement.",
+    "article_numero": "36",
+    "loi_numero": "31-8",
+    "ordre": 1,
+    "preuve": "La preuve de la date de réception du produit (bon de livraison, suivi du transporteur), la confirmation de commande, et la preuve de la date à laquelle tu as exercé ta rétractation (email, formulaire du site, lettre recommandée)."
+   },
+   {
+    "argument": "Le vendeur peut soutenir que ton achat entre dans une des exceptions de l'article 38, où le droit de rétractation ne s'applique pas : service déjà commencé avec ton accord, produit personnalisé, produit périssable, ou enregistrement ou logiciel dont le scellé a été retiré. Il cherchera à ranger ton produit dans une de ces catégories.",
+    "article_numero": "38",
+    "loi_numero": "31-8",
+    "ordre": 2,
+    "preuve": "La description exacte du produit acheté et son état au moment du retour (emballage et scellés intacts), les conditions présentées lors de la commande, et tout écrit montrant que tu n'as pas demandé le commencement immédiat du service."
+   },
+   {
+    "argument": "Le vendeur peut discuter le calcul même du délai : selon l'article 133 du DOC, le jour de la réception n'est pas compté, et le délai n'est prorogé que si son dernier jour est férié. Il peut ainsi prétendre que, les jours correctement comptés, les sept jours étaient déjà écoulés lorsque tu t'es rétracté.",
+    "article_numero": "133",
+    "loi_numero": "DOC",
+    "ordre": 3,
+    "preuve": "Le calendrier précis de ton délai : date de réception, jours comptés un par un, jours fériés éventuels sur la période, et la date prouvée de ta rétractation, pour trancher le calcul jour par jour."
+   }
+  ],
+  "domaine": "consommation",
+  "numero": 15
+ },
+ {
+  "adversaire": "la partie adverse",
+  "arguments": [
+   {
+    "argument": "La partie adverse peut soutenir que le jugement étranger ne doit pas recevoir la formule exécutoire parce qu'il contient des dispositions contraires à l'ordre public marocain, par exemple sur la garde des enfants ou sur les effets du divorce. L'article 453 de la loi 58-25 interdit d'accorder la formule exécutoire à une décision qui contient ce qui viole l'ordre public marocain.",
+    "article_numero": "453",
+    "loi_numero": "58-25",
+    "ordre": 1,
+    "preuve": "La copie officielle complète du jugement étranger et sa traduction complète en arabe certifiée par un traducteur assermenté, pour montrer précisément, point par point, ce que le juge étranger a décidé."
+   },
+   {
+    "argument": "La partie adverse peut soutenir qu'elle n'a pas été légalement convoquée devant le tribunal étranger, ou qu'elle n'y a pas été correctement représentée, et que la reconnaissance doit donc être refusée. L'article 453 de la loi 58-25 exige que les parties au litige aient été légalement citées et correctement représentées.",
+    "article_numero": "453",
+    "loi_numero": "58-25",
+    "ordre": 2,
+    "preuve": "Les preuves de la convocation à l'étranger (actes de signification, accusés de réception, mentions du jugement sur la comparution des parties) et tout document qui montre que la partie adverse a participé à la procédure étrangère ou y a été régulièrement appelée."
+   },
+   {
+    "argument": "La partie adverse peut attaquer le dossier lui-même : demande déposée sans la copie officielle du jugement, sans le certificat de non-opposition, de non-appel ou de non-pourvoi, ou avec une traduction incomplète ou non certifiée par un traducteur assermenté. L'article 454 de la loi 58-25 fixe la liste des pièces à joindre à la demande.",
+    "article_numero": "454",
+    "loi_numero": "58-25",
+    "ordre": 3,
+    "preuve": "Les trois pièces de l'article 454 réunies avant le dépôt : copie officielle du jugement étranger, certificat de non-opposition, de non-appel ou de non-pourvoi, et traduction complète en arabe des documents, certifiée conforme par un traducteur assermenté."
+   }
+  ],
+  "domaine": "mre",
+  "numero": 47
+ },
+ {
+  "adversaire": "bailleur",
+  "arguments": [
+   {
+    "argument": "Le bailleur peut soutenir que ton préjudice est moindre que la valeur du fonds de commerce calculée sur tes déclarations fiscales, et chercher à réduire l'indemnité d'éviction. L'article 7 de la loi 49-16 lui permet expressément de prouver que le préjudice que tu as subi est plus léger que cette valeur.",
+    "article_numero": "7",
+    "loi_numero": "49-16",
+    "ordre": 1,
+    "preuve": "Tes déclarations fiscales des quatre derniers exercices, tes factures de rénovation et d'aménagement, et tout élément qui établit la valeur réelle du fonds : clientèle, emplacement, ancienneté de l'exploitation."
+   },
+   {
+    "argument": "Le bailleur peut soutenir que tu entres dans un des sept cas d'exonération de l'article 8 de la loi 49-16, par exemple un loyer d'au moins trois mois resté impayé 15 jours après la mise en demeure, une transformation du local ou un changement d'activité sans son accord, ou la fermeture du local depuis au moins deux ans. Dans ces cas, il ne doit aucune indemnité.",
+    "article_numero": "8",
+    "loi_numero": "49-16",
+    "ordre": 2,
+    "preuve": "Les preuves de paiement du loyer (reçus, virements), la mise en demeure reçue avec la preuve de sa date, tes écrits au bailleur, et les preuves d'exploitation continue du local : factures, déclarations, photos datées."
+   },
+   {
+    "argument": "Le bailleur peut soutenir que ta demande d'indemnité est tardive. Elle doit être présentée au cours de l'action en validation du congé, ou dans les six mois qui suivent la notification du jugement définitif d'éviction, selon l'article 27 de la loi 49-16.",
+    "article_numero": "27",
+    "loi_numero": "49-16",
+    "ordre": 3,
+    "preuve": "Le congé reçu avec la preuve de sa date de réception, le jugement d'éviction avec la preuve de sa date de notification, et la copie datée de ta demande d'indemnité."
+   }
+  ],
+  "domaine": "bail-commercial",
+  "numero": 16
+ },
+ {
+  "adversaire": "employeur de maison",
+  "arguments": [
+   {
+    "argument": "L'employeur peut soutenir que tes faits constituent une faute grave au sens de l'article 39 du Code du travail, la loi 65-99, et qu'un licenciement pour faute grave ne donne droit à aucune indemnité. La loi 19-12 ne définit ni la faute ni la faute grave : l'application de cette liste aux travailleurs domestiques, par analogie, n'est pas tranchée par les textes, mais l'employeur peut tenter de l'invoquer devant le juge.",
+    "article_numero": "39",
+    "loi_numero": "65-99",
+    "ordre": 1,
+    "preuve": "Ta contestation écrite des faits, avec leurs dates, les témoignages des personnes présentes, tes messages et tout écrit qui contredit la version de l'employeur, à garder dès la notification de la faute invoquée."
+   },
+   {
+    "argument": "L'employeur peut soutenir que tu n'as pas accompli un an continu de travail effectif chez lui. L'article 21 de la loi 19-12 ne donne droit à l'indemnité qu'en cas de licenciement après un an continu de travail effectif chez le même employeur : sans cette année, il dira que rien ne t'est dû.",
+    "article_numero": "21",
+    "loi_numero": "19-12",
+    "ordre": 2,
+    "preuve": "Les preuves de ton ancienneté et de la continuité du travail : contrat, preuves de salaire (virements, reçus signés), déclarations à la CNSS, messages datés et témoignages qui couvrent toute la période."
+   },
+   {
+    "argument": "L'employeur peut soutenir que ce n'est pas lui qui a rompu le contrat, mais que tu as abandonné ton poste ou démissionné. L'indemnité de l'article 21 de la loi 19-12 n'est due qu'en cas de licenciement : si la rupture vient de toi, il dira qu'aucune indemnité n'est due.",
+    "article_numero": "21",
+    "loi_numero": "19-12",
+    "ordre": 3,
+    "preuve": "La notification écrite du licenciement ou tout écrit de l'employeur qui met fin au contrat, tes messages qui montrent que tu t'es présentée au travail, et le procès-verbal de l'inspecteur du travail si tu l'as saisi."
+   }
+  ],
+  "domaine": "travail-domestique",
+  "numero": 80
+ },
+ {
+  "adversaire": "voisin",
+  "arguments": [
+   {
+    "argument": "Ton voisin peut soutenir que le bruit, les odeurs ou les vibrations dont tu te plains ne dépassent pas la mesure habituelle du voisinage. L'article 71 de la loi 39-08 interdit de demander la suppression des inconvénients habituels du voisinage, que l'on ne peut pas éviter.",
+    "article_numero": "71",
+    "loi_numero": "39-8",
+    "ordre": 1,
+    "preuve": "Un journal daté du trouble (dates, heures, durée, intensité), des enregistrements, les témoignages d'autres voisins et, si ta santé est atteinte, un certificat médical."
+   },
+   {
+    "argument": "Ton voisin peut soutenir que, compte tenu de la coutume du quartier, de la nature des immeubles et de l'affectation des biens, son usage est normal pour ce lieu, par exemple un atelier installé de longue date dans une zone d'activité. L'article 71 de la loi 39-08 fait apprécier le trouble selon ces critères.",
+    "article_numero": "71",
+    "loi_numero": "39-8",
+    "ordre": 2,
+    "preuve": "Les documents sur le caractère du quartier (affectation résidentielle, date d'installation de l'activité, règlement de copropriété ou de lotissement) et les preuves que l'activité a changé d'intensité ou d'horaires."
+   },
+   {
+    "argument": "Ton voisin peut soutenir que son activité est couverte par une autorisation de l'administration et qu'il est donc protégé. L'article 71 de la loi 39-08 dit au contraire que l'autorisation délivrée par les autorités compétentes ne fait pas obstacle à la demande de suppression du dommage, mais le voisin peut l'invoquer pour faire juger son trouble comme normal.",
+    "article_numero": "71",
+    "loi_numero": "39-8",
+    "ordre": 3,
+    "preuve": "Une copie de l'autorisation du voisin si tu peux l'obtenir, et les preuves que le trouble dépasse ce que l'autorisation couvre : horaires non respectés, intensité, extensions non autorisées."
+   }
+  ],
+  "domaine": "voisinage",
+  "numero": 3
+ },
+ {
+  "adversaire": "la partie adverse",
+  "arguments": [
+   {
+    "argument": "La partie adverse peut nier que l'écriture, la signature ou l'empreinte portée sur ton document soit la sienne. Le tribunal devra alors soit passer outre si la contestation est sans intérêt pour trancher, soit ordonner une vérification d'écriture, selon l'article 155 de la loi 58-25, ce qui allonge le procès.",
+    "article_numero": "155",
+    "loi_numero": "58-25",
+    "ordre": 1,
+    "preuve": "L'original du document contesté, et des documents de comparaison portant des signatures non contestées (documents officiels, actes, écrits déjà reconnus), réunis dès maintenant pour alimenter la vérification d'écriture."
+   },
+   {
+    "argument": "La partie adverse peut garder entre ses mains le document qui te servirait de preuve et refuser de le produire, ou invoquer un empêchement légal. L'article 122 de la loi 58-25 permet au tribunal d'ordonner la production dans un délai raisonnable, sous peine d'astreinte en cas de refus injustifié, mais c'est à toi de la demander par écrit.",
+    "article_numero": "122",
+    "loi_numero": "58-25",
+    "ordre": 2,
+    "preuve": "Ta demande écrite de production adressée au tribunal, et tout élément qui établit que le document existe et qu'il est détenu par la partie adverse ou par un tiers : correspondances, mentions dans d'autres pièces du dossier."
+   },
+   {
+    "argument": "La partie adverse peut agir contre toi en reconnaissance d'écriture, selon l'article 159 de la loi 58-25, pour faire juger qu'un écrit sous seing privé est de ta main. Si tu ne te présentes pas alors que tu as été légalement convoqué, ou si tu te présentes et te tais sans dénier l'écrit ni l'attribuer à un autre, le document sera considéré comme reconnu.",
+    "article_numero": "159",
+    "loi_numero": "58-25",
+    "ordre": 3,
+    "preuve": "Ta réponse à toute convocation en reconnaissance d'écriture : comparaître, et dénier par écrit, de façon expresse, tout écrit que tu ne reconnais pas, en gardant la preuve de ta réponse et de sa date."
+   }
+  ],
+  "domaine": "procedure-civile",
+  "numero": 21
+ },
+ {
+  "adversaire": "médecin ou clinique",
+  "arguments": [
+   {
+    "argument": "Le médecin ou la clinique peut soutenir que le dommage ne vient pas de la faute alléguée, mais de ton état de santé antérieur ou de l'évolution naturelle de la maladie. L'article 78 du DOC n'ouvre la réparation que lorsqu'il est établi que la faute est la cause directe de la survenance du dommage, et c'est à toi de l'établir.",
+    "article_numero": "78",
+    "loi_numero": "DOC",
+    "ordre": 1,
+    "preuve": "Ton dossier médical complet, la chronologie écrite des soins et des symptômes, les comptes rendus et les examens avant et après l'acte contesté, pour permettre à l'expert de trancher le lien de causalité."
+   },
+   {
+    "argument": "Le médecin peut soutenir qu'aucun acte fautif n'est établi contre lui : un mauvais résultat ne suffit pas. L'article 77 du DOC suppose un acte dont il est établi qu'il est la cause directe du dommage, et le médecin dira qu'il a agi selon les règles de sa profession et les données de la science.",
+    "article_numero": "77",
+    "loi_numero": "DOC",
+    "ordre": 2,
+    "preuve": "Le dossier médical, les ordonnances, les protocoles et recommandations applicables au moment des soins, et l'avis écrit d'un médecin conseil qui identifie précisément l'acte contesté."
+   },
+   {
+    "argument": "Le médecin ou la clinique peut soutenir que, même si un manquement était retenu, ton état déjà grave ne laissait qu'une possibilité limitée d'éviter le dommage. Il demandera que la réparation soit réduite en proportion de cette possibilité, ou que la responsabilité soit partagée : le débat portera encore sur la cause directe du dommage, au sens de l'article 78 du DOC.",
+    "article_numero": "78",
+    "loi_numero": "DOC",
+    "ordre": 3,
+    "preuve": "Les pièces sur ton état avant les soins (bilans, consultations, pronostic) et après, et tout élément qui montre ce qui aurait pu être évité si l'acte avait été fait correctement et à temps."
+   }
+  ],
+  "domaine": "responsabilite-medicale",
+  "numero": 6
+ },
+ {
+  "adversaire": "administration pénitentiaire",
+  "arguments": [
+   {
+    "argument": "L'administration peut soutenir que la procédure disciplinaire a été régulière : la faute reprochée t'a été notifiée, une enquête a été menée et tu as été entendu avant la sanction, comme l'exige l'article 193 de la loi 10-23. Si ces étapes figurent au dossier, elle dira que la sanction ne peut pas être annulée pour un défaut de procédure.",
+    "article_numero": "193",
+    "loi_numero": "10-23",
+    "ordre": 1,
+    "preuve": "La notification écrite de la faute, tes notes datées sur le déroulement réel de la procédure (qui t'a informé, quand, et si tu as pu te défendre et demander un témoin), et les noms des personnes présentes."
+   },
+   {
+    "argument": "L'administration peut soutenir que ta contestation est arrivée après le délai de 48 heures qui suit la notification de la décision de la commission de discipline. Et si elle ne répond pas à ta contestation dans les 10 jours, son silence vaut refus, selon l'article 201 de la loi 10-23.",
+    "article_numero": "201",
+    "loi_numero": "10-23",
+    "ordre": 2,
+    "preuve": "Ta contestation écrite et datée, déposée dans les 48 heures, avec toute preuve de sa date de dépôt (copie gardée, témoin du dépôt), et la décision écrite motivée qui t'a été notifiée, avec sa date."
+   },
+   {
+    "argument": "L'administration peut exécuter la sanction immédiatement, par exemple le placement en cellule disciplinaire, en soutenant que la contestation ne suspend pas l'exécution. L'article 201 de la loi 10-23 dit expressément que la contestation et ses délais n'arrêtent pas l'exécution de la sanction.",
+    "article_numero": "201",
+    "loi_numero": "10-23",
+    "ordre": 3,
+    "preuve": "Agir quand même dans les 48 heures malgré l'exécution : contestation écrite immédiate, dates conservées (notification, début d'exécution de la sanction), pour garder ouverts les autres recours, comme la plainte au procureur du Roi ou au juge d'application des peines."
+   }
+  ],
+  "domaine": "detention-apres-peine",
+  "numero": 36
+ }
+]

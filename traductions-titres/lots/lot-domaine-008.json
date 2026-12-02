@@ -1,0 +1,252 @@
+{
+  "751": {
+    "ar": "ما هو عقد التأمين؟ (تكوين العقد، الرضا، بوليصة التأمين، نشرة المعلومات)",
+    "dar": "شنو هو عقد التأمين؟ (كيفاش كيتكون، الرضا، بوليصة التأمين، ورقة المعلومات)",
+    "en": "What is an insurance contract? (formation, consent, policy, information notice)"
+  },
+  "752": {
+    "ar": "من يمكنه الاكتتاب في التأمين؟ الأهلية، التأمين لحساب الغير، الاشتراط لمصلحة الغير",
+    "dar": "شكون يقدر يدير تأمين؟ الأهلية، التأمين على حساب واحد آخر، الاشتراط لمصلحة الغير",
+    "en": "Who can take out insurance? Capacity, insurance for the account of another, stipulation for the benefit of a third party"
+  },
+  "753": {
+    "ar": "قسط التأمين: حسابه، أداؤه، عواقب عدم الأداء (التوقيف، الفسخ)",
+    "dar": "القسط ديال التأمين: كيفاش كيتحسب، الخلاص، شنو يوقع إلا ما تخلصش (التوقيف، الفسخ)",
+    "en": "The premium: calculation, payment, consequences of non-payment (suspension, termination)"
+  },
+  "754": {
+    "ar": "التصريح بالخطر عند الاكتتاب: الصدق، التصريح الكاذب المتعمد وغير المتعمد",
+    "dar": "التصريح بالخطر ملي كتدير التأمين: خاصك تقول الحقيقة، التصريح الكاذب بالعاني ولا بلا عاني",
+    "en": "Declaration of risk at subscription: sincerity, intentional and unintentional false declaration"
+  },
+  "755": {
+    "ar": "تفاقم الخطر أثناء سريان العقد: وجوب التصريح، العواقب",
+    "dar": "إلا كبر الخطر ونتا مازال في العقد: خاصك تصرح، وشنو غادي يوقع",
+    "en": "Aggravation of risk during the contract: duty to declare, consequences"
+  },
+  "756": {
+    "ar": "نقصان الخطر: الحق في تخفيض قسط التأمين",
+    "dar": "إلا نقص الخطر: عندك الحق ينقص ليك القسط",
+    "en": "Decrease in risk: right to a premium reduction"
+  },
+  "757": {
+    "ar": "الحادث المؤمن عليه: ماذا يجب فعله، أجل التصريح، الوثائق المطلوبة",
+    "dar": "الحادثة: شنو خاصك دير، شحال عندك ديال الوقت باش تصرح، والوراق اللي خاصك تجيب",
+    "en": "The claim event: what to do, declaration deadline, documents to provide"
+  },
+  "758": {
+    "ar": "التعويض: كيف يحسب المؤمن المبلغ ويدفعه، الخبرة، أجل الأداء",
+    "dar": "التعويض: كيفاش كتحسب شركة التأمين وكتخلص، الخبرة، وشحال ديال الوقت للخلاص",
+    "en": "Compensation: how the insurer calculates and pays, expert assessment, payment deadline"
+  },
+  "759": {
+    "ar": "استثناءات الضمان: ما يمكن للمؤمن استثناؤه، الشروط التعسفية",
+    "dar": "الحوايج اللي ما كيغطيهاش التأمين: شنو تقدر تستثني شركة التأمين، والشروط التعسفية",
+    "en": "Exclusions from cover: what the insurer may exclude, unfair terms"
+  },
+  "760": {
+    "ar": "التقادم بسنتين (المادة 36 من القانون 17-99): سنتان، نقطة الانطلاق، الانقطاع",
+    "dar": "التقادم ديال عامين (المادة 36 من القانون 17-99): عامين، منين كيبدا الحساب، وكيفاش كيتقطع",
+    "en": "The two-year limitation period (Article 36 of Law 17-99): 2 years, starting point, interruption"
+  },
+  "761": {
+    "ar": "فسخ العقد: من طرف المؤمن له، من طرف المؤمن، بعد وقوع الحادث، عند حلول الأجل السنوي",
+    "dar": "فسخ العقد: من عند المؤمن له، من عند شركة التأمين، من بعد الحادثة، ولا ملي كتوصل السنة",
+    "en": "Termination of the contract: by the insured, by the insurer, after a claim, at the annual expiry date"
+  },
+  "762": {
+    "ar": "التجديد والتجديد الضمني: الإشعار المسبق، الزيادة في القسط",
+    "dar": "التجديد والتجديد اللي كيوقع بوحدو: الإشعار قبل، والزيادة في القسط",
+    "en": "Renewal and tacit renewal: notice period, premium increase"
+  },
+  "763": {
+    "ar": "بطلان عقد التأمين: الأسباب، الآثار",
+    "dar": "بطلان عقد التأمين: علاش كيكون باطل، وشنو كيترتب عليه",
+    "en": "Nullity of the insurance contract: causes, effects"
+  },
+  "764": {
+    "ar": "هل يمكن التنازل عن عقد التأمين؟ انتقال العقد، وفاة المؤمن له",
+    "dar": "واش عقد التأمين يقدر يتنازل عليه لشخص آخر؟ الانتقال، وموت المؤمن له",
+    "en": "Can an insurance contract be assigned? Transfer, death of the insured"
+  },
+  "765": {
+    "ar": "التأمين والإثبات: البوليصة، وصل الأداء، القرائن، عبء الإثبات",
+    "dar": "التأمين والإثبات: البوليصة، التوصيل ديال الخلاص، القرائن، وشكون خاصو يثبت",
+    "en": "Insurance and proof: policy, receipt, presumptions, burden of proof"
+  },
+  "766": {
+    "ar": "هل تأمين السيارات إجباري؟ (المبدأ، العربات المعنية، العقوبة)",
+    "dar": "واش تأمين السيارات إجباري؟ (المبدأ، شنو هي العربات اللي معنية، والعقوبة)",
+    "en": "Is motor insurance compulsory? (principle, vehicles concerned, penalty)"
+  },
+  "767": {
+    "ar": "ماذا يغطي تأمين المسؤولية المدنية الإجباري للسيارات، ومن هو المستثنى؟ (النطاق التعاقدي، الاستثناءات، مبلغ التحمل)",
+    "dar": "شنو كيغطي تأمين المسؤولية المدنية الإجباري ديال السيارات، وشكون ما كيغطيهش؟ (شنو داخل في العقد، الاستثناءات، والفرانشيز)",
+    "en": "What does compulsory motor third-party liability cover, and who is excluded? (contractual scope, exclusions, deductible)"
+  },
+  "768": {
+    "ar": "محضر المعاينة الودية: كيف يملأ، ما قيمته، ماذا تفعل إذا رفض الطرف الآخر التوقيع؟",
+    "dar": "الكونستا الودية: كيفاش كتعمر، شنو القيمة ديالها، وشنو دير إلا رفض الآخر يوقع؟",
+    "en": "The amicable accident report: how to fill it in, what is it worth, what to do if the other party refuses to sign?"
+  },
+  "769": {
+    "ar": "البونيس ماليس (معامل التخفيض والزيادة): كيف يعمل، من يحدده، المنازعة فيه",
+    "dar": "البونيس ماليس (معامل التخفيض والزيادة): كيفاش كيخدم، شكون كيحددو، وكيفاش تعترض عليه",
+    "en": "Bonus-malus (reduction-increase coefficient): how it works, who sets it, challenging it"
+  },
+  "770": {
+    "ar": "تعرضت لحادثة سير: التصريح للمؤمن، الآجال، الوثائق (المسطرة التعاقدية)",
+    "dar": "درت حادثة: التصريح لشركة التأمين، الآجال، والوراق (المسطرة اللي في العقد)",
+    "en": "I had an accident: declaration to the insurer, deadlines, documents (contractual procedure)"
+  },
+  "771": {
+    "ar": "هل يمكن للمؤمن أن يرفض تعويضي؟ (الخطأ، الكحول، عدم التوفر على رخصة السياقة، عدم أداء القسط: رجوع المؤمن)",
+    "dar": "واش شركة التأمين تقدر ترفض تعوضني؟ (الغلط، الشراب، ما عندكش بيرمي، ما خلصتيش القسط: الرجوع ديال شركة التأمين)",
+    "en": "Can the insurer refuse to compensate me? (fault, alcohol, lack of driving licence, non-payment of premium: insurer's recourse)"
+  },
+  "772": {
+    "ar": "صندوق ضمان حوادث السير: من يمكنه اللجوء إليه، وفي أي حالات (الشروط، المسطرة، الآجال)",
+    "dar": "صندوق ضمان حوادث السير: شكون يقدر يمشي ليه، وفوقاش (الشروط، المسطرة، والآجال)",
+    "en": "The Road Accident Guarantee Fund: who can claim from it, in which cases (conditions, procedure, deadlines)"
+  },
+  "773": {
+    "ar": "المسؤولية المدنية العامة: ماذا يغطي تأمين المسؤولية المدنية للحياة الخاصة والعائلية؟",
+    "dar": "المسؤولية المدنية العامة: شنو كيغطي تأمين المسؤولية المدنية ديال الحياة الخاصة والعائلية؟",
+    "en": "General civil liability: what does private life and family liability insurance cover?"
+  },
+  "774": {
+    "ar": "المسؤولية المدنية المهنية: من يجب عليه التأمين، وماذا تغطي؟ (الأطباء، المحامون، الخبراء المحاسبون: التأمينات الإجبارية حسب المهنة)",
+    "dar": "المسؤولية المدنية المهنية: شكون خاصو يدير التأمين، وشنو كتغطي؟ (الأطباء، المحامون، الخبراء المحاسبون: التأمينات الإجبارية على حساب المهنة)",
+    "en": "Professional liability: who must take out insurance, what does it cover? (doctors, lawyers, chartered accountants: compulsory insurance by profession)"
+  },
+  "775": {
+    "ar": "تأمين الدراجات ذات العجلتين والدراجات الرباعية والعربات الخاصة: الخصوصيات",
+    "dar": "تأمين الماطر والكواد والعربات الخاصة: شنو خاص فيهم",
+    "en": "Insurance for two-wheelers, quads and special vehicles: specific features"
+  },
+  "776": {
+    "ar": "تأمين السكن (متعدد الأخطار): ماذا يغطي، وهل هو إجباري على المكتري والمالك المشترك؟",
+    "dar": "تأمين السكن (متعدد الأخطار): شنو كيغطي، وواش إجباري على الكاري والمالك المشترك؟",
+    "en": "Home insurance (multi-risk): what does it cover, is it compulsory for tenants and co-owners?"
+  },
+  "777": {
+    "ar": "الحريق، أضرار المياه، السرقة، الكارثة الطبيعية: الضمانات، الاستثناءات، الخبرة",
+    "dar": "الحريق، أضرار الماء، السرقة، الكارثة الطبيعية: الضمانات، الاستثناءات، والخبرة",
+    "en": "Fire, water damage, theft, natural disaster: covers, exclusions, expert assessment"
+  },
+  "778": {
+    "ar": "سكني في ملكية مشتركة: من يؤمن ماذا؟ (وكيل الاتحاد، المالك المشترك، تأمين العمارة)",
+    "dar": "السكن ديالي في الملكية المشتركة: شكون كيأمن شنو؟ (السانديك، المالك المشترك، تأمين العمارة)",
+    "en": "My home is in co-ownership: who insures what? (managing agent, co-owner, building insurance)"
+  },
+  "779": {
+    "ar": "تأمين الممتلكات المهنية والمخزون: جميع الأخطار، السرقة، كسر الآلات",
+    "dar": "تأمين الممتلكات المهنية والسلعة: جميع الأخطار، السرقة، وتكسير الماكينات",
+    "en": "Insurance of professional property and stock: all risks, theft, machinery breakdown"
+  },
+  "780": {
+    "ar": "خسارة الاستغلال: كيف يتم التعويض عنها، مبلغ التحمل وأجل الانتظار",
+    "dar": "خسارة الاستغلال: كيفاش كيتم التعويض عليها، الفرانشيز ومدة الانتظار",
+    "en": "Business interruption: how it is compensated, deductible and waiting period"
+  },
+  "781": {
+    "ar": "التأمين على الحياة: كيف يعمل، رأس مال الوفاة، الادخار، الاسترداد؟",
+    "dar": "التأمين على الحياة: كيفاش كيخدم، رأس المال ديال الموت، الادخار، والاسترجاع؟",
+    "en": "Life insurance: how it works, death benefit, savings, surrender?"
+  },
+  "782": {
+    "ar": "المستفيد من التأمين على الحياة: التعيين، الإلغاء، القبول، والعلاقة بالتركة",
+    "dar": "المستفيد من التأمين على الحياة: كيفاش كيتعين، كيفاش كيتلغى، القبول، والعلاقة مع التركة",
+    "en": "The life insurance beneficiary: designation, revocation, acceptance, and the link with the estate"
+  },
+  "783": {
+    "ar": "هل يمكن الحجز على التأمين على الحياة؟ مصير رأس المال عند الوفاة (خارج التركة؟)",
+    "dar": "واش يقدر يتحجز التأمين على الحياة؟ شنو كيوقع لرأس المال ملي كيموت المؤمن له (خارج التركة؟)",
+    "en": "Can life insurance be seized? Fate of the capital on death (outside the estate?)"
+  },
+  "784": {
+    "ar": "تأمين الرسملة وادخار التقاعد: المبادئ، الجباية",
+    "dar": "تأمين الرسملة وادخار التقاعد: المبادئ، والضرائب",
+    "en": "Capitalisation insurance and retirement savings: principles, taxation"
+  },
+  "785": {
+    "ar": "تأمين المقاولات: جميع أخطار الورش، المسؤولية المدنية للاستغلال، المسؤولية المدنية عن المنتجات",
+    "dar": "تأمين الشركات: جميع أخطار الورش، المسؤولية المدنية ديال الاستغلال، والمسؤولية المدنية على المنتجات",
+    "en": "Business insurance: contractor all risks, operational liability, product liability"
+  },
+  "786": {
+    "ar": "تأمين القرض والكفالة: ضمان الديون، تأمين القرض عند التصدير",
+    "dar": "تأمين القرض والكفالة: ضمان الديون، وتأمين القرض في التصدير",
+    "en": "Credit insurance and surety: guarantee of receivables, export credit insurance"
+  },
+  "787": {
+    "ar": "وسطاء التأمين: الوكلاء العامون، السماسرة: النظام، الاعتماد، الالتزامات (القانون 17-99)",
+    "dar": "وسطاء التأمين: الوكلاء العامون، السماسرة: الوضعية، الاعتماد، والالتزامات (القانون 17-99)",
+    "en": "Insurance intermediaries: general agents, brokers: status, authorisation, obligations (Law 17-99)"
+  },
+  "788": {
+    "ar": "هيئة مراقبة التأمينات والاحتياط الاجتماعي (ACAPS): ما هي، ماذا تراقب، العقوبات ضد المؤمنين والوسطاء",
+    "dar": "هيئة مراقبة التأمينات والاحتياط الاجتماعي (ACAPS): شنو هي، شنو كتراقب، والعقوبات ضد شركات التأمين والوسطاء",
+    "en": "ACAPS: what it is, what it supervises, sanctions against insurers and intermediaries"
+  },
+  "789": {
+    "ar": "تأمين السفر والإرجاع إلى الوطن: ماذا يغطي، الاستثناءات الشائعة",
+    "dar": "تأمين السفر والرجوع للبلاد: شنو كيغطي، والاستثناءات اللي كتكون بزاف",
+    "en": "Travel insurance and repatriation: what it covers, common exclusions"
+  },
+  "790": {
+    "ar": "تأمين مهنيي النقل والأخطار الخاصة (البضائع المنقولة، المسؤولية المدنية للناقل)",
+    "dar": "تأمين مهنيي النقل والأخطار الخاصة (السلعة اللي كتنقل، المسؤولية المدنية ديال الناقل)",
+    "en": "Insurance for transport professionals and special risks (goods in transit, carrier liability)"
+  },
+  "791": {
+    "ar": "مؤمني يرفض الأداء أو يدفع مبلغا قليلا: ماذا أفعل؟ (الشكاية، الخبرة الحضورية، الإنذار)",
+    "dar": "شركة التأمين رفضات تخلص ولا خلصات قليل: شنو ندير؟ (الشكاية، الخبرة الحضورية، والإنذار)",
+    "en": "My insurer refuses to pay or pays too little: what to do? (complaint, adversarial expert assessment, formal notice)"
+  },
+  "792": {
+    "ar": "الوساطة في التأمين: هل توجد، كيف يتم اللجوء إلى الوسيط، الآجال، مدى الرأي",
+    "dar": "الوساطة في التأمين: واش كاينة، كيفاش تمشي عند الوسيط، الآجال، وشنو القيمة ديال الرأي ديالو",
+    "en": "Insurance mediation: does it exist, how to refer a case to the mediator, deadlines, scope of the opinion"
+  },
+  "793": {
+    "ar": "اللجوء إلى هيئة مراقبة التأمينات والاحتياط الاجتماعي (ACAPS): مسطرة الشكاية، الآجال، النتائج الممكنة",
+    "dar": "اللجوء لهيئة مراقبة التأمينات والاحتياط الاجتماعي (ACAPS): مسطرة الشكاية، الآجال، وشنو يقدر يوقع من بعد",
+    "en": "Referring a case to ACAPS: complaint procedure, deadlines, possible outcomes"
+  },
+  "794": {
+    "ar": "اللجوء إلى القضاء ضد المؤمن: أي محكمة، ما هي الآجال (التقادم بسنتين، المادة 36)، التكلفة",
+    "dar": "تمشي للمحكمة ضد شركة التأمين: أي محكمة، شنو هي الآجال (التقادم ديال عامين، المادة 36)، وشحال كتكلف",
+    "en": "Taking your insurer to court: which court, what deadlines (two-year limitation period, Article 36), cost"
+  },
+  "795": {
+    "ar": "التأمين وحماية المستهلك: الشروط التعسفية (القانون 31-08)، واجب الإعلام والنصح لدى المؤمن",
+    "dar": "التأمين وحماية المستهلك: الشروط التعسفية (القانون 31-08)، وواجب الإعلام والنصيحة عند شركة التأمين",
+    "en": "Insurance and consumer protection: unfair terms (Law 31-08), insurer's duty to inform and advise"
+  },
+  "796": {
+    "ar": "هل يوجد واجب النصح لدى المؤمن في القانون المغربي؟",
+    "dar": "واش كاين واجب النصيحة عند شركة التأمين في القانون المغربي؟",
+    "en": "Does the insurer's duty to advise exist under Moroccan law?"
+  },
+  "797": {
+    "ar": "هل يمكن للمؤمن الرجوع على المؤمن له بعد تعويض الضحية؟",
+    "dar": "واش شركة التأمين تقدر ترجع على المؤمن له من بعد ما عوضات الضحية؟",
+    "en": "Can the insurer claim against its own insured after compensating the victim?"
+  },
+  "798": {
+    "ar": "هل شرط الاستثناء بسبب الكحول أو عدم التوفر على رخصة السياقة يحتج به في مواجهة الضحية؟",
+    "dar": "واش شرط الاستثناء بسبب الشراب ولا ما عندكش بيرمي يقدر يتحتج به ضد الضحية؟",
+    "en": "Can an exclusion clause for alcohol or lack of driving licence be invoked against the victim?"
+  },
+  "799": {
+    "ar": "هل يمكن أن يستعمل التأمين على الحياة للالتفاف على قواعد الإرث؟",
+    "dar": "واش التأمين على الحياة يقدر يستعمل باش يلتف على قواعد الإرث؟",
+    "en": "Can life insurance be used to circumvent inheritance rules?"
+  },
+  "800": {
+    "ar": "هل وساطة هيئة مراقبة التأمينات والاحتياط الاجتماعي (ACAPS) فعالة في الممارسة؟",
+    "dar": "واش الوساطة ديال هيئة مراقبة التأمينات والاحتياط الاجتماعي (ACAPS) فعالة في الواقع؟",
+    "en": "Is ACAPS mediation effective in practice?"
+  }
+}

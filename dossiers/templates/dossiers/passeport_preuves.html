@@ -1,0 +1,44 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Passeport de preuves | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Passeport de preuves</p><h1>Tes faits et tes pièces, en ordre</h1><p>Crée une chronologie factuelle, puis rattache tes pièces depuis ton coffre ou ton dossier. Mizane classe l'état documentaire, sans décider la valeur probante finale.</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+<section class="content-card">
+{% if user.is_authenticated and citoyen %}
+<h2>Créer un passeport</h2>
+<form method="post">
+{% csrf_token %}
+<input type="hidden" name="action" value="creer">
+<label>Titre <input name="titre" value="Mon passeport de preuves"></label>
+<label>Type de situation <input name="type_situation" value="situation"></label>
+<label>Domaine <select name="domaine_id"><option value="">Sans domaine</option>{% for domaine in domaines %}<option value="{{ domaine.pk }}">{{ domaine.nom }}</option>{% endfor %}</select></label>
+<button type="submit">Créer</button>
+</form>
+{% if passeport %}
+<h2>{{ passeport.titre }}</h2>
+<p>Statut : {{ passeport.get_statut_display }}</p>
+<h3>Ajouter un fait</h3>
+<form method="post">
+{% csrf_token %}
+<input type="hidden" name="action" value="fait">
+<input type="hidden" name="passeport_id" value="{{ passeport.pk }}">
+<label>Date <input type="date" name="date_fait" required></label>
+<label>Fait <input name="intitule" required></label>
+<label>Description <textarea name="description" rows="3"></textarea></label>
+<button type="submit">Ajouter le fait</button>
+</form>
+<h3>Chronologie</h3>
+<ul>{% for fait in chronologie %}<li>{{ fait.date_fait }} : {{ fait.intitule }}{% if fait.pieces %}<br>Pieces : {% for piece in fait.pieces %}{{ piece.nom_fichier }} ({{ piece.statut_documentaire }}){% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="rattacher"><input type="hidden" name="passeport_id" value="{{ passeport.pk }}"><input type="hidden" name="fait_id" value="{{ fait.fait_id }}"><label>Piece du coffre <select name="piece_id">{% for piece in pieces_coffre %}<option value="{{ piece.pk }}">{{ piece.nom_fichier }}</option>{% endfor %}</select></label><label>Categorie <select name="code_categorie"><option value="contrat_bail">Contrat de bail</option><option value="recus_loyer">Recus de loyer</option><option value="conge_bailleur">Conge du bailleur</option><option value="messages_bailleur">Messages du bailleur</option><option value="photos_logement">Photos du logement</option></select></label><button type="submit">Rattacher la piece</button></form></li>{% empty %}<li>Aucun fait pour le moment.</li>{% endfor %}</ul>
+<h3>Cartographie des pièces</h3>
+<ul>{% for cat in cartographie.categories %}<li>{{ cat.libelle }} : {{ cat.statut }}{% if cat.pieces %} ({{ cat.pieces|join:", " }}){% endif %}</li>{% empty %}<li>Aucune categorie pour le moment.</li>{% endfor %}</ul>
+<h3>Dossier</h3>
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="dossier"><input type="hidden" name="passeport_id" value="{{ passeport.pk }}"><button type="submit">Preparer le dossier</button></form>
+{% if passeport.dossier_f8 %}<p>Dossier prepare : {{ passeport.dossier_f8.titre }}</p><p>{{ passeport.dossier_f8.faits_resumes }}</p>{% endif %}
+{% endif %}
+{% elif user.is_authenticated %}
+<p>Cette page est réservée aux comptes citoyens.</p>
+{% else %}
+<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'dossiers:page_passeport_preuves' %}">Connecte-toi pour créer ton passeport de preuves</a></p>
+{% endif %}
+</section>
+{% endblock %}

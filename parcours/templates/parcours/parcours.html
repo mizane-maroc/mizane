@@ -1,0 +1,86 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Parcours : {{ question.intitule|truncatechars:60 }} | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero">
+<p class="section-kicker">Parcours guidé</p>
+<h1>{{ question.intitule }}</h1>
+<p>Domaine : {{ question.domaine.nom }}. Question {{ question.domaine.slug }} Q{{ question.numero }}.</p>
+<div class="meta-row"><span class="meta-badge">{{ question.domaine.nom }}</span><span class="meta-badge">Q{{ question.numero }}</span><span class="meta-badge">8 points</span></div>
+</section>
+
+{% if parcours %}
+<div class="progress-card">
+<p>Progression : {{ parcours.nombre_coches }} sur {{ parcours.total_a_cocher }} éléments cochés.{% if parcours.termine %} Parcours terminé : toutes les étapes et toutes les pièces sont cochées.{% endif %}</p>
+{% if est_favori %}<p>Cette question est dans tes favoris.</p>{% endif %}
+<form method="post" action="{% url 'parcours:basculer_favori' question_id=question.id %}">
+{% csrf_token %}
+<input type="hidden" name="suivant" value="{% url 'parcours:detail_parcours' question_id=question.id %}">
+<button type="submit">{% if est_favori %}Retirer des favoris{% else %}Ajouter aux favoris{% endif %}</button>
+</form>
+</div>
+{% else %}
+<div class="progress-card"><p><a href="{% url 'comptes:page_connexion' %}">Connecte-toi</a> pour cocher les étapes et les pièces, et pour reprendre ton parcours plus tard.</p></div>
+{% endif %}
+
+<section class="content-card">
+<h2>1. Faits</h2>
+{% if contenu.faits %}<p>{{ contenu.faits }}</p>{% else %}<p>Aucun texte sur les faits dans la réponse vérifiée.</p>{% endif %}
+</section>
+
+<section class="content-card">
+<h2>2. Délais</h2>
+{% if contenu.delais %}<p>{{ contenu.delais }}</p>{% else %}<p>Aucun texte sur les délais dans la réponse vérifiée.</p>{% endif %}
+</section>
+
+{% if parcours %}
+<form method="post" action="{% url 'parcours:cocher_parcours' parcours_id=parcours.id %}">
+{% csrf_token %}
+{% endif %}
+
+<section class="content-card">
+<h2>3. Étapes à suivre</h2>
+{% if contenu.etapes %}
+<ul class="checklist">
+{% for etape in contenu.etapes %}
+<li><label><input type="checkbox" name="etapes" value="{{ forloop.counter0 }}"{% if parcours %}{% if forloop.counter0 in parcours.etapes_cochees %} checked{% endif %}{% else %} disabled{% endif %}> {{ etape }}</label></li>
+{% endfor %}
+</ul>
+{% else %}<p>Aucune étape listée dans la réponse vérifiée.</p>{% endif %}
+</section>
+
+<section class="content-card">
+<h2>4. Documents à préparer</h2>
+{% if contenu.pieces %}
+<ul class="checklist">
+{% for piece in contenu.pieces %}
+<li><label><input type="checkbox" name="pieces" value="{{ forloop.counter0 }}"{% if parcours %}{% if forloop.counter0 in parcours.pieces_cochees %} checked{% endif %}{% else %} disabled{% endif %}> {{ piece }}</label></li>
+{% endfor %}
+</ul>
+{% else %}<p>Aucune pièce listée dans la réponse vérifiée.</p>{% endif %}
+</section>
+
+{% if parcours %}
+<p><button type="submit">Enregistrer mes cases cochées</button></p>
+</form>
+{% endif %}
+
+<section class="answer-card">
+<h2>5. Réponse complète en 8 points</h2>
+<div class="point-grid">
+{% for point in contenu.reponse.points %}
+<article class="point-card"><h3><span class="point-num">{{ point.numero }}</span> Point {{ point.numero }}</h3><p>{{ point.texte }}</p></article>
+{% endfor %}
+</div>
+{% if contenu.reponse.sources %}
+<h3>Sources</h3>
+<ul class="source-list">
+{% for source in contenu.reponse.sources %}
+<li>Loi {{ source.loi_numero }}, art. {{ source.article_numero }}{% if source.bo_numero %} (BO n° {{ source.bo_numero }}){% endif %}</li>
+{% endfor %}
+</ul>
+{% endif %}
+</section>
+{% include "parcours/onglet_miroir.html" %}
+
+<p><a class="hbtn hbtn-ghost" href="{% url 'parcours:detail_verificateur' question_id=question.id %}">Vérifier un document sur ce sujet (F10)</a></p>
+{% endblock %}

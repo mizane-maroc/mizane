@@ -1,0 +1,25 @@
+{% extends "parcours/base.html" %}
+{% block titre %}{{ domaine.nom }} | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero">
+<p class="section-kicker">Parcours guidé</p>
+<h1>{{ domaine.nom }}</h1>
+<p>Choisis la question qui décrit ta situation : le parcours reprend ses étapes et ses pièces, lues dans le corpus vérifié.</p>
+<div class="meta-row"><span class="meta-badge">{{ page.paginator.count }} questions</span><span class="meta-badge">Réponse en 8 points</span><span class="meta-badge">Sources BO</span></div>
+</section>
+<div class="question-cards">
+{% for question in page.object_list %}
+<article class="question-card"><a href="{% url 'parcours:detail_parcours' question_id=question.id %}">{{ question.intitule }}</a><a class="verify-link" href="{% url 'parcours:detail_verificateur' question_id=question.id %}">vérifier un document</a></article>
+{% empty %}
+<p class="content-card">Aucune question dans ce domaine pour le moment.</p>
+{% endfor %}
+</div>
+{% if page.has_previous or page.has_next %}
+<nav class="pagination" aria-label="Pagination">
+{% if page.has_previous %}<a href="?page={{ page.previous_page_number }}">Page précédente</a>{% endif %}
+<span>Page {{ page.number }} sur {{ page.paginator.num_pages }}</span>
+{% if page.has_next %}<a href="?page={{ page.next_page_number }}">Page suivante</a>{% endif %}
+</nav>
+{% endif %}
+<p><a href="{% url 'parcours:accueil' %}">Retour aux situations</a></p>
+{% endblock %}

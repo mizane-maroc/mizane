@@ -1,0 +1,532 @@
+{
+ "10109": {
+  "ar": "هل يوجد «قانون للجوار» في المغرب؟",
+  "dar": "واش كاين شي «قانون ديال الجوار» في المغرب؟",
+  "en": "Is there a \"neighbourhood code\" in Morocco?"
+ },
+ "10110": {
+  "ar": "جاري يستعمل ملكه بطريقة تضرني: ماذا يقول القانون؟",
+  "dar": "جاري كيستعمل الملك ديالو بطريقة كتضرني: شنو كيقول القانون؟",
+  "en": "My neighbor uses his property in a way that harms me: what does the law say?"
+ },
+ "10111": {
+  "ar": "ما هي «مضار الجوار غير المألوفة»؟",
+  "dar": "شنو هي «مضار الجوار اللي كتفوت الحد المعتاد»؟",
+  "en": "What is an \"abnormal neighbor disturbance\"?"
+ },
+ "10112": {
+  "ar": "من يمكنه التحرك ضد مضار الجوار: المالك أم المكتري أم الشاغل؟",
+  "dar": "شكون يقدر يتحرك ضد مضار الجوار: المالك ولا المكتري ولا اللي ساكن؟",
+  "en": "Who can act against a neighbor disturbance: owner, tenant or occupant?"
+ },
+ "10113": {
+  "ar": "من هو «جاري» في نظر القانون: هل هو فقط من يوجد بجانبي؟",
+  "dar": "شكون هو «جاري» عند القانون: واش غير اللي حدايا؟",
+  "en": "Who is my \"neighbor\" under the law: only the one next door?"
+ },
+ "10114": {
+  "ar": "جاري لديه رخصة أو ترخيص: هل أنا محاصر؟",
+  "dar": "جاري عندو رخصة ولا ترخيص: واش أنا محبوس؟",
+  "en": "My neighbor has a permit or authorization: am I blocked?"
+ },
+ "10115": {
+  "ar": "لقد وصلت حديثا: هل يمكنني الشكوى من إزعاج كان موجودا قبلي؟",
+  "dar": "يالاه جيت: واش نقدر نشتكي من إزعاج كان قبل مني؟",
+  "en": "I have just arrived: can I complain about a nuisance that existed before me?"
+ },
+ "10116": {
+  "ar": "ما الذي يمكن أن يأمر به القاضي ضد مضار الجوار؟",
+  "dar": "شنو يقدر القاضي يأمر به ضد مضار الجوار؟",
+  "en": "What can the judge order against a neighbor disturbance?"
+ },
+ "10117": {
+  "ar": "هل يجب إثبات خطأ الجار للحصول على التعويض؟",
+  "dar": "واش خاصني نثبت خطأ الجار باش ناخد التعويض؟",
+  "en": "Must the neighbor's fault be proved to obtain compensation?"
+ },
+ "10118": {
+  "ar": "جاري يسبب لي ضررا، لكن مكتريه هو من يحدث الإزعاج: ضد من أتحرك؟",
+  "dar": "جاري كيسبب ليا الضرر، ولكن المكتري ديالو هو اللي كيدير الإزعاج: ضد شكون نتحرك؟",
+  "en": "My neighbor causes me harm, but it is his tenant who creates the disturbance: against whom should I act?"
+ },
+ "10119": {
+  "ar": "جاري سبب لي ضررا عمدا: ماذا تقول المادة 77 من قانون الالتزامات والعقود؟",
+  "dar": "جاري سبب ليا ضرر بالعاني: شنو كتقول المادة 77 من قانون الالتزامات والعقود؟",
+  "en": "My neighbor deliberately caused me harm: what does Article 77 of the Code of Obligations and Contracts say?"
+ },
+ "10120": {
+  "ar": "جاري سبب لي ضررا بالإهمال: ماذا تقول المادة 78 من قانون الالتزامات والعقود؟",
+  "dar": "جاري سبب ليا ضرر بالإهمال: شنو كتقول المادة 78 من قانون الالتزامات والعقود؟",
+  "en": "My neighbor caused me harm through negligence: what does Article 78 of the Code of Obligations and Contracts say?"
+ },
+ "10121": {
+  "ar": "الضرر جاء من ابن الجار أو مستخدمه أو عامله: من المسؤول؟",
+  "dar": "الضرر جا من ولد الجار ولا المستخدم ديالو ولا العامل ديالو: شكون المسؤول؟",
+  "en": "The harm comes from the neighbor's child, employee or worker: who is liable?"
+ },
+ "10122": {
+  "ar": "حيوان الجار سبب لي ضررا: من المسؤول؟",
+  "dar": "الحيوان ديال الجار سبب ليا ضرر: شكون المسؤول؟",
+  "en": "The neighbor's animal caused me harm: who is liable?"
+ },
+ "10123": {
+  "ar": "شيء عند الجار سبب لي ضررا: هل يجب إثبات خطئه؟",
+  "dar": "شي حاجة عند الجار سببات ليا ضرر: واش خاصني نثبت الخطأ ديالو؟",
+  "en": "An object of the neighbor's caused me harm: must his fault be proved?"
+ },
+ "10124": {
+  "ar": "بناية الجار انهارت على ملكي: من يدفع؟",
+  "dar": "البناية ديال الجار طاحت على الملك ديالي: شكون غادي يخلص؟",
+  "en": "The neighbor's building collapsed onto my property: who pays?"
+ },
+ "10125": {
+  "ar": "بناية الجار مهددة بالانهيار: هل يمكنني المطالبة بتدابير قبل الحادث؟",
+  "dar": "البناية ديال الجار مهددة تطيح: واش نقدر نطالب بتدابير قبل ما يوقع الحادث؟",
+  "en": "The neighbor's building threatens to collapse: can I demand measures before the accident?"
+ },
+ "10126": {
+  "ar": "في أي أجل يجب أن أتحرك لطلب التعويض؟",
+  "dar": "في أي أجل خاصني نتحرك باش نطلب التعويض؟",
+  "en": "Within what time limit must I act to claim compensation?"
+ },
+ "10127": {
+  "ar": "كيف أثبت الخطأ والضرر والعلاقة المباشرة؟",
+  "dar": "كيفاش نثبت الخطأ والضرر والعلاقة المباشرة؟",
+  "en": "How do I prove fault, harm and the direct link?"
+ },
+ "10128": {
+  "ar": "هل يمكن توقيع شرط يلغي مسؤولية الجار؟",
+  "dar": "واش يمكن نتافقو على شرط كيلغي مسؤولية الجار؟",
+  "en": "Can a clause removing the neighbor's liability be signed?"
+ },
+ "10129": {
+  "ar": "جاري يحدث الضجيج ليلا ونهارا: ماذا يقول القانون؟",
+  "dar": "جاري كيدير الصداع ليل ونهار: شنو كيقول القانون؟",
+  "en": "My neighbor makes noise day and night: what does the law say?"
+ },
+ "10130": {
+  "ar": "ما هو الضجيج الليلي، ومن أي ساعة يبدأ؟",
+  "dar": "شنو هو الصداع ديال الليل، ومن أي ساعة كيبدا؟",
+  "en": "What is night-time noise disturbance, and from what time?"
+ },
+ "10131": {
+  "ar": "الضجيج يأتي من محل تجاري أو مقهى أو ورشة مجاورة: هل الأمر مختلف؟",
+  "dar": "الصداع جاي من حانوت ولا قهوة ولا ورشة حدايا: واش هاد الشي مختلف؟",
+  "en": "The noise comes from a neighboring shop, café or workshop: is it different?"
+ },
+ "10132": {
+  "ar": "روائح الجار تزعجني: السماد والمطبخ والقمامة والورشة؟",
+  "dar": "الروائح ديال الجار كتقلقني: الغبار والمطبخ والزبل والورشة؟",
+  "en": "The neighbor's smells bother me: manure, cooking, rubbish, workshop?"
+ },
+ "10133": {
+  "ar": "دخان الجار (الشواء والمدخنة والحرق) يدخل إلى منزلي: ماذا أفعل؟",
+  "dar": "الدخان ديال الجار (الشواء والمدخنة والحرق) كيدخل لداري: شنو ندير؟",
+  "en": "The neighbor's smoke (barbecue, chimney, burning) enters my home: what should I do?"
+ },
+ "10134": {
+  "ar": "جاري يحرق نفاياته في الهواء الطلق: ما هي العقوبة؟",
+  "dar": "جاري كيحرق الزبل ديالو في الخلاء: شنو هي العقوبة؟",
+  "en": "My neighbor burns his waste in the open air: what is the penalty?"
+ },
+ "10135": {
+  "ar": "جاري يرمي نفاياته على أرضي أو في الشارع: ما هي العقوبة؟",
+  "dar": "جاري كيرمي الزبل ديالو في الأرض ديالي ولا في الزنقة: شنو هي العقوبة؟",
+  "en": "My neighbor throws his waste on my land or in the street: what is the penalty?"
+ },
+ "10136": {
+  "ar": "مصنع أو ورشة مزعجة تستقر بجانب منزلي: ماذا يقول القانون؟",
+  "dar": "معمل ولا ورشة مزعجة غادي تحل حدا داري: شنو كيقول القانون؟",
+  "en": "A factory or a bothersome workshop is setting up next to my home: what does the law say?"
+ },
+ "10137": {
+  "ar": "أوراش الجار تحدث الضجيج: هل توجد أوقات محددة؟",
+  "dar": "الأشغال ديال الجار كتدير الصداع: واش كاينين أوقات محددة؟",
+  "en": "The neighbor's building works make noise: are there set hours?"
+ },
+ "10138": {
+  "ar": "ماذا أفعل عمليا ضد ضجيج جوار لا يتوقف؟",
+  "dar": "شنو ندير بالضبط ضد صداع الجوار اللي ما كيوقفش؟",
+  "en": "What can I do in practice against neighbor noise that does not stop?"
+ },
+ "10139": {
+  "ar": "مياه مطر أرض الجار تسيل عندي: هل يجب أن أقبلها؟",
+  "dar": "ماء الشتا ديال أرض الجار كيسيل عندي: واش خاصني نقبلو؟",
+  "en": "Rainwater from the neighbor's land flows onto mine: must I accept it?"
+ },
+ "10140": {
+  "ar": "الجار غير مجرى مياه المطر نحو أرضي: ماذا أفعل؟",
+  "dar": "الجار بدل مجرى ماء الشتا نحو الأرض ديالي: شنو ندير؟",
+  "en": "The neighbor changed the flow of rainwater towards my land: what should I do?"
+ },
+ "10141": {
+  "ar": "سطح الجار أو شرفته يصب مياهه عندي: هل هذا مسموح؟",
+  "dar": "السطح ديال الجار ولا التراس ديالو كيصب الماء عندي: واش هاد الشي مسموح؟",
+  "en": "The neighbor's roof or terrace discharges its water onto my land: is this allowed?"
+ },
+ "10142": {
+  "ar": "أحتاج إلى تمرير مياه الري عبر أرض الجار: هل لي الحق في ذلك؟",
+  "dar": "خاصني ندوز ماء السقي من أرض الجار: واش عندي الحق في هاد الشي؟",
+  "en": "I need to pass irrigation water through the neighbor's land: do I have the right?"
+ },
+ "10143": {
+  "ar": "يجب أن أصرف مياهي المستعملة أو الزائدة عبر أرض الجار: هل لي الحق في ذلك؟",
+  "dar": "خاصني نصرف الماء المستعمل ولا الزائد ديالي من أرض الجار: واش عندي الحق؟",
+  "en": "I must drain my wastewater or excess water through the neighbor's land: do I have the right?"
+ },
+ "10144": {
+  "ar": "مياه الجار تتسرب عندي: تسرب أو قناة أو سطح أو حمام؟",
+  "dar": "الماء ديال الجار كيتسرب عندي: تسرب ولا قناة ولا سطح ولا حمام؟",
+  "en": "The neighbor's water is seeping into my home: leak, pipe, roof or bathroom?"
+ },
+ "10145": {
+  "ar": "جاري حول المياه (عين أو قناة أو سقي): ما هي العقوبة؟",
+  "dar": "جاري حول الماء (عين ولا قناة ولا سقي): شنو هي العقوبة؟",
+  "en": "My neighbor diverted water (spring, canal or irrigation): what is the penalty?"
+ },
+ "10146": {
+  "ar": "المياه المستعملة للجار تصرف عندي أو في الشارع: ماذا يقول القانون؟",
+  "dar": "الماء المستعمل ديال الجار كيتصرف عندي ولا في الزنقة: شنو كيقول القانون؟",
+  "en": "The neighbor's wastewater is discharged onto my land or into the street: what does the law say?"
+ },
+ "10147": {
+  "ar": "هل يمكنني فتح نافذة في الحائط الملاصق لأرض الجار؟",
+  "dar": "واش نقدر نحل شرجم في الحيط اللي لاصق في أرض الجار؟",
+  "en": "Can I open a window in the wall adjoining the neighbor's land?"
+ },
+ "10148": {
+  "ar": "على أي مسافة يمكنني فتح مطل (نافذة أو شرفة أو سطح) مقابل الجار؟",
+  "dar": "على أي مسافة نقدر نحل مطل (شرجم ولا بالكون ولا تراس) قبالة الجار؟",
+  "en": "At what distance can I open a view (window, balcony or terrace) facing the neighbor?"
+ },
+ "10149": {
+  "ar": "هل يمكن لجاري أن يبني أمام نوافذي ويحجب عني الرؤية؟",
+  "dar": "واش يقدر جاري يبني قدام الشراجم ديالي ويحجب عليا الشوف؟",
+  "en": "Can my neighbor build in front of my windows and block my view?"
+ },
+ "10150": {
+  "ar": "على أي مسافة يمكنني غرس شجرة قرب حد الجار؟",
+  "dar": "على أي مسافة نقدر نغرس شجرة قريبة من حد الجار؟",
+  "en": "At what distance can I plant a tree near the neighbor's boundary?"
+ },
+ "10151": {
+  "ar": "هل يمكنني غرس شجرة قرب بناية الجار؟",
+  "dar": "واش نقدر نغرس شجرة قريبة من بناية الجار؟",
+  "en": "Can I plant a tree near the neighbor's building?"
+ },
+ "10152": {
+  "ar": "أغصان شجرة الجار أو جذورها تتجاوز عندي: ماذا يمكنني أن أفعل؟",
+  "dar": "الأغصان ولا الجذور ديال شجرة الجار كيتجاوزو عندي: شنو نقدر ندير؟",
+  "en": "The branches or roots of the neighbor's tree extend onto my land: what can I do?"
+ },
+ "10153": {
+  "ar": "جاري قطع أو أتلف أشجاري أو مزروعاتي: ما هي العقوبة؟",
+  "dar": "جاري قطع ولا خسر الأشجار ولا المزروعات ديالي: شنو هي العقوبة؟",
+  "en": "My neighbor cut or destroyed my trees or crops: what is the penalty?"
+ },
+ "10154": {
+  "ar": "هل يمكنني تسييج أرضي؟ وهل يمكنني إجبار جاري على تسييج أرضه؟",
+  "dar": "واش نقدر نسيج الأرض ديالي؟ وواش نقدر نجبر جاري يسيج الأرض ديالو؟",
+  "en": "Can I fence my land? And force my neighbor to fence his?"
+ },
+ "10155": {
+  "ar": "ما الارتفاع الذي يمكن أن يبلغه سياجي أو حائطي؟",
+  "dar": "شحال يقدر يكون علو السياج ولا الحيط ديالي؟",
+  "en": "How high can my fence or my wall be?"
+ },
+ "10156": {
+  "ar": "الغرس على طول الحائط الفاصل بيننا: من يمكنه الغرس ومن يصون؟",
+  "dar": "الغرس على طول الحيط اللي كيفرق بيناتنا: شكون يقدر يغرس وشكون كيصون؟",
+  "en": "Planting along the wall separating us: who may plant and who maintains?"
+ },
+ "10157": {
+  "ar": "ما هو الارتفاق؟",
+  "dar": "شنو هو الارتفاق؟",
+  "en": "What is an easement?"
+ },
+ "10158": {
+  "ar": "كيف ينشأ الارتفاق: الطبيعة أم القانون أم الاتفاق؟",
+  "dar": "كيفاش كينشأ الارتفاق: الطبيعة ولا القانون ولا الاتفاق؟",
+  "en": "How does an easement arise: nature, law or agreement?"
+ },
+ "10159": {
+  "ar": "ما هو الارتفاق الطبيعي والارتفاق القانوني؟",
+  "dar": "شنو هو الارتفاق الطبيعي والارتفاق القانوني؟",
+  "en": "What are a natural easement and a legal easement?"
+ },
+ "10160": {
+  "ar": "ما هو الارتفاق الاتفاقي المنشأ بالاتفاق؟",
+  "dar": "شنو هو الارتفاق الاتفاقي اللي كينشأ بالاتفاق؟",
+  "en": "What is a contractual easement created by agreement?"
+ },
+ "10161": {
+  "ar": "هل يجب أن يحرر الارتفاق بعقد رسمي (موثق أو عدول)؟",
+  "dar": "واش خاص الارتفاق يتحرر بعقد رسمي (موثق ولا عدول)؟",
+  "en": "Must an easement be made by authentic deed (notary or adoul)?"
+ },
+ "10162": {
+  "ar": "كيف يمارس الارتفاق: ما هي القواعد؟",
+  "dar": "كيفاش كيتمارس الارتفاق: شنو هي القواعد؟",
+  "en": "How is an easement exercised: what are the rules?"
+ },
+ "10163": {
+  "ar": "من يدفع مصاريف أشغال الارتفاق وصيانته؟",
+  "dar": "شكون كيخلص مصاريف الأشغال والصيانة ديال الارتفاق؟",
+  "en": "Who pays for the works and maintenance of an easement?"
+ },
+ "10164": {
+  "ar": "هل يمكن لمالك الأرض المثقلة أن يعيق ممارسة ارتفاقي؟",
+  "dar": "واش يقدر مالك الأرض المثقلة يعيق ممارسة الارتفاق ديالي؟",
+  "en": "Can the owner of the burdened land hinder the exercise of my easement?"
+ },
+ "10165": {
+  "ar": "حق الشرب (أخذ ماء عين): ما هي القواعد؟",
+  "dar": "حق الشرب (تاخد ماء عين): شنو هي القواعد؟",
+  "en": "The right to draw water (taking water from a spring): what are the rules?"
+ },
+ "10166": {
+  "ar": "كيف ينقضي الارتفاق؟",
+  "dar": "كيفاش كينقضي الارتفاق؟",
+  "en": "How does an easement end?"
+ },
+ "10167": {
+  "ar": "هل الحائط بين أرضينا حائط مشترك؟",
+  "dar": "واش الحيط اللي بين الأرض ديالنا بجوج حيط مشترك؟",
+  "en": "Is the wall between our two plots a party wall?"
+ },
+ "10168": {
+  "ar": "ماذا يمكنني أن أفعل بالحائط المشترك: إسناد بناء أو وضع عوارض؟",
+  "dar": "شنو نقدر ندير بالحيط المشترك: نسند بناء ولا نحط عوارض؟",
+  "en": "What can I do with a party wall: lean a construction against it or place beams?"
+ },
+ "10169": {
+  "ar": "هل يمكنني تعلية الحائط المشترك؟",
+  "dar": "واش نقدر نعلي الحيط المشترك؟",
+  "en": "Can I raise the party wall?"
+ },
+ "10170": {
+  "ar": "جاري على الحائط المشترك وحده: هل يمكنني أن أصبح شريكا في الجزء المعلى؟",
+  "dar": "جاري على الحيط المشترك بوحدو: واش نقدر نولي شريك في الجزء اللي تعلى؟",
+  "en": "My neighbor raised the party wall alone: can I become co-owner of the raised part?"
+ },
+ "10171": {
+  "ar": "لا نعرف أين يوجد الحد بين أرضينا: هل يمكنني المطالبة بتحديد الحدود؟",
+  "dar": "ما عارفينش فين كاين الحد بين الأرض ديالنا: واش نقدر نطالب بتحديد الحدود؟",
+  "en": "We do not know where the boundary between our plots is: can I demand demarcation?"
+ },
+ "10172": {
+  "ar": "كيف يتم تحديد حدود أرض محفظة، وماذا أفعل إذا نقلت علامة حدود؟",
+  "dar": "كيفاش كيتم تحديد حدود أرض محفظة، وشنو ندير إلا تحركات علامة الحدود؟",
+  "en": "How is the demarcation of registered land carried out, and what if a boundary marker is moved?"
+ },
+ "10173": {
+  "ar": "نتقاسم طريقا خاصا: ما هي القواعد؟",
+  "dar": "كنتقاسمو طريق خاصة: شنو هي القواعد؟",
+  "en": "We share a private path: what are the rules?"
+ },
+ "10174": {
+  "ar": "أرضي لا منفذ لها إلى الطريق: هل يمكنني المرور عند الجار؟",
+  "dar": "الأرض ديالي ما عندهاش منفذ للطريق: واش نقدر ندوز عند الجار؟",
+  "en": "My land has no access to the road: can I pass through the neighbor's land?"
+ },
+ "10175": {
+  "ar": "جاري يبني: هل تلزم رخصة بناء؟",
+  "dar": "جاري كيبني: واش خاص رخصة البناء؟",
+  "en": "My neighbor is building: is a building permit required?"
+ },
+ "10176": {
+  "ar": "الجماعة لا ترد على طلب رخصة: هل يعتبر السكوت موافقة؟",
+  "dar": "الجماعة ما كتجاوبش على طلب رخصة: واش السكوت كيتعتبر موافقة؟",
+  "en": "The municipality does not answer a permit application: does silence count as approval?"
+ },
+ "10177": {
+  "ar": "جاري يبني دون رخصة أو لا يحترم رخصته: كيف أبلغ؟",
+  "dar": "جاري كيبني بلا رخصة ولا ما كيحترمش الرخصة ديالو: كيفاش نبلغ؟",
+  "en": "My neighbor builds without a permit or does not respect his permit: how do I report it?"
+ },
+ "10178": {
+  "ar": "ما هي العقوبات على بناء دون رخصة أو غير مطابق؟",
+  "dar": "شنو هي العقوبات على بناء بلا رخصة ولا غير مطابق؟",
+  "en": "What are the penalties for building without a permit or not in compliance?"
+ },
+ "10179": {
+  "ar": "هل يمكن هدم بناء الجار المخالف؟",
+  "dar": "واش يمكن يتهدم البناء المخالف ديال الجار؟",
+  "en": "Can the neighbor's irregular construction be demolished?"
+ },
+ "10180": {
+  "ar": "هل المقاول أو المهندس المعماري أو صاحب المشروع مسؤولون أيضا؟",
+  "dar": "واش المقاول ولا المهندس المعماري ولا صاحب المشروع مسؤولين حتى هوما؟",
+  "en": "Are the contractor, the architect or the project owner also liable?"
+ },
+ "10181": {
+  "ar": "بناية الجار مهددة بالسقوط: ما هي مسطرة البنايات الآيلة للسقوط؟",
+  "dar": "البناية ديال الجار مهددة تطيح: شنو هي مسطرة البنايات الآيلة للسقوط؟",
+  "en": "The neighbor's building threatens to collapse: what is the procedure for buildings at risk of collapse?"
+ },
+ "10182": {
+  "ar": "أشغال الجار تهدد بنايتي: هل يمكنني إيقافها؟",
+  "dar": "الأشغال ديال الجار كتهدد البناية ديالي: واش نقدر نوقفها؟",
+  "en": "The neighbor's works threaten my building: can I have them stopped?"
+ },
+ "10183": {
+  "ar": "أشغال الجار شققت منزلي: من يدفع الإصلاح؟",
+  "dar": "الأشغال ديال الجار شققات الدار ديالي: شكون غادي يخلص الإصلاح؟",
+  "en": "The neighbor's works cracked my house: who pays for the repair?"
+ },
+ "10184": {
+  "ar": "تجزئة تبنى بجانب منزلي: ما هي القواعد التي تحمي الجيران؟",
+  "dar": "تجزئة كتبنى حدا داري: شنو هي القواعد اللي كتحمي الجيران؟",
+  "en": "A housing development is being built next to my home: what rules protect neighbors?"
+ },
+ "10185": {
+  "ar": "جاري في الملكية المشتركة يسبب لي إزعاجا: ماذا يقول القانون 18-00؟",
+  "dar": "جاري في الملكية المشتركة كيسبب ليا إزعاج: شنو كيقول القانون 18-00؟",
+  "en": "My neighbor in co-ownership causes me a nuisance: what does Law 18-00 say?"
+ },
+ "10186": {
+  "ar": "وكيل اتحاد الملاك لا يفعل شيئا ضد إزعاج: من المسؤول؟",
+  "dar": "السانديك ما كيدير والو ضد الإزعاج: شكون المسؤول؟",
+  "en": "The co-ownership manager does nothing about a nuisance: who is liable?"
+ },
+ "10187": {
+  "ar": "أريد الطعن في قرار للجمع العام: ما هو الأجل؟",
+  "dar": "بغيت نطعن في قرار ديال الجمع العام: شنو هو الأجل؟",
+  "en": "I want to challenge a decision of the general meeting: what is the time limit?"
+ },
+ "10188": {
+  "ar": "جاري في الملكية المشتركة يقوم بأشغال تزعجني: حائط حامل وواجهة وشرفة؟",
+  "dar": "جاري في الملكية المشتركة كيدير أشغال كتزعجني: حيط حامل وواجهة وبالكون؟",
+  "en": "My co-ownership neighbor carries out works that bother me: load-bearing wall, façade, balcony?"
+ },
+ "10189": {
+  "ar": "الضجيج بين الشقق: الموسيقى والخطوات والأشغال والنباح؟",
+  "dar": "الصداع بين الشقق: الموسيقى والخطوات والأشغال والنباح؟",
+  "en": "Noise between apartments: music, footsteps, works, barking?"
+ },
+ "10190": {
+  "ar": "تسرب ماء يأتي من الشقة التي فوقي: من يدفع؟",
+  "dar": "تسرب ماء جاي من الشقة اللي فوقي: شكون غادي يخلص؟",
+  "en": "A water leak comes from the apartment above: who pays?"
+ },
+ "10191": {
+  "ar": "جاري يستولي على جزء مشترك: موقف سيارات أو سطح أو ممر أو قبو؟",
+  "dar": "جاري كيستولي على جزء مشترك: بلاصة الطوموبيلات ولا السطح ولا الممر ولا القبو؟",
+  "en": "My neighbor appropriates a common part: parking space, terrace, corridor or cellar?"
+ },
+ "10192": {
+  "ar": "الملكية المشتركة في صعوبة ولا أحد يدبر الإزعاجات: ماذا أفعل؟",
+  "dar": "الملكية المشتركة في صعوبة وحتى واحد ما كيدبر الإزعاجات: شنو ندير؟",
+  "en": "The co-ownership is in difficulty and no one manages the nuisances: what should I do?"
+ },
+ "10193": {
+  "ar": "كلب الجار ينبح طوال النهار: ماذا أفعل؟",
+  "dar": "الكلب ديال الجار كينبح النهار كامل: شنو ندير؟",
+  "en": "The neighbor's dog barks all day: what should I do?"
+ },
+ "10194": {
+  "ar": "كلب الجار خطير أو عضني: ماذا يقول القانون 56-12؟",
+  "dar": "الكلب ديال الجار خطير ولا عضني: شنو كيقول القانون 56-12؟",
+  "en": "The neighbor's dog is dangerous or bit me: what does Law 56-12 say?"
+ },
+ "10195": {
+  "ar": "حيوان الجار يتلف حديقتي أو يقتل حيواناتي: ماذا أفعل؟",
+  "dar": "الحيوان ديال الجار كيخسر الجردة ديالي ولا كيقتل الحيوانات ديالي: شنو ندير؟",
+  "en": "The neighbor's animal damages my garden or kills my animals: what should I do?"
+ },
+ "10196": {
+  "ar": "جاري يطعم قططا أو حماما ضالا يوسخ عندي: ماذا يقول القانون؟",
+  "dar": "جاري كيوكل قطوط ولا حمام ضال كيوسخ عندي: شنو كيقول القانون؟",
+  "en": "My neighbor feeds stray cats or pigeons that dirty my property: what does the law say?"
+ },
+ "10197": {
+  "ar": "جاري يربي حيوانات مزرعة في المدينة أو في تجزئة: هل هذا مسموح؟",
+  "dar": "جاري كيربي حيوانات الفلاحة في المدينة ولا في تجزئة: واش هاد الشي مسموح؟",
+  "en": "My neighbor raises farm animals in town or in a housing development: is this allowed?"
+ },
+ "10198": {
+  "ar": "ماذا أفعل إذا هاجمني حيوان الجار؟",
+  "dar": "شنو ندير إلا هاجمني الحيوان ديال الجار؟",
+  "en": "What should I do if the neighbor's animal attacks me?"
+ },
+ "10199": {
+  "ar": "جاري يحدث ضجيجا: ما هي العقوبة الجنائية؟",
+  "dar": "جاري كيدير الصداع: شنو هي العقوبة الجنائية؟",
+  "en": "My neighbor makes a disturbance: what is the criminal penalty?"
+ },
+ "10200": {
+  "ar": "جاري دخل منزلي دون موافقتي: ما هي العقوبة؟",
+  "dar": "جاري دخل لداري بلا موافقة ديالي: شنو هي العقوبة؟",
+  "en": "My neighbor entered my home without my consent: what is the penalty?"
+ },
+ "10201": {
+  "ar": "جاري يهددني: ما هي العقوبة؟",
+  "dar": "جاري كيهددني: شنو هي العقوبة؟",
+  "en": "My neighbor threatens me: what is the penalty?"
+ },
+ "10202": {
+  "ar": "جاري أتلف ملكي: حائط أو سياج أو باب أو سيارة؟",
+  "dar": "جاري خسر الملك ديالي: حيط ولا سياج ولا باب ولا طوموبيل؟",
+  "en": "My neighbor damaged my property: wall, fence, door or car?"
+ },
+ "10203": {
+  "ar": "جاري أتلف مزروعاتي أو قطع أشجاري: ما هي العقوبة؟",
+  "dar": "جاري خسر المزروعات ديالي ولا قطع الأشجار ديالي: شنو هي العقوبة؟",
+  "en": "My neighbor destroyed my crops or cut my trees: what is the penalty?"
+ },
+ "10204": {
+  "ar": "جاري يقذفني أو يسبني أمام الجميع: ماذا يقول القانون؟",
+  "dar": "جاري كيقذفني ولا كيسبني قدام الناس كاملين: شنو كيقول القانون؟",
+  "en": "My neighbor defames or insults me in front of everyone: what does the law say?"
+ },
+ "10205": {
+  "ar": "جاري أشعل النار: الإحراق العمدي، ماذا يقول القانون؟",
+  "dar": "جاري شعل العافية: الحريق بالعاني، شنو كيقول القانون؟",
+  "en": "My neighbor set a fire: arson, what does the law say?"
+ },
+ "10206": {
+  "ar": "متى يجب أن أقدم شكاية، وأين؟",
+  "dar": "إمتى خاصني ندير شكاية، وفين؟",
+  "en": "When should I file a complaint, and where?"
+ },
+ "10207": {
+  "ar": "كيف أثبت مضار الجوار: الصور والشهود والمحاضر والخبير؟",
+  "dar": "كيفاش نثبت مضار الجوار: التصاور والشهود والمحاضر والخبير؟",
+  "en": "How do I prove a neighbor disturbance: photos, witnesses, reports, expert?"
+ },
+ "10208": {
+  "ar": "هل يجب أن أكلم جاري أولا قبل الذهاب إلى القضاء؟",
+  "dar": "واش خاصني نهضر مع جاري في الأول قبل ما نمشي للقضاء؟",
+  "en": "Should I first talk to my neighbor before going to court?"
+ },
+ "10209": {
+  "ar": "هل يمكن للوساطة أن تحل نزاع جوار؟ وما الخطر على الأجل؟",
+  "dar": "واش الوساطة تقدر تحل نزاع ديال الجوار؟ وشنو الخطر على الأجل؟",
+  "en": "Can mediation settle a neighbor dispute? And what is the risk for the time limit?"
+ },
+ "10210": {
+  "ar": "هل يمكن للقائد أو الجماعة حل نزاع جوار؟",
+  "dar": "واش يقدر القائد ولا الجماعة يحلو نزاع ديال الجوار؟",
+  "en": "Can the caid or the municipality settle a neighbor dispute?"
+ },
+ "10211": {
+  "ar": "ما هو القضاء الاستعجالي، ومتى يستعمل ضد جار؟",
+  "dar": "شنو هو القضاء الاستعجالي، وإمتى كيتستعمل ضد جار؟",
+  "en": "What is urgent proceedings, and when should it be used against a neighbor?"
+ },
+ "10212": {
+  "ar": "أي محكمة أرفع إليها الدعوى، وماذا أطلب من القاضي؟",
+  "dar": "أي محكمة نرفع ليها الدعوى، وشنو نطلب من القاضي؟",
+  "en": "Which court should I bring the case before, and what should I ask the judge?"
+ },
+ "10213": {
+  "ar": "ما هي الآجال التي لا يجب تفويتها في نزاع جوار؟",
+  "dar": "شنو هي الآجال اللي ما خاصنيش نفوتها في نزاع ديال الجوار؟",
+  "en": "What are the time limits not to miss in a neighbor dispute?"
+ },
+ "10214": {
+  "ar": "أسكن على شاطئ البحر: ما هي الارتفاقات التي تنطبق على أرضي؟",
+  "dar": "ساكن على شاطئ البحر: شنو هي الارتفاقات اللي كتنطبق على الأرض ديالي؟",
+  "en": "I live by the sea: what easements apply to my land?"
+ }
+}

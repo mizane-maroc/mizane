@@ -1,0 +1,11 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Se déconnecter | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Compte Mizane</p><h1>Se déconnecter</h1></section>
+<section class="content-card">
+<form method="post">
+{% csrf_token %}
+<button type="submit">Confirmer la déconnexion</button>
+</form>
+</section>
+{% endblock %}

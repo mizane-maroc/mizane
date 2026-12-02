@@ -1,0 +1,36 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Mes alertes de délais - Mizane{% endblock %}
+{% block contenu %}
+<p class="avertissement">{{ avertissement }}</p>
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Mes alertes de délais</h1></section>
+<p class="note">{{ note_fetes_religieuses }}</p>
+{% if avocat %}
+<p><a href="{% url 'alertes:nouveau' %}">Enregistrer un nouveau délai</a></p>
+{% if alertes %}
+<table>
+<thead>
+<tr><th>Délai</th><th>Type</th><th>Dossier</th><th>Date limite</th><th>Temps restant</th><th>Couleur</th><th>Statut</th><th>Action</th></tr>
+</thead>
+<tbody>
+{% for alerte in alertes %}
+<tr>
+<td>{{ alerte.libelle }}</td>
+<td>{{ alerte.type_delai }}</td>
+<td>{% if alerte.dossier %}{{ alerte.dossier.titre }}{% else %}Aucun{% endif %}</td>
+<td>{{ alerte.date_limite|date:"d/m/Y" }}{% if alerte.mention_report %}<br><span class="report">{{ alerte.mention_report }}</span>{% endif %}</td>
+<td>{{ alerte.delai_restant }}</td>
+<td><span class="badge couleur-{{ alerte.couleur_f4 }}">{{ alerte.libelle_couleur_f4 }}</span></td>
+<td>{{ alerte.get_statut_display }}</td>
+<td>{% if alerte.statut == "active" %}<form method="post" action="{% url 'alertes:marquer_traitee' alerte.id %}">{% csrf_token %}<button type="submit">Marquer traitée</button></form>{% endif %}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% else %}
+<p>Aucune alerte enregistrée pour le moment.</p>
+{% endif %}
+<p>Code couleur : rouge si moins de 48h restantes, orange entre 48h et 7 jours, normal au-dela.</p>
+{% else %}
+<p>L'enregistrement des délais est lié à un compte avocat. Sans compte avocat, vous pouvez calculer une échéance sans enregistrement : <a href="{% url 'alertes:calculer' %}">calculer un délai</a>.</p>
+{% endif %}
+{% endblock %}

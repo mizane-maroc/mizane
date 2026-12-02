@@ -1,0 +1,20 @@
+{% extends "parcours/base.html" %}
+{% block titre %}Double authentification - Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Double authentification</h1></section>
+{% if obligatoire %}
+<p>La double authentification est obligatoire pour votre compte. Configurez-la pour terminer votre connexion.</p>
+{% else %}
+<p>La double authentification est optionnelle pour votre compte. Elle protege votre compte avec un code en plus du mot de passe.</p>
+{% endif %}
+<p>Dans votre application d'authentification (par exemple Google Authenticator), ajoutez ce compte avec l'adresse ci-dessous, ou saisissez le code manuel.</p>
+<p>URL otpauth : <code>{{ url_otpauth }}</code></p>
+<p>Code manuel : <code>{{ code_manuel }}</code></p>
+<p>Ensuite, saisissez le code a 6 chiffres affiche par l'application.</p>
+<form method="post">
+{% csrf_token %}
+<label for="code">Code a 6 chiffres</label>
+<input id="code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" required>
+<button type="submit">Activer la double authentification</button>
+</form>
+{% endblock %}
