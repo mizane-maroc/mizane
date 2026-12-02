@@ -72,7 +72,7 @@ class CorrectionsPagesTests(TestCase):
 
     def test_langue_persiste_sur_bibliotheque(self):
         self.client.get("/parcours/?langue=ar")
-        reponse = self.client.get(reverse("page_bibliotheque"))
+        reponse = self.client.get(reverse("corpus:page_bibliotheque"))
         self.assertContains(reponse, 'dir="rtl"')
 
     def test_controleur_citoyen_connecte(self):

@@ -38,7 +38,7 @@ class TestModelesPersonnels(TestCase):
     def test_avocat_cree_et_liste_ses_modeles(self):
         self.client.force_login(self.user_a)
         reponse = self.client.post(
-            reverse("page_mes_modeles"),
+            reverse("corpus:page_mes_modeles"),
             {
                 "titre": "Requete expulsion",
                 "type_acte": "requete",
@@ -51,24 +51,24 @@ class TestModelesPersonnels(TestCase):
                 avocat=self.avocat_a, titre="Requete expulsion"
             ).exists()
         )
-        page = self.client.get(reverse("page_mes_modeles"))
+        page = self.client.get(reverse("corpus:page_mes_modeles"))
         self.assertContains(page, "Ma mise en demeure bail")
         self.assertContains(page, "Requete expulsion")
 
     def test_avocat_ne_voit_pas_les_modeles_d_un_autre(self):
         self.client.force_login(self.user_b)
-        page = self.client.get(reverse("page_mes_modeles"))
+        page = self.client.get(reverse("corpus:page_mes_modeles"))
         self.assertNotContains(page, "Ma mise en demeure bail")
         modification = self.client.get(
             reverse(
-                "page_modifier_modele_personnel",
+                "corpus:page_modifier_modele_personnel",
                 args=[self.modele_a.id],
             )
         )
         self.assertEqual(modification.status_code, 404)
         suppression = self.client.post(
             reverse(
-                "page_supprimer_modele_personnel",
+                "corpus:page_supprimer_modele_personnel",
                 args=[self.modele_a.id],
             )
         )
@@ -81,7 +81,7 @@ class TestModelesPersonnels(TestCase):
         self.client.force_login(self.user_a)
         self.client.post(
             reverse(
-                "page_modifier_modele_personnel",
+                "corpus:page_modifier_modele_personnel",
                 args=[self.modele_a.id],
             ),
             {
@@ -94,7 +94,7 @@ class TestModelesPersonnels(TestCase):
         self.assertEqual(self.modele_a.titre, "Titre modifie")
         self.client.post(
             reverse(
-                "page_supprimer_modele_personnel",
+                "corpus:page_supprimer_modele_personnel",
                 args=[self.modele_a.id],
             )
         )
@@ -110,7 +110,7 @@ class TestModelesPersonnels(TestCase):
             utilisateur=user_citoyen, nom_complet="Citoyen Test"
         )
         self.client.force_login(user_citoyen)
-        reponse = self.client.get(reverse("page_mes_modeles"))
+        reponse = self.client.get(reverse("corpus:page_mes_modeles"))
         self.assertEqual(reponse.status_code, 403)
 
     def test_redacteur_genere_depuis_modele_personnel(self):
@@ -120,10 +120,10 @@ class TestModelesPersonnels(TestCase):
             statut="actif",
         )
         self.client.force_login(self.user_a)
-        page = self.client.get(reverse("page_redacteur"))
+        page = self.client.get(reverse("corpus:page_redacteur"))
         self.assertContains(page, "Ma mise en demeure bail")
         reponse = self.client.post(
-            reverse("page_redacteur"),
+            reverse("corpus:page_redacteur"),
             {
                 "modele": f"perso-{self.modele_a.id}",
                 "nom": "Sara",
@@ -137,7 +137,7 @@ class TestModelesPersonnels(TestCase):
     def test_migration_modele_a_controler_puis_activation(self):
         self.client.force_login(self.user_a)
         reponse = self.client.post(
-            reverse("page_migration_modeles"),
+            reverse("corpus:page_migration_modeles"),
             {
                 "titre": "Modele importe",
                 "type_acte": "requete",
@@ -161,10 +161,10 @@ class TestModelesPersonnels(TestCase):
             modele.source_migration,
             ModelePersonnelAvocat.SOURCE_ASSISTANCE,
         )
-        page_redacteur = self.client.get(reverse("page_redacteur"))
+        page_redacteur = self.client.get(reverse("corpus:page_redacteur"))
         self.assertNotContains(page_redacteur, "Modele importe")
         activation = self.client.post(
-            reverse("page_migration_modeles"),
+            reverse("corpus:page_migration_modeles"),
             {"action": "activer", "modele_id": modele.id},
         )
         self.assertEqual(activation.status_code, 200)
@@ -172,13 +172,13 @@ class TestModelesPersonnels(TestCase):
         self.assertEqual(
             modele.statut_activation, ModelePersonnelAvocat.ACTIVATION_ACTIF
         )
-        page_redacteur = self.client.get(reverse("page_redacteur"))
+        page_redacteur = self.client.get(reverse("corpus:page_redacteur"))
         self.assertContains(page_redacteur, "Modele importe")
 
     def test_redacteur_sans_modele_personnel_d_un_autre(self):
         self.client.force_login(self.user_b)
         reponse = self.client.post(
-            reverse("page_redacteur"),
+            reverse("corpus:page_redacteur"),
             {
                 "modele": f"perso-{self.modele_a.id}",
                 "nom": "Sara",

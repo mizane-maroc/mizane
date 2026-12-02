@@ -1,0 +1,1 @@
+<section class="content-card empty-state"><h2>{{ empty_titre|default:"Rien a afficher pour le moment" }}</h2><p>{{ empty_texte|default:"Aucun element ne correspond a cette page pour le moment." }}</p>{% if empty_url %}<p><a class="button-link" href="{{ empty_url }}">{{ empty_action|default:"Continuer" }}</a></p>{% endif %}</section>

@@ -1,9 +1,9 @@
-{% extends "parcours/base.html" %}
+{% extends "base.html" %}
 {% block titre %}Simulateur d'indemnite de licenciement - Mizane{% endblock %}
 {% block contenu %}
 <section class="page-hero"><p class="section-kicker">Mizane</p><h1>Simulateur d'indemnite de licenciement</h1></section>
 <p>{{ avertissement }}</p>
-<p><a href="{% url 'index' %}">Retour aux calculateurs</a></p>
+<p><a href="{% url 'calculateurs:index' %}">Retour aux calculateurs</a></p>
 <form method="post">
 {% csrf_token %}
 {{ formulaire.as_p }}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block titre %}Confirmation du paiement | Mizane{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Abonnement</p><h1>Confirmation du paiement</h1></section>
+<section class="content-card">
+<p>Statut : {{ paiement.get_statut_display }}</p>
+<p>Montant : {{ paiement.montant }} DH</p>
+<p>Moyen : {{ paiement.get_moyen_display }}</p>
+{% if paiement.code_reference_agent %}<p>Code especes : {{ paiement.code_reference_agent }}</p>{% endif %}
+{% if recu_url %}<p><a href="{{ recu_url }}">Télécharger le reçu PDF</a></p>{% else %}<p>Le reçu PDF sera disponible après confirmation réelle du paiement.</p>{% endif %}
+<p><a href="{% url 'parcours:abonnement' %}">Revenir aux abonnements</a></p>
+</section>
+{% endblock %}

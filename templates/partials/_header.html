@@ -1,0 +1,62 @@
+{% load static %}
+<header class="site-head" x-data="{ menuOuvert: false }">
+<div class="head-top">
+<a class="brand-link" href="{% if user.is_authenticated %}{% url 'comptes:page_profil' %}{% else %}{% url 'parcours:accueil' %}{% endif %}">
+<img src="{% static 'img/logo-mizane.png' %}" alt="Logo Mizane" width="46" height="46">
+</a>
+{% if user.is_authenticated %}
+<div class="role-bar" role="group" aria-label="Choix du rôle">
+{% if user.role == "avocat" %}<a class="role-btn active" href="{% url 'comptes:page_profil' %}">Espace avocat</a>{% elif user.profil_citoyen.est_mre %}<a class="role-btn active" href="{% url 'comptes:page_profil' %}">Espace MRE</a>{% else %}<a class="role-btn active" href="{% url 'comptes:page_profil' %}">Espace citoyen</a>{% endif %}
+</div>
+{% else %}
+<div class="role-bar" role="group" aria-label="Choix du rôle">
+<span>{{ textes.teste|default:"Choisis ton espace :" }}</span>
+<a class="role-btn{% if request.GET.role == "citoyen" %} active{% endif %}" href="{% url 'parcours:abonnement' %}?role=citoyen">{{ textes.citoyen|default:"Je suis citoyen" }}</a>
+<a class="role-btn{% if request.GET.role == "avocat" or "/dossiers/cockpit-avocat/" in request.path %} active{% endif %}" href="{% url 'parcours:abonnement' %}?role=avocat">{{ textes.avocat|default:"Je suis avocat" }}</a>
+<a class="role-btn{% if "/mre/" in request.path %} active{% endif %}" href="{% url 'mre:accueil' %}">{{ textes.mre|default:"Je suis MRE" }}</a>
+</div>
+{% endif %}
+<nav class="lang-switch" aria-label="Langues">
+<a{% if langue == "fr" or not langue %} class="active"{% endif %} href="?langue=fr{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">FR</a>
+<a{% if langue == "ar" %} class="active"{% endif %} href="?langue=ar{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">العربية</a>
+<a{% if langue == "dar" %} class="active"{% endif %} href="?langue=dar{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">الدارجة</a>
+<a{% if langue == "en" %} class="active"{% endif %} href="?langue=en{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">EN</a>
+</nav>
+<button class="menu-burger" type="button" @click="menuOuvert = !menuOuvert" :aria-expanded="menuOuvert" aria-controls="navigation-principale">Menu</button>
+</div>
+<nav id="navigation-principale" class="main-nav" aria-label="Navigation principale" :class="{ 'nav-ouverte': menuOuvert }">
+{% if user.is_authenticated and user.role == "avocat" %}
+<a href="{% url 'dossiers:page_cockpit_avocat_f3' %}">Tableau de bord avocat</a>
+<a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
+<a href="{% url 'corpus:page_modeles' %}">{{ textes.modeles|default:"Modèles" }}</a>
+<a href="{% url 'corpus:page_redacteur' %}">{{ textes.redacteur|default:"Rédacteur d'actes" }}</a>
+<a href="{% url 'communaute:page_bourse' %}">Bourse aux jurisprudences</a>
+<a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
+{% elif user.is_authenticated and user.profil_citoyen.est_mre %}
+<a href="{% url 'mre:accueil' %}">Parcours MRE</a>
+<a href="{% url 'parcours:page_checklist_mre' %}">{{ textes.checklist_mre|default:"Checklist MRE" }}</a>
+<a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
+<a href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
+<a class="nav-cta" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
+<a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
+{% elif user.is_authenticated %}
+<a href="{% url 'parcours:accueil' %}">{{ textes.accueil|default:"Accueil" }}</a>
+<a href="{% url 'recherche:page_recherche' %}">{{ textes.recherche|default:"Recherche" }}</a>
+<a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
+<a href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
+<a class="nav-cta" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
+<a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
+{% else %}
+<a href="{% url 'parcours:accueil' %}">{{ textes.accueil|default:"Accueil" }}</a>
+<a href="{% url 'recherche:page_recherche' %}">{{ textes.recherche|default:"Recherche" }}</a>
+<a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
+<a href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
+<a class="nav-cta" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
+<a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
+{% endif %}
+</nav>
+<nav class="account-nav" aria-label="Compte">
+{% if user.is_authenticated %}<a href="{% url 'comptes:page_profil' %}">{{ textes.mon_compte|default:"Mon compte" }}</a><form method="post" action="{% url 'comptes:page_deconnexion' %}">{% csrf_token %}<button type="submit">{{ textes.deconnexion|default:"Se déconnecter" }}</button></form>{% else %}<a href="{% url 'comptes:page_connexion' %}">{{ textes.connexion|default:"Se connecter" }}</a><a class="nav-cta" href="{% url 'comptes:page_inscription' %}">{{ textes.creer_compte|default:"Créer un compte" }}</a>{% endif %}
+</nav>
+</header>
+<div class="trust-bar"><span>Contenu vérifié au Bulletin officiel</span><span>100 domaines</span><span>10 225 questions</span><span>Avocat seul responsable de ses actes</span></div>

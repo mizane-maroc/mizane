@@ -1,7 +1,7 @@
 """Tests du service H6 (matrice croisee pieces et arguments adverses, paliers 2 et 3)."""
 from django.core.exceptions import PermissionDenied
 from django.core.files.uploadedfile import SimpleUploadedFile
-from django.test import TestCase
+from django.test import TestCase, override_settings
 
 from communs.constantes import (
     ARTICLE_EN_VIGUEUR,
@@ -17,6 +17,7 @@ from dossiers.services_h6 import construire_matrice_arguments_pieces_h6
 from parcours.models import ArgumentMiroir, VerificationF10
 
 
+@override_settings(MIZANE_ACCES_OUVERT=False)
 class MatriceCroiseePiecesArgumentsH6Tests(TestCase):
     def setUp(self):
         self.user_citoyen = Utilisateur.objects.create_user(

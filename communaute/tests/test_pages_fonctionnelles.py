@@ -1,6 +1,6 @@
 """Tests des pages HTML fonctionnelles : crise, idées, bourse, passeport."""
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
@@ -22,6 +22,7 @@ def creer_utilisateur(email, role="citoyen"):
     return utilisateur
 
 
+@override_settings(MIZANE_ACCES_OUVERT=False)
 class PagesFonctionnellesTests(TestCase):
     def setUp(self):
         self.citoyen = creer_utilisateur("citoyen.pages@example.ma")

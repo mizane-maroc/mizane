@@ -88,17 +88,17 @@ class TestNouveautesBoA2(TestCase):
 
     def test_acces_refuse_au_citoyen(self):
         self.client.force_login(self.citoyen)
-        reponse = self.client.get(reverse("nouveautes_bo"))
+        reponse = self.client.get(reverse("corpus:nouveautes_bo"))
         self.assertEqual(reponse.status_code, 403)
 
     def test_acces_refuse_a_avocat_non_pilote(self):
         self.client.force_login(self.avocat_non_pilote)
-        reponse = self.client.get(reverse("nouveautes_bo"))
+        reponse = self.client.get(reverse("corpus:nouveautes_bo"))
         self.assertEqual(reponse.status_code, 403)
 
     def test_acces_autorise_avocat_pilote_et_statuts_cibles(self):
         self.client.force_login(self.avocat_pilote)
-        reponse = self.client.get(reverse("nouveautes_bo"))
+        reponse = self.client.get(reverse("corpus:nouveautes_bo"))
         self.assertEqual(reponse.status_code, 200)
         donnees = reponse.json()
         statuts = {item["bo_numero"]: item["statut"] for item in donnees["resultats"]}
@@ -108,7 +108,7 @@ class TestNouveautesBoA2(TestCase):
 
     def test_notifications_uniquement_apres_publication(self):
         self.client.force_login(self.admin)
-        reponse_avant = self.client.get(reverse("nouveautes_bo"))
+        reponse_avant = self.client.get(reverse("corpus:nouveautes_bo"))
         donnees_avant = reponse_avant.json()
         par_bo_avant = {item["bo_numero"]: item for item in donnees_avant["resultats"]}
         self.assertEqual(
@@ -126,7 +126,7 @@ class TestNouveautesBoA2(TestCase):
             corps="L'article 20 a ete mis a jour.",
         )
 
-        reponse_apres = self.client.get(reverse("nouveautes_bo"))
+        reponse_apres = self.client.get(reverse("corpus:nouveautes_bo"))
         donnees_apres = reponse_apres.json()
         par_bo_apres = {item["bo_numero"]: item for item in donnees_apres["resultats"]}
         self.assertEqual(

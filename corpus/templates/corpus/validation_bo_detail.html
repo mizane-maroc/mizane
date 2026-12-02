@@ -1,8 +1,8 @@
-{% extends "recherche/base.html" %}
+{% extends "base.html" %}
 
 {% block contenu %}
 <main class="container">
-    <p><a href="{% url 'page_validation_bo' %}">Retour a la liste</a></p>
+    <p><a href="{% url 'corpus:page_validation_bo' %}">Retour a la liste</a></p>
 
     <h1>Brouillon BO #{{ veille.id }}</h1>
     <p>Loi : {{ loi_numero }}</p>

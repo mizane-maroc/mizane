@@ -1,4 +1,4 @@
-{% extends "parcours/base.html" %}
+{% extends "base.html" %}
 {% load static %}
 {% block titre %}Mizane : 3ref 7e9ek 9bel ma t7taj mohami{% endblock %}
 {% block contenu %}
@@ -46,14 +46,14 @@
 <a class="tool-card king-feature" href="{% url 'recherche:page_recherche' %}"><strong>Recherche juridique</strong><span>Question libre, réponse en 8 points, sources au Bulletin officiel.</span></a>
 <a class="tool-card" href="{% url 'parcours:accueil' %}#domaines"><strong>Bibliothèque des 100 domaines</strong><span>10 225 questions du corpus, domaine par domaine.</span></a>
 <a class="tool-card" href="{% url 'parcours:accueil_verificateur' %}"><strong>Vérificateur</strong><span>Contrôle guidé, sans pièce ni conclusion imposée.</span></a>
-<a class="tool-card" href="{% url 'index' %}"><strong>Calculateurs</strong><span>Délais et indemnités, avec les règles de calcul affichées.</span></a>
+<a class="tool-card" href="{% url 'calculateurs:index' %}"><strong>Calculateurs</strong><span>Délais et indemnités, avec les règles de calcul affichées.</span></a>
 <a class="tool-card" href="{% url 'alertes:liste' %}"><strong>Alertes de délais</strong><span>Suivi des échéances et alertes avant expiration.</span></a>
 <a class="tool-card" href="{% url 'coffre:accueil' %}"><strong>Coffre de pièces</strong><span>Dépose et retrouve tes pièces en sécurité.</span></a>
 <a class="tool-card" href="{% url 'tribunal:accueil' %}"><strong>Tribunal compétent</strong><span>Trouve le tribunal et prépare ton audience.</span></a>
 <a class="tool-card" href="{% url 'voix:saisie_vocale' %}"><strong>Voix</strong><span>Pose ta question à voix haute, écoute la réponse.</span></a>
 <a class="tool-card" href="{% url 'communaute:page_traducteur_f1' %}"><strong>Traducteur d'actes</strong><span>Traduction des actes et termes juridiques.</span></a>
 <a class="tool-card" href="{% url 'dossiers:page_publique_qr_bo' %}"><strong>Vérification QR au BO</strong><span>Contrôle public d'une référence au Bulletin officiel.</span></a>
-<a class="tool-card" href="{% url 'page_modeles' %}"><strong>Modèles d'actes</strong><span>Mise en demeure, requête, conclusions, mémoire en défense.</span></a>
+<a class="tool-card" href="{% url 'corpus:page_modeles' %}"><strong>Modèles d'actes</strong><span>Mise en demeure, requête, conclusions, mémoire en défense.</span></a>
 <a class="tool-card" href="{% url 'avocats:page_avocats' %}"><strong>Trouver un avocat</strong><span>Liste neutre des avocats au justificatif vérifié.</span></a>
 <a class="tool-card" href="{% url 'dossiers:page_cockpit_avocat_f3' %}"><strong>Cockpit avocat</strong><span>Dossiers, délais, veille et outils de travail de l'avocat.</span></a>
 <a class="tool-card" href="{% url 'mre:accueil' %}"><strong>Parcours MRE</strong><span>Marocains du monde : consulat, procuration, immobilier, succession.</span></a>
@@ -84,7 +84,7 @@
 <a class="tool-card" href="{% url 'dossiers:page_depot_f0' %}"><strong>Dépôt de document F0</strong><span>Dépose une pièce pour lecture et classement.</span></a>
 <a class="tool-card" href="{% url 'dossiers:page_publique_qr_bo' %}"><strong>Vérification QR au BO</strong><span>Contrôle public d'une référence officielle.</span></a>
 <a class="tool-card" href="{% url 'communaute:page_traducteur_f1' %}"><strong>Traducteur d'actes par photo</strong><span>Détecteur de clauses et traduction des actes.</span></a>
-<a class="tool-card" href="{% url 'page_modeles' %}"><strong>Modèles de lettres et d'actes</strong><span>Mise en demeure, requête, conclusions, mémoire en défense.</span></a>
+<a class="tool-card" href="{% url 'corpus:page_modeles' %}"><strong>Modèles de lettres et d'actes</strong><span>Mise en demeure, requête, conclusions, mémoire en défense.</span></a>
 </div>
 </section>
 
@@ -102,11 +102,11 @@
 <div class="sec-head"><div><p class="section-kicker">Veille et qualité</p><h2>Quand la loi change</h2><p>Veille BO, alertes d'impact, avant-après et validation en plateforme.</p></div></div>
 <div class="tool-grid">
 <a class="tool-card" href="{% url 'parcours:page_alerte_impact' %}"><strong>Alerte d'impact</strong><span>Quand la loi change, ton dossier est prévenu.</span></a>
-<a class="tool-card" href="{% url 'nouveautes_bo' %}"><strong>Veille BO automatique</strong><span>Nouveautés BO détectées et publication contrôlée.</span></a>
-<a class="tool-card" href="{% url 'page_validation_bo' %}"><strong>Validation BO en plateforme</strong><span>Lot J : validation humaine avant publication.</span></a>
+<a class="tool-card" href="{% url 'corpus:nouveautes_bo' %}"><strong>Veille BO automatique</strong><span>Nouveautés BO détectées et publication contrôlée.</span></a>
+<a class="tool-card" href="{% url 'corpus:page_validation_bo' %}"><strong>Validation BO en plateforme</strong><span>Lot J : validation humaine avant publication.</span></a>
 <a class="tool-card" href="{% url 'parcours:accueil_verificateur' %}"><strong>Avant-après</strong><span>Voir exactement ce que la loi a changé, avec les sources.</span></a>
 <a class="tool-card" href="{% url 'parcours:abonnement' %}"><strong>Paiements P0</strong><span>Webhook, reçu et Mobile Money, prix TTC affichés.</span></a>
-<a class="tool-card" href="{% url 'nouveautes_bo' %}"><strong>Connecteurs prêts</strong><span>BO, SMS, WhatsApp et CMI prêts au branchement.</span></a>
+<a class="tool-card" href="{% url 'corpus:nouveautes_bo' %}"><strong>Connecteurs prêts</strong><span>BO, SMS, WhatsApp et CMI prêts au branchement.</span></a>
 </div>
 </section>
 
@@ -116,7 +116,7 @@
 <a class="tool-card" href="{% url 'parcours:accueil' %}#domaines"><strong>100 domaines complets</strong><span>Bibliothèque des textes et parcours des 100 domaines.</span></a>
 <a class="tool-card" href="{% url 'mre:accueil' %}"><strong>Lots MRE</strong><span>Badges, filtrage, succession et documents depuis l'étranger.</span></a>
 <a class="tool-card" href="{% url 'dossiers:page_depot_f0' %}"><strong>Lot F : documents déposés</strong><span>Lecture des documents déposés.</span></a>
-<a class="tool-card" href="{% url 'page_validation_bo' %}"><strong>Lots G à J</strong><span>Liens juridiques, couche pages, V2 et validation BO.</span></a>
+<a class="tool-card" href="{% url 'corpus:page_validation_bo' %}"><strong>Lots G à J</strong><span>Liens juridiques, couche pages, V2 et validation BO.</span></a>
 </div>
 </section>
 

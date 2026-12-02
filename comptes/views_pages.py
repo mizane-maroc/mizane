@@ -163,13 +163,13 @@ def _espace_avocat(utilisateur):
         {
             "titre": "Bibliothèque des textes",
             "description": "Textes vérifiés au Bulletin officiel.",
-            "url": reverse("page_bibliotheque"),
+            "url": reverse("corpus:page_bibliotheque"),
             "palier_min": 1,
         },
         {
             "titre": "Calculateur de délais",
             "description": "Délais calculés avec date et règle vérifiées.",
-            "url": reverse("delais"),
+            "url": reverse("calculateurs:delais"),
             "palier_min": 1,
         },
         {
@@ -181,7 +181,7 @@ def _espace_avocat(utilisateur):
         {
             "titre": "Modèles d'actes Mizane",
             "description": "Modèles actifs, y compris les modèles bilingues.",
-            "url": reverse("page_modeles"),
+            "url": reverse("corpus:page_modeles"),
             "palier_min": 1,
         },
         {
@@ -199,13 +199,13 @@ def _espace_avocat(utilisateur):
         {
             "titre": "Rédacteur d'actes",
             "description": "Actes préparés, texte modifiable avant de terminer.",
-            "url": reverse("page_redacteur"),
+            "url": reverse("corpus:page_redacteur"),
             "palier_min": 2,
         },
         {
             "titre": "Mes modèles personnels",
             "description": "Tes modèles réutilisables, isolés dans ton compte.",
-            "url": reverse("page_mes_modeles"),
+            "url": reverse("corpus:page_mes_modeles"),
             "palier_min": 2,
         },
         {
@@ -217,7 +217,7 @@ def _espace_avocat(utilisateur):
         {
             "titre": "Calculateur d'indemnité",
             "description": "Estimation d'indemnité avec les règles vérifiées.",
-            "url": reverse("indemnite"),
+            "url": reverse("calculateurs:indemnite"),
             "palier_min": 2,
         },
         {
@@ -290,17 +290,17 @@ def _espace_citoyen(profil):
                     {
                         "titre": "Bibliothèque des textes",
                         "description": "Textes vérifiés au Bulletin officiel.",
-                        "url": reverse("page_bibliotheque"),
+                        "url": reverse("corpus:page_bibliotheque"),
                     },
                     {
                         "titre": "Calculateur de délais",
                         "description": "Délais calculés avec date et règle vérifiées.",
-                        "url": reverse("delais"),
+                        "url": reverse("calculateurs:delais"),
                     },
                     {
                         "titre": "Calculateur d'indemnité",
                         "description": "Estimation d'indemnité avec les règles vérifiées.",
-                        "url": reverse("indemnite"),
+                        "url": reverse("calculateurs:indemnite"),
                     },
                 ],
             },

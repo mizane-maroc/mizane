@@ -90,6 +90,24 @@ class VuesTribunalTests(TestCase):
         self.assertContains(reponse, "0 tribunal")
         self.assertIn(AVERTISSEMENT, _contenu(reponse))
 
+    def test_liste_tribunal_adresse_et_telephone_vides_propres(self):
+        Tribunal.objects.create(
+            type_tribunal=Tribunal.TYPE_TPI,
+            ville="Rabat",
+            adresse="",
+            telephone="",
+            source_verification="Decret 2.23.665, BO 7260 p.11493.",
+        )
+        reponse = self.client.get(reverse("tribunal:liste_tribunaux"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(
+            reponse, "adresse non verifiee, donnee manquante signalee"
+        )
+        self.assertContains(
+            reponse, "telephone non verifie, donnee manquante signalee"
+        )
+        self.assertNotContains(reponse, "<table>")
+
     def test_api_competence_sans_jeton_401(self):
         reponse = self.client.get(
             reverse("tribunal:api_competence"),

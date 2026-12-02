@@ -45,7 +45,7 @@ class TestSignalementBoA3(TestCase):
     def test_citoyen_ne_peut_pas_signaler_bo(self):
         self.client.force_login(self.citoyen)
         reponse = self.client.post(
-            reverse("signaler_bo"),
+            reverse("corpus:signaler_bo"),
             data=json.dumps({"numero": "7700", "annee": 2026, "langue": "ar"}),
             content_type="application/json",
         )
@@ -54,7 +54,7 @@ class TestSignalementBoA3(TestCase):
     def test_avocat_non_pilote_refuse_403(self):
         self.client.force_login(self.avocat_non_pilote)
         reponse = self.client.post(
-            reverse("signaler_bo"),
+            reverse("corpus:signaler_bo"),
             data=json.dumps({"numero": "7700", "annee": 2026, "langue": "ar"}),
             content_type="application/json",
         )
@@ -66,7 +66,7 @@ class TestSignalementBoA3(TestCase):
         self.client.force_login(self.avocat_pilote)
 
         reponse = self.client.post(
-            reverse("signaler_bo"),
+            reverse("corpus:signaler_bo"),
             data=json.dumps({"numero": "7701", "annee": 2026, "langue": "ar"}),
             content_type="application/json",
         )
@@ -127,7 +127,7 @@ class TestSignalementBoA3(TestCase):
 
         self.client.force_login(self.avocat_pilote)
         reponse = self.client.post(
-            reverse("signaler_bo"),
+            reverse("corpus:signaler_bo"),
             data=json.dumps({"numero": "7702", "annee": 2026, "langue": "ar"}),
             content_type="application/json",
         )

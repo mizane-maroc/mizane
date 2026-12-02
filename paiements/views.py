@@ -13,6 +13,7 @@ import json
 from django.conf import settings
 from django.contrib.auth.decorators import login_required
 from django.http import FileResponse, Http404, HttpResponse, JsonResponse
+from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_GET, require_POST
@@ -250,3 +251,96 @@ def api_mobile_money_qr(request, paiement_id):
     return HttpResponse(
         generer_qr_svg(lien), content_type="image/svg+xml"
     )
+
+
+def _formules_checkout(utilisateur):
+    """Formules proposables au checkout selon le role connecte."""
+    from paiements.models import Abonnement
+
+    formules = []
+    for type_abonnement, libelle in Abonnement.TYPES:
+        pro = type_abonnement.startswith("pro_")
+        if getattr(utilisateur, "role", "") == "avocat" and not pro:
+            continue
+        if getattr(utilisateur, "role", "") == "citoyen" and pro:
+            continue
+        montant = Abonnement(
+            type_abonnement=type_abonnement
+        ).montant_reference()
+        formules.append(
+            {
+                "type": type_abonnement,
+                "libelle": libelle,
+                "montant": montant,
+                "pro": pro,
+            }
+        )
+    return formules
+
+
+@login_required
+def page_checkout(request):
+    """Page HTML de paiement : recapitulatif puis creation du
+    paiement en attente. Aucun paiement confirme n'est simule."""
+    formules = _formules_checkout(request.user)
+    type_choisi = (
+        request.POST.get("type_abonnement")
+        or request.GET.get("type_abonnement")
+        or (formules[0]["type"] if formules else "")
+    )
+    formule_choisie = next(
+        (f for f in formules if f["type"] == type_choisi),
+        formules[0] if formules else None,
+    )
+    erreur = ""
+    if request.method == "POST":
+        resultat = initier_paiement(
+            request.user,
+            type_choisi,
+            request.POST.get("moyen") or "especes",
+        )
+        if resultat.get("statut") == "ERREUR":
+            erreur = resultat.get("message") or "Paiement refuse."
+        else:
+            return redirect(
+                "paiements:page_confirmation",
+                paiement_id=resultat["paiement_id"],
+            )
+    return render(
+        request,
+        "paiements/checkout.html",
+        {
+            "formules": formules,
+            "formule_choisie": formule_choisie,
+            "type_choisi": type_choisi,
+            "erreur": erreur,
+        },
+    )
+
+
+@login_required
+@require_GET
+def page_confirmation(request, paiement_id):
+    """Page de confirmation : statut reel du paiement et lien
+    direct vers le recu PDF seulement si le paiement est
+    confirme."""
+    paiement = get_object_or_404(
+        Paiement, pk=paiement_id, utilisateur=request.user
+    )
+    recu_url = ""
+    if paiement.statut == PAIEMENT_CONFIRME:
+        recu_url = reverse(
+            "paiements:recu_paiement_pdf", args=[paiement.id]
+        )
+    return render(
+        request,
+        "paiements/confirmation.html",
+        {"paiement": paiement, "recu_url": recu_url},
+    )
+
+
+@login_required
+@require_GET
+def page_echec(request):
+    """Page d echec ou d annulation, reliee a l abonnement."""
+    return render(request, "paiements/echec.html", {})

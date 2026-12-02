@@ -3,6 +3,8 @@ from django.urls import path
 
 from calculateurs import views
 
+app_name = "calculateurs"
+
 urlpatterns = [
     path("", views.index, name="index"),
     path("delais/", views.delais, name="delais"),

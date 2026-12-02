@@ -107,7 +107,7 @@ def page_modifier_modele_personnel(request, modele_id):
             modele.type_acte = donnees["type_acte"]
             modele.texte = donnees["texte"]
             modele.save()
-            return redirect("page_mes_modeles")
+            return redirect("corpus:page_mes_modeles")
         message = "Le titre et le texte du modele sont obligatoires."
     return render(
         request,
@@ -220,4 +220,4 @@ def page_supprimer_modele_personnel(request, modele_id):
     )
     if request.method == "POST":
         modele.delete()
-    return redirect("page_mes_modeles")
+    return redirect("corpus:page_mes_modeles")

@@ -114,7 +114,7 @@ class LotJValidationBoTests(TestCase):
             self.assertEqual(res_liste["statut"], "REFUSE")
 
             self.client.force_login(user)
-            resp_liste = self.client.get(reverse("page_validation_bo"))
+            resp_liste = self.client.get(reverse("corpus:page_validation_bo"))
             self.assertEqual(resp_liste.status_code, 403)
 
             veille = preparer_brouillon_veille(
@@ -128,7 +128,7 @@ class LotJValidationBoTests(TestCase):
                 nature=NATURE_MODIFIE,
             )
             resp_detail = self.client.get(
-                reverse("page_validation_bo_detail", args=[veille.id])
+                reverse("corpus:page_validation_bo_detail", args=[veille.id])
             )
             self.assertEqual(resp_detail.status_code, 403)
             self.client.logout()
@@ -173,7 +173,7 @@ class LotJValidationBoTests(TestCase):
         self.assertEqual(ids, [v2.id, v1.id])
 
         self.client.force_login(self.user_validateur)
-        resp = self.client.get(reverse("page_validation_bo"))
+        resp = self.client.get(reverse("corpus:page_validation_bo"))
         self.assertEqual(resp.status_code, 200)
 
     def test_validation_modifie_remplace_texte_et_cree_journal(self):
@@ -191,7 +191,7 @@ class LotJValidationBoTests(TestCase):
 
         self.client.force_login(self.user_validateur)
         resp = self.client.post(
-            reverse("page_validation_bo_detail", args=[veille.id]),
+            reverse("corpus:page_validation_bo_detail", args=[veille.id]),
             data={"action": "valider"},
         )
         self.assertEqual(resp.status_code, 200)

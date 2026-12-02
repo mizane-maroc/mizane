@@ -1,6 +1,6 @@
 /* Service worker minimal du mode hors ligne (Lot 2, F1).
  *
- * Portée : /recherche/ (ce fichier est servi sous /recherche/sw.js).
+ * Portée : / (ce fichier est servi sous /sw.js, avec compatibilité /recherche/sw.js).
  * Ce qui est mis en cache :
  * - la page Mes réponses consultées (/recherche/mes-reponses/) ;
  * - chaque page de réponse déjà ouverte (/recherche/questions/<id>/).
@@ -12,7 +12,7 @@
  * d'abord, puis mises à jour en arrière-plan quand le réseau
  * répond.
  */
-const CACHE = "mizane-recherche-v1";
+const CACHE = "mizane-global-v1";
 
 self.addEventListener("install", (evenement) => {
   evenement.waitUntil(

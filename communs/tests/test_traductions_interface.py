@@ -12,7 +12,7 @@ class TraductionsInterfaceTests(TestCase):
         pages = [
             reverse("comptes:page_inscription"),
             "/calculateurs/",
-            reverse("page_redacteur"),
+            reverse("corpus:page_redacteur"),
             reverse("recherche:page_recherche"),
         ]
         for langue in ("ar", "dar", "en"):

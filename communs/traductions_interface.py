@@ -6885,7 +6885,7 @@ TRADUCTIONS_INTERFACE = {'( ) : modifié le': {'ar': '( ) : تم تعديله ف
                                                                               'strictly reserved '
                                                                               'for verified '
                                                                               'partner lawyers.'},
- 'Especes chez un agent': {'ar': 'نقدا لدى وكيل', 'dar': 'كاش عند وكيل', 'en': 'Cash at an agent'},
+ 'Espèces chez un agent': {'ar': 'نقدا لدى وكيل', 'dar': 'كاش عند وكيل', 'en': 'Cash at an agent'},
  'Espèces chez un agent': {'ar': 'نقدا لدى وكيل', 'dar': 'كاش عند وكيل', 'en': 'Cash at an agent'},
  'Espèces classées et aires protégées': {'ar': 'الأنواع المصنفة والمناطق المحمية',
                                          'dar': 'الأنواع المصنفة والمناطق المحمية',
@@ -8025,7 +8025,7 @@ TRADUCTIONS_INTERFACE = {'( ) : modifié le': {'ar': '( ) : تم تعديله ف
                                                                                         'consulting '
                                                                                         'a '
                                                                                         'lawyer.'},
- "Information juridique generale. Elle ne remplace pas la consultation d'un avocat inscrit a un barreau marocain pour un cas precis.": {'ar': 'معلومة '
+ "Information juridique générale. Elle ne remplace pas la consultation d'un avocat inscrit à un barreau marocain pour un cas précis.": {'ar': 'معلومة '
                                                                                                                                               'قانونية '
                                                                                                                                               'عامة. '
                                                                                                                                               'لا '

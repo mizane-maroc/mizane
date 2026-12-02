@@ -8,7 +8,7 @@ jeton API est testee de la meme facon.
 import json
 
 from django.contrib.auth import get_user_model
-from django.test import RequestFactory, TestCase
+from django.test import RequestFactory, TestCase, override_settings
 
 from comptes.models import Avocat, Citoyen, JetonAPI, Specialite
 from dossiers.models import DossierF8
@@ -70,6 +70,7 @@ def requete_get(cle):
     return USINE.get("/", HTTP_AUTHORIZATION=f"Token {cle}")
 
 
+@override_settings(MIZANE_ACCES_OUVERT=False)
 class TransmettreVuesTests(TestCase):
     def setUp(self):
         self.citoyen = creer_citoyen()

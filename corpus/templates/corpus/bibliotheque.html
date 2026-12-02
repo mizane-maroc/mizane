@@ -1,4 +1,4 @@
-{% extends "parcours/base.html" %}
+{% extends "base.html" %}
 {% block titre %}{{ biblio.titre_page }}{% endblock %}
 {% block contenu %}
 <section class="content-card">
@@ -21,7 +21,7 @@
       <span>{{ article.loi_nom }}</span>
       <span>BO {{ article.bo_numero }}{% if article.bo_date %}, {{ article.bo_date }}{% endif %}{% if article.bo_page %}, {{ biblio.page }} {{ article.bo_page }}{% endif %}</span>
       {% if article.domaine %}<span>{{ article.domaine.nom_affiche }}</span>{% endif %}
-      <a href="{% url 'page_article_version_diff_g1' article.id %}">{{ biblio.voir_texte }}</a>
+      <a href="{% url 'corpus:page_article_version_diff_g1' article.id %}">{{ biblio.voir_texte }}</a>
     </article>
     {% empty %}
     <p>{{ biblio.aucun }}</p>

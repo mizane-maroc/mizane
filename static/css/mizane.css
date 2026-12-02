@@ -830,3 +830,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hero-maquette { position: relative; overflow: hidden; }
 .hero-maquette::before { content: ""; position: absolute; inset: 0; background-image: url("../img/logo-mizane.png"); background-repeat: no-repeat; background-position: center; background-size: min(520px, 70vw); opacity: 0.12; pointer-events: none; }
 .hero-maquette-in { position: relative; z-index: 1; }
+
+/* Retouches visuelles 2026-12-02 */
+.site-head .account-nav { max-width: none; width: 100%; box-sizing: border-box; }
+.menu-burger { display: none; }
+body::before { background-image: url("../img/logo-mizane-transparent.png"); }
+.hero-maquette::before { background-image: url("../img/logo-mizane-transparent.png"); }
+@media (max-width: 980px) {
+  .menu-burger { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(14,42,71,.25); background: #fff; color: #0E2A47; font-weight: 800; cursor: pointer; }
+  .site-head .main-nav { display: none; }
+  .site-head .main-nav.nav-ouverte { display: flex; flex-direction: column; align-items: stretch; gap: 4px; padding: 10px 16px 14px; }
+  .site-head .main-nav.nav-ouverte a { text-align: center; }
+}
+@media (max-width: 760px) {
+  body { padding-bottom: 118px; }
+  main { padding-bottom: 24px; }
+  .mobile-action-bar { bottom: calc(10px + env(safe-area-inset-bottom)); }
+  .mobile-action-bar a { min-height: 48px; }
+}

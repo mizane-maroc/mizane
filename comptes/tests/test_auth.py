@@ -8,7 +8,7 @@ import json
 
 from django.contrib.auth import get_user_model
 from django.contrib.auth.models import AnonymousUser
-from django.test import Client, RequestFactory, TestCase
+from django.test import Client, RequestFactory, TestCase, override_settings
 from django.urls import reverse
 
 from comptes.models import Avocat, Citoyen, SessionUtilisateur
@@ -310,6 +310,7 @@ class TestsProfilEtDeconnexion(TestCase):
         self.assertEqual(reponse.status_code, 401)
 
 
+@override_settings(MIZANE_ACCES_OUVERT=False)
 class TestsPermissions(TestCase):
     def setUp(self):
         self.usine = RequestFactory()
