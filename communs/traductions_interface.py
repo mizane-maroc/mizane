@@ -21407,3 +21407,8 @@ TRADUCTIONS_INTERFACE["Domaine MRE"] = {"ar": "مجال مغاربة العال�
 TRADUCTIONS_INTERFACE["Les étapes MRE dans l'ordre, depuis l'étranger."] = {"ar": "خطوات مغاربة العالم بالترتيب، من الخارج.", "dar": "خطوات مغاربة العالم بالترتيب، من الخارج.", "en": "The MRE steps in order, from abroad."}
 TRADUCTIONS_INTERFACE["Un espace MRE séparé, avec les accès MRE."] = {"ar": "فضاء خاص بمغاربة العالم، مع ولوج مغاربة العالم.", "dar": "فضاء خاص بمغاربة العالم، مع ولوج مغاربة العالم.", "en": "A separate MRE space, with MRE access."}
 TRADUCTIONS_INTERFACE["Tous les parcours guidés de Mizane."] = {"ar": "كل المسارات الموجهة في ميزان.", "dar": "كل المسارات الموجهة في ميزان.", "en": "All Mizane guided paths."}
+
+TRADUCTIONS_INTERFACE["Contenu vérifié au Bulletin officiel"] = {"ar": "محتوى موثق في الجريدة الرسمية", "dar": "محتوى موثق في الجريدة الرسمية", "en": "Content verified in the Official Bulletin"}
+TRADUCTIONS_INTERFACE["100 domaines"] = {"ar": "100 مجال", "dar": "100 مجال", "en": "100 domains"}
+TRADUCTIONS_INTERFACE["10 225 questions"] = {"ar": "10 225 سؤال", "dar": "10 225 سؤال", "en": "10,225 questions"}
+TRADUCTIONS_INTERFACE["Avocat seul responsable de ses actes"] = {"ar": "المحامي وحده مسؤول عن أعماله", "dar": "المحامي وحده مسؤول عن أعماله", "en": "The lawyer alone is responsible for their acts"}
