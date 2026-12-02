@@ -179,7 +179,7 @@ def construire_cockpit_avocat_f3(avocat_ou_utilisateur, maintenant=None):
         ),
         "dossiers_f8": dossiers_tries,
         "palier3": construire_analytics_marche_palier3(avocat)
-        if avocat.palier == 3 and avocat.justificatif_barreau_verifie
+        if (avocat.palier == 3 and avocat.justificatif_barreau_verifie) or __import__("django.conf", fromlist=["settings"]).settings.MIZANE_ACCES_OUVERT
         else None,
         "statuts_acceptes_identite_visible": [DOSSIER_ACCEPTE],
     }

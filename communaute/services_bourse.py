@@ -46,7 +46,13 @@ def _profil_avocat_verifie(utilisateur):
     if utilisateur.role != ROLE_AVOCAT:
         return None
     profil = getattr(utilisateur, "profil_avocat", None)
-    if profil is None or not profil.justificatif_barreau_verifie:
+    if profil is None:
+        return None
+    from django.conf import settings
+
+    if getattr(settings, "MIZANE_ACCES_OUVERT", False):
+        return profil
+    if not profil.justificatif_barreau_verifie:
         return None
     return profil
 

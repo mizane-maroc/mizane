@@ -226,7 +226,9 @@ def _espace_avocat(utilisateur):
         },
     ]
     for fonctionnalite in fonctionnalites:
-        fonctionnalite["accessible"] = palier >= fonctionnalite["palier_min"]
+        from django.conf import settings
+
+        fonctionnalite["accessible"] = getattr(settings, "MIZANE_ACCES_OUVERT", False) or palier >= fonctionnalite["palier_min"]
     from dossiers.models import DossierF8
 
     return {

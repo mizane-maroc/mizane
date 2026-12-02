@@ -7,6 +7,7 @@ rediriger vers une page de connexion, car l'API parle en JSON.
 """
 from functools import wraps
 
+from django.conf import settings
 from django.http import JsonResponse
 
 from communs.constantes import (
@@ -77,6 +78,8 @@ def _palier_utilisateur(utilisateur):
     profil = getattr(utilisateur, "profil_avocat", None)
     if profil is None:
         return None
+    if getattr(settings, "MIZANE_ACCES_OUVERT", False):
+        return 3
     return profil.palier
 
 

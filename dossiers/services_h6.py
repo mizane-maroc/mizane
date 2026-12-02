@@ -60,6 +60,10 @@ def _extraire_references_pacte_ou_repli(texte_requete):
 
 def _verifier_palier_avocat(avocat):
     """Verifie que l'avocat appartient au palier 2 ou 3."""
+    from django.conf import settings
+
+    if getattr(settings, "MIZANE_ACCES_OUVERT", False) and avocat is not None:
+        return
     if avocat is None or getattr(avocat, "palier", None) not in (
         PALIER_2,
         PALIER_3,

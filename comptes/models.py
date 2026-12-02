@@ -137,6 +137,10 @@ class Utilisateur(AbstractUser):
         (decision Lot 1 n. 7 tranchee le 18 novembre 2026)."""
         if self.role == "admin":
             return True
+        from django.conf import settings
+
+        if getattr(settings, "MIZANE_ACCES_OUVERT", False):
+            return False
         if self.role != "avocat":
             return False
         profil = getattr(self, "profil_avocat", None)
@@ -325,6 +329,10 @@ class Avocat(ModeleBase):
 
     def peut_recevoir_f8(self):
         """Seuls les paliers 2 et 3 recoivent des dossiers F8."""
+        from django.conf import settings
+
+        if getattr(settings, "MIZANE_ACCES_OUVERT", False):
+            return True
         return self.palier in (2, 3)
 
 

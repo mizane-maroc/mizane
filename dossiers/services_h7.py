@@ -25,6 +25,10 @@ _PLACEHOLDER_RE = re.compile(r"\{\{\s*([a-zA-Z0-9_]+)\s*\}\}")
 
 def _verifier_avocat_palier_3(avocat):
     """Verifie que l'avocat existe et appartient au palier 3."""
+    from django.conf import settings
+
+    if getattr(settings, "MIZANE_ACCES_OUVERT", False) and isinstance(avocat, Avocat):
+        return
     if (
         avocat is None
         or not isinstance(avocat, Avocat)

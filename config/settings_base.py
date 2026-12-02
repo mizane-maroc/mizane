@@ -149,6 +149,8 @@ LOGOUT_REDIRECT_URL = "/"
 # Tarifs verifies, stockes en configuration et non en dur dans le code
 # (architecture, section 3.3). Un lot ulterieur les deplacera vers une
 # configuration en base de donnees modifiable depuis le back-office.
+MIZANE_ACCES_OUVERT = True
+
 MIZANE_TARIFS = {
     "citoyen_mensuel_dh": 149,
     "citoyen_annuel_dh": 1499,
