@@ -17,9 +17,9 @@
 </div>
 {% else %}
 <div class="role-bar" role="group" aria-label="Choix du rôle">
-<span>{{ textes.teste|default:"Teste Mizane comme :" }}</span>
-<a class="role-btn{% if "/mre/" not in request.path and "/dossiers/cockpit-avocat/" not in request.path and "/avocats/" not in request.path and request.GET.next != "/dossiers/cockpit-avocat/" %} active{% endif %}" href="{% url 'parcours:accueil' %}">{{ textes.citoyen|default:"Je suis citoyen" }}</a>
-<a class="role-btn{% if "/dossiers/cockpit-avocat/" in request.path or "/avocats/" in request.path or request.GET.next == "/dossiers/cockpit-avocat/" %} active{% endif %}" href="{% url 'dossiers:page_cockpit_avocat_f3' %}">{{ textes.avocat|default:"Je suis avocat" }}</a>
+<span>{{ textes.teste|default:"Choisis ton espace :" }}</span>
+<a class="role-btn{% if request.GET.role == "citoyen" %} active{% endif %}" href="{% url 'parcours:abonnement' %}?role=citoyen">{{ textes.citoyen|default:"Je suis citoyen" }}</a>
+<a class="role-btn{% if request.GET.role == "avocat" or "/dossiers/cockpit-avocat/" in request.path %} active{% endif %}" href="{% url 'parcours:abonnement' %}?role=avocat">{{ textes.avocat|default:"Je suis avocat" }}</a>
 <a class="role-btn{% if "/mre/" in request.path %} active{% endif %}" href="{% url 'mre:accueil' %}">{{ textes.mre|default:"Je suis MRE" }}</a>
 </div>
 {% endif %}
@@ -59,8 +59,6 @@
 <a href="{% url 'parcours:accueil' %}#domaines">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
 <a href="{% url 'parcours:accueil' %}#fonctionnalites">{{ textes.fonctionnalites|default:"Fonctionnalités" }}</a>
 <a href="{% url 'page_modeles' %}">{{ textes.modeles|default:"Modèles" }}</a>
-<a href="{% url 'parcours:accueil' %}">{{ textes.essai_citoyen|default:"Essai citoyen" }}</a>
-<a href="{% url 'dossiers:page_cockpit_avocat_f3' %}">{{ textes.essai_avocat|default:"Essai avocat" }}</a>
 <a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
 <a href="{% url 'recherche:mes_reponses' %}">{{ t.mes_reponses }}</a>
 <a class="nav-cta" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
