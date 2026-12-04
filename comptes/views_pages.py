@@ -96,6 +96,9 @@ def page_inscription(request):
                 ).split("-")[-1]
                 if donnees["role"] == "avocat" and periode_choisie in ("mensuel", "trimestriel", "annuel"):
                     request.session["mizane_periode_choisie"] = periode_choisie
+                formule_citoyen = request.POST.get("abonnement_citoyen") or ""
+                if donnees["role"] == "citoyen" and formule_citoyen in ("citoyen_mensuel", "citoyen_annuel"):
+                    request.session["mizane_formule_citoyen_choisie"] = formule_citoyen
                 messages.success(
                     request,
                     "Compte créé. Tu es connecté, bienvenue sur Mizane.",
@@ -119,6 +122,8 @@ def page_inscription(request):
             valeurs["palier_periode"] = f"{request.GET['palier']}-{periode}"
         if request.GET.get("mre") == "1":
             valeurs["est_mre"] = "1"
+        if request.GET.get("formule") in ("citoyen_mensuel", "citoyen_annuel"):
+            valeurs["abonnement_citoyen"] = request.GET["formule"]
     return render(
         request,
         "comptes/inscription.html",
