@@ -152,8 +152,8 @@ LOGOUT_REDIRECT_URL = "/"
 MIZANE_ACCES_OUVERT = True
 
 MIZANE_TARIFS = {
-    "citoyen_mensuel_dh": 149,
-    "citoyen_annuel_dh": 1499,
+    "citoyen_mensuel_ttc_dh": 149,
+    "citoyen_annuel_ttc_dh": 1499,
     "pro_palier_1_mensuel_ht_dh": 499,
     "pro_palier_2_mensuel_ht_dh": 999,
     "pro_palier_3_mensuel_ht_dh": 1999,
