@@ -17,7 +17,7 @@
 <label>Mot de passe <input type="password" name="mot_de_passe" required></label>
 <label>Ville <input name="ville" value="{{ valeurs.ville }}"></label>
 <label>Pays de résidence <input name="pays_residence" value="Maroc"></label>
-<label id="champs-mre"{% if valeurs.role == "avocat" %} hidden{% endif %}><input type="checkbox" name="est_mre" value="1"{% if valeurs.est_mre %} checked{% endif %}> Je suis MRE, Marocain résidant à l'étranger</label>
+<label id="champs-mre"{% if valeurs.role == "avocat" %} hidden style="display:none"{% endif %}><input type="checkbox" name="est_mre" value="1"{% if valeurs.est_mre %} checked{% endif %}> Je suis MRE, Marocain résidant à l'étranger</label>
 <div id="champs-citoyen"{% if valeurs.role == "avocat" %} hidden{% endif %}>
 <label>Abonnement <select name="abonnement_citoyen"><option value="citoyen_mensuel"{% if valeurs.abonnement_citoyen != "citoyen_annuel" %} selected{% endif %}>149 DH par mois</option><option value="citoyen_annuel"{% if valeurs.abonnement_citoyen == "citoyen_annuel" %} selected{% endif %}>1 499 DH par an</option></select></label>
 </div>
@@ -53,7 +53,7 @@
       champsAvocat.querySelectorAll('input,select').forEach(function(el){el.disabled=!estAvocat;});
     }
     if(champsCitoyen){ champsCitoyen.hidden=estAvocat; champsCitoyen.querySelectorAll('input,select').forEach(function(el){el.disabled=estAvocat;}); }
-    if(champsMre){ champsMre.hidden=estAvocat; champsMre.querySelectorAll('input,select').forEach(function(el){el.disabled=estAvocat;}); }
+    if(champsMre){ champsMre.hidden=estAvocat; champsMre.style.display=estAvocat?'none':''; champsMre.querySelectorAll('input,select').forEach(function(el){el.disabled=estAvocat;}); }
   }
   if(role){role.addEventListener('change',majRole); majRole();}
   var search=document.querySelector('.specialites-search');
