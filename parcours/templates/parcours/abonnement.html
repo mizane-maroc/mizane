@@ -46,7 +46,7 @@
 <button type="submit">Choisir cette formule</button>
 </form>
 {% else %}
-<p><a href="{% url 'comptes:page_inscription' %}?{% if formule.pro %}role=avocat&palier={{ formule.palier }}{% else %}role=citoyen{% endif %}">Créer un compte pour cette formule</a></p>
+<p><a href="{% url 'comptes:page_inscription' %}?{% if formule.pro %}role=avocat&palier={{ formule.palier }}&periode={{ formule.periode }}{% else %}role=citoyen{% endif %}">Créer un compte pour cette formule</a></p>
 {% endif %}
 </article>
 {% endfor %}

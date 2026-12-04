@@ -22,6 +22,23 @@ class PagesComptesTests(TestCase):
         self.assertContains(accueil, "Créer un compte")
         self.assertContains(accueil, "Se connecter")
 
+    def test_inscription_citoyen_masque_champs_avocat(self):
+        reponse = self.client.get(reverse("comptes:page_inscription") + "?role=citoyen")
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, 'id="champs-avocat" hidden')
+
+    def test_inscription_avocat_periodes_mensuel_trimestriel_annuel(self):
+        reponse = self.client.get(
+            reverse("comptes:page_inscription") + "?role=avocat&palier=2&periode=trimestriel"
+        )
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Palier 2 : 999 DH par mois")
+        self.assertContains(reponse, "Palier 2 : 2 759 DH pour 3 mois")
+        self.assertContains(reponse, "Palier 2 : 9 999 DH par an")
+        self.assertContains(reponse, 'value="2-trimestriel" selected')
+        self.assertContains(reponse, 'id="champs-avocat"')
+        self.assertNotContains(reponse, 'id="champs-avocat" hidden')
+
     def test_inscription_html_cree_citoyen_mre(self):
         reponse = self.client.post(
             reverse("comptes:page_inscription"),

@@ -70,7 +70,9 @@ def page_inscription(request):
             "barreau": request.POST.get("barreau") or "",
             "annees_barreau": request.POST.get("annees_barreau") or "",
             "taille_cabinet": request.POST.get("taille_cabinet") or "",
-            "palier": request.POST.get("palier") or "1",
+            "palier": (request.POST.get("palier_periode") or "").split("-")[0]
+            if (request.POST.get("palier_periode") or "").split("-")[0] in ("1", "2", "3")
+            else request.POST.get("palier") or "1",
             "specialites": request.POST.getlist("specialites"),
             "langue_preferee": request.POST.get("langue_preferee") or "fr",
         }
@@ -89,6 +91,11 @@ def page_inscription(request):
                     utilisateur,
                     backend=settings.AUTHENTICATION_BACKENDS[0],
                 )
+                periode_choisie = (
+                    request.POST.get("palier_periode") or ""
+                ).split("-")[-1]
+                if donnees["role"] == "avocat" and periode_choisie in ("mensuel", "trimestriel", "annuel"):
+                    request.session["mizane_periode_choisie"] = periode_choisie
                 messages.success(
                     request,
                     "Compte créé. Tu es connecté, bienvenue sur Mizane.",
@@ -106,6 +113,10 @@ def page_inscription(request):
             valeurs["role"] = request.GET["role"]
         if request.GET.get("palier") in ("1", "2", "3"):
             valeurs["palier"] = request.GET["palier"]
+            periode = request.GET.get("periode")
+            if periode not in ("mensuel", "trimestriel", "annuel"):
+                periode = "mensuel"
+            valeurs["palier_periode"] = f"{request.GET['palier']}-{periode}"
         if request.GET.get("mre") == "1":
             valeurs["est_mre"] = "1"
     return render(
