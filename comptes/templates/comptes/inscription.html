@@ -7,7 +7,7 @@
 <form method="post">
 {% csrf_token %}
 <label>Je crée un compte comme
-<select name="role">
+<select name="role" id="role-compte">
 <option value="citoyen"{% if valeurs.role != "avocat" %} selected{% endif %}>Citoyen</option>
 <option value="avocat"{% if valeurs.role == "avocat" %} selected{% endif %}>Avocat</option>
 </select></label>
@@ -18,6 +18,7 @@
 <label>Ville <input name="ville" value="{{ valeurs.ville }}"></label>
 <label>Pays de résidence <input name="pays_residence" value="Maroc"></label>
 <label><input type="checkbox" name="est_mre" value="1"{% if valeurs.est_mre %} checked{% endif %}> Je suis MRE, Marocain résidant à l'étranger</label>
+<div id="champs-avocat"{% if valeurs.role != "avocat" %} hidden{% endif %}>
 <h2>Si tu es avocat</h2>
 <label>Barreau <input name="barreau" value="{{ valeurs.barreau }}"></label>
 <label>Années au barreau <input name="annees_barreau" inputmode="numeric"></label>
@@ -32,12 +33,23 @@
 {% for groupe in specialites_groupes %}<div class="specialite-groupe"><label class="specialite-choice"><input type="checkbox" name="specialites" value="{{ groupe.code }}"> <strong>{{ groupe.nom }}</strong></label><p class="specialites-help">{{ groupe.domaines|join:", " }}</p></div>{% endfor %}
 </div>
 </div>
+</div>
 <button type="submit">Créer mon compte</button>
 </form>
 <p>Déjà un compte ? <a href="{% url 'comptes:page_connexion' %}">Se connecter</a></p>
 </section>
 <script>
 (function(){
+  var role=document.querySelector('#role-compte');
+  var champsAvocat=document.querySelector('#champs-avocat');
+  function majRole(){
+    var estAvocat=role&&role.value==='avocat';
+    if(champsAvocat){
+      champsAvocat.hidden=!estAvocat;
+      champsAvocat.querySelectorAll('input,select').forEach(function(el){el.disabled=!estAvocat;});
+    }
+  }
+  if(role){role.addEventListener('change',majRole); majRole();}
   var search=document.querySelector('.specialites-search');
   var choices=Array.prototype.slice.call(document.querySelectorAll('.specialite-choice'));
   var count=document.querySelector('.specialites-count');
