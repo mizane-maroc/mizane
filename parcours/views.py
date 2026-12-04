@@ -804,6 +804,7 @@ def abonnement(request):
             "abonnements": abonnements,
             "message": message,
             "erreur": erreur,
+            "role_abonnement": role,
             "langue": _langue(request),
         },
     )
