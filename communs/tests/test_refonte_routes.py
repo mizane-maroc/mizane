@@ -3,7 +3,9 @@ Recherche-Calculateur-Alerte F4, flux Abonnement-Checkout-Recu,
 protection media et absence de tirets cadratins ou demi-cadratins
 dans le HTML rendu."""
 import re
+from pathlib import Path
 
+from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.test import Client, TestCase
 from django.urls import reverse
@@ -139,6 +141,22 @@ class RefonteRoutesTests(TestCase):
     def test_media_sans_acces_direct(self):
         reponse = self.client.get("/media/pieces/test.pdf")
         self.assertEqual(reponse.status_code, 404)
+
+    def test_nginx_media_bloque_sans_alias(self):
+        chemin = (
+            Path(settings.BASE_DIR) / "deploy" / "nginx-mizane.conf"
+        )
+        texte = chemin.read_text(encoding="utf-8")
+        bloc = re.search(
+            r"location\s+/media/\s*\{(?P<bloc>.*?)\}",
+            texte,
+            flags=re.S,
+        )
+        self.assertIsNotNone(bloc)
+        contenu = bloc.group("bloc")
+        self.assertIn("deny all;", contenu)
+        self.assertIn("return 403;", contenu)
+        self.assertNotIn("alias", contenu)
 
     def test_flux_recherche_calculateur_alerte_f4(self):
         domaine = Domaine.objects.create(

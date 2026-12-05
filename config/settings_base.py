@@ -149,21 +149,23 @@ LOGOUT_REDIRECT_URL = "/"
 # Tarifs verifies, stockes en configuration et non en dur dans le code
 # (architecture, section 3.3). Un lot ulterieur les deplacera vers une
 # configuration en base de donnees modifiable depuis le back-office.
+# Tous les montants monetaires sont TTC en dirhams : aucune TVA ne
+# s'ajoute au prix affiche ni au montant envoye au paiement.
 MIZANE_ACCES_OUVERT = True
 
 MIZANE_TARIFS = {
-    "citoyen_mensuel_dh": 149,
-    "citoyen_annuel_dh": 1499,
-    "pro_palier_1_mensuel_ht_dh": 499,
-    "pro_palier_2_mensuel_ht_dh": 999,
-    "pro_palier_3_mensuel_ht_dh": 1999,
-    "pro_palier_1_trimestriel_ht_dh": 1379,
-    "pro_palier_2_trimestriel_ht_dh": 2759,
-    "pro_palier_3_trimestriel_ht_dh": 5519,
-    "pro_palier_1_annuel_ht_dh": 4999,
-    "pro_palier_2_annuel_ht_dh": 9999,
-    "pro_palier_3_annuel_ht_dh": 19999,
-    "frais_entree_avocat_ht_dh": 999,
+    "citoyen_mensuel_ttc_dh": 149,
+    "citoyen_annuel_ttc_dh": 1499,
+    "pro_palier_1_mensuel_ttc_dh": 499,
+    "pro_palier_2_mensuel_ttc_dh": 999,
+    "pro_palier_3_mensuel_ttc_dh": 1999,
+    "pro_palier_1_trimestriel_ttc_dh": 1379,
+    "pro_palier_2_trimestriel_ttc_dh": 2759,
+    "pro_palier_3_trimestriel_ttc_dh": 5519,
+    "pro_palier_1_annuel_ttc_dh": 4999,
+    "pro_palier_2_annuel_ttc_dh": 9999,
+    "pro_palier_3_annuel_ttc_dh": 19999,
+    "frais_entree_avocat_ttc_dh": 999,
     "pilote_duree_jours": 30,
     "pilote_palier": 2,
 }

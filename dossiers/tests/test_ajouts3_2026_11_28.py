@@ -76,11 +76,11 @@ class TestAjouts3(TestCase):
 
     def test_trimestriel_corrige(self):
         tarifs = settings.MIZANE_TARIFS
-        self.assertEqual(tarifs["pro_palier_1_trimestriel_ht_dh"], 1379)
-        self.assertEqual(tarifs["pro_palier_2_trimestriel_ht_dh"], 2759)
-        self.assertEqual(tarifs["pro_palier_3_trimestriel_ht_dh"], 5519)
-        self.assertEqual(tarifs["pro_palier_1_mensuel_ht_dh"], 499)
-        self.assertEqual(tarifs["pro_palier_3_annuel_ht_dh"], 19999)
+        self.assertEqual(tarifs["pro_palier_1_trimestriel_ttc_dh"], 1379)
+        self.assertEqual(tarifs["pro_palier_2_trimestriel_ttc_dh"], 2759)
+        self.assertEqual(tarifs["pro_palier_3_trimestriel_ttc_dh"], 5519)
+        self.assertEqual(tarifs["pro_palier_1_mensuel_ttc_dh"], 499)
+        self.assertEqual(tarifs["pro_palier_3_annuel_ttc_dh"], 19999)
 
     def test_garantie_90j_mois_gratuit_sans_dossier(self):
         self.avocat.palier = PALIER_2

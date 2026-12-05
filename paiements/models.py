@@ -59,17 +59,17 @@ class Abonnement(ModeleBase):
 
     # Cle de settings.MIZANE_TARIFS pour chaque type d'abonnement.
     CLES_TARIFS = {
-        TYPE_CITOYEN_MENSUEL: "citoyen_mensuel_dh",
-        TYPE_CITOYEN_ANNUEL: "citoyen_annuel_dh",
-        TYPE_PRO_PALIER_1_MENSUEL: "pro_palier_1_mensuel_ht_dh",
-        TYPE_PRO_PALIER_1_TRIMESTRIEL: "pro_palier_1_trimestriel_ht_dh",
-        TYPE_PRO_PALIER_1_ANNUEL: "pro_palier_1_annuel_ht_dh",
-        TYPE_PRO_PALIER_2_MENSUEL: "pro_palier_2_mensuel_ht_dh",
-        TYPE_PRO_PALIER_2_TRIMESTRIEL: "pro_palier_2_trimestriel_ht_dh",
-        TYPE_PRO_PALIER_2_ANNUEL: "pro_palier_2_annuel_ht_dh",
-        TYPE_PRO_PALIER_3_MENSUEL: "pro_palier_3_mensuel_ht_dh",
-        TYPE_PRO_PALIER_3_TRIMESTRIEL: "pro_palier_3_trimestriel_ht_dh",
-        TYPE_PRO_PALIER_3_ANNUEL: "pro_palier_3_annuel_ht_dh",
+        TYPE_CITOYEN_MENSUEL: "citoyen_mensuel_ttc_dh",
+        TYPE_CITOYEN_ANNUEL: "citoyen_annuel_ttc_dh",
+        TYPE_PRO_PALIER_1_MENSUEL: "pro_palier_1_mensuel_ttc_dh",
+        TYPE_PRO_PALIER_1_TRIMESTRIEL: "pro_palier_1_trimestriel_ttc_dh",
+        TYPE_PRO_PALIER_1_ANNUEL: "pro_palier_1_annuel_ttc_dh",
+        TYPE_PRO_PALIER_2_MENSUEL: "pro_palier_2_mensuel_ttc_dh",
+        TYPE_PRO_PALIER_2_TRIMESTRIEL: "pro_palier_2_trimestriel_ttc_dh",
+        TYPE_PRO_PALIER_2_ANNUEL: "pro_palier_2_annuel_ttc_dh",
+        TYPE_PRO_PALIER_3_MENSUEL: "pro_palier_3_mensuel_ttc_dh",
+        TYPE_PRO_PALIER_3_TRIMESTRIEL: "pro_palier_3_trimestriel_ttc_dh",
+        TYPE_PRO_PALIER_3_ANNUEL: "pro_palier_3_annuel_ttc_dh",
     }
 
     utilisateur = models.ForeignKey(

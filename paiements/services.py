@@ -78,7 +78,7 @@ def _calculer_frais_entree(utilisateur, type_abonnement):
     if _a_deja_eu_pilote(utilisateur):
         return 0
     tarifs = getattr(settings, "MIZANE_TARIFS", {})
-    return tarifs.get("frais_entree_avocat_ht_dh", 999)
+    return tarifs.get("frais_entree_avocat_ttc_dh", 999)
 
 
 def _calculer_credit_frais_entree(montant, frais_entree, type_abonnement):
