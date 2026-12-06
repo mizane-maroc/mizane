@@ -1,1 +1,9 @@
-{% if messages %}<div class="messages" role="status">{% for message in messages %}<p class="toast toast-{{ message.tags|default:'info' }}">{{ message }}</p>{% endfor %}</div>{% endif %}
+{% if messages %}
+<div class="my-4 space-y-2" role="status">
+  {% for message in messages %}
+    <div class="rounded-xl px-4 py-3 text-sm font-semibold border {% if 'error' in message.tags %}bg-red-50 text-red-800 border-red-200{% elif 'success' in message.tags %}bg-emerald-50 text-emerald-800 border-emerald-200{% else %}bg-amber-50 text-amber-900 border-amber-200{% endif %}">
+      {{ message }}
+    </div>
+  {% endfor %}
+</div>
+{% endif %}

@@ -1,24 +1,37 @@
 {% extends "base.html" %}
 {% block titre %}Trouver un avocat | Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero">
-<p class="section-kicker">Trouver un avocat</p>
-<h1>Avocats vérifiés</h1>
-<p>Liste neutre, par ordre alphabétique. Seuls les avocats dont le justificatif d'inscription au barreau est vérifié sont affichés.</p>
-<div class="meta-row"><span class="meta-badge">{{ avocats|length }} avocat(s)</span><span class="meta-badge">Ordre alphabétique</span><span class="meta-badge">Aucun classement payant</span></div>
+<section class="king-page-hero rounded-2xl p-6 sm:p-10 my-6 shadow-lg">
+  <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold mb-3">0% commission · Sans classement payant</span>
+  <h1 class="text-2xl sm:text-4xl font-extrabold text-white">Trouver un avocat vérifié</h1>
+  <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl">Annuaire neutre des avocats inscrits au Barreau au Maroc. Aucun classement sponsorisé.</p>
 </section>
-<form class="form-card" method="get">
-<label>Spécialité exacte<input type="text" name="specialite" value="{{ specialite }}"></label>
-<label><input type="checkbox" name="mre" value="1"{% if filtre_mre %} checked{% endif %}> Habitué aux dossiers MRE, fait déclaré sans classement</label>
-<button type="submit">Filtrer</button>
-</form>
-{% if avocats %}
-<div class="role-grid">
-{% for avocat in avocats %}
-<article class="role-card"><strong>{{ avocat.nom_complet }}</strong><span>{{ avocat.ville }} · {{ avocat.barreau }}</span><span>{% for specialite in avocat.specialites.all %}{{ specialite.nom }}{% if not forloop.last %}, {% endif %}{% endfor %}</span><b>Justificatif vérifié</b>{% if avocat.habitue_dossiers_mre %}<span>Habitué aux dossiers MRE</span>{% endif %}</article>
-{% endfor %}
+
+<div class="king-card p-5 mb-6">
+  <form method="get" class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
+    <select name="specialite" class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+      <option value="">Toutes les spécialités</option>
+      {% for specialite in specialites %}
+      <option value="{{ specialite.slug }}"{% if specialite.slug == request.GET.specialite %} selected{% endif %}>{{ specialite.nom }}</option>
+      {% endfor %}
+    </select>
+    <label class="inline-flex items-center gap-2 text-sm font-semibold text-slate-700 px-3">
+      <input type="checkbox" name="mre" value="1"{% if request.GET.mre %} checked{% endif %} class="w-4 h-4 accent-slate-900">
+      <span>Habitué aux dossiers MRE</span>
+    </label>
+    <button type="submit" class="king-btn-primary text-sm">Filtrer</button>
+  </form>
 </div>
-{% else %}
-<section class="content-card"><h2>Aucun avocat partenaire affiché</h2><p>Aucun avocat vérifié ne correspond pour le moment. Mizane n'affiche aucun profil non vérifié. En attendant, consulte l'annuaire officiel du barreau de ta ville. Les avocats de cet annuaire officiel ne sont pas partenaires Mizane et ne reçoivent pas de dossier F8 par Mizane.</p></section>
-{% endif %}
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+  {% for avocat in avocats %}
+  <div class="king-card p-5 space-y-2">
+    <div class="text-xs font-bold text-emerald-700 uppercase">Barreau {{ avocat.barreau }}</div>
+    <h2 class="text-lg font-extrabold text-slate-900">{{ avocat.nom_complet }}</h2>
+    <p class="text-xs text-slate-600">{{ avocat.ville }}</p>
+  </div>
+  {% empty %}
+  <div class="king-card p-6 col-span-full text-sm text-slate-600">Aucun avocat trouvé pour ces critères. Tu peux consulter l'annuaire officiel du barreau : les avocats qui y figurent ne sont pas partenaires Mizane.</div>
+  {% endfor %}
+</div>
 {% endblock %}

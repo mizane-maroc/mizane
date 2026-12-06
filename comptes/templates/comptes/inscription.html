@@ -1,65 +1,128 @@
 {% extends "base.html" %}
 {% block titre %}Créer un compte | Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Compte Mizane</p><h1>Crée ton compte</h1><p>Citoyen, MRE ou avocat. Le compte avocat reste à vérifier avant la transmission de dossiers et la Bourse.</p></section>
-<section class="content-card">
-{% if erreurs %}<ul>{% for erreur in erreurs %}<li>{{ erreur }}</li>{% endfor %}</ul>{% endif %}
-<form method="post">
-{% csrf_token %}
-<label>Je crée un compte comme
-<select name="role" id="role-compte">
-<option value="citoyen"{% if valeurs.role != "avocat" %} selected{% endif %}>Citoyen</option>
-<option value="avocat"{% if valeurs.role == "avocat" %} selected{% endif %}>Avocat</option>
-</select></label>
-<label>Nom complet <input name="nom_complet" required value="{{ valeurs.nom_complet }}"></label>
-<label>Courriel <input type="email" name="email" required value="{{ valeurs.email }}"></label>
-<label>Téléphone <input name="telephone" value="{{ valeurs.telephone }}"></label>
-<label>Mot de passe <input type="password" name="mot_de_passe" required></label>
-<label>Ville <input name="ville" value="{{ valeurs.ville }}"></label>
-<label>Pays de résidence <input name="pays_residence" value="Maroc"></label>
-<label id="champs-mre"{% if valeurs.role == "avocat" %} hidden style="display:none"{% endif %}><input type="checkbox" name="est_mre" value="1"{% if valeurs.est_mre %} checked{% endif %}> Je suis MRE, Marocain résidant à l'étranger</label>
-<div id="champs-citoyen"{% if valeurs.role == "avocat" %} hidden{% endif %}>
-<label>Abonnement <select name="abonnement_citoyen"><option value="citoyen_mensuel"{% if valeurs.abonnement_citoyen != "citoyen_annuel" %} selected{% endif %}>149 DH par mois</option><option value="citoyen_annuel"{% if valeurs.abonnement_citoyen == "citoyen_annuel" %} selected{% endif %}>1 499 DH par an</option></select></label>
-</div>
-<div id="champs-avocat"{% if valeurs.role != "avocat" %} hidden{% endif %}>
-<label>Barreau <input name="barreau" value="{{ valeurs.barreau }}"></label>
-<label>Années au barreau <input name="annees_barreau" inputmode="numeric"></label>
-<label>Taille du cabinet <input name="taille_cabinet" inputmode="numeric"></label>
-<label>Palier et période <select name="palier_periode"><optgroup label="Mensuel"><option value="1-mensuel"{% if valeurs.palier_periode == "1-mensuel" %} selected{% endif %}>Palier 1 : 499 DH par mois</option><option value="2-mensuel"{% if valeurs.palier_periode == "2-mensuel" %} selected{% endif %}>Palier 2 : 999 DH par mois</option><option value="3-mensuel"{% if valeurs.palier_periode == "3-mensuel" %} selected{% endif %}>Palier 3 : 1 999 DH par mois</option></optgroup><optgroup label="3 mois"><option value="1-trimestriel"{% if valeurs.palier_periode == "1-trimestriel" %} selected{% endif %}>Palier 1 : 1 379 DH pour 3 mois</option><option value="2-trimestriel"{% if valeurs.palier_periode == "2-trimestriel" %} selected{% endif %}>Palier 2 : 2 759 DH pour 3 mois</option><option value="3-trimestriel"{% if valeurs.palier_periode == "3-trimestriel" %} selected{% endif %}>Palier 3 : 5 519 DH pour 3 mois</option></optgroup><optgroup label="Annuel"><option value="1-annuel"{% if valeurs.palier_periode == "1-annuel" %} selected{% endif %}>Palier 1 : 4 999 DH par an</option><option value="2-annuel"{% if valeurs.palier_periode == "2-annuel" %} selected{% endif %}>Palier 2 : 9 999 DH par an</option><option value="3-annuel"{% if valeurs.palier_periode == "3-annuel" %} selected{% endif %}>Palier 3 : 19 999 DH par an</option></optgroup></select></label>
-<p>Palier 1 : fiche vérifiée, bibliothèque, Bourse, sans réception de dossiers. Palier 2 : réception des dossiers citoyens et MRE, cockpit et outils. Palier 3 : palier 2, analytics marché et exports.</p>
-<div class="specialites-box">
-<span class="specialites-title">Spécialités</span>
-<input type="search" class="specialites-search" placeholder="Chercher une spécialité" aria-label="Chercher une spécialité">
-<p class="specialites-help">Coche une ou plusieurs spécialités. <b class="specialites-count">0 choisie</b></p>
-<div class="specialites-list">
-{% for groupe in specialites_groupes %}<div class="specialite-groupe"><label class="specialite-choice"><input type="checkbox" name="specialites" value="{{ groupe.code }}"> <strong>{{ groupe.nom }}</strong></label><p class="specialites-help">{{ groupe.domaines|join:", " }}</p></div>{% endfor %}
-</div>
-</div>
-</div>
-<button type="submit">Créer mon compte</button>
-</form>
-<p>Déjà un compte ? <a href="{% url 'comptes:page_connexion' %}">Se connecter</a></p>
+<section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
+  <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-2">Compte Mizane</span>
+  <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Crée ton compte</h1>
+  <p class="text-xs sm:text-sm text-slate-300 mt-1">Citoyen, MRE ou avocat. Le compte avocat est vérifié avant la transmission de dossiers et l'accès à la Bourse.</p>
+</section>
+
+<section class="king-card p-6 sm:p-8 max-w-3xl mx-auto">
+  {% if erreurs %}
+  <ul class="mb-4 p-4 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm space-y-1 list-disc pl-5">
+    {% for erreur in erreurs %}<li>{{ erreur }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  <form method="post" class="space-y-5">
+    {% csrf_token %}
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div>
+        <label class="block text-xs font-bold text-slate-700 mb-1">Je crée un compte comme</label>
+        <select name="role" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+          <option value="citoyen"{% if valeurs.role != "avocat" %} selected{% endif %}>Citoyen</option>
+          <option value="avocat"{% if valeurs.role == "avocat" %} selected{% endif %}>Avocat</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-slate-700 mb-1">Nom complet</label>
+        <input name="nom_complet" required value="{{ valeurs.nom_complet }}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-slate-700 mb-1">Courriel</label>
+        <input type="email" name="email" required value="{{ valeurs.email }}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-slate-700 mb-1">Téléphone</label>
+        <input name="telephone" value="{{ valeurs.telephone }}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-slate-700 mb-1">Mot de passe</label>
+        <input type="password" name="mot_de_passe" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-slate-700 mb-1">Ville</label>
+        <input name="ville" value="{{ valeurs.ville }}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-slate-700 mb-1">Pays de résidence</label>
+        <input name="pays_residence" value="Maroc" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+      </div>
+      <div id="champs-mre"{% if valeurs.role == "avocat" %} hidden style="display:none"{% endif %} class="flex items-center pt-5">
+        <label class="inline-flex items-center gap-2 text-sm font-semibold text-slate-800 cursor-pointer">
+          <input type="checkbox" name="est_mre" value="1"{% if valeurs.est_mre %} checked{% endif %} class="w-4 h-4 accent-slate-900">
+          <span>Je suis MRE (Marocain résidant à l'étranger)</span>
+        </label>
+      </div>
+      <div id="champs-citoyen"{% if valeurs.role == "avocat" %} hidden{% endif %}>
+        <label class="block text-xs font-bold text-slate-700 mb-1">Formule citoyen</label>
+        <select name="abonnement_citoyen" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+          <option value="citoyen_mensuel"{% if valeurs.abonnement_citoyen != "citoyen_annuel" %} selected{% endif %}>149 DH par mois</option>
+          <option value="citoyen_annuel"{% if valeurs.abonnement_citoyen == "citoyen_annuel" %} selected{% endif %}>1 499 DH par an</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="champs-avocat"{% if valeurs.role != "avocat" %} hidden{% endif %} class="pt-5 border-t border-slate-200 space-y-4">
+      <h2 class="text-lg font-extrabold text-slate-900">Espace avocat</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Barreau</label>
+          <input name="barreau" value="{{ valeurs.barreau }}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Années au barreau</label>
+          <input name="annees_barreau" inputmode="numeric" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Taille du cabinet</label>
+          <input name="taille_cabinet" inputmode="numeric" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Palier</label>
+          <select name="palier_periode" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+            <option value="1-mensuel"{% if valeurs.palier_periode == "1-mensuel" %} selected{% endif %}>Palier 1 : 499 DH par mois</option>
+            <option value="1-trimestriel"{% if valeurs.palier_periode == "1-trimestriel" %} selected{% endif %}>Palier 1 : 1 379 DH pour 3 mois</option>
+            <option value="1-annuel"{% if valeurs.palier_periode == "1-annuel" %} selected{% endif %}>Palier 1 : 4 999 DH par an</option>
+            <option value="2-mensuel"{% if valeurs.palier_periode == "2-mensuel" %} selected{% endif %}>Palier 2 : 999 DH par mois</option>
+            <option value="2-trimestriel"{% if valeurs.palier_periode == "2-trimestriel" %} selected{% endif %}>Palier 2 : 2 759 DH pour 3 mois</option>
+            <option value="2-annuel"{% if valeurs.palier_periode == "2-annuel" %} selected{% endif %}>Palier 2 : 9 999 DH par an</option>
+            <option value="3-mensuel"{% if valeurs.palier_periode == "3-mensuel" %} selected{% endif %}>Palier 3 : 1 999 DH par mois</option>
+            <option value="3-trimestriel"{% if valeurs.palier_periode == "3-trimestriel" %} selected{% endif %}>Palier 3 : 5 519 DH pour 3 mois</option>
+            <option value="3-annuel"{% if valeurs.palier_periode == "3-annuel" %} selected{% endif %}>Palier 3 : 19 999 DH par an</option>
+          </select>
+        </div>
+      </div>
+      <p class="text-xs text-slate-500">Palier 1 : fiche vérifiée, bibliothèque, Bourse. Palier 2 : réception des dossiers citoyens et MRE, cockpit et outils. Palier 3 : analytics marché et exports.</p>
+
+      <div class="specialites-box space-y-2">
+        <span class="text-xs font-bold text-slate-700 block">Spécialités</span>
+        <input type="search" class="specialites-search w-full px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-sm" placeholder="Chercher une spécialité" aria-label="Chercher une spécialité">
+        <p class="text-xs text-slate-500">Coche une ou plusieurs spécialités. <b class="specialites-count text-slate-900">0 choisie</b></p>
+        <div class="specialites-list max-h-64 overflow-y-auto border border-slate-200 rounded-xl bg-slate-50 p-3 space-y-2">
+          {% for groupe in specialites_groupes %}
+          <div class="specialite-groupe">
+            <label class="specialite-choice flex items-center gap-2 p-2 rounded-lg bg-white border border-slate-200 text-sm cursor-pointer">
+              <input type="checkbox" name="specialites" value="{{ groupe.code }}" class="w-4 h-4 accent-slate-900">
+              <strong class="text-slate-900">{{ groupe.nom }}</strong>
+            </label>
+            <p class="text-[11px] text-slate-500 pl-2 mt-0.5">{{ groupe.domaines|join:", " }}</p>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+    <button type="submit" class="king-btn-primary w-full text-sm">Créer mon compte</button>
+  </form>
+  <p class="text-xs text-slate-600 mt-4 text-center">Déjà un compte ? <a href="{% url 'comptes:page_connexion' %}" class="font-bold text-slate-900 underline">Se connecter</a></p>
 </section>
 <script>
 (function(){
-  var role=document.querySelector('#role-compte');
-  var champsAvocat=document.querySelector('#champs-avocat');
-  var champsCitoyen=document.querySelector('#champs-citoyen');
-  var champsMre=document.querySelector('#champs-mre');
-  function majRole(){
-    var estAvocat=role&&role.value==='avocat';
-    if(champsAvocat){
-      champsAvocat.hidden=!estAvocat;
-      champsAvocat.querySelectorAll('input,select').forEach(function(el){el.disabled=!estAvocat;});
-    }
-    if(champsCitoyen){ champsCitoyen.hidden=estAvocat; champsCitoyen.querySelectorAll('input,select').forEach(function(el){el.disabled=estAvocat;}); }
-    if(champsMre){ champsMre.hidden=estAvocat; champsMre.style.display=estAvocat?'none':''; champsMre.querySelectorAll('input,select').forEach(function(el){el.disabled=estAvocat;}); }
-  }
-  if(role){role.addEventListener('change',majRole); majRole();}
   var search=document.querySelector('.specialites-search');
   var choices=Array.prototype.slice.call(document.querySelectorAll('.specialite-choice'));
   var count=document.querySelector('.specialites-count');
-  function updateCount(){var n=choices.filter(function(c){return c.querySelector('input').checked;}).length; count.textContent=n+(n>1?' choisies':' choisie');}
+  function updateCount(){var n=choices.filter(function(c){return c.querySelector('input').checked;}).length; if(count) count.textContent=n+(n>1?' choisies':' choisie');}
   choices.forEach(function(c){c.querySelector('input').addEventListener('change',updateCount);});
   if(search){search.addEventListener('input',function(){var q=search.value.toLowerCase(); choices.forEach(function(c){c.hidden=c.textContent.toLowerCase().indexOf(q)===-1;});});}
   updateCount();

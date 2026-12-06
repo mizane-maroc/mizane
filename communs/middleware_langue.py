@@ -15,6 +15,8 @@ class LanguePersistanteMiddleware:
 
     def __call__(self, request):
         langue = (request.GET.get("langue") or "").strip()
+        if langue not in LANGUES_VALIDES and request.method == "POST":
+            langue = (request.POST.get("langue") or "").strip()
         if langue in LANGUES_VALIDES:
             request.session["langue"] = langue
         elif "langue" not in request.GET:

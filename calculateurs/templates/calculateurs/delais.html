@@ -1,41 +1,49 @@
 {% extends "base.html" %}
 {% block titre %}Calculateur de délais - Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Calculateur de délais</h1></section>
-<p>{{ avertissement }}</p>
-<p><a href="{% url 'calculateurs:index' %}">Retour aux calculateurs</a></p>
-<form method="post">
-{% csrf_token %}
-{{ formulaire.as_p }}
-<button type="submit">Calculer</button>
-</form>
-{% if message %}
-<p>{{ message }}</p>
-{% endif %}
-{% if resultat %}
-<h2>Résultat</h2>
-<p>Délai : {{ resultat.delai_libelle }} ({{ resultat.duree }})</p>
-<p>Référence : {{ resultat.reference }}</p>
-<p>Date de départ : {{ resultat.date_depart_texte }}</p>
-<p>Date limite : {{ resultat.date_limite_texte }}</p>
-{% if resultat.reporte %}
-<p>{{ resultat.mention_report }}</p>
-{% endif %}
-{% if resultat.mention_depart_passe %}
-<p>{{ resultat.mention_depart_passe }}</p>
-{% endif %}
-{% if resultat.depasse %}
-<p><strong>{{ resultat.mention_depassee }}</strong></p>
-{% endif %}
-<p>{{ resultat.note_fetes_religieuses }}</p>
-<p>{{ resultat.avertissement }}</p>
-{% if enregistre %}
-<p>Calcul enregistré dans ton historique.</p>
-{% endif %}
-{% if user.is_authenticated %}
-<p><a href="{% url 'alertes:nouveau' %}?libelle={{ resultat.delai_libelle|urlencode }}&amp;type_delai={{ resultat.delai_id|urlencode }}&amp;date_limite={{ resultat.date_limite }}">Créer une alerte F4</a></p>
-{% else %}
-<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'calculateurs:delais' %}">Connecte-toi pour créer une alerte F4</a></p>
-{% endif %}
-{% endif %}
+<section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <div>
+      <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-2">Radar des échéances</span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Calculateur de délais légaux</h1>
+      <p class="text-xs sm:text-sm text-slate-300 mt-1">{{ avertissement }}</p>
+    </div>
+    <a href="{% url 'calculateurs:index' %}" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline self-start sm:self-auto">&larr; Retour aux calculateurs</a>
+  </div>
+</section>
+
+{% if message %}<div class="mb-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-semibold">{{ message }}</div>{% endif %}
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+  <div class="lg:col-span-5 king-card p-6">
+    <form method="post" class="space-y-4">
+      {% csrf_token %}
+      <div class="space-y-3 text-sm">{{ formulaire.as_p }}</div>
+      <button type="submit" class="king-btn-primary w-full text-sm">Calculer la date limite</button>
+    </form>
+  </div>
+
+  <div class="lg:col-span-7">
+    {% if resultat %}
+    <div class="king-card p-6 sm:p-8 space-y-4 bg-white text-slate-900">
+      <div class="text-xs font-extrabold uppercase text-amber-700">{{ resultat.delai_libelle }}</div>
+      <div class="text-3xl font-black text-slate-900">{{ resultat.date_limite_texte }}</div>
+      <p class="text-sm text-slate-600">Départ : {{ resultat.date_depart_texte }} · Durée : {{ resultat.duree }}</p>
+      <p class="text-xs text-slate-500">Référence : {{ resultat.reference }}</p>
+      {% if resultat.mention_depassee %}<div class="p-3 rounded-lg bg-red-50 border border-red-200 text-red-800 text-xs font-bold">{{ resultat.mention_depassee }}</div>{% endif %}
+      {% if resultat.mention_depart_passe %}<div class="p-3 rounded-lg bg-amber-50 border border-amber-200 text-amber-900 text-xs font-semibold">{{ resultat.mention_depart_passe }}</div>{% endif %}
+      {% if resultat.mention_report %}<div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-slate-700 text-xs">{{ resultat.mention_report }}</div>{% endif %}
+      {% if resultat.note_fetes_religieuses %}<p class="text-xs text-slate-500">{{ resultat.note_fetes_religieuses }}</p>{% endif %}
+      <p class="text-xs text-slate-500">{{ resultat.avertissement }}</p>
+      {% if user.is_authenticated %}
+      <a href="{% url 'alertes:nouveau' %}?delai_id={{ resultat.delai_id }}&amp;date_limite={{ resultat.date_limite }}" class="king-btn-navy text-xs">Créer une alerte F4</a>
+      {% else %}
+      <a href="{% url 'comptes:page_connexion' %}" class="text-xs font-bold text-slate-900 underline">Connecte-toi pour enregistrer une alerte</a>
+      {% endif %}
+    </div>
+    {% else %}
+    <div class="king-card p-8 text-center text-slate-500 text-sm">Sélectionne un type de délai et une date de départ pour calculer l'échéance légale.</div>
+    {% endif %}
+  </div>
+</div>
 {% endblock %}

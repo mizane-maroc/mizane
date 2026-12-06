@@ -1,31 +1,37 @@
 {% extends "base.html" %}
 {% block titre %}{{ biblio.titre_page }}{% endblock %}
 {% block contenu %}
-<section class="content-card">
-  <h1>{{ biblio.titre }}</h1>
-  <p>{{ biblio.description }}</p>
-  <form method="get">
+<section class="king-page-hero rounded-2xl p-6 sm:p-10 my-6 shadow-lg">
+  <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-3">Bulletin officiel · {{ total_articles }} {{ biblio.articles }}</span>
+  <h1 class="text-2xl sm:text-4xl font-extrabold text-white">{{ biblio.titre }}</h1>
+  <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl">{{ biblio.description }}</p>
+</section>
+
+<div class="king-card p-5 mb-6">
+  <form method="get" class="flex flex-col md:flex-row gap-3">
     <input type="hidden" name="langue" value="{{ langue }}">
-    <input type="search" name="q" value="{{ recherche }}" placeholder="{{ biblio.placeholder }}">
-    <select name="domaine">
+    <input type="search" name="q" value="{{ recherche }}" placeholder="{{ biblio.placeholder }}" class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+    <select name="domaine" class="md:w-72 px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
       <option value="">{{ biblio.tous_domaines }}</option>
       {% for domaine in domaines %}<option value="{{ domaine.slug }}"{% if domaine.slug == domaine_slug %} selected{% endif %}>{{ domaine.nom_affiche }} ({{ domaine.nombre_articles }})</option>{% endfor %}
     </select>
-    <button type="submit">{{ biblio.chercher }}</button>
+    <button type="submit" class="king-btn-primary text-sm">{{ biblio.chercher }}</button>
   </form>
-  <p>{{ total_articles }} {{ biblio.articles }}</p>
-  <div class="domain-grid">
-    {% for article in articles %}
-    <article class="domain-card">
-      <strong>{{ biblio.loi }} {{ article.loi_numero }}, {{ biblio.article }} {{ article.article_numero }}</strong>
-      <span>{{ article.loi_nom }}</span>
-      <span>BO {{ article.bo_numero }}{% if article.bo_date %}, {{ article.bo_date }}{% endif %}{% if article.bo_page %}, {{ biblio.page }} {{ article.bo_page }}{% endif %}</span>
-      {% if article.domaine %}<span>{{ article.domaine.nom_affiche }}</span>{% endif %}
-      <a href="{% url 'corpus:page_article_version_diff_g1' article.id %}">{{ biblio.voir_texte }}</a>
-    </article>
-    {% empty %}
-    <p>{{ biblio.aucun }}</p>
-    {% endfor %}
-  </div>
-</section>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+  {% for article in articles %}
+  <article class="king-card p-5 flex flex-col justify-between space-y-3">
+    <div class="space-y-1">
+      <span class="inline-block px-2.5 py-0.5 rounded bg-amber-100 text-amber-900 text-xs font-bold">{{ biblio.loi }} {{ article.loi_numero }} · {{ biblio.article }} {{ article.article_numero }}</span>
+      <h2 class="text-base font-extrabold text-slate-900">{{ article.loi_nom }}</h2>
+      <p class="text-xs text-slate-500">BO {{ article.bo_numero }}{% if article.bo_date %}, {{ article.bo_date }}{% endif %}{% if article.bo_page %}, {{ biblio.page }} {{ article.bo_page }}{% endif %}</p>
+      {% if article.domaine %}<p class="text-xs font-semibold text-slate-700">{{ article.domaine.nom_affiche }}</p>{% endif %}
+    </div>
+    <a href="{% url 'corpus:page_article_version_diff_g1' article.id %}" class="text-xs font-extrabold text-slate-900 hover:text-amber-700 no-underline">{{ biblio.voir_texte }} &rarr;</a>
+  </article>
+  {% empty %}
+  <div class="king-card p-6 col-span-full text-sm text-slate-600">{{ biblio.aucun }}</div>
+  {% endfor %}
+</div>
 {% endblock %}
