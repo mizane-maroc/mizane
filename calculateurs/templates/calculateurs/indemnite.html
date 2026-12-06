@@ -1,22 +1,22 @@
 {% extends "base.html" %}
-{% block titre %}Simulateur d'indemnite de licenciement - Mizane{% endblock %}
+{% block titre %}Simulateur d'indemnité de licenciement - Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Simulateur d'indemnite de licenciement</h1></section>
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Simulateur d'indemnité de licenciement</h1></section>
 <p>{{ avertissement }}</p>
 <p><a href="{% url 'calculateurs:index' %}">Retour aux calculateurs</a></p>
-<form method="post">
+<div class="two-col"><section class="content-card"><form method="post">
 {% csrf_token %}
 {{ formulaire.as_p }}
 <button type="submit">Calculer</button>
-</form>
+</form></section><section class="result-figure">
 {% if resultat %}
-<h2>Resultat</h2>
+<h2>Résultat</h2>
 {% if not resultat.applicable %}
 <p>{{ resultat.message }}</p>
 {% else %}
-<h3>Detail par tranche (Code du travail, art. 53)</h3>
+<h3>Détail par tranche (Code du travail, art. 53)</h3>
 <table>
-<tr><th>Tranche</th><th>Annees</th><th>Heures par an</th><th>Heures</th></tr>
+<tr><th>Tranche</th><th>Années</th><th>Heures par an</th><th>Heures</th></tr>
 {% for tranche in resultat.tranches %}
 <tr><td>{{ tranche.annees }}</td><td>{{ tranche.nombre_annees }}</td><td>{{ tranche.heures_par_an }}</td><td>{{ tranche.heures }}</td></tr>
 {% endfor %}
@@ -26,13 +26,13 @@
 {% if resultat.explication_zero %}
 <p><strong>{{ resultat.explication_zero }}</strong></p>
 {% endif %}
-<p>Indemnite de licenciement : {{ resultat.montant_indemnite_texte }}</p>
+<p class="result-amount">Indemnité de licenciement : <strong>{{ resultat.montant_indemnite_texte }}</strong></p>
 {% if resultat.majoration %}
 <p>Majoration ({{ resultat.majoration.reference }}) : {{ resultat.majoration.montant_texte }}. {{ resultat.majoration.explication }}</p>
-<p>Total de l'indemnite : {{ resultat.total_indemnite_texte }}</p>
+<p>Total de l'indemnité : {{ resultat.total_indemnite_texte }}</p>
 {% endif %}
 {% if resultat.dommages_interets %}
-<h3>Dommages-interets ({{ resultat.dommages_interets.reference }})</h3>
+<h3>Dommages-intérêts ({{ resultat.dommages_interets.reference }})</h3>
 <p>{{ resultat.dommages_interets.mois }} mois de salaire : {{ resultat.dommages_interets.montant_texte }}{% if resultat.dommages_interets.plafonne %} (plafond de 36 mois atteint){% endif %}</p>
 {% if resultat.dommages_interets.avertissement %}
 <p>{{ resultat.dommages_interets.avertissement }}</p>
@@ -42,8 +42,8 @@
 {% endif %}
 {% endif %}
 {% if resultat.preavis %}
-<h3>Preavis ({{ resultat.preavis.reference }})</h3>
-<p>Duree : {{ resultat.preavis.duree_texte }}. Montant : {{ resultat.preavis.montant_texte }}</p>
+<h3>Préavis ({{ resultat.preavis.reference }})</h3>
+<p>Durée : {{ resultat.preavis.duree_texte }}. Montant : {{ resultat.preavis.montant_texte }}</p>
 {% if resultat.preavis.note %}
 <p>{{ resultat.preavis.note }}</p>
 {% endif %}
@@ -52,7 +52,7 @@
 {% endif %}
 {% endif %}
 {% endif %}
-<h3>References</h3>
+<h3>Références</h3>
 <ul>
 {% for reference in resultat.references %}
 <li>{{ reference }}</li>
@@ -65,7 +65,10 @@
 {% endfor %}
 </ul>
 {% if enregistre %}
-<p>Calcul enregistre dans ton historique.</p>
+<p>Calcul enregistré dans ton historique.</p>
 {% endif %}
-{% endif %}
+{% else %}
+<h2>Résultat</h2>
+<p>Remplis le formulaire puis clique sur Calculer : le montant de ton indemnité et le détail par tranche s'afficheront ici.</p>
+{% endif %}</section></div>
 {% endblock %}

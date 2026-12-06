@@ -60,7 +60,7 @@
 {% if analyse %}
 <hr>
 <h2>Resultat de l'analyse</h2>
-<p>Feu : <strong>{{ analyse.feu }}</strong></p>
+<p>Feu : <span class="badge-{% if analyse.feu == "rouge" %}red{% else %}orange{% endif %}">{{ analyse.feu }}</span></p>
 <p>{{ analyse.mention_obligatoire }}</p>
 <ul>
 {% for clause in analyse.clauses_detectees %}

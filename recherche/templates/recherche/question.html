@@ -6,7 +6,9 @@
 <p>{{ t.domaine }} : {{ rendu.domaine }} | {{ t.question }} {{ rendu.numero }}</p>
 {% if rendu.intitule_traduction_manquante %}<p><em>{{ t.traduction_manquante }}</em></p>{% endif %}
 </section>
-<section class="answer-card">
+<div class="fiche-bar"><span class="fiche-label">Fiche active</span><span class="fiche-pill active">{{ rendu.domaine }}</span><span class="fiche-pill">{{ t.question }} {{ rendu.numero }}</span><span class="fiche-actions"><a class="fiche-pill" href="{% url 'recherche:mes_reponses' %}?langue={{ langue }}">{{ t.mes_reponses }}</a><a class="btn-amber" href="{% url 'dossiers:page_publique_qr_bo' %}">Pacte Amiable QR</a></span></div>
+<section class="answer-card"><p><span class="bo-badge">Bulletin officiel · sgg.gov.ma</span></p>
+<div class="audio-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><a href="{% url 'voix:saisie_vocale' %}">Écouter la réponse en darija</a></div>
 <h2>{{ t.reponse_verifiee }}</h2>
 <ol class="point-grid">
 {% for point in rendu.points %}

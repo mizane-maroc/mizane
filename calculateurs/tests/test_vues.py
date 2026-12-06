@@ -32,7 +32,7 @@ class PagesTestCase(TestCase):
         # (&#x27;) : on verifie une sous-chaine sans apostrophe.
         self.assertContains(
             reponse,
-            "Information juridique generale. Elle ne remplace pas "
+            "Information juridique générale. Elle ne remplace pas "
             "la consultation",
         )
         self.assertContains(reponse, "Mise en demeure")
@@ -46,7 +46,7 @@ class PagesTestCase(TestCase):
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(
             reponse,
-            "Information juridique generale. Elle ne remplace pas "
+            "Information juridique générale. Elle ne remplace pas "
             "la consultation",
         )
 
@@ -55,7 +55,7 @@ class PagesTestCase(TestCase):
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(
             reponse,
-            "Information juridique generale. Elle ne remplace pas "
+            "Information juridique générale. Elle ne remplace pas "
             "la consultation",
         )
 

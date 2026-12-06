@@ -91,9 +91,9 @@ class RechercheVuesTestCase(TestCase):
         texte = self._texte_visible(reponse)
         self.assertIn("Réponse vérifiée", texte)
         self.assertEqual(texte.count("<li><strong>Point "), 8)
-        self.assertIn("Information juridique generale", texte)
+        self.assertIn("Information juridique générale", texte)
         self.assertIn(
-            "avocat inscrit a un barreau marocain", texte
+            "avocat inscrit à un barreau marocain", texte
         )
         self.assertNotIn("\u2014", texte)
         self.assertNotIn("\u2013", texte)
@@ -128,7 +128,7 @@ class RechercheVuesTestCase(TestCase):
         texte = self._texte_visible(reponse)
         self.assertIn("Je ne sais pas.", texte)
         self.assertIn("Aucun domaine proche trouvé", texte)
-        self.assertIn("Information juridique generale", texte)
+        self.assertIn("Information juridique générale", texte)
 
     def test_page_je_ne_sais_pas_avec_domaine_proche(self):
         reponse = self.client.get("/recherche/?q=zanzibar xyzabc")
@@ -146,7 +146,7 @@ class RechercheVuesTestCase(TestCase):
         texte = self._texte_visible(reponse)
         self.assertIn("Question de test numero 1", texte)
         self.assertEqual(texte.count("<li><strong>Point "), 8)
-        self.assertIn("Information juridique generale", texte)
+        self.assertIn("Information juridique générale", texte)
         self.assertIn("Aucune source liée", texte)
 
     def test_detail_question_introuvable_404(self):

@@ -45,7 +45,7 @@ def page_cockpit_avocat_f3(request):
                 "langue": langue,
                 "langues": LANGUES,
                 "avertissement": avertissement,
-                "erreur_acces": "Connexion avocat requise pour acceder au cockpit.",
+                "erreur_acces": "Connexion avocat requise pour accéder au cockpit.",
                 "cockpit": None,
             },
             status=401,

@@ -103,7 +103,7 @@ class RefonteRoutesTests(TestCase):
 
     def test_navigation_par_profil(self):
         profils = [
-            (None, "Je suis citoyen"),
+            (None, "Ana Citoyen"),
             (creer_citoyen("citoyen-nav@example.com"), "Espace citoyen"),
             (
                 creer_citoyen("mre-nav@example.com", mre=True),
@@ -178,7 +178,7 @@ class RefonteRoutesTests(TestCase):
         )
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(reponse, "Calculer un delai lie")
-        self.assertContains(reponse, "Creer une alerte F4", count=0)
+        self.assertContains(reponse, "Créer une alerte F4", count=0)
 
         citoyen = creer_citoyen("flux-f4@example.com")
         self.client.force_login(citoyen)
@@ -187,7 +187,7 @@ class RefonteRoutesTests(TestCase):
             {"date_depart": "2027-01-04", "delai": "mise_en_demeure"},
         )
         self.assertEqual(reponse.status_code, 200)
-        self.assertContains(reponse, "Creer une alerte F4")
+        self.assertContains(reponse, "Créer une alerte F4")
         reponse = self.client.post(
             reverse("alertes:nouveau"),
             {

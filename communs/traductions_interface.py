@@ -7,7 +7,13 @@ n'est pas traduit ici : il reste servi par le corpus et ses champs de
 traduction propres.
 """
 
-TRADUCTIONS_INTERFACE = {'( ) : modifié le': {'ar': '( ) : تم تعديله في',
+TRADUCTIONS_INTERFACE = {
+ 'Questions vérifiées BO': {'ar': 'أسئلة موثقة من الجريدة الرسمية', 'dar': 'أسئلة موثقة من الجريدة الرسمية', 'en': 'BO-verified questions'},
+ 'Articles Bulletin officiel': {'ar': 'مواد الجريدة الرسمية', 'dar': 'مواد الجريدة الرسمية', 'en': 'Official Bulletin articles'},
+ 'Tribunaux cartographiés': {'ar': 'محاكم مرسومة على الخريطة', 'dar': 'محاكم مرسومة على الخريطة', 'en': 'Mapped courts'},
+ 'Commission avocat (Loi 66-23)': {'ar': 'عمولة المحامي (القانون 66-23)', 'dar': 'عمولة المحامي (القانون 66-23)', 'en': 'Lawyer commission (Law 66-23)'},
+ 'Réponse 8 Points en direct': {'ar': 'جواب 8 نقاط مباشرة', 'dar': 'جواب 8 نقاط مباشرة', 'en': 'Live 8-point answer'},
+'( ) : modifié le': {'ar': '( ) : تم تعديله في',
                       'dar': '( ) : تبدل في',
                       'en': '( ) : modified on'},
  '( , locale': {'ar': '(، المحلية', 'dar': '(، المحلية', 'en': '(, local'},
@@ -915,7 +921,7 @@ TRADUCTIONS_INTERFACE = {'( ) : modifié le': {'ar': '( ) : تم تعديله ف
                                           'dar': 'كود الأداء القديم ما تلقاش.',
                                           'en': 'Old payment code not found.'},
  'Ancien texte': {'ar': 'النص القديم', 'dar': 'النص القديم', 'en': 'Old text'},
- "Anciennete inferieure a 6 mois : aucune indemnite de licenciement n'est due (Code du travail, art. 52).": {'ar': 'أقدمية '
+ "Ancienneté inférieure à 6 mois : aucune indemnité de licenciement n'est due (Code du travail, art. 52).": {'ar': 'أقدمية '
                                                                                                                    'أقل '
                                                                                                                    'من '
                                                                                                                    '6 '
@@ -2140,7 +2146,7 @@ TRADUCTIONS_INTERFACE = {'( ) : modifié le': {'ar': '( ) : تم تعديله ف
  'Calcul enregistre dans ton historique.': {'ar': 'تم تسجيل الحساب في سجلك.',
                                             'dar': 'تسجل الحساب في التاريخ ديالك.',
                                             'en': 'Calculation recorded in your history.'},
- 'Calculateur de delais': {'ar': 'حاسبة الآجال',
+ 'Calculateur de délais': {'ar': 'حاسبة الآجال',
                            'dar': 'حاسبة الآجال',
                            'en': 'Deadline calculator'},
  'Calculateur de delais - Mizane': {'ar': 'حاسبة الآجال - Mizane',
@@ -4290,7 +4296,7 @@ TRADUCTIONS_INTERFACE = {'( ) : modifié le': {'ar': '( ) : تم تعديله ف
                                            'dar': 'دخل باش تتبع المجالات ديالك',
                                            'en': 'Log in to follow your domains'},
  'Connecteurs prêts': {'ar': 'موصلات جاهزة', 'dar': 'موصلات واجدين', 'en': 'Ready connectors'},
- 'Connexion avocat requise pour acceder au cockpit.': {'ar': 'يلزم تسجيل دخول المحامي للوصول إلى '
+ 'Connexion avocat requise pour accéder au cockpit.': {'ar': 'يلزم تسجيل دخول المحامي للوصول إلى '
                                                              'المكتب.',
                                                        'dar': 'خاص المحامي يدخل باش يوصل للمكتب.',
                                                        'en': 'Lawyer login required to access the '
@@ -11254,7 +11260,7 @@ TRADUCTIONS_INTERFACE = {'( ) : modifié le': {'ar': '( ) : تم تعديله ف
                                                                                                    'confirmed '
                                                                                                    'each '
                                                                                                    'year.'},
- 'Les fêtes religieuses dépendent du calendrier lunaire : dates a confirmer chaque année.': {'ar': 'الأعياد '
+ 'Les fêtes religieuses dépendent du calendrier lunaire : dates à confirmer chaque année.': {'ar': 'الأعياد '
                                                                                                    'الدينية '
                                                                                                    'تعتمد '
                                                                                                    'على '
@@ -13360,7 +13366,7 @@ TRADUCTIONS_INTERFACE = {'( ) : modifié le': {'ar': '( ) : تم تعديله ف
  'alerte(s) de contrôle, dont': {'ar': 'تنبيه مراقبة، منها', 'dar': 'تنبيه مراقبة، منها', 'en': 'control alert(s), including'},
  "critique(s). Aucune prescription n'est calculée sans date et règle vérifiées.": {'ar': 'حرج. لا يحسب أي تقادم دون تاريخ وقاعدة موثقين.', 'dar': 'حرج. حتى تقادم ما كيتحسب بلا تاريخ وقاعدة موثقين.', 'en': 'critical. No limitation period is calculated without a verified date and rule.'},
  'Palier 3 : analytics marché anonymisées': {'ar': 'المستوى 3: تحليلات سوق مجهولة', 'dar': 'المستوى 3: تحليلات سوق مجهولة', 'en': 'Tier 3: anonymized market analytics'},
- 'Analytics agregees par ville et specialite. Aucune donnee identifiante. Les groupes de moins de 3 dossiers sont masques. Aucun classement payant.': {'ar': 'تحليلات مجمعة حسب المدينة والتخصص. لا توجد معطيات معرفة. تخفى المجموعات التي تقل عن 3 ملفات. لا ترتيب مدفوع.', 'dar': 'تحليلات مجمعة حسب المدينة والتخصص. حتى معطيات معرفة ما كاينة. المجموعات اللي أقل من 3 ملفات كتخفى. حتى ترتيب مدفوع ما كاين.', 'en': 'Analytics aggregated by city and specialty. No identifying data. Groups of fewer than 3 files are hidden. No paid ranking.'},
+ 'Analytics agrégées par ville et spécialité. Aucune donnée identifiante. Les groupes de moins de 3 dossiers sont masqués. Aucun classement payant.': {'ar': 'تحليلات مجمعة حسب المدينة والتخصص. لا توجد معطيات معرفة. تخفى المجموعات التي تقل عن 3 ملفات. لا ترتيب مدفوع.', 'dar': 'تحليلات مجمعة حسب المدينة والتخصص. حتى معطيات معرفة ما كاينة. المجموعات اللي أقل من 3 ملفات كتخفى. حتى ترتيب مدفوع ما كاين.', 'en': 'Analytics aggregated by city and specialty. No identifying data. Groups of fewer than 3 files are hidden. No paid ranking.'},
  'dossier(s)': {'ar': 'ملف', 'dar': 'ملف', 'en': 'file(s)'},
  'Aucun groupe anonymisé affichable pour le moment.': {'ar': 'لا توجد مجموعة مجهولة قابلة للعرض حالياً.', 'dar': 'حتى مجموعة مجهولة قابلة للعرض ما كاينة دابا.', 'en': 'No anonymized group can be displayed at the moment.'},
  'Exporter mes dossiers en CSV': {'ar': 'تصدير ملفاتي بصيغة CSV', 'dar': 'تصدير الملفات ديالي بصيغة CSV', 'en': 'Export my files as CSV'},
@@ -13453,7 +13459,7 @@ TRADUCTIONS_INTERFACE = {'( ) : modifié le': {'ar': '( ) : تم تعديله ف
  'Colle le texte du document ou joins un fichier à contrôler.': {'ar': 'الصق نص الوثيقة أو أرفق ملفاً للمراقبة.', 'dar': 'لصق نص الوثيقة ولا رفق ملف للمراقبة.', 'en': 'Paste the document text or attach a file to check.'},
  'Colle le texte du document, ou joins un fichier, une photo ou un scan. Mizane signale les clauses à risque avant que tu signes.': {'ar': 'الصق نص الوثيقة، أو أرفق ملفاً أو صورة أو مسحاً. ميزان تنبه إلى البنود الخطرة قبل أن توقع.', 'dar': 'لصق نص الوثيقة، ولا رفق ملف ولا صورة ولا مسح. ميزان كتنبه للبنود الخطرة قبل ما توقع.', 'en': 'Paste the document text, or attach a file, photo or scan. Mizane flags risky clauses before you sign.'},
  'Désigne une personne de confiance et prépare le dossier à transmettre à tes héritiers. Tu peux écrire le dossier ou joindre un fichier, une photo ou un scan.': {'ar': 'عين شخص ثقة وحضر الملف المراد تسليمه لورثتك. يمكنك كتابة الملف أو إرفاق ملف أو صورة أو مسح.', 'dar': 'عين شخص ثقة وحضر الملف اللي غادي يتسلم لورثتك. تقدر تكتب الملف ولا ترفق ملف ولا صورة ولا مسح.', 'en': 'Designate a trusted person and prepare the file to pass to your heirs. You can write the file or attach a file, photo or scan.'},
- 'Mes reponses': {'ar': 'أجوبتي', 'dar': 'الأجوبة ديالي', 'en': 'My answers'},
+ 'Mes réponses': {'ar': 'أجوبتي', 'dar': 'الأجوبة ديالي', 'en': 'My answers'},
  'Selectionner': {'ar': 'اختر', 'dar': 'اختار', 'en': 'Select'},
  'Verification QR code BO': {'ar': 'التحقق من رمز QR للجريدة الرسمية', 'dar': 'التحقق من رمز QR ديال الجريدة الرسمية', 'en': 'BO QR code verification'},
  'Litige entre particuliers': {'ar': 'نزاع بين أفراد', 'dar': 'نزاع بين أفراد', 'en': 'Dispute between individuals'},
@@ -17922,7 +17928,7 @@ TRADUCTIONS_INTERFACE = {'( ) : modifié le': {'ar': '( ) : تم تعديله ف
                                                                   'en': 'Works, use of the '
                                                                         'apartment and destruction '
                                                                         'of the building'},
- 'Tribunal competent': {'ar': 'المحكمة المختصة', 'dar': 'المحكمة المختصة', 'en': 'Competent court'},
+ 'Tribunal compétent': {'ar': 'المحكمة المختصة', 'dar': 'المحكمة المختصة', 'en': 'Competent court'},
  'Tribunal competent - Mizane': {'ar': 'المحكمة المختصة - Mizane',
                                  'dar': 'المحكمة المختصة - Mizane',
                                  'en': 'Competent court - Mizane'},

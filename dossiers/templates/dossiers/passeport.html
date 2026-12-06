@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block titre %}Passeport familial | Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Passeport Juridique Familial et MRE</p><h1>Ton dossier prêt avant le problème</h1><p>Personne de confiance, famille, patrimoine et situation familiale. Le passeport reste dans ton espace personnel avant transmission choisie.</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+<section class="page-hero passport-vert"><p class="section-kicker">Passeport Juridique Familial et MRE</p><h1>Ton dossier prêt avant le problème</h1><p>Personne de confiance, famille, patrimoine et situation familiale. Le passeport reste dans ton espace personnel avant transmission choisie.</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
 {% if passeport %}
 <section class="content-card"><h2>État actuel</h2><p>Statut : {{ passeport.get_statut_display }}</p><p>Personne de confiance : {{ passeport.personne_confiance_nom }}</p><p>Éléments de patrimoine : {{ passeport.inventaire_patrimoine|length }}</p><p>Membres de famille : {{ passeport.membres_famille|length }}</p></section>
 {% endif %}

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
-{% block titre %}Calculateur de delais - Mizane{% endblock %}
+{% block titre %}Calculateur de délais - Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Calculateur de delais</h1></section>
+<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Calculateur de délais</h1></section>
 <p>{{ avertissement }}</p>
 <p><a href="{% url 'calculateurs:index' %}">Retour aux calculateurs</a></p>
 <form method="post">
@@ -13,10 +13,10 @@
 <p>{{ message }}</p>
 {% endif %}
 {% if resultat %}
-<h2>Resultat</h2>
-<p>Delai : {{ resultat.delai_libelle }} ({{ resultat.duree }})</p>
-<p>Reference : {{ resultat.reference }}</p>
-<p>Date de depart : {{ resultat.date_depart_texte }}</p>
+<h2>Résultat</h2>
+<p>Délai : {{ resultat.delai_libelle }} ({{ resultat.duree }})</p>
+<p>Référence : {{ resultat.reference }}</p>
+<p>Date de départ : {{ resultat.date_depart_texte }}</p>
 <p>Date limite : {{ resultat.date_limite_texte }}</p>
 {% if resultat.reporte %}
 <p>{{ resultat.mention_report }}</p>
@@ -30,12 +30,12 @@
 <p>{{ resultat.note_fetes_religieuses }}</p>
 <p>{{ resultat.avertissement }}</p>
 {% if enregistre %}
-<p>Calcul enregistre dans ton historique.</p>
+<p>Calcul enregistré dans ton historique.</p>
 {% endif %}
 {% if user.is_authenticated %}
-<p><a href="{% url 'alertes:nouveau' %}?libelle={{ resultat.delai_libelle|urlencode }}&amp;type_delai={{ resultat.delai_id|urlencode }}&amp;date_limite={{ resultat.date_limite }}">Creer une alerte F4</a></p>
+<p><a href="{% url 'alertes:nouveau' %}?libelle={{ resultat.delai_libelle|urlencode }}&amp;type_delai={{ resultat.delai_id|urlencode }}&amp;date_limite={{ resultat.date_limite }}">Créer une alerte F4</a></p>
 {% else %}
-<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'calculateurs:delais' %}">Connecte-toi pour creer une alerte F4</a></p>
+<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'calculateurs:delais' %}">Connecte-toi pour créer une alerte F4</a></p>
 {% endif %}
 {% endif %}
 {% endblock %}

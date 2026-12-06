@@ -9,6 +9,7 @@ app_name = "parcours"
 
 urlpatterns = [
     path("", views.accueil_parcours, name="accueil"),
+    path("domaines/", views.page_domaines, name="page_domaines"),
     path("mentions-legales/", views_pages_legales.page_mentions_legales, name="page_mentions_legales"),
     path("premier-pas/", views_pages_legales.page_premier_pas, name="page_premier_pas"),
     path("radar-delais/", views_pages_legales.page_radar_delais, name="page_radar_delais"),

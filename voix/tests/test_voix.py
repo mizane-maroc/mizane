@@ -89,7 +89,7 @@ class VoixVuesTestCase(TestCase):
         self.assertIn("Mouna", contenu)
         self.assertIn("ar-MA-MounaNeural", contenu)
         self.assertNotIn("Helio", contenu)
-        self.assertIn("Information juridique generale", contenu)
+        self.assertIn("Information juridique générale", contenu)
         self.assertIn("ni enregistree ni conservee", contenu)
 
     def test_page_saisie_sans_tiret_cadratin(self):
@@ -138,7 +138,7 @@ class VoixVuesTestCase(TestCase):
         self.assertEqual(donnees["question"]["id"], self.question_bail.id)
         self.assertEqual(len(donnees["points"]), 8)
         self.assertEqual(donnees["source_reponse"], "texte_corrige")
-        self.assertIn("Information juridique generale", donnees["avertissement"])
+        self.assertIn("Information juridique générale", donnees["avertissement"])
 
     def test_repondre_transcription_fausse_corrigee(self):
         """Critere 4.2-2 : transcription volontairement fausse,
@@ -223,7 +223,7 @@ class VoixVuesTestCase(TestCase):
         donnees = reponse.json()
         self.assertEqual(donnees["statut"], "je_ne_sais_pas")
         self.assertEqual(donnees["points"], [])
-        self.assertIn("Information juridique generale", donnees["avertissement"])
+        self.assertIn("Information juridique générale", donnees["avertissement"])
 
     def test_lecture_question_inconnue_404(self):
         """Lecture d'une question absente : 404."""

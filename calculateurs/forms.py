@@ -11,9 +11,9 @@ CHOIX_CONTRAT = [
 ]
 
 CHOIX_CATEGORIE = [
-    ("", "Non renseignee"),
-    ("cadre", "Cadre et assimile"),
-    ("employe", "Employe et ouvrier"),
+    ("", "Non renseignée"),
+    ("cadre", "Cadre et assimilé"),
+    ("employe", "Employé et ouvrier"),
 ]
 
 
@@ -24,20 +24,20 @@ class DelaiForm(forms.Form):
     """
 
     date_depart = forms.DateField(
-        label="Date de depart",
+        label="Date de départ",
         required=False,
         widget=forms.DateInput(attrs={"type": "date"}),
     )
     delai = forms.ChoiceField(
-        label="Delai",
+        label="Délai",
         choices=[(d["id"], f"{d['libelle']} ({d['duree']})") for d in DELAIS],
     )
     enregistrer = forms.BooleanField(
         label="Enregistrer ce calcul dans mon historique",
         required=False,
         help_text=(
-            "Seulement si tu es connecte. Sans compte, rien n'est "
-            "envoye ni enregistre."
+            "Seulement si tu es connecté. Sans compte, rien n'est "
+            "envoyé ni enregistré."
         ),
     )
 
@@ -46,19 +46,19 @@ class IndemniteForm(forms.Form):
     """Simulateur d'indemnite de licenciement (criteres 4.5)."""
 
     salaire_mensuel = forms.DecimalField(
-        label="Salaire mensuel moyen des 52 dernieres semaines (DH)",
+        label="Salaire mensuel moyen des 52 dernières semaines (DH)",
         min_value=1,
         max_digits=12,
         decimal_places=2,
     )
     anciennete_annees = forms.IntegerField(
-        label="Anciennete : annees",
+        label="Ancienneté : années",
         min_value=0,
         max_value=60,
         initial=0,
     )
     anciennete_mois = forms.IntegerField(
-        label="Anciennete : mois (0 a 11)",
+        label="Ancienneté : mois (0 à 11)",
         min_value=0,
         max_value=11,
         initial=0,
@@ -74,7 +74,7 @@ class IndemniteForm(forms.Form):
         widget=forms.RadioSelect,
     )
     delegue = forms.ChoiceField(
-        label="Delegue des salaries ou representant syndical licencie "
+        label="Délégué des salariés ou représentant syndical licencié "
         "pendant son mandat",
         choices=CHOIX_OUI_NON,
         widget=forms.RadioSelect,
@@ -87,7 +87,7 @@ class IndemniteForm(forms.Form):
         initial="non",
     )
     categorie = forms.ChoiceField(
-        label="Categorie (pour le preavis)",
+        label="Catégorie (pour le préavis)",
         choices=CHOIX_CATEGORIE,
         required=False,
     )
@@ -95,8 +95,8 @@ class IndemniteForm(forms.Form):
         label="Enregistrer ce calcul dans mon historique",
         required=False,
         help_text=(
-            "Seulement si tu es connecte. Sans compte, rien n'est "
-            "envoye ni enregistre."
+            "Seulement si tu es connecté. Sans compte, rien n'est "
+            "envoyé ni enregistré."
         ),
     )
 

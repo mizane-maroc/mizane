@@ -1,1 +1,1 @@
-{% if messages %}<div class="messages" role="status">{% for message in messages %}<p class="meta-badge">{{ message }}</p>{% endfor %}</div>{% endif %}
+{% if messages %}<div class="messages" role="status">{% for message in messages %}<p class="toast toast-{{ message.tags|default:'info' }}">{{ message }}</p>{% endfor %}</div>{% endif %}

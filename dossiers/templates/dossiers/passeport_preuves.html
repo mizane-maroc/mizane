@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block titre %}Passeport de preuves | Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Passeport de preuves</p><h1>Tes faits et tes pièces, en ordre</h1><p>Crée une chronologie factuelle, puis rattache tes pièces depuis ton coffre ou ton dossier. Mizane classe l'état documentaire, sans décider la valeur probante finale.</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+<section class="page-hero passport-violet"><p class="section-kicker">Passeport de preuves</p><h1>Tes faits et tes pièces, en ordre</h1><p>Crée une chronologie factuelle, puis rattache tes pièces depuis ton coffre ou ton dossier. Mizane classe l'état documentaire, sans décider la valeur probante finale.</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
 <section class="content-card">
 {% if user.is_authenticated and citoyen %}
 <h2>Créer un passeport</h2>

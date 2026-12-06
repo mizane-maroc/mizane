@@ -3,10 +3,11 @@
 {% block contenu %}
 <section class="page-hero"><p class="section-kicker">Mizane</p><h1>Tribunaux enregistres</h1></section>
 <p>{{ nombre_total }} tribunal(aux) enregistre(s), dont {{ nombre_verifies }} verifie(s).</p>
+<div class="domain-tools"><label for="tribunal-filter">Rechercher par ville ou type</label><input id="tribunal-filter" type="search" placeholder="Ville ou type de juridiction"></div>
 {% if tribunaux %}
 <section class="tool-grid" aria-label="Liste des tribunaux enregistres">
   {% for tribunal in tribunaux %}
-  <article class="content-card">
+  <article class="content-card tribunal-card" data-search="{{ tribunal.ville|lower }} {{ tribunal.get_type_tribunal_display|lower }}">
     <h2>{{ tribunal.get_type_tribunal_display }} de {{ tribunal.ville }}</h2>
     <p><strong>Adresse :</strong> {{ tribunal.adresse_affichee }}</p>
     <p><strong>Telephone :</strong> {% if tribunal.telephone %}{{ tribunal.telephone }}{% else %}telephone non verifie, donnee manquante signalee{% endif %}</p>
@@ -21,3 +22,7 @@
 <p><a href="{% url 'tribunal:accueil' %}">Retour au GPS tribunal</a></p>
 <p>{{ avertissement }}</p>
 {% endblock %}
+
+<script>
+(function(){var i=document.getElementById('tribunal-filter');if(!i)return;var cards=document.querySelectorAll('.tribunal-card');i.addEventListener('input',function(){var q=i.value.trim().toLowerCase();cards.forEach(function(c){c.hidden=q&&c.getAttribute('data-search').indexOf(q)===-1;});});})();
+</script>
