@@ -70,7 +70,9 @@ def page_inscription(request):
             "barreau": request.POST.get("barreau") or "",
             "annees_barreau": request.POST.get("annees_barreau") or "",
             "taille_cabinet": request.POST.get("taille_cabinet") or "",
-            "palier": request.POST.get("palier") or "1",
+            "palier": (request.POST.get("palier_periode") or "").split("-")[0]
+            if (request.POST.get("palier_periode") or "").split("-")[0] in ("1", "2", "3")
+            else request.POST.get("palier") or "1",
             "specialites": request.POST.getlist("specialites"),
             "langue_preferee": request.POST.get("langue_preferee") or "fr",
         }
@@ -89,6 +91,14 @@ def page_inscription(request):
                     utilisateur,
                     backend=settings.AUTHENTICATION_BACKENDS[0],
                 )
+                periode_choisie = (
+                    request.POST.get("palier_periode") or ""
+                ).split("-")[-1]
+                if donnees["role"] == "avocat" and periode_choisie in ("mensuel", "trimestriel", "annuel"):
+                    request.session["mizane_periode_choisie"] = periode_choisie
+                formule_citoyen = request.POST.get("abonnement_citoyen") or ""
+                if donnees["role"] == "citoyen" and formule_citoyen in ("citoyen_mensuel", "citoyen_annuel"):
+                    request.session["mizane_formule_citoyen_choisie"] = formule_citoyen
                 messages.success(
                     request,
                     "Compte créé. Tu es connecté, bienvenue sur Mizane.",
@@ -106,8 +116,14 @@ def page_inscription(request):
             valeurs["role"] = request.GET["role"]
         if request.GET.get("palier") in ("1", "2", "3"):
             valeurs["palier"] = request.GET["palier"]
+            periode = request.GET.get("periode")
+            if periode not in ("mensuel", "trimestriel", "annuel"):
+                periode = "mensuel"
+            valeurs["palier_periode"] = f"{request.GET['palier']}-{periode}"
         if request.GET.get("mre") == "1":
             valeurs["est_mre"] = "1"
+        if request.GET.get("formule") in ("citoyen_mensuel", "citoyen_annuel"):
+            valeurs["abonnement_citoyen"] = request.GET["formule"]
     return render(
         request,
         "comptes/inscription.html",

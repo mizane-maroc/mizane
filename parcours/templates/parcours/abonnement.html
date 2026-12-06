@@ -4,13 +4,13 @@
 <section class="page-hero">
 <p class="section-kicker">Abonnements</p>
 <h1>Choisis ton abonnement</h1>
-{% if user.is_authenticated and user.role == "avocat" %}
+{% if role_abonnement == "avocat" %}
 <p>Avocats : 499, 999 ou 1 999 DH par mois selon le palier. Les frais d'entrée de 999 DH sont convertis en crédit sur le premier trimestre, avec 0 DH pendant le pilote et 0 DH avec l'annuel.</p>
 <p>Palier 1 : présence vérifiée, confiance et statistiques. Aucune promesse de clients. Les preuves de valeur viendront du pilote : temps gagné, dossiers prêts et délais suivis.</p>
 <p>Trimestriel avocats : palier 1 à 1 379 DH, palier 2 à 2 759 DH, palier 3 à 5 519 DH. Mensuel et annuel inchangés.</p>
 <p>Paliers 2 et 3 : garantie de service si aucun dossier F8 n'est reçu pendant 90 jours dans les conditions vérifiables, le mois suivant est gratuit. Ce n'est pas une garantie de volume.</p>
 <p>Palier 3 : analytics marché anonymisées par ville et spécialité, export dossiers et calendrier, contenus relus. Aucun classement payant.</p>
-{% elif user.is_authenticated %}
+{% elif role_abonnement == "citoyen" %}
 <p>Citoyens : {{ mensuel_dh_formate }} DH par mois ou {{ annuel_dh_formate }} DH par an.</p>
 {% else %}
 <p>Citoyens : {{ mensuel_dh_formate }} DH par mois ou {{ annuel_dh_formate }} DH par an. Avocats : 499, 999 ou 1 999 DH par mois selon le palier. Les frais d'entrée de 999 DH sont convertis en crédit sur le premier trimestre, avec 0 DH pendant le pilote et 0 DH avec l'annuel.</p>
@@ -46,7 +46,7 @@
 <button type="submit">Choisir cette formule</button>
 </form>
 {% else %}
-<p><a href="{% url 'comptes:page_inscription' %}?{% if formule.pro %}role=avocat&palier={{ formule.palier }}{% else %}role=citoyen{% endif %}">Créer un compte pour cette formule</a></p>
+<p><a href="{% url 'comptes:page_inscription' %}?{% if formule.pro %}role=avocat&palier={{ formule.palier }}&periode={{ formule.periode }}{% else %}role=citoyen&formule={{ formule.type }}{% endif %}">Créer un compte pour cette formule</a></p>
 {% endif %}
 </article>
 {% endfor %}

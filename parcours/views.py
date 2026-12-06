@@ -750,6 +750,10 @@ def abonnement(request):
         formules.append({
             "type": type_abonnement,
             "palier": next((c for c in type_abonnement if c in "123"), "") if pro else "",
+            "periode": next(
+                (p for p in ("trimestriel", "annuel", "mensuel") if type_abonnement.endswith(p)),
+                "",
+            ),
             "libelle": libelle,
             "montant_formate": f"{montant:,}".replace(",", " ") if montant is not None else "",
             "pro": pro,
@@ -794,12 +798,13 @@ def abonnement(request):
         request,
         "parcours/abonnement.html",
         {
-            "mensuel_dh_formate": f"{tarifs['citoyen_mensuel_dh']:,}".replace(",", " "),
-            "annuel_dh_formate": f"{tarifs['citoyen_annuel_dh']:,}".replace(",", " "),
+            "mensuel_dh_formate": f"{tarifs['citoyen_mensuel_ttc_dh']:,}".replace(",", " "),
+            "annuel_dh_formate": f"{tarifs['citoyen_annuel_ttc_dh']:,}".replace(",", " "),
             "formules": formules,
             "abonnements": abonnements,
             "message": message,
             "erreur": erreur,
+            "role_abonnement": role,
             "langue": _langue(request),
         },
     )
