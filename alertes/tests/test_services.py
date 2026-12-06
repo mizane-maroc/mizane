@@ -180,7 +180,7 @@ class TestTextesExacts(TestCase):
         self.assertEqual(
             services.NOTE_FETES_RELIGIEUSES,
             "Les fêtes religieuses dépendent du calendrier lunaire : "
-            "dates a confirmer chaque année.",
+            "dates à confirmer chaque année.",
         )
 
     def test_liste_jours_feries_fixes_exacte(self):

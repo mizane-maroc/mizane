@@ -3,178 +3,104 @@
 {% block titre %}Mizane : 3ref 7e9ek 9bel ma t7taj mohami{% endblock %}
 {% block contenu %}
 <section class="hero-maquette">
-<div class="hero-maquette-in">
-<h1>3ref 7e9ek 9bel ma t7taj mohami</h1>
-<p class="hero-ar" lang="ar" dir="rtl">عرف حقك قبل ما تحتاج محامي</p>
+<div class="hero-grid2">
+<div class="hero-copy">
+<p class="hero-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg> {% if langue == "ar" or langue == "dar" %}موثق بالكامل من الجريدة الرسمية (sgg.gov.ma) | بدون ذكاء اصطناعي مختلق{% elif langue == "en" %}100% sourced from the Official Bulletin (sgg.gov.ma) | No invented AI{% else %}100% sourcé au Bulletin officiel (sgg.gov.ma) | Zéro IA inventée{% endif %}</p>
+{% if langue == "ar" %}<h1 lang="ar" dir="rtl">عرف حقك قبل ما تحتاج محامي</h1>{% elif langue == "en" %}<h1>Know your rights before you need a lawyer</h1>{% else %}<h1>3ref 7e9ek 9bel ma t7taj mohami</h1>{% endif %}
 <p class="hero-sub">{{ textes.hero_sub }}</p>
 <form class="hero-search" method="get" action="{% url 'recherche:page_recherche' %}">
 <label class="sr-only" for="q-hero">Ton problème</label>
+<svg class="hero-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
 <input id="q-hero" name="q" type="search" placeholder="{{ textes.hero_placeholder }}" required>
 <input type="hidden" name="langue" value="{{ langue }}">
 <button type="submit">{{ textes.chercher }}</button>
 </form>
 <div class="hero-examples">
-<a href="{% url 'recherche:page_recherche' %}?q=caution+depot+de+garantie&langue={{ langue }}">{{ textes.ex1 }}</a>
-<a href="{% url 'recherche:page_recherche' %}?q=licenciement+employeur&langue={{ langue }}">{{ textes.ex2 }}</a>
-<a href="{% url 'recherche:page_recherche' %}?q=produit+defectueux+garantie&langue={{ langue }}">{{ textes.ex3 }}</a>
+<a href="{% url 'recherche:page_recherche' %}?q=caution+depot+de+garantie&langue={{ langue }}">{% if langue == "ar" or langue == "dar" %}الضمان والكراء{% elif langue == "en" %}Deposit &amp; Rent{% else %}Caution &amp; Loyer{% endif %}</a>
+<a href="{% url 'recherche:page_recherche' %}?q=licenciement+employeur&langue={{ langue }}">{% if langue == "ar" or langue == "dar" %}الطرد من العمل{% elif langue == "en" %}Dismissal{% else %}Licenciement{% endif %}</a>
+<a href="{% url 'recherche:page_recherche' %}?q=produit+defectueux+garantie&langue={{ langue }}">{% if langue == "ar" or langue == "dar" %}الإرث والوكالة للمغاربة بالخارج{% elif langue == "en" %}Succession &amp; MRE Power of Attorney{% else %}Succession &amp; Procuration MRE{% endif %}</a>
 </div>
-<p class="hero-note-maquette">{{ textes.hero_note }}</p>
-<p class="hero-stats">{{ textes.hero_stats }}</p>
-<div class="king-trust" aria-label="Confiance Mizane"><span>Sources au Bulletin officiel</span><span>Réponse en 8 points</span><span>Citoyen, MRE, avocat</span><span>Français, arabe, darija, anglais</span></div>
+<div class="hero-counters"><div><b>10 225</b><span>{% if langue == "ar" or langue == "dar" %}أسئلة موثقة{% elif langue == "en" %}Verified questions{% else %}Questions vérifiées BO{% endif %}</span></div><div><b>12 274</b><span>{% if langue == "ar" or langue == "dar" %}مواد الجريدة الرسمية{% elif langue == "en" %}Official Bulletin articles{% else %}Articles Bulletin officiel{% endif %}</span></div><div><b>142</b><span>{% if langue == "ar" or langue == "dar" %}محاكم موثقة{% elif langue == "en" %}Mapped courts{% else %}Tribunaux cartographiés{% endif %}</span></div><div><b class="counter-zero">0%</b><span>{% if langue == "ar" or langue == "dar" %}عمولة المحامي{% elif langue == "en" %}Lawyer commission{% else %}Commission avocat (Loi 66-23){% endif %}</span></div></div>
 </div>
-</section>
-
-<section class="proof-bar" aria-label="Preuves Mizane">
-<div><b>100</b><span>domaines</span></div>
-<div><b>10 225</b><span>questions du corpus</span></div>
-<div><b>8</b><span>points par réponse</span></div>
-<div><b>BO</b><span>sources citées</span></div>
+<aside class="hero-preview glass-card" aria-label="Aperçu réponse en 8 points">
+<div class="preview-head"><strong><span class="live-dot"></span>{% if langue == "ar" or langue == "dar" %}جواب 8 نقاط مباشرة{% elif langue == "en" %}Live 8 point answer{% else %}Réponse 8 Points en direct{% endif %}</strong><span class="preview-bo">{% if langue == "ar" or langue == "dar" %}الجريدة الرسمية موثقة{% elif langue == "en" %}BO verified{% else %}BO vérifié{% endif %}</span></div>
+<p class="preview-q">{% if langue == "ar" or langue == "dar" %}صاحب الكراء يريد إخراجي دون سبب، ماذا أفعل؟{% elif langue == "en" %}My landlord wants to evict me without reason, what should I do?{% else %}Moul l-kra bgha y-khrejni bla sabab, chno ndir ?{% endif %}</p>
+<ol class="preview-points">
+{% if langue == "ar" or langue == "dar" %}
+<li><span>1</span>القاعدة القانونية : لا يمكن إخراج المكتري دون سبب قانوني</li>
+<li><span>2</span>الأجل القانوني : شهران بإنذار معلل</li>
+<li><span>3</span>الأدلة المفيدة</li>
+<li><span>4</span>الخطر إذا وقعت</li>
+<li><span>5</span>الخطوات الواجب اتباعها</li>
+<li><span>6</span>الوثائق</li>
+<li><span>7</span>مراجع الجريدة الرسمية</li>
+<li><span>8</span>الخطوة التالية</li>
+{% elif langue == "en" %}
+<li><span>1</span>Legal rule : eviction needs a lawful reason</li>
+<li><span>2</span>Notice period : 2 months by formal notice</li>
+<li><span>3</span>Useful evidence</li>
+<li><span>4</span>Risk if you sign</li>
+<li><span>5</span>Steps to follow</li>
+<li><span>6</span>Documents</li>
+<li><span>7</span>BO references</li>
+<li><span>8</span>Next action</li>
+{% else %}
+<li><span>1</span>Chno kay-gol l-qanoun : l-mkri ma-ymkench y-khrej bla sabab qanouni</li>
+<li><span>2</span>Délai de préavis : 2 mois par mise en demeure motivée</li>
+<li><span>3</span>Preuves utiles</li>
+<li><span>4</span>Risque si tu signes</li>
+<li><span>5</span>Étapes à suivre</li>
+<li><span>6</span>Documents</li>
+<li><span>7</span>Références BO</li>
+<li><span>8</span>Prochaine action</li>
+{% endif %}
+</ol>
+<a class="preview-audio" href="{% url 'voix:saisie_vocale' %}"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> {% if langue == "ar" or langue == "dar" %}استمع بالدارجة{% elif langue == "en" %}Listen in Darija{% else %}Écouter en darija{% endif %}</a>
+</aside>
+</div>
 </section>
 
 <section class="block roles">
-<div class="sec-head"><div><p class="section-kicker">Choisis ton espace</p><h2>{{ textes.entree_titre }}</h2><p>Le même Mizane, trois parcours : citoyen, avocat ou Marocain du monde.</p></div></div>
+<div class="sec-head"><div><p class="section-kicker">Espaces dédiés</p><h2>{{ textes.entree_titre }}</h2><p>Le même Mizane, trois parcours : citoyen, avocat ou Marocain du monde.</p></div></div>
+<div x-data="{ profil: 'citoyen' }"><div class="profile-tabs" role="tablist"><button type="button" @click="profil='citoyen'" :class="{ 'tab-active': profil==='citoyen' }">Ana Citoyen</button><button type="button" @click="profil='avocat'" :class="{ 'tab-active': profil==='avocat' }">Ana Avocat</button><button type="button" @click="profil='mre'" :class="{ 'tab-active': profil==='mre' }">Ana MRE</button></div>
 <div class="role-grid">
-<a class="role-card" href="{% url 'parcours:abonnement' %}?role=citoyen"><strong>Je suis citoyen</strong><span>149 DH par mois ou 1 499 DH par an. Parcours guidés, réponses en 8 points, étapes et documents à préparer.</span><b>Voir le prix puis créer mon compte</b></a>
-<a class="role-card" href="{% url 'parcours:abonnement' %}?role=avocat"><strong>Je suis avocat</strong><span>Palier 1 : 499 DH. Palier 2 : 999 DH. Palier 3 : 1 999 DH par mois. Cockpit, dossiers et outils de travail.</span><b>Voir les paliers puis créer mon compte</b></a>
-<a class="role-card" href="{% url 'mre:accueil' %}"><strong>Je suis MRE</strong><span>Parcours spécial Marocains du monde : consulat, procuration, immobilier, succession.</span><b>Ouvrir le parcours MRE</b></a>
-</div>
+<a class="role-card" x-show="profil==='citoyen'" href="{% url 'recherche:page_recherche' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><strong>Recherche &amp; 8 Points BO</strong><span>Réponse claire en Darija, FR et AR sourcée au Bulletin officiel.</span></a>
+<a class="role-card" x-show="profil==='citoyen'" href="{% url 'coffre:accueil' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg></span><strong>Pacte Amiable &amp; Coffre</strong><span>Fiche de Rappel Légal avec QR et stockage sécurisé de tes pièces.</span></a>
+<a class="role-card" x-show="profil==='citoyen'" href="{% url 'avocats:page_avocats' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg></span><strong>Avocat vérifié (F8)</strong><span>Dossier anonymisé, consentement en 2 étapes, 0% commission.</span></a>
+<a class="role-card" x-show="profil==='avocat'" href="{% url 'dossiers:page_cockpit_avocat_f3' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0Z"/></svg></span><strong>Cockpit Urgence (moins de 48h)</strong><span>Dossiers triés par priorité rouge et orange, Pack Audience PDF.</span></a>
+<a class="role-card" x-show="profil==='avocat'" href="{% url 'corpus:page_redacteur' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7l7-4 7 4M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0ZM17 13l2-6 2 6a3.5 3.5 0 0 1-4 0Z"/></svg></span><strong>Contrôleur &amp; Rédacteur</strong><span>Vérification des conclusions adverses et actes bilingues.</span></a>
+<a class="role-card" x-show="profil==='avocat'" href="{% url 'communaute:page_bourse' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><strong>Bourse &amp; Veille BO</strong><span>Jurisprudences entre confrères vérifiés et alertes de réforme.</span></a>
+<a class="role-card" x-show="profil==='mre'" href="{% url 'mre:accueil' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span><strong>Démarches MRE à distance</strong><span>Consulat, procuration, apostille et suivi sans déplacement.</span></a>
+<a class="role-card" x-show="profil==='mre'" href="{% url 'dossiers:page_passeport' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span><strong>2 Passeports distincts</strong><span>Passeport Familial et Successoral séparé du Passeport de Preuves.</span></a>
+<a class="role-card" x-show="profil==='mre'" href="{% url 'calculateurs:index' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01"/></svg></span><strong>Simulateurs &amp; Tribunaux</strong><span>Calculs légaux exacts et carte des tribunaux du Royaume.</span></a>
+</div></div>
 </section>
 
-<section class="block" id="fonctionnalites">
-<div class="sec-head"><div><p class="section-kicker">Fonctionnalités</p><h2>Tout Mizane, de A à Z</h2><p>Chaque entrée mène à un écran réel de la plateforme.</p></div></div>
-<div class="tool-grid king-bento">
-<a class="tool-card king-feature" href="{% url 'recherche:page_recherche' %}"><strong>Recherche juridique</strong><span>Question libre, réponse en 8 points, sources au Bulletin officiel.</span></a>
-<a class="tool-card" href="{% url 'parcours:accueil' %}#domaines"><strong>Bibliothèque des 100 domaines</strong><span>10 225 questions du corpus, domaine par domaine.</span></a>
-<a class="tool-card" href="{% url 'parcours:accueil_verificateur' %}"><strong>Vérificateur</strong><span>Contrôle guidé, sans pièce ni conclusion imposée.</span></a>
-<a class="tool-card" href="{% url 'calculateurs:index' %}"><strong>Calculateurs</strong><span>Délais et indemnités, avec les règles de calcul affichées.</span></a>
-<a class="tool-card" href="{% url 'alertes:liste' %}"><strong>Alertes de délais</strong><span>Suivi des échéances et alertes avant expiration.</span></a>
-<a class="tool-card" href="{% url 'coffre:accueil' %}"><strong>Coffre de pièces</strong><span>Dépose et retrouve tes pièces en sécurité.</span></a>
-<a class="tool-card" href="{% url 'tribunal:accueil' %}"><strong>Tribunal compétent</strong><span>Trouve le tribunal et prépare ton audience.</span></a>
-<a class="tool-card" href="{% url 'voix:saisie_vocale' %}"><strong>Voix</strong><span>Pose ta question à voix haute, écoute la réponse.</span></a>
-<a class="tool-card" href="{% url 'communaute:page_traducteur_f1' %}"><strong>Traducteur d'actes</strong><span>Traduction des actes et termes juridiques.</span></a>
-<a class="tool-card" href="{% url 'dossiers:page_publique_qr_bo' %}"><strong>Vérification QR au BO</strong><span>Contrôle public d'une référence au Bulletin officiel.</span></a>
-<a class="tool-card" href="{% url 'corpus:page_modeles' %}"><strong>Modèles d'actes</strong><span>Mise en demeure, requête, conclusions, mémoire en défense.</span></a>
-<a class="tool-card" href="{% url 'avocats:page_avocats' %}"><strong>Trouver un avocat</strong><span>Liste neutre des avocats au justificatif vérifié.</span></a>
-<a class="tool-card" href="{% url 'dossiers:page_cockpit_avocat_f3' %}"><strong>Cockpit avocat</strong><span>Dossiers, délais, veille et outils de travail de l'avocat.</span></a>
-<a class="tool-card" href="{% url 'mre:accueil' %}"><strong>Parcours MRE</strong><span>Marocains du monde : consulat, procuration, immobilier, succession.</span></a>
-<a class="tool-card" href="{% url 'parcours:mon_historique' %}"><strong>Mon historique</strong><span>Tes parcours et réponses déjà consultés.</span></a>
-<a class="tool-card" href="{% url 'parcours:mes_favoris' %}"><strong>Mes favoris</strong><span>Tes questions gardées à portée de main.</span></a>
-</div>
-</section>
-
-<section class="block" id="urgence-parcours">
-<div class="sec-head"><div><p class="section-kicker">Urgence et parcours</p><h2>Quand ça arrive maintenant</h2><p>Les entrées d'urgence et de parcours de la maquette, reliées aux écrans réels.</p></div></div>
-<div class="tool-grid">
-<a class="tool-card" href="{% url 'communaute:page_sos' %}"><strong>Bouton SOS : Urgence Droit</strong><span>5 fiches SOS vérifiées, réflexes immédiats.</span></a>
-<a class="tool-card" href="{% url 'communaute:page_crise' %}"><strong>Mode crise</strong><span>J'ai un problème maintenant : trois étapes fixes, sans détour.</span></a>
-<a class="tool-card" href="{% url 'parcours:page_diagnostic' %}"><strong>Diagnostic unifié</strong><span>Un seul parcours, de la première question au dossier.</span></a>
-<a class="tool-card" href="{% url 'parcours:page_whatsapp' %}"><strong>WhatsApp guidée</strong><span>Le même parcours en 5 étapes à choix, activation WhatsApp après la société.</span></a>
-<a class="tool-card" href="{% url 'parcours:accueil' %}"><strong>Espace citoyen</strong><span>Parcours guidés pour les citoyens.</span></a>
-<a class="tool-card" href="{% url 'dossiers:page_cockpit_avocat_f3' %}"><strong>Espace avocat</strong><span>Cockpit et dossiers pour les avocats.</span></a>
-</div>
-</section>
-
-<section class="block" id="dossier-preuves">
-<div class="sec-head"><div><p class="section-kicker">Dossier et preuves</p><h2>Préparer, prouver, transmettre</h2><p>Pacte, Miroir, passeports, coffre et pièces du dossier.</p></div></div>
-<div class="tool-grid">
-<a class="tool-card" href="{% url 'dossiers:fiche_pacte' question_id=1 %}"><strong>Pacte Amiable Pré-Tribunal</strong><span>Fiche de rappel légal avant le tribunal.</span></a>
-<a class="tool-card" href="{% url 'parcours:detail_parcours' question_id=1 %}"><strong>Miroir de l'Adversaire</strong><span>Arguments probables et réponses préparées dans le parcours.</span></a>
-<a class="tool-card" href="{% url 'dossiers:page_passeport' %}"><strong>Passeport Juridique Familial et MRE</strong><span>Situation familiale, succession et documents depuis l'étranger.</span></a>
-<a class="tool-card" href="{% url 'dossiers:page_passeport_preuves' %}"><strong>Passeport de preuves</strong><span>Tes faits et tes pièces, en ordre, au coffre.</span></a>
-<a class="tool-card" href="{% url 'dossiers:page_depot_f0' %}"><strong>Dépôt de document F0</strong><span>Dépose une pièce pour lecture et classement.</span></a>
-<a class="tool-card" href="{% url 'dossiers:page_publique_qr_bo' %}"><strong>Vérification QR au BO</strong><span>Contrôle public d'une référence officielle.</span></a>
-<a class="tool-card" href="{% url 'communaute:page_traducteur_f1' %}"><strong>Traducteur d'actes par photo</strong><span>Détecteur de clauses et traduction des actes.</span></a>
-<a class="tool-card" href="{% url 'corpus:page_modeles' %}"><strong>Modèles de lettres et d'actes</strong><span>Mise en demeure, requête, conclusions, mémoire en défense.</span></a>
-</div>
-</section>
-
-<section class="block" id="communaute-avocats">
-<div class="sec-head"><div><p class="section-kicker">Communauté et avocats</p><h2>Idées, bourse et avocats vérifiés</h2><p>Les murs Mizane et l'entrée avocat, sans classement payant.</p></div></div>
-<div class="tool-grid">
-<a class="tool-card" href="{% url 'communaute:page_idees' %}"><strong>Boîte à Idées Mizane</strong><span>Sondo9 L'afkar : examen à 15 votes, priorité à 50.</span></a>
-<a class="tool-card" href="{% url 'communaute:page_bourse' %}"><strong>Bourse aux Jurisprudences</strong><span>Jurisprudences et tactiques, avocats seulement.</span></a>
-<a class="tool-card" href="{% url 'avocats:page_avocats' %}"><strong>Trouver un avocat</strong><span>Liste neutre des avocats au justificatif vérifié.</span></a>
-<a class="tool-card" href="{% url 'dossiers:page_cockpit_avocat_f3' %}"><strong>Cockpit avocat</strong><span>Dossiers, délais, veille et outils de travail.</span></a>
-</div>
-</section>
-
-<section class="block" id="veille-qualite">
-<div class="sec-head"><div><p class="section-kicker">Veille et qualité</p><h2>Quand la loi change</h2><p>Veille BO, alertes d'impact, avant-après et validation en plateforme.</p></div></div>
-<div class="tool-grid">
-<a class="tool-card" href="{% url 'parcours:page_alerte_impact' %}"><strong>Alerte d'impact</strong><span>Quand la loi change, ton dossier est prévenu.</span></a>
-<a class="tool-card" href="{% url 'corpus:nouveautes_bo' %}"><strong>Veille BO automatique</strong><span>Nouveautés BO détectées et publication contrôlée.</span></a>
-<a class="tool-card" href="{% url 'corpus:page_validation_bo' %}"><strong>Validation BO en plateforme</strong><span>Lot J : validation humaine avant publication.</span></a>
-<a class="tool-card" href="{% url 'parcours:accueil_verificateur' %}"><strong>Avant-après</strong><span>Voir exactement ce que la loi a changé, avec les sources.</span></a>
-<a class="tool-card" href="{% url 'parcours:abonnement' %}"><strong>Paiements P0</strong><span>Webhook, reçu et Mobile Money, prix TTC affichés.</span></a>
-<a class="tool-card" href="{% url 'corpus:nouveautes_bo' %}"><strong>Connecteurs prêts</strong><span>BO, SMS, WhatsApp et CMI prêts au branchement.</span></a>
-</div>
-</section>
-
-<section class="block" id="phases-lots">
-<div class="sec-head"><div><p class="section-kicker">Mizane en 3 temps</p><h2>Lancement, Phase 4, Phase 5</h2><p>Le sommaire des phases et les lots, reliés aux écrans réels.</p></div></div>
-<div class="tool-grid">
-<a class="tool-card" href="{% url 'parcours:accueil' %}#domaines"><strong>100 domaines complets</strong><span>Bibliothèque des textes et parcours des 100 domaines.</span></a>
-<a class="tool-card" href="{% url 'mre:accueil' %}"><strong>Lots MRE</strong><span>Badges, filtrage, succession et documents depuis l'étranger.</span></a>
-<a class="tool-card" href="{% url 'dossiers:page_depot_f0' %}"><strong>Lot F : documents déposés</strong><span>Lecture des documents déposés.</span></a>
-<a class="tool-card" href="{% url 'corpus:page_validation_bo' %}"><strong>Lots G à J</strong><span>Liens juridiques, couche pages, V2 et validation BO.</span></a>
+<section class="block">
+<div class="sec-head"><div><p class="section-kicker">Situations fréquentes</p><h2>Commencer par ton problème</h2></div><a class="more" href="{% url 'parcours:page_domaines' %}">Voir tous les domaines</a></div>
+<div class="situation-grid">
+<a class="situation-card" href="{% url 'recherche:page_recherche' %}?q=caution+depot+de+garantie&langue={{ langue }}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg></span><strong>Bail</strong><span>Caution, loyer, expulsion</span></a>
+<a class="situation-card" href="{% url 'recherche:page_recherche' %}?q=licenciement+employeur&langue={{ langue }}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span><strong>Travail</strong><span>Licenciement, salaire, délais</span></a>
+<a class="situation-card" href="{% url 'mre:accueil' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><strong>Famille et MRE</strong><span>Succession, procuration, consulat</span></a>
+<a class="situation-card" href="{% url 'recherche:page_recherche' %}?q=accident+circulation&langue={{ langue }}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16 6.5 9.5A2 2 0 0 1 8.4 8h7.2a2 2 0 0 1 1.9 1.5L19 16M5 16h14M5 16v3M19 16v3M7.5 13h.01M16.5 13h.01"/></svg></span><strong>Route</strong><span>Accident, assurance, constats</span></a>
+<a class="situation-card" href="{% url 'recherche:page_recherche' %}?q=achat+immobilier+titre+foncier&langue={{ langue }}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></span><strong>Immobilier</strong><span>Achat, titre foncier, litiges</span></a>
+<a class="situation-card" href="{% url 'recherche:page_recherche' %}?q=produit+defectueux+garantie&langue={{ langue }}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 3h3l2.6 12.5a2 2 0 0 0 2 1.5h8.7a2 2 0 0 0 2-1.6L22 7H6"/></svg></span><strong>Consommation</strong><span>Garantie, remboursement, recours</span></a>
 </div>
 </section>
 
 <section class="block">
-<div class="sec-head"><div><p class="section-kicker">Situations fréquentes</p><h2>Commencer par ton problème</h2><p>Choisis une situation proche de la tienne, ou écris ton problème dans la recherche.</p></div><a class="more" href="{% url 'recherche:page_recherche' %}">Ouvrir la recherche</a></div>
-<div class="featured-grid">
-<a class="feature-card" href="{% url 'recherche:page_recherche' %}?q=caution+depot+de+garantie&langue={{ langue }}"><span class="feature-thumb thumb-bail">Bail</span><strong>Caution et location</strong><span>Montant, restitution, état des lieux</span></a>
-<a class="feature-card" href="{% url 'recherche:page_recherche' %}?q=licenciement+employeur&langue={{ langue }}"><span class="feature-thumb thumb-travail">Travail</span><strong>Licenciement</strong><span>Procédure, délais, documents</span></a>
-<a class="feature-card" href="{% url 'recherche:page_recherche' %}?q=produit+defectueux+garantie&langue={{ langue }}"><span class="feature-thumb thumb-conso">Achat</span><strong>Produit défectueux</strong><span>Garantie, recours, délais</span></a>
-<a class="feature-card" href="{% url 'recherche:page_recherche' %}?q=accident+circulation&langue=fr"><span class="feature-thumb thumb-route">Route</span><strong>Accident de circulation</strong><span>Constat, assurance, indemnisation</span></a>
-<a class="feature-card" href="{% url 'recherche:page_recherche' %}?q=police+controle+documents&langue=fr"><span class="feature-thumb thumb-police">Police</span><strong>Contrôle et documents</strong><span>Droits, pièces, recours</span></a>
-<a class="feature-card" href="{% url 'recherche:page_recherche' %}?q=succession+heritage&langue=fr"><span class="feature-thumb thumb-famille">Famille</span><strong>Succession</strong><span>Héritage, pièces, étapes</span></a>
+<div class="sec-head"><div><p class="section-kicker">Outils pratiques</p><h2>Quatre outils, prêts à l'emploi</h2></div></div>
+<div class="tool-grid tools-4">
+<a class="tool-card" href="{% url 'calculateurs:indemnite' %}"><strong>Calculateur d'indemnités</strong><span>Indemnité de licenciement avec la formule légale affichée.</span></a>
+<a class="tool-card" href="{% url 'tribunal:accueil' %}"><strong>142 Tribunaux</strong><span>Trouve le tribunal compétent, son adresse et prépare ton audience.</span></a>
+<a class="tool-card" href="{% url 'dossiers:page_publique_qr_bo' %}"><strong>Vérificateur QR et Pacte</strong><span>Contrôle public d'une référence au Bulletin officiel.</span></a>
+<a class="tool-card" href="{% url 'coffre:accueil' %}"><strong>Coffre-fort</strong><span>Dépose et retrouve tes pièces en sécurité.</span></a>
 </div>
-</section>
-
-<section class="block how">
-<div class="sec-head"><div><p class="section-kicker">Comment Mizane répond</p><h2>Le parcours, dans l'ordre</h2><p>Chaque parcours suit les étapes de la réponse vérifiée du corpus, puis donne la réponse complète en 8 points.</p></div></div>
-<div class="steps-grid">
-<article><span>1</span><h3>Décris ta situation</h3><p>Écris ton problème comme tu le raconterais, ou choisis un domaine ci-dessous.</p></article>
-<article><span>2</span><h3>Mizane retrouve la fiche</h3><p>La recherche vise une question du corpus. Si rien ne correspond, Mizane le dit.</p></article>
-<article><span>3</span><h3>Suis les étapes</h3><p>Faits, délais, étapes et documents sont présentés dans l'ordre utile.</p></article>
-<article><span>4</span><h3>Vérifie les sources</h3><p>Les références du Bulletin officiel restent visibles avec la réponse.</p></article>
-</div>
-</section>
-
-<section class="block" id="domaines">
-<div class="sec-head"><div><p class="section-kicker">Parcours guidé</p><h2>{{ textes.domaines_titre }}</h2><p>Choisis ta situation : chaque parcours suit les étapes de la réponse vérifiée du corpus, dans l'ordre (faits, délais, étapes, documents), puis donne la réponse complète en 8 points.</p></div></div>
-<div class="domain-tools"><label for="domain-filter">Filtrer les domaines</label><input id="domain-filter" type="search" placeholder="{{ textes.domaines_placeholder }}"></div>
-<div class="domain-grid" id="domain-grid">
-{% for domaine in domaines %}
-<a class="domain-card" data-name="{{ domaine.nom|lower }}" href="{% url 'parcours:questions_domaine' slug=domaine.slug %}"><span class="domain-mark">{{ forloop.counter }}</span><strong>{{ domaine.nom }}</strong><span class="domain-count">{{ domaine.questions.count }} {{ textes.questions }}</span></a>
-{% empty %}
-<p class="domain-empty">Aucun domaine pour le moment.</p>
-{% endfor %}
-</div>
-<p class="empty-msg" id="domain-empty" hidden>Aucun domaine ne correspond à ce filtre.</p>
 </section>
 
 <section class="block pricing-strip">
-<div><p class="section-kicker">Abonnement</p><h2>Un prix clair, avant l'avocat</h2><p>Citoyens : 149 DH par mois ou 1 499 DH par an. Professionnels : 499, 999 ou 1 999 DH par mois selon le palier.</p></div>
-<a class="hbtn hbtn-gold" href="{% url 'parcours:abonnement' %}">Voir l'abonnement</a>
+<div><p class="section-kicker">Abonnement</p><h2>Un prix clair, avant l'avocat</h2></div>
+<div class="pricing-grid"><article class="price-card"><h3>Citoyen et MRE</h3><strong>149 DH</strong><p>par mois, ou 1 499 DH par an, TTC.</p><a class="hbtn hbtn-gold" href="{% url 'parcours:abonnement' %}?role=citoyen">Voir l'abonnement</a></article>
+<article class="price-card"><h3>Avocat</h3><strong>499 / 999 / 1 999 DH</strong><p>par mois selon le palier, TTC.</p><a class="hbtn hbtn-gold" href="{% url 'parcours:abonnement' %}?role=avocat">Voir les paliers</a></article></div>
 </section>
-<script>
-(function () {
-  var input = document.getElementById('domain-filter');
-  var cards = Array.prototype.slice.call(document.querySelectorAll('#domain-grid .domain-card'));
-  var empty = document.getElementById('domain-empty');
-  if (!input || !cards.length) return;
-  input.addEventListener('input', function () {
-    var q = input.value.trim().toLowerCase();
-    var visible = 0;
-    cards.forEach(function (card) {
-      var show = !q || card.getAttribute('data-name').indexOf(q) !== -1;
-      card.hidden = !show;
-      if (show) visible += 1;
-    });
-    empty.hidden = visible !== 0;
-  });
-})();
-</script>
 {% endblock %}

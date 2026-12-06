@@ -37,8 +37,11 @@ class ParcoursVuesTestCase(TestCase):
     def test_accueil_liste_domaines(self):
         reponse = self.client.get(reverse("parcours:accueil"))
         self.assertEqual(reponse.status_code, 200)
-        self.assertContains(reponse, "Domaine de test")
+        self.assertContains(reponse, "Voir tous les domaines")
         self.assertContains(reponse, AVERTISSEMENT)
+        reponse_domaines = self.client.get(reverse("parcours:page_domaines"))
+        self.assertEqual(reponse_domaines.status_code, 200)
+        self.assertContains(reponse_domaines, "Domaine de test")
 
     def test_questions_domaine(self):
         reponse = self.client.get(

@@ -4,7 +4,7 @@
 <section class="content-card"><h1>Rédacteur d'actes</h1>
 {% if not modeles and not modeles_personnels %}<p>Aucun modèle d'acte n'est publié pour le moment.</p>{% else %}
 {% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}
-<form method="post" enctype="multipart/form-data">{% csrf_token %}<label>Modèle<select name="modele">
+<div class="editor-panes"><form method="post" enctype="multipart/form-data">{% csrf_token %}<label>Modèle<select name="modele">
 <optgroup label="Modèles Mizane">{% for modele in modeles %}<option value="{{ modele.id }}"{% if valeurs.modele == modele.id|stringformat:"s" %} selected{% endif %}>{{ modele.get_type_acte_display }}{% if modele.texte_modele_ar %} | {{ modele.get_domaine_modele_display }} bilingue{% endif %}</option>{% endfor %}</optgroup>
 {% if modeles_personnels %}<optgroup label="Mes modèles">{% for modele in modeles_personnels %}<option value="perso-{{ modele.id }}"{% if valeurs.modele == "perso-"|add:modele.id|stringformat:"s" %} selected{% endif %}>{{ modele.titre }}</option>{% endfor %}</optgroup>{% endif %}
 </select></label>
@@ -16,5 +16,5 @@
 <button type="submit" name="action" value="extraire">Lire le fichier</button>
 {% if confirmation_requise %}<input type="hidden" name="extraction_en_cours" value="1"><label><input type="checkbox" name="confirmation_texte" value="1"> Je confirme que le texte lu est correct.</label>{% endif %}
 <button type="submit">Préparer</button></form>
-{% if apercu %}<label>Texte préparé. Tu peux modifier, ajouter ou retirer du texte avant de terminer.<textarea name="texte_final" rows="12">{{ apercu }}</textarea></label>{% endif %}{% endif %}
+</div>{% if apercu %}<label>Texte préparé. Tu peux modifier, ajouter ou retirer du texte avant de terminer.<textarea name="texte_final" rows="12">{{ apercu }}</textarea></label>{% endif %}{% endif %}
 </section>{% endblock %}

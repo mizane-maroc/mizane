@@ -80,13 +80,13 @@ JOURS_FERIES_FIXES = {
 }
 
 NOTE_FETES_RELIGIEUSES = (
-    "Les fetes religieuses dependent du calendrier lunaire : "
-    "dates a confirmer chaque année."
+    "Les fêtes religieuses dépendent du calendrier lunaire : "
+    "dates à confirmer chaque année."
 )
 
 AVERTISSEMENT_DELAI = (
-    "Verifie le point de depart du delai avec ton avocat. "
-    "Un delai manque peut faire perdre le droit."
+    "Vérifie le point de départ du délai avec ton avocat. "
+    "Un délai manqué peut faire perdre le droit."
 )
 
 MOIS_FR = (
@@ -303,13 +303,13 @@ AVERTISSEMENT_PERTE_EMPLOI = (
 )
 
 AVERTISSEMENT_ABUSIF = (
-    "Seul le tribunal decide si le licenciement est abusif. "
+    "Seul le tribunal décide si le licenciement est abusif. "
     "Ce montant est le maximum que le tribunal peut accorder "
-    "a ce titre, pas un montant garanti."
+    "à ce titre, pas un montant garanti."
 )
 
 FORMULE_SALAIRE_HORAIRE = (
-    "salaire mensuel x 12 / 2288 (soit divise par 190,67)"
+    "salaire mensuel x 12 / 2288 (soit divisé par 190,67)"
 )
 
 CENTIMES = Decimal("0.01")
@@ -355,7 +355,7 @@ def detail_tranches(nombre_annees):
         fin_texte = "au-dela" if fin is None else str(fin)
         detail.append(
             {
-                "annees": f"annees {debut} a {fin_texte}",
+                "annees": f"années {debut} à {fin_texte}",
                 "nombre_annees": nombre,
                 "heures_par_an": heures_par_an,
                 "heures": nombre * heures_par_an,
@@ -412,7 +412,7 @@ def calculer_indemnite(
     if contrat not in (CONTRAT_CDI, CONTRAT_AUTRE):
         raise ValueError(f"Contrat inconnu : {contrat}")
     if categorie not in (None, CATEGORIE_CADRE, CATEGORIE_EMPLOYE):
-        raise ValueError(f"Categorie inconnue : {categorie}")
+        raise ValueError(f"Catégorie inconnue : {categorie}")
 
     references = [
         "Code du travail, art. 52",
@@ -461,7 +461,7 @@ def calculer_indemnite(
         # dans la meme entreprise, en CDI.
         montant_base = Decimal("0.00")
         explication_zero = (
-            "Anciennete inferieure a 6 mois : aucune indemnite de "
+            "Ancienneté inférieure à 6 mois : aucune indemnité de "
             "licenciement n'est due (Code du travail, art. 52)."
         )
     elif faute_grave:

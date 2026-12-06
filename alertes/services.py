@@ -64,7 +64,7 @@ AVERTISSEMENT = (
 # exige. Aucune date de fete religieuse n'est codee en dur.
 NOTE_FETES_RELIGIEUSES = (
     "Les fêtes religieuses dépendent du calendrier lunaire : "
-    "dates a confirmer chaque année."
+    "dates à confirmer chaque année."
 )
 
 # Jours feries fixes marocains, liste fermee de la spec (cahier des

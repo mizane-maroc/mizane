@@ -1,62 +1,89 @@
 {% load static %}
-<header class="site-head" x-data="{ menuOuvert: false }">
-<div class="head-top">
-<a class="brand-link" href="{% if user.is_authenticated %}{% url 'comptes:page_profil' %}{% else %}{% url 'parcours:accueil' %}{% endif %}">
-<img src="{% static 'img/logo-mizane.png' %}" alt="Logo Mizane" width="46" height="46">
-</a>
-{% if user.is_authenticated %}
-<div class="role-bar" role="group" aria-label="Choix du rôle">
-{% if user.role == "avocat" %}<a class="role-btn active" href="{% url 'comptes:page_profil' %}">Espace avocat</a>{% elif user.profil_citoyen.est_mre %}<a class="role-btn active" href="{% url 'comptes:page_profil' %}">Espace MRE</a>{% else %}<a class="role-btn active" href="{% url 'comptes:page_profil' %}">Espace citoyen</a>{% endif %}
-</div>
-{% else %}
-<div class="role-bar" role="group" aria-label="Choix du rôle">
-<span>{{ textes.teste|default:"Choisis ton espace :" }}</span>
-<a class="role-btn{% if request.GET.role == "citoyen" %} active{% endif %}" href="{% url 'parcours:abonnement' %}?role=citoyen">{{ textes.citoyen|default:"Je suis citoyen" }}</a>
-<a class="role-btn{% if request.GET.role == "avocat" or "/dossiers/cockpit-avocat/" in request.path %} active{% endif %}" href="{% url 'parcours:abonnement' %}?role=avocat">{{ textes.avocat|default:"Je suis avocat" }}</a>
-<a class="role-btn{% if "/mre/" in request.path %} active{% endif %}" href="{% url 'mre:accueil' %}">{{ textes.mre|default:"Je suis MRE" }}</a>
-</div>
-{% endif %}
-<nav class="lang-switch" aria-label="Langues">
-<a{% if langue == "fr" or not langue %} class="active"{% endif %} href="?langue=fr{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">FR</a>
-<a{% if langue == "ar" %} class="active"{% endif %} href="?langue=ar{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">العربية</a>
-<a{% if langue == "dar" %} class="active"{% endif %} href="?langue=dar{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">الدارجة</a>
-<a{% if langue == "en" %} class="active"{% endif %} href="?langue=en{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">EN</a>
-</nav>
-<button class="menu-burger" type="button" @click="menuOuvert = !menuOuvert" :aria-expanded="menuOuvert" aria-controls="navigation-principale">Menu</button>
-</div>
-<nav id="navigation-principale" class="main-nav" aria-label="Navigation principale" :class="{ 'nav-ouverte': menuOuvert }">
-{% if user.is_authenticated and user.role == "avocat" %}
-<a href="{% url 'dossiers:page_cockpit_avocat_f3' %}">Tableau de bord avocat</a>
-<a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
-<a href="{% url 'corpus:page_modeles' %}">{{ textes.modeles|default:"Modèles" }}</a>
-<a href="{% url 'corpus:page_redacteur' %}">{{ textes.redacteur|default:"Rédacteur d'actes" }}</a>
-<a href="{% url 'communaute:page_bourse' %}">Bourse aux jurisprudences</a>
-<a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
-{% elif user.is_authenticated and user.profil_citoyen.est_mre %}
-<a href="{% url 'mre:accueil' %}">Parcours MRE</a>
-<a href="{% url 'parcours:page_checklist_mre' %}">{{ textes.checklist_mre|default:"Checklist MRE" }}</a>
-<a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
-<a href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
-<a class="nav-cta" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
-<a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
-{% elif user.is_authenticated %}
-<a href="{% url 'parcours:accueil' %}">{{ textes.accueil|default:"Accueil" }}</a>
-<a href="{% url 'recherche:page_recherche' %}">{{ textes.recherche|default:"Recherche" }}</a>
-<a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
-<a href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
-<a class="nav-cta" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
-<a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
-{% else %}
-<a href="{% url 'parcours:accueil' %}">{{ textes.accueil|default:"Accueil" }}</a>
-<a href="{% url 'recherche:page_recherche' %}">{{ textes.recherche|default:"Recherche" }}</a>
-<a href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
-<a href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
-<a class="nav-cta" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
-<a href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
-{% endif %}
-</nav>
-<nav class="account-nav" aria-label="Compte">
-{% if user.is_authenticated %}<a href="{% url 'comptes:page_profil' %}">{{ textes.mon_compte|default:"Mon compte" }}</a><form method="post" action="{% url 'comptes:page_deconnexion' %}">{% csrf_token %}<button type="submit">{{ textes.deconnexion|default:"Se déconnecter" }}</button></form>{% else %}<a href="{% url 'comptes:page_connexion' %}">{{ textes.connexion|default:"Se connecter" }}</a><a class="nav-cta" href="{% url 'comptes:page_inscription' %}">{{ textes.creer_compte|default:"Créer un compte" }}</a>{% endif %}
-</nav>
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200" x-data="{ menuOuvert: false }">
+  <div class="max-w-7xl mx-auto px-3 sm:px-4 lg:px-5 h-16 flex items-center justify-between gap-2">
+    <!-- Brand -->
+    <a class="flex items-center gap-2 shrink-0 no-underline" href="{% if user.is_authenticated %}{% url 'comptes:page_profil' %}{% else %}{% url 'parcours:accueil' %}{% endif %}">
+      <img src="{% static 'img/logo-mizane.png' %}" alt="Logo Mizane" width="36" height="36" class="rounded-xl">
+      <span class="text-lg font-extrabold tracking-tight text-slate-900">Mizane</span>
+      <span class="hidden sm:inline-block text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 whitespace-nowrap">Maroc #1</span>
+    </a>
+
+    <!-- Main Nav (Single Line) -->
+    <nav id="navigation-principale" class="hidden lg:flex items-center gap-0.5 bg-slate-100 p-0.5 min-w-0 rounded-xl text-xs font-bold whitespace-nowrap" aria-label="Navigation principale">
+      {% if user.is_authenticated and user.role == "avocat" %}
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'dossiers:page_cockpit_avocat_f3' %}">Tableau de bord avocat</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'corpus:page_modeles' %}">{{ textes.modeles|default:"Modèles" }}</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'corpus:page_redacteur' %}">{{ textes.redacteur|default:"Rédacteur d'actes" }}</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'communaute:page_bourse' %}">Bourse</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
+      {% elif user.is_authenticated and user.profil_citoyen.est_mre %}
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'mre:accueil' %}">Parcours MRE</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'parcours:page_checklist_mre' %}">{{ textes.checklist_mre|default:"Checklist MRE" }}</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
+      <a class="px-2 py-1.5 rounded-lg bg-slate-900 text-white shadow-sm" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
+      {% else %}
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'parcours:accueil' %}">{{ textes.accueil|default:"Accueil" }}</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'recherche:page_recherche' %}">{{ textes.recherche|default:"Recherche" }}</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
+      <a class="px-2 py-1.5 rounded-lg bg-slate-900 text-white shadow-sm" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
+      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
+      {% endif %}
+    </nav>
+
+    <!-- Right Controls: SOS + 4 Languages (Single Line!) + Account -->
+    <div class="flex items-center gap-1.5 shrink-0">
+      <a href="{% url 'communaute:page_sos' %}" class="hidden sm:inline-flex items-center px-2 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-bold border border-rose-200 whitespace-nowrap">SOS</a>
+
+      <nav class="inline-flex items-center rounded-lg bg-slate-100 p-0.5 text-[11px] font-bold whitespace-nowrap shrink-0" aria-label="Langues">
+        <a class="px-1.5 py-1 rounded-md {% if langue == 'dar' %}bg-white text-slate-900 shadow-sm{% else %}text-slate-600 hover:text-slate-900{% endif %}" href="?langue=dar{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">الدارجة</a>
+        <a class="px-1.5 py-1 rounded-md {% if langue == 'fr' or not langue %}bg-white text-slate-900 shadow-sm{% else %}text-slate-600 hover:text-slate-900{% endif %}" href="?langue=fr{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">FR</a>
+        <a class="px-1.5 py-1 rounded-md {% if langue == 'en' %}bg-white text-slate-900 shadow-sm{% else %}text-slate-600 hover:text-slate-900{% endif %}" href="?langue=en{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">EN</a>
+        <a class="px-1.5 py-1 rounded-md {% if langue == 'ar' %}bg-white text-slate-900 shadow-sm{% else %}text-slate-600 hover:text-slate-900{% endif %}" href="?langue=ar{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">العربية</a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-1.5 shrink-0 whitespace-nowrap">
+        {% if user.is_authenticated %}
+        <a class="px-2.5 py-1.5 rounded-xl bg-amber-100 text-amber-900 text-xs font-bold" href="{% url 'comptes:page_profil' %}">{% if user.role == "avocat" %}Espace avocat{% elif user.profil_citoyen.est_mre %}Espace MRE{% else %}Espace citoyen{% endif %}</a>
+        <form method="post" action="{% url 'comptes:page_deconnexion' %}" class="inline m-0">
+          {% csrf_token %}
+          <button type="submit" class="px-2.5 py-1.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold">{{ textes.deconnexion|default:"Se déconnecter" }}</button>
+        </form>
+        {% else %}
+        <a class="px-2.5 py-1.5 text-xs font-bold text-slate-700 hover:text-slate-900" href="{% url 'comptes:page_connexion' %}">{{ textes.connexion|default:"Se connecter" }}</a>
+        <a class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold shadow-sm" href="{% url 'comptes:page_inscription' %}">{{ textes.creer_compte|default:"Créer un compte" }}</a>
+        {% endif %}
+      </div>
+
+      <button class="lg:hidden px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700" type="button" @click="menuOuvert = !menuOuvert" :aria-expanded="menuOuvert">Menu</button>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer -->
+  <div x-show="menuOuvert" class="lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-2 text-sm font-semibold">
+    <div class="flex flex-wrap gap-2">
+      <a class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800" href="{% url 'parcours:accueil' %}">{{ textes.accueil|default:"Accueil" }}</a>
+      <a class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800" href="{% url 'recherche:page_recherche' %}">{{ textes.recherche|default:"Recherche" }}</a>
+      <a class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800" href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
+      <a class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800" href="{% url 'mre:accueil' %}">MRE</a>
+      <a class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700" href="{% url 'communaute:page_sos' %}">SOS</a>
+    </div>
+    <div class="pt-2 border-t border-slate-100 flex items-center gap-2">
+      {% if user.is_authenticated %}
+      <a class="px-3 py-1.5 rounded-lg bg-amber-100 text-amber-900" href="{% url 'comptes:page_profil' %}">{% if user.role == "avocat" %}Espace avocat{% elif user.profil_citoyen.est_mre %}Espace MRE{% else %}Espace citoyen{% endif %}</a>
+      {% else %}
+      <a class="px-3 py-1.5 rounded-lg border border-slate-200 text-slate-700" href="{% url 'comptes:page_connexion' %}">{{ textes.connexion|default:"Se connecter" }}</a>
+      <a class="px-3 py-1.5 rounded-lg bg-slate-900 text-white" href="{% url 'comptes:page_inscription' %}">{{ textes.creer_compte|default:"Créer un compte" }}</a>
+      {% endif %}
+    </div>
+  </div>
 </header>
-<div class="trust-bar"><span>Contenu vérifié au Bulletin officiel</span><span>100 domaines</span><span>10 225 questions</span><span>Avocat seul responsable de ses actes</span></div>
+<div class="bg-slate-50 border-b border-slate-200/70 py-1.5 px-4 text-center text-[11px] font-medium text-slate-500 flex flex-wrap justify-center gap-x-4 gap-y-1">
+  <span>Contenu vérifié au Bulletin officiel</span>
+  <span>100 domaines</span>
+  <span>10 225 questions</span>
+  <span>Avocat seul responsable de ses actes</span>
+</div>

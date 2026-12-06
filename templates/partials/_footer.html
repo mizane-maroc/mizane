@@ -1,5 +1,6 @@
 <footer>
 {% load parcours_tags %}
 <p>{% avertissement_mizane langue %}</p>
-<p><a href="{% url 'parcours:page_mentions_legales' %}">{{ textes.mentions|default:"Mentions legales" }}</a></p>
+<p>Sources : Bulletin officiel, sgg.gov.ma. Conformité Loi 09-08 et Loi 66-23 art. 143.</p>
+<p><a href="{% url 'parcours:accueil' %}#domaines">Domaines</a> | <a href="{% url 'parcours:page_mentions_legales' %}">{{ textes.mentions|default:"Mentions légales" }}</a></p>
 </footer>

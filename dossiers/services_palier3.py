@@ -52,8 +52,8 @@ def construire_analytics_marche_palier3(avocat):
     ]
     return {
         "mention": (
-            "Analytics agregees par ville et specialite. Aucune donnee "
-            "identifiante. Les groupes de moins de 3 dossiers sont masques. "
+            "Analytics agrégées par ville et spécialité. Aucune donnée "
+            "identifiante. Les groupes de moins de 3 dossiers sont masqués. "
             "Aucun classement payant."
         ),
         "analytics": analytics,

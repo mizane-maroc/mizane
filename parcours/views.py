@@ -500,6 +500,28 @@ def accueil_parcours(request):
 
 
 @require_GET
+def page_domaines(request):
+    """GET /parcours/domaines/ : les 100 domaines avec filtre instantané."""
+    domaines = Domaine.objects.all().order_by("nom")
+    langue = _langue(request)
+    html = render_to_string(
+        "parcours/domaines_liste.html",
+        {
+            "domaines": domaines,
+            "langue": langue,
+            "textes": TEXTES_ACCUEIL[langue],
+        },
+        request=request,
+    )
+    if langue != "fr":
+        for francais, traductions in sorted(
+            {**TRADUCTIONS_ACCUEIL, **TRADUCTIONS_DOMAINES}.items(), key=lambda item: len(item[0]), reverse=True
+        ):
+            html = html.replace(francais, traductions[langue])
+    return HttpResponse(html)
+
+
+@require_GET
 def questions_domaine(request, slug):
     """GET /parcours/domaine/<slug>/ : questions du domaine, pour
     choisir la situation exacte du parcours."""
@@ -801,10 +823,10 @@ def abonnement(request):
             "mensuel_dh_formate": f"{tarifs['citoyen_mensuel_ttc_dh']:,}".replace(",", " "),
             "annuel_dh_formate": f"{tarifs['citoyen_annuel_ttc_dh']:,}".replace(",", " "),
             "formules": formules,
+            "role_abonnement": role,
             "abonnements": abonnements,
             "message": message,
             "erreur": erreur,
-            "role_abonnement": role,
             "langue": _langue(request),
         },
     )

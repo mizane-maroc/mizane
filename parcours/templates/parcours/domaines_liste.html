@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block titre %}Mizane : les 100 domaines{% endblock %}
+{% block contenu %}
+<section class="page-hero"><p class="section-kicker">Parcours guidé</p><h1>{{ textes.domaines_titre }}</h1><p>Choisis ta situation : chaque parcours suit les étapes de la réponse vérifiée du corpus, dans l'ordre, puis donne la réponse complète en 8 points.</p></section>
+<div class="domain-tools"><label for="domain-filter">Filtrer les domaines</label><input id="domain-filter" type="search" placeholder="{{ textes.domaines_placeholder }}"></div>
+<div class="domain-grid" id="domain-grid">
+{% for domaine in domaines %}
+<a class="domain-card" data-name="{{ domaine.nom|lower }}" href="{% url 'parcours:questions_domaine' slug=domaine.slug %}"><span class="domain-mark">{{ forloop.counter }}</span><strong>{{ domaine.nom }}</strong><span class="domain-count">{{ domaine.questions.count }} {{ textes.questions }}</span></a>
+{% empty %}
+<p class="domain-empty">Aucun domaine pour le moment.</p>
+{% endfor %}
+</div>
+<p class="empty-msg" id="domain-empty" hidden>Aucun domaine ne correspond à ce filtre.</p>
+<script>
+(function () {
+  var input = document.getElementById('domain-filter');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#domain-grid .domain-card'));
+  var empty = document.getElementById('domain-empty');
+  if (!input || !cards.length) return;
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var show = !q || card.getAttribute('data-name').indexOf(q) !== -1;
+      card.hidden = !show;
+      if (show) visible += 1;
+    });
+    empty.hidden = visible !== 0;
+  });
+})();
+</script>
+{% endblock %}

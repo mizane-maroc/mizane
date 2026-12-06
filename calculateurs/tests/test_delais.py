@@ -132,7 +132,7 @@ class DelaisCasLimitesTestCase(TestCase):
             resultat["note_fetes_religieuses"], NOTE_FETES_RELIGIEUSES
         )
         self.assertIn(
-            "dates a confirmer chaque année",
+            "dates à confirmer chaque année",
             resultat["note_fetes_religieuses"],
         )
 

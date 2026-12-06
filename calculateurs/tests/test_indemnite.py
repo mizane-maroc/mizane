@@ -25,7 +25,7 @@ class IndemniteReferenceTestCase(TestCase):
         self.assertEqual(resultat["salaire_horaire"], "31.47")
         self.assertEqual(
             resultat["formule_salaire_horaire"],
-            "salaire mensuel x 12 / 2288 (soit divise par 190,67)",
+            "salaire mensuel x 12 / 2288 (soit divisé par 190,67)",
         )
         self.assertEqual(resultat["montant_indemnite"], "28699.30")
         self.assertEqual(
@@ -37,13 +37,13 @@ class IndemniteReferenceTestCase(TestCase):
             resultat["tranches"],
             [
                 {
-                    "annees": "annees 1 a 5",
+                    "annees": "années 1 à 5",
                     "nombre_annees": 5,
                     "heures_par_an": 96,
                     "heures": 480,
                 },
                 {
-                    "annees": "annees 6 a 10",
+                    "annees": "années 6 à 10",
                     "nombre_annees": 3,
                     "heures_par_an": 144,
                     "heures": 432,

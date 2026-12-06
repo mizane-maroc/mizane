@@ -8,11 +8,11 @@
 <p>{{ nombre_pieces }} piece(s) dans ton coffre (maximum {{ nombre_max_pieces }}).</p>
 <h2>Deposer une piece</h2>
 <p>Avant le depot : taille maximale {{ taille_max_libelle }}. Formats acceptes : {{ formats_acceptes|join:", " }}.</p>
-<form method="post" action="{% url 'coffre:deposer' %}" enctype="multipart/form-data">
+<div class="gauge" aria-hidden="true"><span style="width:{% widthratio nombre_pieces nombre_max_pieces 100 %}%"></span></div><form class="dropzone" method="post" action="{% url 'coffre:deposer' %}" enctype="multipart/form-data">
   {% csrf_token %}
   {{ formulaire.as_p }}
   <button type="submit">Deposer dans mon coffre</button>
-</form>
+</form><script>(function(){var z=document.querySelector(".dropzone");if(!z)return;["dragover","dragenter"].forEach(function(e){z.addEventListener(e,function(ev){ev.preventDefault();z.classList.add("drag-over");});});["dragleave","drop"].forEach(function(e){z.addEventListener(e,function(ev){ev.preventDefault();z.classList.remove("drag-over");});});})();</script>
 <h2>Mes pieces</h2>
 {% if pieces %}
 <table>
