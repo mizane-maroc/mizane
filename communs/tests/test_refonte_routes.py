@@ -103,7 +103,7 @@ class RefonteRoutesTests(TestCase):
 
     def test_navigation_par_profil(self):
         profils = [
-            (None, "Ana Citoyen"),
+            (None, "Citoyen"),
             (creer_citoyen("citoyen-nav@example.com"), "Espace citoyen"),
             (
                 creer_citoyen("mre-nav@example.com", mre=True),

@@ -1,43 +1,51 @@
 {% extends "base.html" %}
-{% block titre %}Tribunal competent - Mizane{% endblock %}
+{% block titre %}Tribunal compétent - Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Tribunal competent</h1></section>
-{% if erreur_montant %}
-<p>{{ erreur_montant }}</p>
-{% endif %}
-{% if donnees.erreur %}
-<p>{{ donnees.erreur }}</p>
-{% else %}
-<p><strong>{{ donnees.type_tribunal_libelle }}</strong>{% if donnees.ville %} a {{ donnees.ville }}{% endif %}</p>
-<p>{{ donnees.regle }}</p>
-<p>Reference : {{ donnees.reference }}</p>
-{% for note in donnees.notes %}
-<p>{{ note }}</p>
-{% endfor %}
-<h2>Adresse</h2>
-{% if donnees.tribunal %}
-<p>{{ donnees.tribunal }}</p>
-<p>Adresse : {{ donnees.tribunal.adresse_affichee }}</p>
-{% if donnees.tribunal.telephone %}
-<p>Telephone : {{ donnees.tribunal.telephone }}</p>
-{% endif %}
-{% if donnees.tribunal.verifie %}
-<p>Donnee verifiee. Source : {{ donnees.tribunal.source_verification }}</p>
-{% else %}
-<p>Adresse non verifiee, donnee manquante signalee. Source : {{ donnees.tribunal.source_verification }}</p>
-{% endif %}
-{% else %}
-<p>Aucun tribunal de ce type enregistre{% if donnees.ville %} a {{ donnees.ville }}{% endif %}.</p>
-<p>Adresse : adresse non verifiee, donnee manquante signalee</p>
-<p>Les adresses des tribunaux doivent etre fournies et verifiees avant le lancement. Confirme le tribunal et la ville au greffe ou aupres d'un avocat avant de deposer.</p>
-{% endif %}
-<h2>Rappels</h2>
-<ul>
-  {% for rappel in donnees.rappels %}
-  <li>{{ rappel }}</li>
-  {% endfor %}
-</ul>
-{% endif %}
-<p><a href="{% url 'tribunal:accueil' %}">Nouvelle recherche</a></p>
-<p>{{ avertissement }}</p>
+<section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <div>
+      <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-2">Résultat d'orientation</span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Tribunal compétent</h1>
+    </div>
+    <a href="{% url 'tribunal:accueil' %}" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline self-start sm:self-auto">Nouvelle recherche</a>
+  </div>
+</section>
+
+<div class="king-card p-6 sm:p-8 space-y-5">
+  {% if erreur_montant %}<div class="p-3 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm font-semibold">{{ erreur_montant }}</div>{% endif %}
+  {% if donnees.erreur %}
+    <div class="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-sm font-semibold">{{ donnees.erreur }}</div>
+  {% else %}
+    <div class="p-5 rounded-xl bg-amber-50 border border-amber-200">
+      <div class="text-xl font-extrabold text-slate-900">{{ donnees.type_tribunal_libelle }}{% if donnees.ville %} à {{ donnees.ville }}{% endif %}</div>
+      <p class="text-sm text-slate-700 mt-1">{{ donnees.regle }}</p>
+      <p class="text-xs text-slate-500 mt-1">Référence : {{ donnees.reference }}</p>
+    </div>
+    {% for note in donnees.notes %}<p class="text-sm text-slate-600">{{ note }}</p>{% endfor %}
+
+    <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+      <h2 class="text-base font-extrabold text-slate-900 mb-2">Adresse</h2>
+      {% if donnees.tribunal %}
+        <div class="font-bold text-slate-900">{{ donnees.tribunal }}</div>
+        <p class="text-sm text-slate-700 mt-1">Adresse : {{ donnees.tribunal.adresse_affichee }}</p>
+        {% if donnees.tribunal.telephone %}<p class="text-sm text-slate-700">Téléphone : {{ donnees.tribunal.telephone }}</p>{% endif %}
+        <p class="text-xs mt-2 {% if donnees.tribunal.verifie %}text-emerald-700 font-bold{% else %}text-amber-700{% endif %}">
+          {% if donnees.tribunal.verifie %}Donnee verifiee.{% else %}Adresse à confirmer au greffe.{% endif %} Source : {{ donnees.tribunal.source_verification }}
+        </p>
+      {% else %}
+        <p class="text-sm text-slate-600">Aucun tribunal de ce type enregistré{% if donnees.ville %} à {{ donnees.ville }}{% endif %}.</p><p class="text-sm text-slate-600 mt-1">adresse non verifiee, donnee manquante signalee</p>
+      {% endif %}
+    </div>
+
+    {% if donnees.rappels %}
+    <div>
+      <h2 class="text-base font-extrabold text-slate-900 mb-2">Rappels</h2>
+      <ul class="list-disc pl-5 text-sm text-slate-600 space-y-1">
+        {% for rappel in donnees.rappels %}<li>{{ rappel }}</li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  {% endif %}
+  <p class="text-xs text-slate-500">{{ avertissement }}</p>
+</div>
 {% endblock %}

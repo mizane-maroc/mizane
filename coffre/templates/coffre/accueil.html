@@ -1,45 +1,58 @@
 {% extends "base.html" %}
 {% block titre %}Coffre-fort - Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Coffre-fort</h1></section>
-<p>Le coffre-fort sert uniquement a organiser tes pieces et a garder leur date de depot.</p>
-<p>Tes pieces restent dans ton coffre, sur le serveur au Maroc. Aucune piece n'est envoyee a un serveur, a un avocat ou a un tiers sans ton action explicite.</p>
+<section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
+  <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold mb-2">Stockage sécurisé au Maroc</span>
+  <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Coffre-fort de pièces</h1>
+  <p class="text-xs sm:text-sm text-slate-300 mt-1">Tu peux organiser tes pieces et garder leur date de depot. Aucun partage sans ton action explicite.</p>
+</section>
+
 {% if coffre %}
-<p>{{ nombre_pieces }} piece(s) dans ton coffre (maximum {{ nombre_max_pieces }}).</p>
-<h2>Deposer une piece</h2>
-<p>Avant le depot : taille maximale {{ taille_max_libelle }}. Formats acceptes : {{ formats_acceptes|join:", " }}.</p>
-<div class="gauge" aria-hidden="true"><span style="width:{% widthratio nombre_pieces nombre_max_pieces 100 %}%"></span></div><form class="dropzone" method="post" action="{% url 'coffre:deposer' %}" enctype="multipart/form-data">
-  {% csrf_token %}
-  {{ formulaire.as_p }}
-  <button type="submit">Deposer dans mon coffre</button>
-</form><script>(function(){var z=document.querySelector(".dropzone");if(!z)return;["dragover","dragenter"].forEach(function(e){z.addEventListener(e,function(ev){ev.preventDefault();z.classList.add("drag-over");});});["dragleave","drop"].forEach(function(e){z.addEventListener(e,function(ev){ev.preventDefault();z.classList.remove("drag-over");});});})();</script>
-<h2>Mes pieces</h2>
-{% if pieces %}
-<table>
-  <tr><th>Piece</th><th>Nature</th><th>Domaine</th><th>Date de depot</th><th>Taille</th><th>Format</th><th></th><th></th></tr>
-  {% for piece in pieces %}
-  <tr>
-    <td>{{ piece.nom_fichier }}</td>
-    <td>{{ piece.nature }}</td>
-    <td>{% if piece.depot_coffre %}{{ piece.depot_coffre.domaine.nom }}{% else %}Domaine non renseigne{% endif %}</td>
-    <td>{{ piece.date_depot|date:"d/m/Y H:i" }}</td>
-    <td>{{ piece.taille_octets }} octets</td>
-    <td>{{ piece.format_fichier }}</td>
-    <td><a href="{% url 'coffre:telecharger' piece.id %}">Telecharger</a></td>
-    <td>
-      <form method="post" action="{% url 'coffre:supprimer' piece.id %}">
-        {% csrf_token %}
-        <button type="submit">Retirer</button>
-      </form>
-    </td>
-  </tr>
-  {% endfor %}
-</table>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+  <div class="lg:col-span-4 king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-2">Déposer une pièce</h2>
+    <p class="text-xs text-slate-500 mb-4">{{ nombre_pieces }}/{{ nombre_max_pieces }} pièces · Max {{ taille_max_libelle }} · {{ formats_acceptes|join:", " }}</p>
+    <form method="post" action="{% url 'coffre:deposer' %}" enctype="multipart/form-data" class="space-y-4">
+      {% csrf_token %}
+      <div class="space-y-3 text-sm">{{ formulaire.as_p }}</div>
+      <button type="submit" class="king-btn-primary w-full text-sm">Déposer dans mon coffre</button>
+    </form>
+  </div>
+
+  <div class="lg:col-span-8 king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-4">Mes pièces</h2>
+    {% if pieces %}
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm text-left">
+        <thead class="bg-slate-100 text-slate-700 text-xs uppercase">
+          <tr><th class="p-3">Pièce</th><th class="p-3">Nature</th><th class="p-3">Domaine</th><th class="p-3">Date</th><th class="p-3">Actions</th></tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200">
+          {% for piece in pieces %}
+          <tr>
+            <td class="p-3 font-semibold text-slate-900">{{ piece.nom_fichier }} <span class="text-xs text-slate-400">({{ piece.format_fichier }})</span></td>
+            <td class="p-3 text-slate-700">{{ piece.nature }}</td>
+            <td class="p-3 text-slate-600">{% if piece.depot_coffre %}{{ piece.depot_coffre.domaine.nom }}{% else %}Non renseigné{% endif %}</td>
+            <td class="p-3 text-xs text-slate-500">{{ piece.date_depot|date:"d/m/Y H:i" }}</td>
+            <td class="p-3 flex items-center gap-2">
+              <a href="{% url 'coffre:telecharger' piece.id %}" class="text-xs font-bold text-slate-900 underline">Télécharger</a>
+              <form method="post" action="{% url 'coffre:supprimer' piece.id %}" class="m-0">
+                {% csrf_token %}
+                <button type="submit" class="text-xs font-bold text-red-600 hover:underline bg-transparent border-0 cursor-pointer p-0">Retirer</button>
+              </form>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <p class="text-sm text-slate-500">Ton coffre est vide pour le moment.</p>
+    {% endif %}
+  </div>
+</div>
 {% else %}
-<p>Ton coffre est vide pour le moment.</p>
+<div class="king-card p-6 text-sm text-slate-700">Le coffre-fort est réservé aux citoyens avec un compte. <a href="{% url 'comptes:page_connexion' %}" class="font-bold underline">Se connecter</a></div>
 {% endif %}
-{% else %}
-<p>Le coffre-fort est reserve aux citoyens avec un compte.</p>
-{% endif %}
-<p>{{ avertissement }}</p>
+<p class="text-xs text-slate-500 mt-6">{{ avertissement }}</p>
 {% endblock %}

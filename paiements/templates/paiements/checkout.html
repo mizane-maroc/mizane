@@ -1,20 +1,36 @@
 {% extends "base.html" %}
 {% block titre %}Paiement | Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Abonnement</p><h1>Récapitulatif du paiement</h1><p>Choisis la formule et le moyen. Le paiement reste en attente jusqu'à confirmation réelle.</p></section>
-{% if erreur %}<section class="content-card"><p>{{ erreur }}</p><p><a href="{% url 'parcours:abonnement' %}">Revenir aux abonnements</a></p></section>{% endif %}
-<section class="content-card">
-<form method="post">
-{% csrf_token %}
-<label>Formule
-<select name="type_abonnement">
-{% for formule in formules %}<option value="{{ formule.type }}"{% if formule.type == type_choisi %} selected{% endif %}>{{ formule.libelle }} : {{ formule.montant }} DH</option>{% endfor %}
-</select></label>
-<label>Moyen
-<select name="moyen"><option value="especes">Espèces chez un agent</option><option value="mobile_money">Mobile Money</option><option value="CMI">Carte CMI, après affiliation</option></select></label>
-{% if formule_choisie %}<p>Montant de la formule : <strong>{{ formule_choisie.montant }} DH</strong></p>{% endif %}
-<button type="submit">Confirmer le recapitulatif</button>
-</form>
-<p><a href="{% url 'paiements:page_echec' %}">Annuler et revenir plus tard</a></p>
-</section>
+<div class="max-w-lg mx-auto my-8">
+  <div class="king-page-hero rounded-t-2xl p-6 text-center">
+    <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-2">Paiement sécurisé</span>
+    <h1 class="text-2xl font-extrabold text-white">Finaliser ton abonnement</h1>
+  </div>
+  <div class="king-card rounded-t-none p-6 sm:p-8 space-y-5">
+    {% if erreur %}<div class="p-3 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm font-semibold">{{ erreur }}</div>{% endif %}
+    {% if formule_choisie %}
+      <div class="p-4 rounded-xl bg-amber-50 border border-amber-200">
+        <h2 class="text-sm font-extrabold text-slate-900 mb-1">Récapitulatif du paiement</h2><div class="text-xs font-bold text-amber-800 uppercase">Formule sélectionnée</div>
+        <div class="text-xl font-extrabold text-slate-900 mt-1">{{ formule_choisie.libelle }}</div>
+        <div class="text-2xl font-black text-slate-900 mt-1">{{ formule_choisie.montant }} DH TTC</div>
+      </div>
+    {% endif %}
+    <form method="post" class="space-y-4">
+      {% csrf_token %}
+      <input type="hidden" name="type_abonnement" value="{{ formule_choisie.type }}">
+      <div>
+        <label class="block text-xs font-bold text-slate-700 mb-1">Moyen de paiement</label>
+        <select name="moyen" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+          <option value="carte">Carte bancaire (CMI)</option>
+          <option value="mobile_money">Mobile Money</option>
+          <option value="virement">Virement bancaire</option>
+        </select>
+      </div>
+      <button type="submit" class="king-btn-primary w-full text-sm">Confirmer le paiement</button>
+    </form>
+    <div class="text-center text-xs">
+      <a href="{% url 'parcours:abonnement' %}" class="text-slate-600 underline">Retour aux formules</a>
+    </div>
+  </div>
+</div>
 {% endblock %}

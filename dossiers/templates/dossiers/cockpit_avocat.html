@@ -1,142 +1,100 @@
 {% extends "base.html" %}
-{% block titre %}Cockpit Avocat | Mizane{% endblock %}
+{% block titre %}Cockpit avocat | Mizane{% endblock %}
 {% block contenu %}
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
-
-  <!-- Header + Action Buttons -->
-  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
+  <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
     <div>
-      <span class="text-xs font-bold uppercase tracking-widest text-indigo-600">Espace Avocat Vérifié</span>
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Cockpit Urgence &amp; Outils Cabinet</h1>
-      <p class="text-xs text-slate-500 mt-1">{{ avertissement }}</p>
+      <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-2">Espace professionnel</span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Cockpit avocat</h1>
+      <p class="text-xs sm:text-sm text-slate-300 mt-1">{{ avertissement }}</p>
     </div>
-    {% if cockpit and cockpit.palier3 %}
-    <div class="flex flex-wrap gap-2 shrink-0">
-      <a href="{% url 'dossiers:export_dossiers_palier3' %}" class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold shadow-sm no-underline">Export Dossiers CSV</a>
-      <a href="{% url 'dossiers:export_calendrier_palier3' %}" class="px-4 py-2.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-slate-900 text-xs font-bold no-underline">Export Calendrier .ICS</a>
+    <nav class="flex flex-wrap gap-2" aria-label="Outils avocat">
+      <a href="{% url 'dossiers:page_reception_mre' %}" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline">Dossiers MRE</a>
+      <a href="{% url 'dossiers:page_controleur_avocat' %}" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline">Contrôleur clauses</a>
+      <a href="{% url 'corpus:page_redacteur' %}" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline">Rédacteur d'actes</a>
+      <a href="{% url 'communaute:page_bourse' %}" class="px-3.5 py-2 rounded-xl bg-amber-500 text-slate-950 text-xs font-extrabold no-underline">Bourse</a>
+    </nav>
+  </div>
+</section>
+
+{% if erreur_acces %}
+  <div class="p-4 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm font-semibold mb-6" role="alert">{{ erreur_acces }}</div>
+{% endif %}
+
+{% if cockpit %}
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+    <div class="king-card p-5">
+      <div class="text-xs font-bold text-slate-500 uppercase">Alertes de cohérence</div>
+      <div class="text-2xl font-black text-slate-900 mt-1">{{ cockpit.alertes_coherence_total }}</div>
+      <div class="text-xs text-red-600 font-semibold mt-1">dont {{ cockpit.alertes_coherence_critiques }} critique(s)</div>
+    </div>
+    <div class="king-card p-5">
+      <div class="text-xs font-bold text-slate-500 uppercase">Dossiers actifs</div>
+      <div class="text-2xl font-black text-slate-900 mt-1">{{ cockpit.dossiers_f8|length }}</div>
+    </div>
+    <div class="king-card p-5">
+      <div class="text-xs font-bold text-slate-500 uppercase">Note fêtes religieuses</div>
+      <div class="text-xs text-slate-600 mt-1">{{ cockpit.note_fetes_religieuses }}</div>
+    </div>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+    <div class="king-card p-6">
+      <h2 class="text-lg font-extrabold text-slate-900 mb-3">Alertes de délais triées par urgence</h2>
+      <ul class="space-y-2.5 list-none p-0 m-0">
+        {% for alerte in cockpit.alertes_f4 %}
+        <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-sm">
+          <div class="font-bold text-slate-900">{{ alerte.libelle }}</div>
+          <div class="text-xs text-slate-600 mt-1">Urgence : {{ alerte.niveau_urgence }} · Échéance : {{ alerte.date_limite }} · {{ alerte.delai_restant }}</div>
+        </li>
+        {% empty %}
+        <li class="text-sm text-slate-500">Aucune alerte active.</li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    {% if cockpit.palier3 %}
+    <div class="king-card p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="text-lg font-extrabold text-slate-900">Palier 3 : analytics marché</h2>
+        <div class="flex gap-2">
+          <a href="{% url 'dossiers:export_dossiers_palier3' %}" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold no-underline">CSV</a>
+          <a href="{% url 'dossiers:export_calendrier_palier3' %}" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 text-xs font-bold no-underline">ICS</a>
+        </div>
+      </div>
+      <p class="text-xs text-slate-600">{{ cockpit.palier3.mention }}</p>
+      <ul class="space-y-1.5 text-xs text-slate-700 list-none p-0">
+        {% for ligne in cockpit.palier3.analytics %}<li class="p-2 rounded bg-slate-50">{{ ligne.ville }} · {{ ligne.specialite }} · {{ ligne.dossiers }} dossier(s)</li>{% empty %}<li class="text-slate-500">Aucun groupe anonymisé affichable.</li>{% endfor %}
+      </ul>
+      <h3 class="text-sm font-bold text-slate-900 pt-2">Contenus relus</h3>
+      <ul class="space-y-1 text-xs text-slate-600 list-none p-0">
+        {% for contenu in cockpit.palier3.contenus_relus %}<li>BO {{ contenu.bo_numero }} : {{ contenu.nature }} ({{ contenu.date_publication }})</li>{% empty %}<li>Aucun contenu relu publié.</li>{% endfor %}
+      </ul>
     </div>
     {% endif %}
   </div>
 
-  {% if erreur_acces %}
-  <div role="alert" class="p-4 rounded-2xl bg-rose-50 border border-rose-200 text-rose-800 text-sm font-semibold">{{ erreur_acces }}</div>
-  {% endif %}
-
-  {% if cockpit %}
-  <!-- 4 High-Contrast KPI Cards -->
-  <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
-    <div class="p-5 rounded-2xl bg-rose-50 border border-rose-200">
-      <div class="text-xs font-bold text-rose-700 uppercase">Alertes critiques</div>
-      <div class="text-3xl font-extrabold text-rose-900 mt-1">{{ cockpit.alertes_coherence_critiques|default:0 }}</div>
-      <div class="text-xs text-rose-700 mt-1">Cohérence &amp; urgence</div>
-    </div>
-    <div class="p-5 rounded-2xl bg-amber-50 border border-amber-200">
-      <div class="text-xs font-bold text-amber-800 uppercase">Alertes de contrôle</div>
-      <div class="text-3xl font-extrabold text-amber-900 mt-1">{{ cockpit.alertes_coherence_total|default:0 }}</div>
-      <div class="text-xs text-amber-700 mt-1">Prescription &amp; pièces</div>
-    </div>
-    <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
-      <div class="text-xs font-bold text-slate-500 uppercase">Alertes de délais (F4)</div>
-      <div class="text-3xl font-extrabold text-slate-900 mt-1">{{ cockpit.alertes_f4|length }}</div>
-      <div class="text-xs text-slate-600 mt-1">Audiences &amp; recours</div>
-    </div>
-    <div class="p-5 rounded-2xl bg-emerald-50 border border-emerald-200">
-      <div class="text-xs font-bold text-emerald-700 uppercase">Dossiers F8</div>
-      <div class="text-3xl font-extrabold text-emerald-900 mt-1">{{ cockpit.dossiers_f8|length }}</div>
-      <div class="text-xs text-emerald-700 mt-1">Classés par urgence</div>
-    </div>
-  </div>
-
-  <div class="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200 text-xs text-amber-900 font-medium">
-    {{ cockpit.note_fetes_religieuses }}
-  </div>
-
-  <!-- 2-Column Workspace: Priority Queue (Left) + Cabinet Tools (Right) -->
-  <div class="grid lg:grid-cols-12 gap-6 items-start">
-    <!-- Left Column: Deadlines + F8 Dossiers -->
-    <div class="lg:col-span-7 space-y-6">
-      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-4">
-        <h2 class="text-lg font-extrabold text-slate-900 m-0">Alertes de délais triées par urgence</h2>
-        <div class="space-y-2.5 text-sm">
-          {% for alerte in cockpit.alertes_f4 %}
-          <div class="p-4 rounded-2xl border-l-4 {% if alerte.niveau_urgence == 'rouge' %}border-rose-500 bg-rose-50/40{% else %}border-amber-500 bg-amber-50/40{% endif %}">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <strong class="text-slate-900">{{ alerte.libelle }}</strong>
-              <span class="px-2 py-0.5 rounded text-[11px] font-bold uppercase {% if alerte.niveau_urgence == 'rouge' %}bg-rose-100 text-rose-800{% else %}bg-amber-100 text-amber-800{% endif %}">{{ alerte.niveau_urgence }}</span>
-            </div>
-            <p class="text-xs text-slate-600 mt-1">Échéance : {{ alerte.date_limite }} | {{ alerte.delai_restant }}</p>
-          </div>
-          {% empty %}
-          <p class="text-xs text-slate-500 p-3 rounded-xl bg-slate-50">Aucune alerte active.</p>
-          {% endfor %}
+  <div class="king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-4">Dossiers triés par urgence</h2>
+    <div class="space-y-3">
+      {% for item in cockpit.dossiers_f8 %}
+      <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <strong class="text-base text-slate-900">{{ item.dossier.titre }}</strong>
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">{{ item.dossier.statut }} · {{ item.couleur_limite }}</span>
         </div>
-      </div>
-
-      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-4">
-        <h2 class="text-lg font-extrabold text-slate-900 m-0">File prioritaire des dossiers F8</h2>
-        <div class="space-y-3 text-sm">
-          {% for item in cockpit.dossiers_f8 %}
-          <div class="p-4 rounded-2xl border-l-4 {% if item.couleur_limite == 'rouge' %}border-rose-500{% else %}border-amber-500{% endif %} bg-slate-50 space-y-1.5">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <strong class="text-slate-900">{{ item.dossier.titre }}</strong>
-              <span class="px-2 py-0.5 rounded bg-slate-200 text-slate-800 text-[11px] font-bold">{{ item.dossier.statut }} | {{ item.couleur_limite }}</span>
-            </div>
-            <p class="text-xs text-slate-600">Citoyen : {{ item.dossier.citoyen.nom_complet }} | Cohérence : {{ item.alertes_coherence_total }} alerte(s)</p>
-            <p class="text-xs text-slate-700">Préparation F8 : {{ item.indicateur_preparation_f8.pieces_presentes_total }} pièce(s) présente(s), {{ item.indicateur_preparation_f8.pieces_manquantes_total }} à compléter. Prochain pas : {{ item.indicateur_preparation_f8.prochain_pas }} Dates candidates à confirmer : {{ item.dates_candidates_a_confirmer }}.</p>
-            {% if item.alertes_coherence.alertes %}
-            <ul class="text-xs text-rose-700 list-disc pl-4">
-              {% for alerte in item.alertes_coherence.alertes %}
-              <li>{{ alerte.libelle }} : {{ alerte.detail }} {{ alerte.action }}</li>
-              {% endfor %}
-            </ul>
-            {% endif %}
-          </div>
-          {% empty %}
-          <p class="text-xs text-slate-500 p-3 rounded-xl bg-slate-50">Aucun dossier assigné.</p>
-          {% endfor %}
-        </div>
-      </div>
-    </div>
-
-    <!-- Right Column: Cabinet Tools + Palier 3 -->
-    <div class="lg:col-span-5 space-y-6">
-      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-4">
-        <div class="flex items-center justify-between">
-          <h2 class="text-lg font-extrabold text-slate-900 m-0">Outils Cabinet &amp; Contrôle</h2>
-          <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-amber-100 text-amber-800">Jamais de feu vert</span>
-        </div>
-        <p class="text-xs text-slate-600">{{ cockpit.alertes_coherence_total }} alerte(s) de contrôle, dont {{ cockpit.alertes_coherence_critiques }} critique(s). Aucune prescription n'est calculée sans date et règle vérifiées.</p>
-        <div class="grid gap-2.5 text-xs font-bold">
-          <a href="{% url 'dossiers:page_controleur_avocat' %}" class="p-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white no-underline flex items-center justify-between"><span>Contrôleur de clauses adverses</span><span>-&gt;</span></a>
-          <a href="{% url 'corpus:page_redacteur' %}" class="p-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 no-underline flex items-center justify-between"><span>Rédacteur d'actes bilingue</span><span>-&gt;</span></a>
-          <a href="{% url 'dossiers:page_reception_mre' %}" class="p-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 no-underline flex items-center justify-between"><span>Réception des dossiers MRE</span><span>-&gt;</span></a>
-          <a href="{% url 'communaute:page_bourse' %}" class="p-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 no-underline flex items-center justify-between"><span>Bourse aux jurisprudences</span><span>-&gt;</span></a>
-        </div>
-      </div>
-
-      {% if cockpit.palier3 %}
-      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-3">
-        <h2 class="text-base font-extrabold text-slate-900 m-0">Palier 3 : analytics marché anonymisées</h2>
-        <p class="text-xs text-slate-600">{{ cockpit.palier3.mention }}</p>
-        <ul class="text-xs text-slate-700 space-y-1">
-          {% for ligne in cockpit.palier3.analytics %}
-          <li class="p-2 rounded-lg bg-slate-50">{{ ligne.ville }} | {{ ligne.specialite }} | {{ ligne.dossiers }} dossier(s)</li>
-          {% empty %}
-          <li class="text-slate-500">Aucun groupe anonymisé affichable pour le moment.</li>
-          {% endfor %}
+        <div class="text-xs text-slate-600">Citoyen : {{ item.dossier.citoyen.nom_complet }} · Cohérence : {{ item.alertes_coherence_total }} alerte(s)</div>
+        <div class="text-xs text-slate-700">Préparation : {{ item.indicateur_preparation_f8.pieces_presentes_total }} pièce(s) présente(s), {{ item.indicateur_preparation_f8.pieces_manquantes_total }} à compléter. Prochain pas : {{ item.indicateur_preparation_f8.prochain_pas }} (Dates à confirmer : {{ item.dates_candidates_a_confirmer }})</div>
+        {% if item.alertes_coherence.alertes %}
+        <ul class="list-disc pl-5 text-xs text-red-700 space-y-0.5">
+          {% for alerte in item.alertes_coherence.alertes %}<li>{{ alerte.libelle }} : {{ alerte.detail }} {{ alerte.action }}</li>{% endfor %}
         </ul>
-        <h3 class="text-sm font-bold text-slate-900 pt-2">Contenus relus</h3>
-        <ul class="text-xs text-slate-700 space-y-1">
-          {% for contenu in cockpit.palier3.contenus_relus %}
-          <li class="p-2 rounded-lg bg-slate-50">BO {{ contenu.bo_numero }} : {{ contenu.nature }} | {{ contenu.date_publication }}</li>
-          {% empty %}
-          <li class="text-slate-500">Aucun contenu relu publié pour le moment.</li>
-          {% endfor %}
-        </ul>
+        {% endif %}
       </div>
-      {% endif %}
+      {% empty %}
+      <p class="text-sm text-slate-500">Aucun dossier assigné.</p>
+      {% endfor %}
     </div>
   </div>
-  {% endif %}
-</div>
+{% endif %}
 {% endblock %}

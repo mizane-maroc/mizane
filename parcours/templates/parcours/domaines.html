@@ -1,106 +1,371 @@
 {% extends "base.html" %}
 {% load static %}
-{% block titre %}Mizane : 3ref 7e9ek 9bel ma t7taj mohami{% endblock %}
+{% block titre %}Mizane : {{ textes.hero_titre }}{% endblock %}
 {% block contenu %}
-<section class="hero-maquette">
-<div class="hero-grid2">
-<div class="hero-copy">
-<p class="hero-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg> {% if langue == "ar" or langue == "dar" %}موثق بالكامل من الجريدة الرسمية (sgg.gov.ma) | بدون ذكاء اصطناعي مختلق{% elif langue == "en" %}100% sourced from the Official Bulletin (sgg.gov.ma) | No invented AI{% else %}100% sourcé au Bulletin officiel (sgg.gov.ma) | Zéro IA inventée{% endif %}</p>
-{% if langue == "ar" %}<h1 lang="ar" dir="rtl">عرف حقك قبل ما تحتاج محامي</h1>{% elif langue == "en" %}<h1>Know your rights before you need a lawyer</h1>{% else %}<h1>3ref 7e9ek 9bel ma t7taj mohami</h1>{% endif %}
-<p class="hero-sub">{{ textes.hero_sub }}</p>
-<form class="hero-search" method="get" action="{% url 'recherche:page_recherche' %}">
-<label class="sr-only" for="q-hero">Ton problème</label>
-<svg class="hero-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-<input id="q-hero" name="q" type="search" placeholder="{{ textes.hero_placeholder }}" required>
-<input type="hidden" name="langue" value="{{ langue }}">
-<button type="submit">{{ textes.chercher }}</button>
-</form>
-<div class="hero-examples">
-<a href="{% url 'recherche:page_recherche' %}?q=caution+depot+de+garantie&langue={{ langue }}">{% if langue == "ar" or langue == "dar" %}الضمان والكراء{% elif langue == "en" %}Deposit &amp; Rent{% else %}Caution &amp; Loyer{% endif %}</a>
-<a href="{% url 'recherche:page_recherche' %}?q=licenciement+employeur&langue={{ langue }}">{% if langue == "ar" or langue == "dar" %}الطرد من العمل{% elif langue == "en" %}Dismissal{% else %}Licenciement{% endif %}</a>
-<a href="{% url 'recherche:page_recherche' %}?q=produit+defectueux+garantie&langue={{ langue }}">{% if langue == "ar" or langue == "dar" %}الإرث والوكالة للمغاربة بالخارج{% elif langue == "en" %}Succession &amp; MRE Power of Attorney{% else %}Succession &amp; Procuration MRE{% endif %}</a>
-</div>
-<div class="hero-counters"><div><b>10 225</b><span>{% if langue == "ar" or langue == "dar" %}أسئلة موثقة{% elif langue == "en" %}Verified questions{% else %}Questions vérifiées BO{% endif %}</span></div><div><b>12 274</b><span>{% if langue == "ar" or langue == "dar" %}مواد الجريدة الرسمية{% elif langue == "en" %}Official Bulletin articles{% else %}Articles Bulletin officiel{% endif %}</span></div><div><b>142</b><span>{% if langue == "ar" or langue == "dar" %}محاكم موثقة{% elif langue == "en" %}Mapped courts{% else %}Tribunaux cartographiés{% endif %}</span></div><div><b class="counter-zero">0%</b><span>{% if langue == "ar" or langue == "dar" %}عمولة المحامي{% elif langue == "en" %}Lawyer commission{% else %}Commission avocat (Loi 66-23){% endif %}</span></div></div>
-</div>
-<aside class="hero-preview glass-card" aria-label="Aperçu réponse en 8 points">
-<div class="preview-head"><strong><span class="live-dot"></span>{% if langue == "ar" or langue == "dar" %}جواب 8 نقاط مباشرة{% elif langue == "en" %}Live 8 point answer{% else %}Réponse 8 Points en direct{% endif %}</strong><span class="preview-bo">{% if langue == "ar" or langue == "dar" %}الجريدة الرسمية موثقة{% elif langue == "en" %}BO verified{% else %}BO vérifié{% endif %}</span></div>
-<p class="preview-q">{% if langue == "ar" or langue == "dar" %}صاحب الكراء يريد إخراجي دون سبب، ماذا أفعل؟{% elif langue == "en" %}My landlord wants to evict me without reason, what should I do?{% else %}Moul l-kra bgha y-khrejni bla sabab, chno ndir ?{% endif %}</p>
-<ol class="preview-points">
-{% if langue == "ar" or langue == "dar" %}
-<li><span>1</span>القاعدة القانونية : لا يمكن إخراج المكتري دون سبب قانوني</li>
-<li><span>2</span>الأجل القانوني : شهران بإنذار معلل</li>
-<li><span>3</span>الأدلة المفيدة</li>
-<li><span>4</span>الخطر إذا وقعت</li>
-<li><span>5</span>الخطوات الواجب اتباعها</li>
-<li><span>6</span>الوثائق</li>
-<li><span>7</span>مراجع الجريدة الرسمية</li>
-<li><span>8</span>الخطوة التالية</li>
-{% elif langue == "en" %}
-<li><span>1</span>Legal rule : eviction needs a lawful reason</li>
-<li><span>2</span>Notice period : 2 months by formal notice</li>
-<li><span>3</span>Useful evidence</li>
-<li><span>4</span>Risk if you sign</li>
-<li><span>5</span>Steps to follow</li>
-<li><span>6</span>Documents</li>
-<li><span>7</span>BO references</li>
-<li><span>8</span>Next action</li>
-{% else %}
-<li><span>1</span>Chno kay-gol l-qanoun : l-mkri ma-ymkench y-khrej bla sabab qanouni</li>
-<li><span>2</span>Délai de préavis : 2 mois par mise en demeure motivée</li>
-<li><span>3</span>Preuves utiles</li>
-<li><span>4</span>Risque si tu signes</li>
-<li><span>5</span>Étapes à suivre</li>
-<li><span>6</span>Documents</li>
-<li><span>7</span>Références BO</li>
-<li><span>8</span>Prochaine action</li>
-{% endif %}
-</ol>
-<a class="preview-audio" href="{% url 'voix:saisie_vocale' %}"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> {% if langue == "ar" or langue == "dar" %}استمع بالدارجة{% elif langue == "en" %}Listen in Darija{% else %}Écouter en darija{% endif %}</a>
-</aside>
-</div>
+
+<!-- HERO SECTION (Full-bleed Dark LegalTech + Grid + 8-Point Preview Card) -->
+<section class="king-fullbleed relative overflow-hidden bg-gradient-to-br from-[#060f1d] via-[#0b1f3b] to-[#112d54] text-white hero-grid">
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <!-- Left Hero Content -->
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-semibold">
+          <span>100% sourcé au Bulletin officiel (sgg.gov.ma) | Zéro IA inventée</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+          {{ textes.hero_titre }}
+        </h1>
+        {% if langue == "ar" or langue == "dar" %}
+        <p class="text-xl sm:text-2xl font-bold text-amber-300" lang="ar" dir="rtl">عرف حقك قبل ما تحتاج محامي</p>
+        {% endif %}
+
+        <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+          {{ textes.hero_sub|default:"Kteb l-mochkila dyalk b Darija, b l-Français awla b l-3arabiya : Mizane kay-jawebek b l-qanoun l-maghribi exact, article b article, f 8 dyal les points wad7in." }}
+        </p>
+
+        <!-- Main Search Bar -->
+        <form class="bg-white rounded-2xl p-2 shadow-2xl flex flex-col sm:flex-row gap-2 max-w-2xl" method="get" action="{% url 'recherche:page_recherche' %}">
+          <label class="sr-only" for="q-hero">Ton problème</label>
+          <input id="q-hero" name="q" type="search" required placeholder="{{ textes.hero_placeholder|default:'Ex : mon propriétaire demande 3 mois de caution' }}" class="flex-1 bg-transparent px-4 py-3 text-slate-900 placeholder-slate-400 text-sm sm:text-base border-0 focus:outline-none">
+          <input type="hidden" name="langue" value="{{ langue|default:'fr' }}">
+          <button type="submit" class="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-md transition whitespace-nowrap cursor-pointer">
+            {{ textes.chercher|default:"Chercher" }} &rarr;
+          </button>
+        </form>
+
+        <!-- Quick Examples -->
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="text-slate-400 font-semibold">{{ textes.jarreb }}</span>
+          <a href="{% url 'recherche:page_recherche' %}?q=caution+depot+de+garantie&amp;langue={{ langue }}" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 border border-white/15 no-underline transition">{{ textes.ex1|default:"Caution & Loyer (Kra)" }}</a>
+          <a href="{% url 'recherche:page_recherche' %}?q=licenciement+employeur&amp;langue={{ langue }}" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 border border-white/15 no-underline transition">{{ textes.ex2|default:"Licenciement (Tard ta3assoufi)" }}</a>
+          <a href="{% url 'recherche:page_recherche' %}?q=succession+procuration+mre&amp;langue={{ langue }}" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 border border-white/15 no-underline transition">{{ textes.ex3|default:"Procuration & Héritage MRE" }}</a>
+        </div>
+
+        <!-- 2 Hero CTA Buttons -->
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="{% url 'communaute:page_sos' %}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-red-500/15 hover:bg-red-500/25 border border-red-400/40 text-red-200 text-xs sm:text-sm font-bold no-underline transition">
+            <span>Urgence Droit (SOS Terrain)</span>
+          </a>
+          <a href="{% url 'avocats:page_avocats' %}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/40 text-amber-200 text-xs sm:text-sm font-bold no-underline transition">
+            <span>Trouver un avocat (0% commission)</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Hero Card: 8-Point Preview (3 Clean Readable Blocks + {{ textes.ecouter }}) -->
+      <div class="lg:col-span-5">
+        <div class="glass-card rounded-2xl p-6 shadow-2xl space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider text-emerald-300">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              {{ textes.apercu_titre }}
+            </span>
+            <span class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">
+              BO n° 6208 | Art. 14
+            </span>
+          </div>
+
+          <div>
+            <h2 class="text-lg font-extrabold text-white leading-snug">{{ textes.apercu_question }}</h2>
+            <p class="text-xs font-semibold text-amber-300 mt-1">{{ textes.apercu_loi }}</p>
+          </div>
+
+          <div class="space-y-2.5 text-xs sm:text-sm">
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+              <span class="font-bold text-amber-300">{{ textes.point1_titre }}</span>
+              <span class="text-slate-200"> {{ textes.point1_texte }}</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+              <span class="font-bold text-amber-300">{{ textes.point2_titre }}</span>
+              <span class="text-slate-200"> {{ textes.point2_texte }}</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between gap-3">
+              <div>
+                <span class="font-bold text-emerald-300">{{ textes.point3_titre }}</span>
+                <span class="text-slate-200"> {{ textes.point3_texte }}</span>
+              </div>
+              <a href="{% url 'voix:saisie_vocale' %}" class="shrink-0 px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs no-underline transition">
+                {{ textes.ecouter }}
+              </a>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between text-[11px] text-slate-400 pt-1">
+            <span>{{ textes.plus_autres }}</span>
+            <span class="text-emerald-300 font-semibold">{{ textes.verifie_bo }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="block roles">
-<div class="sec-head"><div><p class="section-kicker">Espaces dédiés</p><h2>{{ textes.entree_titre }}</h2><p>Le même Mizane, trois parcours : citoyen, avocat ou Marocain du monde.</p></div></div>
-<div x-data="{ profil: 'citoyen' }"><div class="profile-tabs" role="tablist"><button type="button" @click="profil='citoyen'" :class="{ 'tab-active': profil==='citoyen' }">Ana Citoyen</button><button type="button" @click="profil='avocat'" :class="{ 'tab-active': profil==='avocat' }">Ana Avocat</button><button type="button" @click="profil='mre'" :class="{ 'tab-active': profil==='mre' }">Ana MRE</button></div>
-<div class="role-grid">
-<a class="role-card" x-show="profil==='citoyen'" href="{% url 'recherche:page_recherche' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><strong>Recherche &amp; 8 Points BO</strong><span>Réponse claire en Darija, FR et AR sourcée au Bulletin officiel.</span></a>
-<a class="role-card" x-show="profil==='citoyen'" href="{% url 'coffre:accueil' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg></span><strong>Pacte Amiable &amp; Coffre</strong><span>Fiche de Rappel Légal avec QR et stockage sécurisé de tes pièces.</span></a>
-<a class="role-card" x-show="profil==='citoyen'" href="{% url 'avocats:page_avocats' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg></span><strong>Avocat vérifié (F8)</strong><span>Dossier anonymisé, consentement en 2 étapes, 0% commission.</span></a>
-<a class="role-card" x-show="profil==='avocat'" href="{% url 'dossiers:page_cockpit_avocat_f3' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0Z"/></svg></span><strong>Cockpit Urgence (moins de 48h)</strong><span>Dossiers triés par priorité rouge et orange, Pack Audience PDF.</span></a>
-<a class="role-card" x-show="profil==='avocat'" href="{% url 'corpus:page_redacteur' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7l7-4 7 4M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0ZM17 13l2-6 2 6a3.5 3.5 0 0 1-4 0Z"/></svg></span><strong>Contrôleur &amp; Rédacteur</strong><span>Vérification des conclusions adverses et actes bilingues.</span></a>
-<a class="role-card" x-show="profil==='avocat'" href="{% url 'communaute:page_bourse' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><strong>Bourse &amp; Veille BO</strong><span>Jurisprudences entre confrères vérifiés et alertes de réforme.</span></a>
-<a class="role-card" x-show="profil==='mre'" href="{% url 'mre:accueil' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span><strong>Démarches MRE à distance</strong><span>Consulat, procuration, apostille et suivi sans déplacement.</span></a>
-<a class="role-card" x-show="profil==='mre'" href="{% url 'dossiers:page_passeport' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span><strong>2 Passeports distincts</strong><span>Passeport Familial et Successoral séparé du Passeport de Preuves.</span></a>
-<a class="role-card" x-show="profil==='mre'" href="{% url 'calculateurs:index' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01"/></svg></span><strong>Simulateurs &amp; Tribunaux</strong><span>Calculs légaux exacts et carte des tribunaux du Royaume.</span></a>
-</div></div>
+<!-- 4 KPI PROOF BAR -->
+<section class="-mt-7 relative z-10 max-w-5xl mx-auto">
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+    <div class="king-card p-4 sm:p-5 text-center">
+      <div class="text-2xl sm:text-3xl font-black text-slate-900">10 225</div>
+      <div class="text-xs font-semibold text-slate-500 mt-1">Questions sourcées BO</div>
+    </div>
+    <div class="king-card p-4 sm:p-5 text-center">
+      <div class="text-2xl sm:text-3xl font-black text-slate-900">12 274</div>
+      <div class="text-xs font-semibold text-slate-500 mt-1">Articles du Bulletin officiel</div>
+    </div>
+    <div class="king-card p-4 sm:p-5 text-center">
+      <div class="text-2xl sm:text-3xl font-black text-slate-900">142</div>
+      <div class="text-xs font-semibold text-slate-500 mt-1">Tribunaux géolocalisés</div>
+    </div>
+    <div class="king-card p-4 sm:p-5 text-center">
+      <div class="text-2xl sm:text-3xl font-black text-emerald-600">0%</div>
+      <div class="text-xs font-semibold text-slate-500 mt-1">Commission sur les avocats</div>
+    </div>
+  </div>
 </section>
 
-<section class="block">
-<div class="sec-head"><div><p class="section-kicker">Situations fréquentes</p><h2>Commencer par ton problème</h2></div><a class="more" href="{% url 'parcours:page_domaines' %}">Voir tous les domaines</a></div>
-<div class="situation-grid">
-<a class="situation-card" href="{% url 'recherche:page_recherche' %}?q=caution+depot+de+garantie&langue={{ langue }}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg></span><strong>Bail</strong><span>Caution, loyer, expulsion</span></a>
-<a class="situation-card" href="{% url 'recherche:page_recherche' %}?q=licenciement+employeur&langue={{ langue }}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span><strong>Travail</strong><span>Licenciement, salaire, délais</span></a>
-<a class="situation-card" href="{% url 'mre:accueil' %}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><strong>Famille et MRE</strong><span>Succession, procuration, consulat</span></a>
-<a class="situation-card" href="{% url 'recherche:page_recherche' %}?q=accident+circulation&langue={{ langue }}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16 6.5 9.5A2 2 0 0 1 8.4 8h7.2a2 2 0 0 1 1.9 1.5L19 16M5 16h14M5 16v3M19 16v3M7.5 13h.01M16.5 13h.01"/></svg></span><strong>Route</strong><span>Accident, assurance, constats</span></a>
-<a class="situation-card" href="{% url 'recherche:page_recherche' %}?q=achat+immobilier+titre+foncier&langue={{ langue }}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></span><strong>Immobilier</strong><span>Achat, titre foncier, litiges</span></a>
-<a class="situation-card" href="{% url 'recherche:page_recherche' %}?q=produit+defectueux+garantie&langue={{ langue }}"><span class="role-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 3h3l2.6 12.5a2 2 0 0 0 2 1.5h8.7a2 2 0 0 0 2-1.6L22 7H6"/></svg></span><strong>Consommation</strong><span>Garantie, remboursement, recours</span></a>
-</div>
+<!-- INTERACTIVE 3-PROFILE SWITCHER -->
+<section id="espaces" class="py-14" x-data="{ role: 'citoyen' }">
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+    <div>
+      <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Choisis ton espace</p>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">{{ textes.entree_titre|default:"Le même Mizane, trois parcours adaptés" }}</h2>
+    </div>
+    <div class="inline-flex p-1 rounded-xl bg-white border border-slate-200 shadow-sm self-start">
+      <button type="button" @click="role = 'citoyen'" :class="role === 'citoyen' ? 'bg-slate-900 text-white shadow' : 'text-slate-600 hover:text-slate-900'" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition cursor-pointer">{{ textes.onglet_citoyen }}</button>
+      <button type="button" @click="role = 'avocat'" :class="role === 'avocat' ? 'bg-slate-900 text-white shadow' : 'text-slate-600 hover:text-slate-900'" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition cursor-pointer">{{ textes.onglet_avocat }}</button>
+      <button type="button" @click="role = 'mre'" :class="role === 'mre' ? 'bg-slate-900 text-white shadow' : 'text-slate-600 hover:text-slate-900'" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition cursor-pointer">{{ textes.onglet_mre }}</button>
+    </div>
+  </div>
+
+  <!-- Citoyen Panel -->
+  <div x-show="role === 'citoyen'" class="king-card p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+    <div class="md:col-span-2 space-y-3">
+      <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">Citoyen au Maroc · 149 DH/mois</span>
+      <h3 class="text-xl font-extrabold text-slate-900">Comprends tes droits et prépare ton dossier avant d'aller chez l'avocat</h3>
+      <p class="text-sm text-slate-600">Réponses vérifiées en 8 points, calculateurs de délais et d'indemnités, coffre-fort de preuves, mode crise et mise en relation sans aucune commission.</p>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <a href="{% url 'parcours:abonnement' %}?role=citoyen" class="king-btn-primary text-sm">Voir l'offre Citoyen</a>
+        <a href="{% url 'parcours:page_diagnostic' %}" class="king-btn-navy text-sm">Démarrer un diagnostic</a>
+      </div>
+    </div>
+    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2 text-xs font-semibold text-slate-700">
+      <div>&#10003; Recherche juridique en Darija, FR, AR, EN</div>
+      <div>&#10003; Coffre-fort pièces &amp; Passeport de preuves</div>
+      <div>&#10003; Calculateur licenciement &amp; délais</div>
+      <div>&#10003; Annuaire avocats vérifiés (0% commission)</div>
+    </div>
+  </div>
+
+  <!-- Avocat Panel -->
+  <div x-show="role === 'avocat'" x-cloak class="king-card p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+    <div class="md:col-span-2 space-y-3">
+      <span class="inline-block px-3 py-1 rounded-full bg-slate-900 text-amber-300 text-xs font-bold">Avocat inscrit au Barreau · Paliers 499 / 999 / 1 999 DH</span>
+      <h3 class="text-xl font-extrabold text-slate-900">Cockpit avocat, rédaction d'actes BO et veille législative automatique</h3>
+      <p class="text-sm text-slate-600">Centralise tes dossiers, calcule tes délais de recours, rédige des actes sourcés au BO, consulte la Bourse aux Jurisprudences et reçois des dossiers MRE qualifiés.</p>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <a href="{% url 'dossiers:page_cockpit_avocat_f3' %}" class="king-btn-primary text-sm">Ouvrir le Cockpit Avocat</a>
+        <a href="{% url 'parcours:abonnement' %}?role=avocat" class="king-btn-navy text-sm">Voir les paliers Avocat</a>
+      </div>
+    </div>
+    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2 text-xs font-semibold text-slate-700">
+      <div>&#10003; Cockpit dossiers &amp; alertes de cohérence</div>
+      <div>&#10003; Rédacteur d'actes &amp; modèles BO</div>
+      <div>&#10003; Bourse aux Jurisprudences entre confrères</div>
+      <div>&#10003; Réception de dossiers MRE &amp; exports</div>
+    </div>
+  </div>
+
+  <!-- MRE Panel -->
+  <div x-show="role === 'mre'" x-cloak class="king-card p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+    <div class="md:col-span-2 space-y-3">
+      <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Marocains du Monde (MRE)</span>
+      <h3 class="text-xl font-extrabold text-slate-900">Gère tes biens, successions et procurations au Maroc depuis l'étranger</h3>
+      <p class="text-sm text-slate-600">Parcours dédiés consulat, apostille, immobilier, héritage et Passeport Juridique Familial MRE pour agir à distance en toute sécurité.</p>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <a href="{% url 'mre:accueil' %}" class="king-btn-primary text-sm">Ouvrir l'Espace MRE</a>
+        <a href="{% url 'dossiers:page_passeport' %}" class="king-btn-navy text-sm">Passeport Familial MRE</a>
+      </div>
+    </div>
+    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2 text-xs font-semibold text-slate-700">
+      <div>&#10003; Checklist MRE (consulat, apostille, douane)</div>
+      <div>&#10003; Passeport Juridique Familial &amp; Preuves</div>
+      <div>&#10003; Traducteur d'actes &amp; détection de clauses</div>
+      <div>&#10003; Transmission sécurisée à un avocat au Maroc</div>
+    </div>
+  </div>
 </section>
 
-<section class="block">
-<div class="sec-head"><div><p class="section-kicker">Outils pratiques</p><h2>Quatre outils, prêts à l'emploi</h2></div></div>
-<div class="tool-grid tools-4">
-<a class="tool-card" href="{% url 'calculateurs:indemnite' %}"><strong>Calculateur d'indemnités</strong><span>Indemnité de licenciement avec la formule légale affichée.</span></a>
-<a class="tool-card" href="{% url 'tribunal:accueil' %}"><strong>142 Tribunaux</strong><span>Trouve le tribunal compétent, son adresse et prépare ton audience.</span></a>
-<a class="tool-card" href="{% url 'dossiers:page_publique_qr_bo' %}"><strong>Vérificateur QR et Pacte</strong><span>Contrôle public d'une référence au Bulletin officiel.</span></a>
-<a class="tool-card" href="{% url 'coffre:accueil' %}"><strong>Coffre-fort</strong><span>Dépose et retrouve tes pièces en sécurité.</span></a>
-</div>
+<!-- 6 SITUATIONS FREQUENTES -->
+<section class="pb-12">
+  <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+    <div>
+      <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Situations fréquentes</p>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Commencer par ton problème</h2>
+    </div>
+    <a href="{% url 'recherche:page_recherche' %}" class="text-sm font-bold text-slate-900 hover:text-amber-700 no-underline">Ouvrir la recherche libre &rarr;</a>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <a href="{% url 'recherche:page_recherche' %}?q=caution+depot+de+garantie&amp;langue={{ langue }}" class="king-card p-5 no-underline block">
+      <span class="inline-block px-2.5 py-1 rounded-md bg-amber-100 text-amber-900 text-xs font-bold mb-2">Bail &amp; Loyer</span>
+      <h3 class="text-base font-extrabold text-slate-900">Caution et location</h3>
+      <p class="text-xs text-slate-600 mt-1">Montant, restitution, préavis et état des lieux (Loi 67-12).</p>
+    </a>
+    <a href="{% url 'recherche:page_recherche' %}?q=licenciement+employeur&amp;langue={{ langue }}" class="king-card p-5 no-underline block">
+      <span class="inline-block px-2.5 py-1 rounded-md bg-blue-100 text-blue-900 text-xs font-bold mb-2">Travail</span>
+      <h3 class="text-base font-extrabold text-slate-900">Licenciement abusif</h3>
+      <p class="text-xs text-slate-600 mt-1">Procédure, préavis, indemnités et délais (Code du travail).</p>
+    </a>
+    <a href="{% url 'recherche:page_recherche' %}?q=produit+defectueux+garantie&amp;langue={{ langue }}" class="king-card p-5 no-underline block">
+      <span class="inline-block px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-900 text-xs font-bold mb-2">Consommation</span>
+      <h3 class="text-base font-extrabold text-slate-900">Produit défectueux</h3>
+      <p class="text-xs text-slate-600 mt-1">Garantie légale, rétractation et recours (Loi 31-08).</p>
+    </a>
+    <a href="{% url 'recherche:page_recherche' %}?q=accident+circulation&amp;langue={{ langue }}" class="king-card p-5 no-underline block">
+      <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-bold mb-2">Route</span>
+      <h3 class="text-base font-extrabold text-slate-900">Accident de circulation</h3>
+      <p class="text-xs text-slate-600 mt-1">Constat, assurance, expertise et barème d'indemnisation.</p>
+    </a>
+    <a href="{% url 'recherche:page_recherche' %}?q=police+controle+documents&amp;langue={{ langue }}" class="king-card p-5 no-underline block">
+      <span class="inline-block px-2.5 py-1 rounded-md bg-red-100 text-red-900 text-xs font-bold mb-2">Police</span>
+      <h3 class="text-base font-extrabold text-slate-900">Contrôle et garde à vue</h3>
+      <p class="text-xs text-slate-600 mt-1">Tes droits immédiats, pièces, appels et assistance.</p>
+    </a>
+    <a href="{% url 'recherche:page_recherche' %}?q=succession+heritage&amp;langue={{ langue }}" class="king-card p-5 no-underline block">
+      <span class="inline-block px-2.5 py-1 rounded-md bg-purple-100 text-purple-900 text-xs font-bold mb-2">Famille &amp; MRE</span>
+      <h3 class="text-base font-extrabold text-slate-900">Succession et héritage</h3>
+      <p class="text-xs text-slate-600 mt-1">Acte d'hérédité, partage, biens au Maroc et procuration.</p>
+    </a>
+  </div>
 </section>
 
-<section class="block pricing-strip">
-<div><p class="section-kicker">Abonnement</p><h2>Un prix clair, avant l'avocat</h2></div>
-<div class="pricing-grid"><article class="price-card"><h3>Citoyen et MRE</h3><strong>149 DH</strong><p>par mois, ou 1 499 DH par an, TTC.</p><a class="hbtn hbtn-gold" href="{% url 'parcours:abonnement' %}?role=citoyen">Voir l'abonnement</a></article>
-<article class="price-card"><h3>Avocat</h3><strong>499 / 999 / 1 999 DH</strong><p>par mois selon le palier, TTC.</p><a class="hbtn hbtn-gold" href="{% url 'parcours:abonnement' %}?role=avocat">Voir les paliers</a></article></div>
+<!-- 4 CORE TOOLS SHOWCASE -->
+<section id="outils" class="pb-12">
+  <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+    <div>
+      <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Outils pratiques</p>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Tout Mizane en action</h2>
+    </div>
+    <a href="{% url 'calculateurs:index' %}" class="text-sm font-bold text-slate-900 hover:text-amber-700 no-underline">Tous les outils &rarr;</a>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+    <a href="{% url 'calculateurs:indemnite' %}" class="king-card p-5 no-underline block">
+      <div class="text-xs font-bold text-amber-700 uppercase mb-1">Calculateur</div>
+      <h3 class="text-base font-extrabold text-slate-900">Indemnités licenciement</h3>
+      <p class="text-xs text-slate-600 mt-1">Barème légal Code du travail, préavis et dommages-intérêts.</p>
+    </a>
+    <a href="{% url 'calculateurs:delais' %}" class="king-card p-5 no-underline block">
+      <div class="text-xs font-bold text-amber-700 uppercase mb-1">Radar</div>
+      <h3 class="text-base font-extrabold text-slate-900">Calculateur de délais</h3>
+      <p class="text-xs text-slate-600 mt-1">Appel, opposition, cassation et alertes avant expiration.</p>
+    </a>
+    <a href="{% url 'tribunal:accueil' %}" class="king-card p-5 no-underline block">
+      <div class="text-xs font-bold text-amber-700 uppercase mb-1">Carte judiciaire</div>
+      <h3 class="text-base font-extrabold text-slate-900">Tribunal compétent</h3>
+      <p class="text-xs text-slate-600 mt-1">142 juridictions marocaines avec adresses vérifiées.</p>
+    </a>
+    <a href="{% url 'corpus:page_modeles' %}" class="king-card p-5 no-underline block">
+      <div class="text-xs font-bold text-amber-700 uppercase mb-1">Actes &amp; Preuves</div>
+      <h3 class="text-base font-extrabold text-slate-900">Modèles &amp; Coffre</h3>
+      <p class="text-xs text-slate-600 mt-1">Mises en demeure, requêtes, traducteur et vérificateur QR.</p>
+    </a>
+  </div>
 </section>
+
+<!-- 100 DOMAINES (Compact, filterable, no endless wall) -->
+<section id="domaines" class="pb-12" x-data="{ voirTout: false }">
+  <div class="king-card p-6 sm:p-8">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+      <div>
+        <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Bibliothèque juridique</p>
+        <h2 class="text-2xl font-extrabold text-slate-900">{{ textes.domaines_titre|default:"Explorer les 100 domaines du droit marocain" }}</h2>
+        <a href="{% url 'parcours:page_domaines' %}" class="text-sm font-bold text-slate-900 hover:text-amber-700 no-underline">Voir tous les domaines</a>
+      </div>
+      <div class="w-full md:w-80">
+        <label for="domain-filter" class="sr-only">Filtrer les domaines</label>
+        <input id="domain-filter" type="search" placeholder="{{ textes.domaines_placeholder|default:'Filtrer un domaine (ex: bail, travail, famille)...' }}" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3" id="domain-grid">
+      {% for domaine in domaines %}
+      <a class="domain-item flex items-center justify-between gap-3 p-3.5 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-amber-50/70 hover:border-amber-300 no-underline transition {% if forloop.counter > 12 %}extra-domain{% endif %}" {% if forloop.counter > 12 %}:class="{ 'hidden': !voirTout && !document.getElementById('domain-filter')?.value }"{% endif %} data-name="{{ domaine.nom|lower }}" href="{% url 'parcours:questions_domaine' slug=domaine.slug %}">
+        <div class="flex items-center gap-3 min-w-0">
+          <span class="w-7 h-7 rounded-lg bg-slate-900 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0">{{ forloop.counter }}</span>
+          <strong class="text-sm font-bold text-slate-900 truncate">{{ domaine.nom }}</strong>
+        </div>
+        <span class="text-xs font-semibold text-slate-500 shrink-0">{{ domaine.questions.count }} {{ textes.questions|default:"questions" }}</span>
+      </a>
+      {% empty %}
+      <p class="text-sm text-slate-500 col-span-full">Aucun domaine pour le moment.</p>
+      {% endfor %}
+    </div>
+
+    <p class="text-sm text-slate-500 mt-4" id="domain-empty" hidden>Aucun domaine ne correspond à ce filtre.</p>
+
+    {% if domaines|length > 12 %}
+    <div class="mt-6 text-center" id="domain-toggle-wrap">
+      <button type="button" @click="voirTout = !voirTout" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-bold cursor-pointer transition">
+        <span x-show="!voirTout">Afficher tous les domaines ({{ domaines|length }})</span>
+        <span x-show="voirTout" x-cloak>Réduire la liste</span>
+      </button>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<!-- PRICING STRIP (2 Clear Cards) -->
+<section class="pb-8">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="king-card p-7 flex flex-col justify-between">
+      <div>
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold mb-3">Citoyen &amp; MRE</span>
+        <h3 class="text-2xl font-extrabold text-slate-900">149 DH <span class="text-sm font-semibold text-slate-500">/ mois TTC</span></h3>
+        <p class="text-sm text-slate-600 mt-2">Ou 1 499 DH/an. Accès complet aux 100 domaines, calculateurs, coffre-fort, alertes et parcours MRE.</p>
+      </div>
+      <div class="mt-6">
+        <a href="{% url 'parcours:abonnement' %}?role=citoyen" class="king-btn-navy w-full text-center text-sm">Choisir l'offre Citoyen</a>
+      </div>
+    </div>
+
+    <div class="rounded-2xl p-7 bg-gradient-to-br from-[#07182b] to-[#0e2d52] text-white border border-amber-400/30 shadow-xl flex flex-col justify-between">
+      <div>
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30 text-xs font-bold mb-3">Avocat &amp; Cabinet</span>
+        <h3 class="text-2xl font-extrabold text-white">À partir de 499 DH <span class="text-sm font-semibold text-slate-300">/ mois TTC</span></h3>
+        <p class="text-sm text-slate-300 mt-2">Paliers 499, 999 ou 1 999 DH/mois. Cockpit avocat, rédacteur d'actes BO, Bourse aux Jurisprudences et dossiers MRE.</p>
+      </div>
+      <div class="mt-6">
+        <a href="{% url 'parcours:abonnement' %}?role=avocat" class="king-btn-primary w-full text-center text-sm">Voir les paliers Avocat</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  var input = document.getElementById('domain-filter');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#domain-grid .domain-item'));
+  var empty = document.getElementById('domain-empty');
+  var toggleWrap = document.getElementById('domain-toggle-wrap');
+  if (!input || !cards.length) return;
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card, idx) {
+      var match = !q || card.getAttribute('data-name').indexOf(q) !== -1;
+      if (q) {
+        card.classList.remove('hidden');
+        card.hidden = !match;
+      } else {
+        card.hidden = false;
+        if (idx >= 12) card.classList.add('hidden');
+      }
+      if (match) visible += 1;
+    });
+    if (toggleWrap) toggleWrap.style.display = q ? 'none' : '';
+    if (empty) empty.hidden = visible !== 0;
+  });
+})();
+</script>
 {% endblock %}

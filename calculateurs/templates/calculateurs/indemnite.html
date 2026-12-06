@@ -1,74 +1,111 @@
 {% extends "base.html" %}
 {% block titre %}Simulateur d'indemnité de licenciement - Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Simulateur d'indemnité de licenciement</h1></section>
-<p>{{ avertissement }}</p>
-<p><a href="{% url 'calculateurs:index' %}">Retour aux calculateurs</a></p>
-<div class="two-col"><section class="content-card"><form method="post">
-{% csrf_token %}
-{{ formulaire.as_p }}
-<button type="submit">Calculer</button>
-</form></section><section class="result-figure">
-{% if resultat %}
-<h2>Résultat</h2>
-{% if not resultat.applicable %}
-<p>{{ resultat.message }}</p>
-{% else %}
-<h3>Détail par tranche (Code du travail, art. 53)</h3>
-<table>
-<tr><th>Tranche</th><th>Années</th><th>Heures par an</th><th>Heures</th></tr>
-{% for tranche in resultat.tranches %}
-<tr><td>{{ tranche.annees }}</td><td>{{ tranche.nombre_annees }}</td><td>{{ tranche.heures_par_an }}</td><td>{{ tranche.heures }}</td></tr>
-{% endfor %}
-</table>
-<p>Total des heures : {{ resultat.total_heures }} heures</p>
-<p>Salaire horaire : {{ resultat.salaire_horaire_texte }} ({{ resultat.formule_salaire_horaire }})</p>
-{% if resultat.explication_zero %}
-<p><strong>{{ resultat.explication_zero }}</strong></p>
-{% endif %}
-<p class="result-amount">Indemnité de licenciement : <strong>{{ resultat.montant_indemnite_texte }}</strong></p>
-{% if resultat.majoration %}
-<p>Majoration ({{ resultat.majoration.reference }}) : {{ resultat.majoration.montant_texte }}. {{ resultat.majoration.explication }}</p>
-<p>Total de l'indemnité : {{ resultat.total_indemnite_texte }}</p>
-{% endif %}
-{% if resultat.dommages_interets %}
-<h3>Dommages-intérêts ({{ resultat.dommages_interets.reference }})</h3>
-<p>{{ resultat.dommages_interets.mois }} mois de salaire : {{ resultat.dommages_interets.montant_texte }}{% if resultat.dommages_interets.plafonne %} (plafond de 36 mois atteint){% endif %}</p>
-{% if resultat.dommages_interets.avertissement %}
-<p>{{ resultat.dommages_interets.avertissement }}</p>
-{% endif %}
-{% if resultat.dommages_interets.explication %}
-<p>{{ resultat.dommages_interets.explication }}</p>
-{% endif %}
-{% endif %}
-{% if resultat.preavis %}
-<h3>Préavis ({{ resultat.preavis.reference }})</h3>
-<p>Durée : {{ resultat.preavis.duree_texte }}. Montant : {{ resultat.preavis.montant_texte }}</p>
-{% if resultat.preavis.note %}
-<p>{{ resultat.preavis.note }}</p>
-{% endif %}
-{% if resultat.preavis.explication %}
-<p>{{ resultat.preavis.explication }}</p>
-{% endif %}
-{% endif %}
-{% endif %}
-<h3>Références</h3>
-<ul>
-{% for reference in resultat.references %}
-<li>{{ reference }}</li>
-{% endfor %}
-</ul>
-<h3>Avertissements</h3>
-<ul>
-{% for avertissement in resultat.avertissements %}
-<li>{{ avertissement }}</li>
-{% endfor %}
-</ul>
-{% if enregistre %}
-<p>Calcul enregistré dans ton historique.</p>
-{% endif %}
-{% else %}
-<h2>Résultat</h2>
-<p>Remplis le formulaire puis clique sur Calculer : le montant de ton indemnité et le détail par tranche s'afficheront ici.</p>
-{% endif %}</section></div>
+<section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <div>
+      <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-2">Code du travail · Art. 53</span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Simulateur d'indemnité de licenciement</h1>
+      <p class="text-xs sm:text-sm text-slate-300 mt-1">{{ avertissement }}</p>
+    </div>
+    <a href="{% url 'calculateurs:index' %}" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline self-start sm:self-auto">&larr; Retour aux calculateurs</a>
+  </div>
+</section>
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+  <div class="lg:col-span-5 king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-4">Paramètres du calcul</h2>
+    <form method="post" class="space-y-4">
+      {% csrf_token %}
+      <div class="space-y-3 text-sm">
+        {{ formulaire.as_p }}
+      </div>
+      <button type="submit" class="king-btn-primary w-full text-sm">Calculer l'indemnité</button>
+    </form>
+  </div>
+
+  <div class="lg:col-span-7">
+    {% if resultat %}
+      <div class="king-card p-6 sm:p-8 space-y-5 bg-white text-slate-900">
+        <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+          <h2 class="text-xl font-extrabold text-slate-900">Résultat détaillé</h2>
+          {% if enregistre %}<span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Enregistré</span>{% endif %}
+        </div>
+
+        {% if not resultat.applicable %}
+          <div class="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-sm font-semibold">{{ resultat.message }}</div>
+        {% else %}
+          <div class="p-5 rounded-xl bg-amber-50 border border-amber-200">
+            <div class="text-xs font-bold uppercase text-amber-800">Indemnité de licenciement</div>
+            <div class="text-3xl font-black text-slate-900 mt-1">{{ resultat.montant_indemnite_texte }}</div>
+            {% if resultat.total_indemnite_texte %}
+              <div class="text-sm font-bold text-slate-700 mt-1">Total avec majoration : {{ resultat.total_indemnite_texte }}</div>
+            {% endif %}
+            <div class="text-xs text-slate-600 mt-2">Total des heures : {{ resultat.total_heures }} h · Salaire horaire : {{ resultat.salaire_horaire_texte }} ({{ resultat.formule_salaire_horaire }})</div>
+          </div>
+
+          {% if resultat.explication_zero %}
+            <p class="p-3 rounded-lg bg-slate-100 text-slate-800 text-sm font-bold">{{ resultat.explication_zero }}</p>
+          {% endif %}
+
+          <div>
+            <h3 class="text-sm font-extrabold text-slate-900 mb-2">Détail par tranche (Code du travail, art. 53)</h3>
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full text-sm text-left">
+                <thead class="bg-slate-100 text-slate-700 text-xs uppercase">
+                  <tr><th class="p-3">Tranche</th><th class="p-3">Années</th><th class="p-3">Heures / an</th><th class="p-3">Heures</th></tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200">
+                  {% for tranche in resultat.tranches %}
+                  <tr><td class="p-3">{{ tranche.annees }}</td><td class="p-3">{{ tranche.nombre_annees }}</td><td class="p-3">{{ tranche.heures_par_an }}</td><td class="p-3 font-bold">{{ tranche.heures }}</td></tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {% if resultat.majoration %}
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm">
+            <div class="font-bold text-slate-900">Majoration ({{ resultat.majoration.reference }}) : {{ resultat.majoration.montant_texte }}</div>
+            <p class="text-slate-600 mt-1">{{ resultat.majoration.explication }}</p>
+          </div>
+          {% endif %}
+
+          {% if resultat.dommages_interets %}
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm">
+            <div class="font-bold text-slate-900">Dommages-intérêts ({{ resultat.dommages_interets.reference }}) : {{ resultat.dommages_interets.montant_texte }}</div>
+            <p class="text-slate-600 mt-1">{{ resultat.dommages_interets.mois }} mois de salaire{% if resultat.dommages_interets.plafonne %} (plafond de 36 mois atteint){% endif %}</p>
+            {% if resultat.dommages_interets.avertissement %}<p class="text-xs text-amber-800 mt-1">{{ resultat.dommages_interets.avertissement }}</p>{% endif %}
+            {% if resultat.dommages_interets.explication %}<p class="text-xs text-slate-600 mt-1">{{ resultat.dommages_interets.explication }}</p>{% endif %}
+          </div>
+          {% endif %}
+
+          {% if resultat.preavis %}
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm">
+            <div class="font-bold text-slate-900">Préavis ({{ resultat.preavis.reference }}) : {{ resultat.preavis.montant_texte }}</div>
+            <p class="text-slate-600 mt-1">Durée : {{ resultat.preavis.duree_texte }}</p>
+            {% if resultat.preavis.note %}<p class="text-xs text-slate-600 mt-1">{{ resultat.preavis.note }}</p>{% endif %}
+            {% if resultat.preavis.explication %}<p class="text-xs text-slate-600 mt-1">{{ resultat.preavis.explication }}</p>{% endif %}
+          </div>
+          {% endif %}
+        {% endif %}
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-slate-200 text-xs text-slate-600">
+          <div>
+            <h3 class="font-bold text-slate-900 mb-1">Références</h3>
+            <ul class="list-disc pl-4 space-y-1">{% for reference in resultat.references %}<li>{{ reference }}</li>{% endfor %}</ul>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-900 mb-1">Avertissements</h3>
+            <ul class="list-disc pl-4 space-y-1">{% for avertissement in resultat.avertissements %}<li>{{ avertissement }}</li>{% endfor %}</ul>
+          </div>
+        </div>
+      </div>
+    {% else %}
+      <div class="king-card p-8 text-center text-slate-500 text-sm">
+        Remplis le formulaire à gauche pour obtenir le détail complet par tranche selon l'article 53 du Code du travail.
+      </div>
+    {% endif %}
+  </div>
+</div>
 {% endblock %}

@@ -1,87 +1,98 @@
 {% load static %}
-<header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200" x-data="{ menuOuvert: false }">
-  <div class="max-w-7xl mx-auto px-3 sm:px-4 lg:px-5 h-16 flex items-center justify-between gap-2">
-    <!-- Brand -->
-    <a class="flex items-center gap-2 shrink-0 no-underline" href="{% if user.is_authenticated %}{% url 'comptes:page_profil' %}{% else %}{% url 'parcours:accueil' %}{% endif %}">
-      <img src="{% static 'img/logo-mizane.png' %}" alt="Logo Mizane" width="36" height="36" class="rounded-xl">
-      <span class="text-lg font-extrabold tracking-tight text-slate-900">Mizane</span>
-      <span class="hidden sm:inline-block text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 whitespace-nowrap">Maroc #1</span>
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm" x-data="{ menuOuvert: false }">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+    <!-- Brand + Original Logo -->
+    <a class="flex items-center gap-2.5 shrink-0 no-underline" href="{% if user.is_authenticated %}{% url 'comptes:page_profil' %}{% else %}{% url 'parcours:accueil' %}{% endif %}">
+      <img src="{% static 'img/logo-mizane.png' %}" alt="Logo Mizane" width="40" height="40" class="w-10 h-10 rounded-lg object-contain bg-[#f3efe4] p-0.5 shadow-sm border border-amber-200/60">
+      <span class="font-extrabold text-xl tracking-tight text-slate-900">Mizane</span>
+      <span class="hidden sm:inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-amber-100 text-amber-800 border border-amber-200">MAROC</span>
     </a>
 
-    <!-- Main Nav (Single Line) -->
-    <nav id="navigation-principale" class="hidden lg:flex items-center gap-0.5 bg-slate-100 p-0.5 min-w-0 rounded-xl text-xs font-bold whitespace-nowrap" aria-label="Navigation principale">
+    <!-- Desktop Navigation (Compact, zero overlap) -->
+    <nav id="navigation-principale" class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slate-600" aria-label="Navigation principale">
       {% if user.is_authenticated and user.role == "avocat" %}
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'dossiers:page_cockpit_avocat_f3' %}">Tableau de bord avocat</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'corpus:page_modeles' %}">{{ textes.modeles|default:"Modèles" }}</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'corpus:page_redacteur' %}">{{ textes.redacteur|default:"Rédacteur d'actes" }}</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'communaute:page_bourse' %}">Bourse</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'comptes:page_profil' %}">Espace avocat</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'dossiers:page_cockpit_avocat_f3' %}">Cockpit</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'corpus:page_redacteur' %}">{{ textes.redacteur|default:"Rédacteur" }}</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'communaute:page_bourse' %}">Bourse</a>
       {% elif user.is_authenticated and user.profil_citoyen.est_mre %}
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'mre:accueil' %}">Parcours MRE</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'parcours:page_checklist_mre' %}">{{ textes.checklist_mre|default:"Checklist MRE" }}</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
-      <a class="px-2 py-1.5 rounded-lg bg-slate-900 text-white shadow-sm" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'mre:accueil' %}">Espace MRE</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'parcours:page_checklist_mre' %}">Checklist</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'calculateurs:index' %}">Outils</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'parcours:abonnement' %}">Tarifs</a>
+      {% elif user.is_authenticated %}
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'comptes:page_profil' %}">Espace citoyen</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'parcours:accueil' %}#domaines">100 Domaines</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'calculateurs:index' %}">Outils &amp; Calculateurs</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'parcours:abonnement' %}">Tarifs</a>
       {% else %}
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'parcours:accueil' %}">{{ textes.accueil|default:"Accueil" }}</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'recherche:page_recherche' %}">{{ textes.recherche|default:"Recherche" }}</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
-      <a class="px-2 py-1.5 rounded-lg bg-slate-900 text-white shadow-sm" href="{% url 'avocats:page_avocats' %}">{{ textes.trouver|default:"Trouver un avocat" }}</a>
-      <a class="px-2 py-1.5 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-white transition-all" href="{% url 'parcours:abonnement' %}">{{ textes.abonnement|default:"Abonnement" }}</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'parcours:accueil' %}#espaces">Espaces</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'parcours:accueil' %}#domaines">100 Domaines</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'calculateurs:index' %}">Outils &amp; Calculateurs</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'parcours:abonnement' %}">Tarifs</a>
       {% endif %}
     </nav>
 
-    <!-- Right Controls: SOS + 4 Languages (Single Line!) + Account -->
-    <div class="flex items-center gap-1.5 shrink-0">
-      <a href="{% url 'communaute:page_sos' %}" class="hidden sm:inline-flex items-center px-2 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-bold border border-rose-200 whitespace-nowrap">SOS</a>
+    <!-- Right Actions: SOS + Lang + Auth -->
+    <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+      <a href="{% url 'communaute:page_sos' %}" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-red-50 text-red-700 border border-red-200 text-xs font-extrabold hover:bg-red-100 whitespace-nowrap no-underline transition">
+        <span>SOS</span>
+      </a>
 
-      <nav class="inline-flex items-center rounded-lg bg-slate-100 p-0.5 text-[11px] font-bold whitespace-nowrap shrink-0" aria-label="Langues">
-        <a class="px-1.5 py-1 rounded-md {% if langue == 'dar' %}bg-white text-slate-900 shadow-sm{% else %}text-slate-600 hover:text-slate-900{% endif %}" href="?langue=dar{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">الدارجة</a>
-        <a class="px-1.5 py-1 rounded-md {% if langue == 'fr' or not langue %}bg-white text-slate-900 shadow-sm{% else %}text-slate-600 hover:text-slate-900{% endif %}" href="?langue=fr{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">FR</a>
-        <a class="px-1.5 py-1 rounded-md {% if langue == 'en' %}bg-white text-slate-900 shadow-sm{% else %}text-slate-600 hover:text-slate-900{% endif %}" href="?langue=en{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">EN</a>
-        <a class="px-1.5 py-1 rounded-md {% if langue == 'ar' %}bg-white text-slate-900 shadow-sm{% else %}text-slate-600 hover:text-slate-900{% endif %}" href="?langue=ar{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">العربية</a>
-      </nav>
-
-      <div class="hidden md:flex items-center gap-1.5 shrink-0 whitespace-nowrap">
-        {% if user.is_authenticated %}
-        <a class="px-2.5 py-1.5 rounded-xl bg-amber-100 text-amber-900 text-xs font-bold" href="{% url 'comptes:page_profil' %}">{% if user.role == "avocat" %}Espace avocat{% elif user.profil_citoyen.est_mre %}Espace MRE{% else %}Espace citoyen{% endif %}</a>
-        <form method="post" action="{% url 'comptes:page_deconnexion' %}" class="inline m-0">
-          {% csrf_token %}
-          <button type="submit" class="px-2.5 py-1.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold">{{ textes.deconnexion|default:"Se déconnecter" }}</button>
-        </form>
-        {% else %}
-        <a class="px-2.5 py-1.5 text-xs font-bold text-slate-700 hover:text-slate-900" href="{% url 'comptes:page_connexion' %}">{{ textes.connexion|default:"Se connecter" }}</a>
-        <a class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold shadow-sm" href="{% url 'comptes:page_inscription' %}">{{ textes.creer_compte|default:"Créer un compte" }}</a>
-        {% endif %}
+      <!-- 4-Language Switcher -->
+      <div class="hidden md:flex items-center bg-slate-100 p-0.5 rounded-lg border border-slate-200 text-xs font-semibold" role="group" aria-label="Langues">
+        <a class="px-2 py-1 rounded-md no-underline transition {% if langue == 'dar' %}bg-white shadow-sm text-slate-900 font-bold{% else %}text-slate-500 hover:text-slate-900{% endif %}" href="?langue=dar{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">الدارجة</a>
+        <a class="px-2 py-1 rounded-md no-underline transition {% if langue == 'fr' or not langue %}bg-white shadow-sm text-slate-900 font-bold{% else %}text-slate-500 hover:text-slate-900{% endif %}" href="?langue=fr{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">FR</a>
+        <a class="px-2 py-1 rounded-md no-underline transition {% if langue == 'en' %}bg-white shadow-sm text-slate-900 font-bold{% else %}text-slate-500 hover:text-slate-900{% endif %}" href="?langue=en{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">EN</a>
+        <a class="px-2 py-1 rounded-md no-underline transition {% if langue == 'ar' %}bg-white shadow-sm text-slate-900 font-bold{% else %}text-slate-500 hover:text-slate-900{% endif %}" href="?langue=ar{% if question_texte %}&amp;q={{ question_texte|urlencode }}{% endif %}">العربية</a>
       </div>
 
-      <button class="lg:hidden px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700" type="button" @click="menuOuvert = !menuOuvert" :aria-expanded="menuOuvert">Menu</button>
+      {% if user.is_authenticated %}
+        <a href="{% url 'comptes:page_profil' %}" class="hidden sm:inline-flex items-center px-3 py-1.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 whitespace-nowrap no-underline">{{ textes.mon_compte|default:"Mon compte" }}</a>
+        <form method="post" action="{% url 'comptes:page_deconnexion' %}" class="hidden sm:inline-flex m-0">
+          {% csrf_token %}
+          <button type="submit" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 whitespace-nowrap cursor-pointer">{{ textes.deconnexion|default:"Déconnexion" }}</button>
+        </form>
+      {% else %}
+        <a href="{% url 'comptes:page_connexion' %}" class="hidden sm:inline-flex items-center px-2.5 py-1.5 text-sm font-semibold text-slate-700 hover:text-slate-950 whitespace-nowrap no-underline">{{ textes.connexion|default:"Se connecter" }}</a>
+        <a href="{% url 'comptes:page_inscription' %}" class="inline-flex items-center px-3.5 py-2 rounded-lg bg-slate-900 text-white text-xs sm:text-sm font-bold hover:bg-slate-800 shadow-sm whitespace-nowrap no-underline transition">{{ textes.creer_compte|default:"Créer un compte" }}</a>
+      {% endif %}
+
+      <button class="lg:hidden inline-flex items-center justify-center px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-800 text-xs font-bold cursor-pointer" type="button" @click="menuOuvert = !menuOuvert" :aria-expanded="menuOuvert" aria-controls="navigation-mobile">
+        Menu
+      </button>
     </div>
   </div>
 
-  <!-- Mobile Drawer -->
-  <div x-show="menuOuvert" class="lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-2 text-sm font-semibold">
-    <div class="flex flex-wrap gap-2">
-      <a class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800" href="{% url 'parcours:accueil' %}">{{ textes.accueil|default:"Accueil" }}</a>
-      <a class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800" href="{% url 'recherche:page_recherche' %}">{{ textes.recherche|default:"Recherche" }}</a>
-      <a class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800" href="{% url 'calculateurs:index' %}">{{ textes.outils|default:"Outils pratiques" }}</a>
-      <a class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800" href="{% url 'mre:accueil' %}">MRE</a>
-      <a class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700" href="{% url 'communaute:page_sos' %}">SOS</a>
+  <!-- Mobile Dropdown -->
+  <div id="navigation-mobile" x-show="menuOuvert" x-cloak class="lg:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-3 shadow-lg">
+    <div class="grid grid-cols-2 gap-2 text-sm font-semibold">
+      <a class="p-2.5 rounded-lg bg-slate-50 text-slate-800 no-underline" href="{% url 'parcours:accueil' %}">Accueil</a>
+      <a class="p-2.5 rounded-lg bg-slate-50 text-slate-800 no-underline" href="{% url 'recherche:page_recherche' %}">Recherche BO</a>
+      <a class="p-2.5 rounded-lg bg-slate-50 text-slate-800 no-underline" href="{% url 'calculateurs:index' %}">Calculateurs</a>
+      <a class="p-2.5 rounded-lg bg-slate-50 text-slate-800 no-underline" href="{% url 'tribunal:accueil' %}">Tribunaux</a>
+      <a class="p-2.5 rounded-lg bg-slate-50 text-slate-800 no-underline" href="{% url 'avocats:page_avocats' %}">Avocats (0%)</a>
+      <a class="p-2.5 rounded-lg bg-red-50 text-red-700 no-underline font-bold" href="{% url 'communaute:page_sos' %}">Urgence SOS</a>
+      <a class="p-2.5 rounded-lg bg-amber-50 text-amber-900 no-underline" href="{% url 'mre:accueil' %}">Espace MRE</a>
+      <a class="p-2.5 rounded-lg bg-slate-50 text-slate-800 no-underline" href="{% url 'parcours:abonnement' %}">Tarifs</a>
     </div>
-    <div class="pt-2 border-t border-slate-100 flex items-center gap-2">
+    <div class="flex items-center justify-between pt-2 border-t border-slate-100">
+      <div class="flex gap-1.5 text-xs font-bold">
+        <a class="px-2.5 py-1 rounded bg-slate-100 no-underline text-slate-700" href="?langue=dar">الدارجة</a>
+        <a class="px-2.5 py-1 rounded bg-slate-100 no-underline text-slate-700" href="?langue=fr">FR</a>
+        <a class="px-2.5 py-1 rounded bg-slate-100 no-underline text-slate-700" href="?langue=en">EN</a>
+        <a class="px-2.5 py-1 rounded bg-slate-100 no-underline text-slate-700" href="?langue=ar">العربية</a>
+      </div>
       {% if user.is_authenticated %}
-      <a class="px-3 py-1.5 rounded-lg bg-amber-100 text-amber-900" href="{% url 'comptes:page_profil' %}">{% if user.role == "avocat" %}Espace avocat{% elif user.profil_citoyen.est_mre %}Espace MRE{% else %}Espace citoyen{% endif %}</a>
+        <a class="text-xs font-bold text-slate-900 underline" href="{% url 'comptes:page_profil' %}">Mon compte</a>
       {% else %}
-      <a class="px-3 py-1.5 rounded-lg border border-slate-200 text-slate-700" href="{% url 'comptes:page_connexion' %}">{{ textes.connexion|default:"Se connecter" }}</a>
-      <a class="px-3 py-1.5 rounded-lg bg-slate-900 text-white" href="{% url 'comptes:page_inscription' %}">{{ textes.creer_compte|default:"Créer un compte" }}</a>
+        <a class="text-xs font-bold text-slate-900 underline" href="{% url 'comptes:page_connexion' %}">Se connecter</a>
       {% endif %}
     </div>
   </div>
 </header>
-<div class="bg-slate-50 border-b border-slate-200/70 py-1.5 px-4 text-center text-[11px] font-medium text-slate-500 flex flex-wrap justify-center gap-x-4 gap-y-1">
+<div class="bg-amber-50/90 border-b border-amber-200/70 text-[#123a5f] text-xs font-semibold py-2 px-4 text-center flex flex-wrap justify-center gap-x-5 gap-y-1">
   <span>Contenu vérifié au Bulletin officiel</span>
   <span>100 domaines</span>
   <span>10 225 questions</span>

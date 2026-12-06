@@ -4,22 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% load static %}
-<link rel="stylesheet" href="{% static 'css/tailwind.css' %}">
 <link rel="stylesheet" href="{% static 'css/mizane.css' %}">
+<link rel="stylesheet" href="{% static 'css/tailwind.css' %}">
 <script src="{% static 'js/vendor/htmx.min.js' %}" defer></script>
 <script src="{% static 'js/vendor/alpine.min.js' %}" defer></script>
 <title>{% block titre %}{% if t.titre %}Mizane : {{ t.titre }}{% else %}Mizane{% endif %}{% endblock %}</title>
 </head>
-<body>
+<body class="bg-[#FAF8F3] text-slate-900 antialiased min-h-screen flex flex-col">
 {% include "partials/_header.html" %}
-<main>
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
 {% include "partials/_breadcrumb.html" %}
 {% include "partials/_messages.html" %}
 {% block contenu %}{% endblock %}
 </main>
 {% include "partials/_footer.html" %}
 {% include "partials/_modal_disclaimer.html" %}
-<nav class="mobile-action-bar"><a href="{% url 'recherche:page_recherche' %}">Rechercher</a><a href="{% url 'comptes:page_inscription' %}">Créer un compte</a></nav>
+<nav class="mobile-action-bar" aria-label="Actions rapides">
+  <a href="{% url 'recherche:page_recherche' %}">Rechercher</a>
+  <a href="{% url 'comptes:page_inscription' %}">Créer un compte</a>
+</nav>
 <script>
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("/sw.js", {scope: "/"});

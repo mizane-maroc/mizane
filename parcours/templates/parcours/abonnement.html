@@ -1,63 +1,44 @@
 {% extends "base.html" %}
-{% block titre %}Abonnements | Mizane{% endblock %}
+{% block titre %}Mizane : Abonnements et tarifs{% endblock %}
 {% block contenu %}
-<section class="page-hero">
-<p class="section-kicker">Abonnements</p>
-<h1>Choisis ton abonnement</h1>
-{% if role_abonnement == "avocat" %}
-<p>Avocats : 499, 999 ou 1 999 DH par mois selon le palier. Les frais d'entrée de 999 DH sont convertis en crédit sur le premier trimestre, avec 0 DH pendant le pilote et 0 DH avec l'annuel.</p>
-<p>Palier 1 : présence vérifiée, confiance et statistiques. Aucune promesse de clients. Les preuves de valeur viendront du pilote : temps gagné, dossiers prêts et délais suivis.</p>
-<p>Trimestriel avocats : palier 1 à 1 379 DH, palier 2 à 2 759 DH, palier 3 à 5 519 DH. Mensuel et annuel inchangés.</p>
-<p>Paliers 2 et 3 : garantie de service si aucun dossier F8 n'est reçu pendant 90 jours dans les conditions vérifiables, le mois suivant est gratuit. Ce n'est pas une garantie de volume.</p>
-<p>Palier 3 : analytics marché anonymisées par ville et spécialité, export dossiers et calendrier, contenus relus. Aucun classement payant.</p>
-{% elif role_abonnement == "citoyen" %}
-<p>Citoyens : {{ mensuel_dh_formate }} DH par mois ou {{ annuel_dh_formate }} DH par an.</p>
-{% else %}
-<p>Citoyens : {{ mensuel_dh_formate }} DH par mois ou {{ annuel_dh_formate }} DH par an. Avocats : 499, 999 ou 1 999 DH par mois selon le palier. Les frais d'entrée de 999 DH sont convertis en crédit sur le premier trimestre, avec 0 DH pendant le pilote et 0 DH avec l'annuel.</p>
-<p>Palier 1 : présence vérifiée, confiance et statistiques. Aucune promesse de clients. Les preuves de valeur viendront du pilote : temps gagné, dossiers prêts et délais suivis.</p>
-<p>Trimestriel avocats : palier 1 à 1 379 DH, palier 2 à 2 759 DH, palier 3 à 5 519 DH. Mensuel et annuel inchangés.</p>
-<p>Paliers 2 et 3 : garantie de service si aucun dossier F8 n'est reçu pendant 90 jours dans les conditions vérifiables, le mois suivant est gratuit. Ce n'est pas une garantie de volume.</p>
-<p>Palier 3 : analytics marché anonymisées par ville et spécialité, export dossiers et calendrier, contenus relus. Aucun classement payant.</p>
-{% endif %}
-<div class="meta-row"><span class="meta-badge">100 domaines</span><span class="meta-badge">Réponses en 8 points</span><span class="meta-badge">Sources BO</span></div>
+<section class="king-page-hero rounded-2xl p-6 sm:p-10 my-6 shadow-lg text-center">
+  <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-3">Tarifs transparents TTC</span>
+  <h1 class="text-2xl sm:text-4xl font-extrabold text-white">Un prix clair, avant l'avocat</h1>
+  <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl mx-auto">Citoyens et MRE : 149 DH par mois ou 1 499 DH par an. Tout le monde paie : pas d'accès gratuit, pas d'essai, pas d'exception.</p>
 </section>
-{% if message %}<section class="content-card"><p>{{ message }}</p></section>{% endif %}
-{% if erreur %}<section class="content-card"><p>{{ erreur }}</p></section>{% endif %}
-<section class="content-card">
-<h2>Compte requis</h2>
-{% if user.is_authenticated %}
-<p>Tu es connecté. Choisis une formule et un moyen de paiement. Le paiement reste en attente jusqu'à confirmation réelle.</p><p><a href="{% url 'paiements:page_checkout' %}">Passer au recapitulatif de paiement</a></p>
-{% else %}
-<p>Crée un compte ou connecte-toi pour choisir une formule.</p>
-<p><a href="{% url 'comptes:page_inscription' %}">Créer un compte</a> · <a href="{% url 'comptes:page_connexion' %}?next={% url 'parcours:abonnement' %}">Se connecter</a></p>
+
+{% if erreur %}
+<div class="mb-6 rounded-xl p-4 bg-red-50 border border-red-200 text-red-800 text-sm font-semibold">{{ erreur }}</div>
 {% endif %}
-</section>
-<div class="pricing-grid">
-{% for formule in formules %}
-<article class="price-card{% if formule.type == 'citoyen_annuel' %} featured{% endif %}">
-<p class="section-kicker">{{ formule.libelle }}</p>
-<p class="price"><bdi>{{ formule.montant_formate }} DH</bdi></p>
-<p>{% if formule.pro %}Formule avocat. Justificatif de barreau vérifié requis.{% else %}Formule citoyen et MRE.{% endif %}</p>
-{% if user.is_authenticated %}
-<form method="post">
-{% csrf_token %}
-<input type="hidden" name="type_abonnement" value="{{ formule.type }}">
-<label>Moyen <select name="moyen"><option value="especes">Espèces chez un agent</option><option value="mobile_money">Mobile Money</option><option value="CMI">Carte CMI, après affiliation</option></select></label>
-<button type="submit">Choisir cette formule</button>
-</form>
-{% else %}
-<p><a href="{% url 'comptes:page_inscription' %}?{% if formule.pro %}role=avocat&palier={{ formule.palier }}&periode={{ formule.periode }}{% else %}role=citoyen&formule={{ formule.type }}{% endif %}">Créer un compte pour cette formule</a></p>
+{% if message %}
+<div class="mb-6 rounded-xl p-4 bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-semibold">{{ message }}</div>
 {% endif %}
-</article>
-{% endfor %}
+
+{% if abonnement %}
+<div class="king-card p-6 mb-8 border-l-4 border-l-emerald-500">
+  <div class="text-xs font-extrabold uppercase text-emerald-700">Abonnement actif</div>
+  <div class="text-lg font-extrabold text-slate-900 mt-1">{{ abonnement.get_type_abonnement_display }} · {{ abonnement.statut }}</div>
+  <p class="text-sm text-slate-600 mt-1">Montant : {{ abonnement.montant }} DH | Du {{ abonnement.date_debut }} au {{ abonnement.date_fin }}</p>
 </div>
-<section class="content-card">
-<h2>Tes abonnements</h2>
-{% if abonnements %}
-<ul>{% for abonnement in abonnements %}<li>{{ abonnement.get_type_abonnement_display }} : {{ abonnement.statut }}, {{ abonnement.montant }} DH, début {{ abonnement.date_debut }}{% if abonnement.date_fin %}, fin {{ abonnement.date_fin }}{% endif %}</li>{% endfor %}</ul>
-{% else %}
-<p>Aucun abonnement actif ou en attente sur ce compte.</p>
 {% endif %}
-<p>Tout le monde paie : pas d'accès gratuit, pas d'essai. Le paiement CMI réel arrive après la société et l'affiliation. Aucun paiement confirmé n'est simulé ici.</p>
-</section>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+  {% for formule in formules %}
+  <div class="king-card p-6 flex flex-col justify-between {% if 'avocat' in formule.type or formule.palier == 2 %}ring-2 ring-amber-400{% endif %}">
+    <div>
+      <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-bold mb-3">{{ formule.libelle }}</span>
+      <div class="text-3xl font-black text-slate-900">{{ formule.montant_formate }}</div>
+      <p class="text-xs text-slate-500 mt-1">TTC · Accès immédiat</p>
+    </div>
+    <a href="{% url 'comptes:page_inscription' %}?{% if formule.pro %}role=avocat&palier={{ formule.palier }}&periode={{ formule.periode }}{% else %}role=citoyen{% endif %}" class="king-btn-primary w-full text-sm mt-6">Choisir cette formule</a>
+  </div>
+  {% empty %}
+  <div class="king-card p-6">
+    <h3 class="text-xl font-extrabold text-slate-900">Citoyen &amp; MRE</h3>
+    <div class="text-3xl font-black text-slate-900 mt-2">{{ mensuel_dh_formate|default:"149 DH/mois" }}</div>
+    <p class="text-sm text-slate-600 mt-2">Ou {{ annuel_dh_formate|default:"1 499 DH/an" }}. Parcours guidés, réponses en 8 points, calculateurs et coffre.</p>
+    <a href="{% url 'comptes:page_inscription' %}" class="king-btn-primary w-full mt-5 text-sm">Créer mon compte</a>
+  </div>
+  {% endfor %}
+</div>
 {% endblock %}

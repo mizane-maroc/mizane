@@ -1,18 +1,39 @@
 {% extends "base.html" %}
-{% block titre %}Calculateurs - Mizane{% endblock %}
+{% block titre %}Outils pratiques et calculateurs - Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Mizane</p><h1>Calculateurs</h1></section>
-<p>{{ avertissement }}</p>
-<p>Deux calculs déterministes, fondés sur des textes vérifiés. Aucun montant ni aucune date n'est garanti.</p>
-<h2>Calculateur de délais</h2>
-<p>Liste fermée de 4 délais vérifiés. Aucun autre délai tant qu'aucun nouveau délai n'est vérifié au Bulletin officiel et ajouté par décision écrite.</p>
-<ul>
-{% for delai in delais %}
-<li>{{ delai.libelle }} : {{ delai.duree }}, {{ delai.reference }}</li>
-{% endfor %}
-</ul>
-<p><a href="{% url 'calculateurs:delais' %}">Calculer un delai</a></p>
-<h2>Simulateur d'indemnité de licenciement</h2>
-<p>Bareme Code du travail, art. 52, 53, 55, 56, 57, 58, 61, dommages-interets art. 41, preavis art. 43, 44, 51 et decret n° 2-04-469 du 29 decembre 2004.</p>
-<p><a href="{% url 'calculateurs:indemnite' %}">Simuler une indemnité</a></p>
+<section class="king-page-hero rounded-2xl p-6 sm:p-10 my-6 shadow-lg">
+  <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-3">Calculateurs juridiques marocains</span>
+  <h1 class="text-2xl sm:text-4xl font-extrabold text-white">Outils pratiques et calculateurs</h1>
+  <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl">{{ avertissement }}</p>
+</section>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+  <a href="{% url 'calculateurs:indemnite' %}" class="king-card p-6 no-underline block">
+    <span class="inline-block px-2.5 py-1 rounded-md bg-amber-100 text-amber-900 text-xs font-bold mb-2">Code du travail · Art. 53</span>
+    <h2 class="text-xl font-extrabold text-slate-900">Simulateur d'indemnité de licenciement</h2>
+    <p class="text-sm text-slate-600 mt-2">Calcule l'indemnité légale par tranches d'ancienneté, le préavis et les dommages-intérêts.</p>
+    <span class="inline-block mt-4 text-xs font-extrabold text-amber-700">Ouvrir le simulateur &rarr;</span>
+  </a>
+  <a href="{% url 'calculateurs:delais' %}" class="king-card p-6 no-underline block">
+    <span class="inline-block px-2.5 py-1 rounded-md bg-blue-100 text-blue-900 text-xs font-bold mb-2">Procédure civile &amp; pénale</span>
+    <h2 class="text-xl font-extrabold text-slate-900">Calculateur de délais légaux</h2>
+    <p class="text-sm text-slate-600 mt-2">Calcule la date limite d'un recours (appel, opposition, cassation) et crée une alerte.</p>
+    <span class="inline-block mt-4 text-xs font-extrabold text-slate-900">Calculer un délai &rarr;</span>
+  </a>
+</div>
+
+{% if delais %}
+<div class="king-card p-6">
+  <h2 class="text-lg font-extrabold text-slate-900 mb-4">Barème des principaux délais</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+    {% for delai in delais %}
+    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+      <div class="text-xs font-bold text-amber-700">{{ delai.duree }}</div>
+      <div class="text-sm font-bold text-slate-900 mt-0.5">{{ delai.libelle }}</div>
+      <div class="text-xs text-slate-500 mt-1">{{ delai.reference }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
 {% endblock %}

@@ -1,67 +1,59 @@
 {% extends "base.html" %}
 {% block titre %}Mon compte | Mizane{% endblock %}
 {% block contenu %}
-<style>
-.compte-liste{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
-.compte-lien{display:block;padding:.7rem .9rem;border:1px solid var(--bordure,#e3ddd2);border-radius:.8rem;background:#fff}
-.compte-lien a{font-weight:700;text-decoration:none}
-.compte-desc{display:block;margin-top:.25rem;color:#5b554a;font-size:.92rem}
-.compte-badge{display:inline-block;margin-top:.35rem;font-size:.82rem;font-weight:700}
-</style>
+<section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <div>
+      <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-2">Espace personnel · {{ profil.role }}</span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">{{ profil.profil.nom_complet|default:profil.email }}</h1>
+      <p class="text-xs sm:text-sm text-slate-300 mt-1">{{ profil.email }}</p>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      <a href="{% url 'parcours:abonnement' %}" class="king-btn-primary text-xs">Abonnement</a>
+      <form method="post" action="{% url 'comptes:page_deconnexion' %}" class="m-0">
+        {% csrf_token %}
+        <button type="submit" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold cursor-pointer">Se déconnecter</button>
+      </form>
+    </div>
+  </div>
+</section>
+
 {% if espace_avocat %}
-<section class="page-hero"><p class="section-kicker">Espace avocat</p><h1>{{ profil.profil.nom_complet|default:profil.email }}</h1><p>Palier {{ espace_avocat.palier }}. Courriel : {{ profil.email }}.</p></section>
-<section class="content-card">
-<h2>Tableau de bord avocat</h2>
-<ul>
-<li>Palier actif : {{ espace_avocat.palier }}</li>
-<li>Justificatif du barreau : {% if espace_avocat.justificatif_verifie %}vérifié{% else %}en attente de vérification{% endif %}</li>
-<li>Dossiers F8 reçus : {{ espace_avocat.dossiers_total }}</li>
-<li>Crédits Bourse inclus : {{ espace_avocat.credits_bourse }} par mois</li>
-</ul>
-<p><a href="{% url 'dossiers:page_cockpit_avocat_f3' %}">Ouvrir le tableau de bord avocat</a></p>
-</section>
-<section class="content-card">
-<h2>Tes fonctionnalités selon ton palier</h2>
-<ul class="compte-liste">
-{% for fonctionnalite in espace_avocat.fonctionnalites %}
-<li class="compte-lien">
-{% if fonctionnalite.accessible %}<a href="{{ fonctionnalite.url }}">{{ fonctionnalite.titre }}</a>{% else %}{{ fonctionnalite.titre }}{% endif %}
-<span class="compte-desc">{{ fonctionnalite.description }}</span>
-{% if fonctionnalite.accessible %}<b class="compte-badge">Accès ouvert</b>{% else %}<b class="compte-badge">Palier {{ fonctionnalite.palier_min }} requis</b>{% endif %}
-</li>
-{% endfor %}
-</ul>
-<p><a href="{% url 'parcours:abonnement' %}">Voir les paliers et mon abonnement</a></p>
-<form method="post" action="{% url 'comptes:page_deconnexion' %}">
-{% csrf_token %}
-<button type="submit">Se déconnecter</button>
-</form>
-</section>
-{% elif espace_citoyen %}
-<section class="page-hero"><p class="section-kicker">{% if espace_citoyen.est_mre %}Espace MRE{% else %}Espace citoyen{% endif %}</p><h1>{{ profil.profil.nom_complet|default:profil.email }}</h1><p>Courriel : {{ profil.email }}.</p></section>
-{% for categorie in espace_citoyen.categories %}
-<section class="content-card">
-<h2>{{ categorie.titre }}</h2>
-<ul class="compte-liste">
-{% for fonctionnalite in categorie.fonctionnalites %}
-<li class="compte-lien"><a href="{{ fonctionnalite.url }}">{{ fonctionnalite.titre }}</a><span class="compte-desc">{{ fonctionnalite.description }}</span></li>
-{% endfor %}
-</ul>
-</section>
-{% endfor %}
-<section class="content-card">
-<form method="post" action="{% url 'comptes:page_deconnexion' %}">
-{% csrf_token %}
-<button type="submit">Se déconnecter</button>
-</form>
-</section>
-{% else %}
-<section class="page-hero"><p class="section-kicker">Mon compte</p><h1>{{ profil.profil.nom_complet|default:profil.email }}</h1><p>Rôle : {{ profil.role }}. Courriel : {{ profil.email }}.</p></section>
-<section class="content-card">
-<form method="post" action="{% url 'comptes:page_deconnexion' %}">
-{% csrf_token %}
-<button type="submit">Se déconnecter</button>
-</form>
-</section>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+  <div class="king-card p-5">
+    <div class="text-xs font-bold text-slate-500 uppercase">Palier</div>
+    <div class="text-2xl font-black text-slate-900 mt-1">Palier {{ espace_avocat.palier }}</div>
+  </div>
+  <div class="king-card p-5">
+    <div class="text-xs font-bold text-slate-500 uppercase">Dossiers</div>
+    <div class="text-2xl font-black text-slate-900 mt-1">{{ espace_avocat.dossiers_total }}</div>
+  </div>
+  <div class="king-card p-5">
+    <div class="text-xs font-bold text-slate-500 uppercase">Crédits Bourse</div>
+    <div class="text-2xl font-black text-amber-600 mt-1">{{ espace_avocat.credits_bourse }}</div>
+  </div>
+</div>
+<div class="mb-6">
+  <a href="{% url 'dossiers:page_cockpit_avocat_f3' %}" class="king-btn-navy text-sm">Ouvrir le Cockpit Avocat &rarr;</a>
+</div>
+{% endif %}
+
+{% if categories_fonctionnalites %}
+<div class="space-y-6">
+  {% for categorie in categories_fonctionnalites %}
+  <div class="king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-4">{{ categorie.titre }}</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+      {% for fonctionnalite in categorie.fonctionnalites %}
+      <a href="{{ fonctionnalite.url }}" class="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:bg-amber-50/70 hover:border-amber-300 no-underline block transition">
+        <div class="font-bold text-slate-900 text-sm">{{ fonctionnalite.titre }}</div>
+        <p class="text-xs text-slate-600 mt-1">{{ fonctionnalite.description }}</p>
+        {% if fonctionnalite.palier_min %}<span class="inline-block mt-2 text-[10px] font-bold px-2 py-0.5 rounded bg-slate-200 text-slate-700">Palier {{ fonctionnalite.palier_min }}+</span>{% endif %}
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</div>
 {% endif %}
 {% endblock %}

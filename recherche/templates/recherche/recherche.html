@@ -1,57 +1,90 @@
 {% extends "base.html" %}
 {% block contenu %}
-<section class="page-hero">
-<p class="section-kicker">Recherche Mizane</p>
-<h1>{{ t.titre }}</h1>
-<p>{{ t.sous_titre }}</p>
-<div class="meta-row"><span class="meta-badge">Darija</span><span class="meta-badge">Arabe</span><span class="meta-badge">Français</span><span class="meta-badge">Sources BO</span></div>
+<section class="king-page-hero rounded-2xl p-6 sm:p-10 my-6 shadow-lg">
+  <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-3">Recherche juridique sourcée BO</span>
+  <h1 class="text-2xl sm:text-4xl font-extrabold text-white">{{ t.titre|default:"Pose ta question juridique" }}</h1>
+  <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl">{{ t.sous_titre|default:"Réponse vérifiée en 8 points avec références exactes au Bulletin officiel." }}</p>
+  <div class="flex flex-wrap gap-2 mt-4 text-xs font-bold">
+    <span class="px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/15">Darija</span>
+    <span class="px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/15">Arabe</span>
+    <span class="px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/15">Français</span>
+    <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">Sources BO</span>
+  </div>
 </section>
-<section class="search-panel">
-<form method="get" action="{% url 'recherche:page_recherche' %}">
-<div><label for="q">{{ t.champ_question }}</label><input id="q" name="q" type="text" value="{{ question_texte }}" placeholder="{{ t.placeholder }}" required></div>
-<input type="hidden" name="langue" value="{{ langue }}">
-<button type="submit">{{ t.bouton_rechercher }}</button>
-</form>
-<p><a href="{% url 'recherche:mes_reponses' %}?langue={{ langue }}">{{ t.mes_reponses }}</a></p>
+
+<section class="king-card p-6 mb-6">
+  <form method="get" action="{% url 'recherche:page_recherche' %}" class="flex flex-col sm:flex-row gap-3">
+    <div class="flex-1">
+      <label for="q" class="sr-only">{{ t.champ_question|default:"Ta question" }}</label>
+      <input id="q" name="q" type="text" value="{{ question_texte }}" placeholder="{{ t.placeholder|default:'Décris ta situation...' }}" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm sm:text-base focus:outline-none focus:border-amber-500">
+    </div>
+    <input type="hidden" name="langue" value="{{ langue }}">
+    <button type="submit" class="king-btn-primary whitespace-nowrap">{{ t.bouton_rechercher|default:"Rechercher" }}</button>
+  </form>
+  <div class="mt-3 text-xs font-semibold">
+    <a href="{% url 'recherche:mes_reponses' %}?langue={{ langue }}" class="text-slate-600 hover:text-slate-900 underline">{{ t.mes_reponses|default:"Voir mes réponses enregistrées" }}</a>
+  </div>
 </section>
+
 {% if resultat %}
-{% if resultat.erreur_technique %}<p class="meta-badge">{{ resultat.erreur_technique }}</p>{% endif %}
-<section class="result-card">
-{% if resultat.statut == "reponse" %}
-<h2>{{ t.reponse_verifiee }}</h2>
-<p><strong>{{ t.question }} :</strong> {{ resultat.question.intitule }}</p>
-<p>{{ t.domaine }} : {{ resultat.question.domaine }}</p>
-<ol class="point-grid">
-{% for point in resultat.points %}
-<li><strong>{{ t.point }} {{ point.numero }}.</strong> {{ point.texte }}{% if point.traduction_manquante %} <em>{{ t.traduction_manquante }}</em>{% endif %}</li>
-{% endfor %}
-</ol>
-<h3>{{ t.sources }}</h3>
-{% if resultat.sources %}
-<ul class="source-list">
-{% for source in resultat.sources %}
-<li>{{ t.loi }} {{ source.loi_numero }}{% if source.loi_nom %} ({{ source.loi_nom }}){% endif %}, {{ t.article }} {{ source.article_numero }}{% if source.bo_numero %}, {{ t.bo }} {{ source.bo_numero }}{% endif %}</li>
-{% endfor %}
-</ul>
-{% else %}<p>{{ t.aucune_source }}</p>{% endif %}
-{% elif resultat.statut == "liste_proches" %}
-<h2>{{ t.proches_titre }}</h2>
-<div class="question-cards">
-{% for proche in resultat.questions_proches %}
-<article class="question-card"><a href="{% url 'recherche:detail_question' proche.id %}?langue={{ langue }}">{{ proche.intitule }}</a><span>{{ t.domaine }} : {{ proche.domaine }}</span></article>
-{% endfor %}
-</div>
-{% else %}
-<h2>{{ t.je_ne_sais_pas }}</h2>
-<p>{{ t.je_ne_sais_pas_detail }}</p>
-<h3>{{ t.domaines_proches }}</h3>
-{% if resultat.domaines_proches %}
-<ul class="source-list">
-{% for domaine in resultat.domaines_proches %}<li>{{ domaine.nom }}</li>{% endfor %}
-</ul>
-{% else %}<p>{{ t.aucun_domaine_proche }}</p>{% endif %}
-{% endif %}
-<p class="avertissement">{{ resultat.avertissement }}</p>
-</section>
+  {% if resultat.erreur_technique %}
+    <div class="mb-4 p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-sm font-semibold">{{ resultat.erreur_technique }}</div>
+  {% endif %}
+
+  <section class="king-card p-6 sm:p-8 space-y-6">
+    {% if resultat.statut == "reponse" %}
+      <div class="border-b border-slate-200 pb-4">
+        <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold mb-2">{{ t.reponse_verifiee|default:"Réponse vérifiée en 8 points" }}</span>
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">{{ resultat.question.intitule }}</h2>
+        <p class="text-xs font-semibold text-slate-500 mt-1">{{ t.domaine }} : {{ resultat.question.domaine }}</p>
+      </div>
+
+      <ol class="points-8 grid grid-cols-1 md:grid-cols-2 gap-4 list-none p-0 m-0">
+        {% for point in resultat.points %}
+        <li><strong>{{ t.point }} {{ point.numero }}</strong><span class="block text-sm text-slate-800 leading-relaxed">{{ point.texte }}{% if point.traduction_manquante %} <em class="text-slate-500">{{ t.traduction_manquante }}</em>{% endif %}</span></li>
+        {% endfor %}
+      </ol>
+
+      <div class="pt-4 border-t border-slate-200">
+        <h3 class="text-base font-extrabold text-slate-900 mb-3">{{ t.sources|default:"Sources au Bulletin officiel" }}</h3>
+        {% if resultat.sources %}
+          <ul class="space-y-2 text-sm text-slate-700 list-none p-0">
+            {% for source in resultat.sources %}
+            <li class="p-3 rounded-lg bg-amber-50/70 border border-amber-200/70 font-medium">
+              {{ t.loi }} {{ source.loi_numero }}{% if source.loi_nom %} ({{ source.loi_nom }}){% endif %}, {{ t.article }} {{ source.article_numero }}{% if source.bo_numero %}, {{ t.bo }} {{ source.bo_numero }}{% endif %}
+            </li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p class="text-sm text-slate-500">{{ t.aucune_source }}</p>
+        {% endif %}
+      </div>
+
+    {% elif resultat.statut == "liste_proches" %}
+      <h2 class="text-xl font-extrabold text-slate-900">{{ t.proches_titre|default:"Questions proches dans le corpus" }}</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        {% for proche in resultat.questions_proches %}
+        <a href="{% url 'recherche:detail_question' proche.id %}?langue={{ langue }}" class="p-4 rounded-xl border border-slate-200 bg-slate-50 hover:bg-amber-50 hover:border-amber-300 no-underline block transition">
+          <div class="font-bold text-slate-900 text-sm">{{ proche.intitule }}</div>
+          <div class="text-xs text-slate-500 mt-1">{{ t.domaine }} : {{ proche.domaine }}</div>
+        </a>
+        {% endfor %}
+      </div>
+
+    {% else %}
+      <h2 class="text-xl font-extrabold text-slate-900">{{ t.je_ne_sais_pas }}</h2>
+      <p class="text-sm text-slate-600">{{ t.je_ne_sais_pas_detail }}</p>
+      <h3 class="text-base font-bold text-slate-900 pt-2">{{ t.domaines_proches }}</h3>
+      {% if resultat.domaines_proches %}
+        <ul class="list-disc pl-5 text-sm text-slate-700 space-y-1">
+          {% for domaine in resultat.domaines_proches %}<li>{{ domaine.nom }}</li>{% endfor %}
+        </ul>
+      {% else %}
+        <p class="text-sm text-slate-500">{{ t.aucun_domaine_proche }}</p>
+      {% endif %}
+    {% endif %}
+
+    <p class="text-xs text-slate-500 pt-3 border-t border-slate-100">{{ resultat.avertissement }}</p>
+  </section>
 {% endif %}
 {% endblock %}
