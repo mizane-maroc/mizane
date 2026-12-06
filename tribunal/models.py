@@ -58,7 +58,7 @@ class Tribunal(ModeleBase):
     )
     source_verification = models.CharField(
         "Source de verification",
-        max_length=300,
+        max_length=1000,
         blank=True,
         help_text="Par exemple : site du ministere de la Justice, "
         "verifie le 2026-11-18. Vide = donnee non verifiee.",
