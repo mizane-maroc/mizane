@@ -160,8 +160,8 @@ class AbonnementTestCase(TestCase):
 
     def test_prix_lus_dans_la_configuration(self):
         tarifs = settings.MIZANE_TARIFS
-        self.assertEqual(tarifs["citoyen_mensuel_dh"], 149)
-        self.assertEqual(tarifs["citoyen_annuel_dh"], 1499)
+        self.assertEqual(tarifs["citoyen_mensuel_ttc_dh"], 149)
+        self.assertEqual(tarifs["citoyen_annuel_ttc_dh"], 1499)
 
     def test_aucun_formulaire_de_paiement(self):
         reponse = self.client.get(reverse("parcours:abonnement"))

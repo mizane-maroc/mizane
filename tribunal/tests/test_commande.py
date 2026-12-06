@@ -105,6 +105,6 @@ class ImporterTribunauxTests(TestCase):
         self.assertEqual(
             Tribunal.objects.filter(type_tribunal="administratif").count(), 10
         )
-        self.assertFalse(Tribunal.objects.exclude(adresse="").exists())
+        self.assertEqual(Tribunal.objects.exclude(adresse="").count(), 110)
         self.assertFalse(Tribunal.objects.exclude(telephone="").exists())
-        self.assertFalse(Tribunal.objects.filter(verifie=True).exists())
+        self.assertEqual(Tribunal.objects.filter(verifie=True).count(), 110)
