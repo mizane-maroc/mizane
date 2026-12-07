@@ -57,7 +57,8 @@
       <div id="champs-citoyen"{% if valeurs.role == "avocat" %} hidden{% endif %}>
         <label class="block text-xs font-bold text-slate-700 mb-1">Formule citoyen</label>
         <select name="abonnement_citoyen" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
-          <option value="citoyen_mensuel"{% if valeurs.abonnement_citoyen != "citoyen_annuel" %} selected{% endif %}>149 DH par mois</option>
+          <option value="gratuit"{% if valeurs.abonnement_citoyen == "gratuit" %} selected{% endif %}>Gratuit</option>
+          <option value="citoyen_mensuel"{% if valeurs.abonnement_citoyen == "citoyen_mensuel" or not valeurs.abonnement_citoyen %} selected{% endif %}>149 DH par mois</option>
           <option value="citoyen_annuel"{% if valeurs.abonnement_citoyen == "citoyen_annuel" %} selected{% endif %}>1 499 DH par an</option>
         </select>
       </div>
@@ -81,6 +82,7 @@
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Palier</label>
           <select name="palier_periode" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
+            <option value="gratuit"{% if valeurs.palier_periode == "gratuit" %} selected{% endif %}>Gratuit</option>
             <option value="1-mensuel"{% if valeurs.palier_periode == "1-mensuel" %} selected{% endif %}>Palier 1 : 499 DH par mois</option>
             <option value="1-trimestriel"{% if valeurs.palier_periode == "1-trimestriel" %} selected{% endif %}>Palier 1 : 1 379 DH pour 3 mois</option>
             <option value="1-annuel"{% if valeurs.palier_periode == "1-annuel" %} selected{% endif %}>Palier 1 : 4 999 DH par an</option>
