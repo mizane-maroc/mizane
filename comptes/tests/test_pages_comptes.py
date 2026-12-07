@@ -26,6 +26,19 @@ class PagesComptesTests(TestCase):
         reponse = self.client.get(reverse("comptes:page_inscription") + "?role=citoyen")
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(reponse, 'id="champs-avocat" hidden')
+        self.assertContains(reponse, 'id="champs-mre"')
+        self.assertNotContains(reponse, 'id="champs-mre" hidden')
+        self.assertContains(reponse, 'id="champs-citoyen"')
+        self.assertNotContains(reponse, 'id="champs-citoyen" hidden')
+        self.assertContains(reponse, "149 DH par mois")
+        self.assertContains(reponse, "1 499 DH par an")
+
+    def test_inscription_citoyen_formule_annuelle_preselectionnee(self):
+        reponse = self.client.get(
+            reverse("comptes:page_inscription") + "?role=citoyen&formule=citoyen_annuel"
+        )
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, 'value="citoyen_annuel" selected')
 
     def test_inscription_avocat_periodes_mensuel_trimestriel_annuel(self):
         reponse = self.client.get(
@@ -38,6 +51,9 @@ class PagesComptesTests(TestCase):
         self.assertContains(reponse, 'value="2-trimestriel" selected')
         self.assertContains(reponse, 'id="champs-avocat"')
         self.assertNotContains(reponse, 'id="champs-avocat" hidden')
+        self.assertContains(reponse, 'id="champs-mre" hidden style="display:none"')
+        self.assertContains(reponse, 'id="champs-citoyen" hidden')
+        self.assertNotContains(reponse, "Si tu es avocat")
 
     def test_inscription_html_cree_citoyen_mre(self):
         reponse = self.client.post(
@@ -56,6 +72,63 @@ class PagesComptesTests(TestCase):
         citoyen = Citoyen.objects.get()
         self.assertTrue(citoyen.est_mre)
 
+    def test_inscription_formule_gratuite_proposee_citoyen_et_avocat(self):
+        reponse = self.client.get(reverse("comptes:page_inscription") + "?role=citoyen&formule=gratuit")
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, 'value="gratuit" selected')
+        self.assertContains(reponse, "149 DH par mois")
+        self.assertContains(reponse, "1 499 DH par an")
+        reponse = self.client.get(reverse("comptes:page_inscription") + "?role=avocat&palier=gratuit")
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, 'value="gratuit" selected')
+        self.assertContains(reponse, "Palier 1 : 499 DH par mois")
+        self.assertContains(reponse, "Palier 3 : 1 999 DH par mois")
+
+    def test_inscription_citoyen_gratuit_puis_navigation_sans_blocage(self):
+        from paiements.models import Abonnement, Paiement
+
+        reponse = self.client.post(
+            reverse("comptes:page_inscription"),
+            {
+                "role": "citoyen",
+                "nom_complet": "Citoyen Gratuit",
+                "email": "citoyen.gratuit@example.ma",
+                "mot_de_passe": MOT_DE_PASSE,
+                "ville": "Casablanca",
+                "abonnement_citoyen": "gratuit",
+            },
+        )
+        self.assertEqual(reponse.status_code, 302)
+        self.assertEqual(Abonnement.objects.count(), 0)
+        self.assertEqual(Paiement.objects.count(), 0)
+        self.assertEqual(self.client.session.get("mizane_formule_gratuite"), "citoyen")
+        for nom in ("parcours:accueil", "recherche:page_recherche", "comptes:page_profil"):
+            page = self.client.get(reverse(nom))
+            self.assertEqual(page.status_code, 200, nom)
+
+    def test_inscription_avocat_gratuit_puis_cockpit_sans_blocage(self):
+        from paiements.models import Abonnement, Paiement
+
+        reponse = self.client.post(
+            reverse("comptes:page_inscription"),
+            {
+                "role": "avocat",
+                "nom_complet": "Avocat Gratuit",
+                "email": "avocat.gratuit@example.ma",
+                "mot_de_passe": MOT_DE_PASSE,
+                "ville": "Casablanca",
+                "barreau": "Casablanca",
+                "palier_periode": "gratuit",
+            },
+        )
+        self.assertEqual(reponse.status_code, 302)
+        self.assertEqual(Abonnement.objects.count(), 0)
+        self.assertEqual(Paiement.objects.count(), 0)
+        self.assertEqual(self.client.session.get("mizane_formule_gratuite"), "avocat")
+        for nom in ("parcours:accueil", "recherche:page_recherche", "comptes:page_profil", "dossiers:page_cockpit_avocat_f3"):
+            page = self.client.get(reverse(nom))
+            self.assertEqual(page.status_code, 200, nom)
+
     def test_connexion_html_et_profil(self):
         utilisateur = Utilisateur(email="citoyen.login@example.ma", role="citoyen")
         utilisateur.set_password(MOT_DE_PASSE)
@@ -73,6 +146,19 @@ class PagesComptesTests(TestCase):
 
 
 class AbonnementPageTests(TestCase):
+    def test_abonnement_role_citoyen_sans_paliers_avocat(self):
+        reponse = self.client.get(reverse("parcours:abonnement") + "?role=citoyen")
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Citoyen mensuel")
+        self.assertNotContains(reponse, "Pro palier 1 mensuel")
+        self.assertNotContains(reponse, "Avocats : 499")
+
+    def test_abonnement_role_avocat_sans_formules_citoyen(self):
+        reponse = self.client.get(reverse("parcours:abonnement") + "?role=avocat")
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Pro palier 1 mensuel")
+        self.assertNotContains(reponse, "Citoyen mensuel")
+        self.assertNotContains(reponse, "Citoyens : 149")
     def test_abonnement_page_formules_et_paiement_attente(self):
         reponse = self.client.get(reverse("parcours:abonnement"))
         self.assertEqual(reponse.status_code, 200)

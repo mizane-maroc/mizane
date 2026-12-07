@@ -99,6 +99,10 @@ def page_inscription(request):
                 formule_citoyen = request.POST.get("abonnement_citoyen") or ""
                 if donnees["role"] == "citoyen" and formule_citoyen in ("citoyen_mensuel", "citoyen_annuel"):
                     request.session["mizane_formule_citoyen_choisie"] = formule_citoyen
+                if donnees["role"] == "citoyen" and formule_citoyen == "gratuit":
+                    request.session["mizane_formule_gratuite"] = "citoyen"
+                elif donnees["role"] == "avocat" and (request.POST.get("palier_periode") or "") == "gratuit":
+                    request.session["mizane_formule_gratuite"] = "avocat"
                 messages.success(
                     request,
                     "Compte créé. Tu es connecté, bienvenue sur Mizane.",
@@ -114,7 +118,9 @@ def page_inscription(request):
     if request.method != "POST":
         if request.GET.get("role") in ("avocat", "citoyen"):
             valeurs["role"] = request.GET["role"]
-        if request.GET.get("palier") in ("1", "2", "3"):
+        if request.GET.get("palier") == "gratuit":
+            valeurs["palier_periode"] = "gratuit"
+        elif request.GET.get("palier") in ("1", "2", "3"):
             valeurs["palier"] = request.GET["palier"]
             periode = request.GET.get("periode")
             if periode not in ("mensuel", "trimestriel", "annuel"):
@@ -122,7 +128,7 @@ def page_inscription(request):
             valeurs["palier_periode"] = f"{request.GET['palier']}-{periode}"
         if request.GET.get("mre") == "1":
             valeurs["est_mre"] = "1"
-        if request.GET.get("formule") in ("citoyen_mensuel", "citoyen_annuel"):
+        if request.GET.get("formule") in ("gratuit", "citoyen_mensuel", "citoyen_annuel"):
             valeurs["abonnement_citoyen"] = request.GET["formule"]
     return render(
         request,

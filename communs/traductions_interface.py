@@ -7525,6 +7525,7 @@ TRADUCTIONS_INTERFACE = {
  'Garanties demandées par la banque': {'ar': 'الضمانات التي يطلبها البنك',
                                        'dar': 'الضمانات اللي كيطلبها البنك',
                                        'en': 'Guarantees requested by the bank'},
+ 'Gratuit': {'ar': 'مجاني', 'dar': 'مجاني', 'en': 'Free'},
  'Garde des enfants et droit de visite': {'ar': 'حضانة الأطفال وحق الزيارة',
                                           'dar': 'حضانة الدراري وحق الزيارة',
                                           'en': 'Child custody and visitation rights'},
