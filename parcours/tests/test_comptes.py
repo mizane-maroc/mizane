@@ -3,8 +3,9 @@ favoris et abonnement.
 
 Regles : historique et favoris propres a chaque citoyen, jamais
 renvoyes a un autre utilisateur ; abonnement citoyen 149 DH par
-mois et 1 499 DH par an, tout le monde paie, pas d'acces gratuit,
-pas d'essai ; aucun paiement code dans ce lot.
+mois et 1 499 DH par an ; la formule Gratuite est une option
+temporaire pour les tests, avant la societe ; aucun paiement code
+dans ce lot.
 """
 from django.conf import settings
 from django.contrib.auth import get_user_model
@@ -153,9 +154,8 @@ class AbonnementTestCase(TestCase):
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(reponse, "149 DH par mois")
         self.assertContains(reponse, "1 499 DH par an")
-        self.assertContains(reponse, "Tout le monde paie")
-        self.assertContains(reponse, "pas d'acc")
-        self.assertContains(reponse, "pas d'essai")
+        self.assertContains(reponse, "formule Gratuite temporaire est disponible")
+        self.assertNotContains(reponse, "Tout le monde paie")
         self.assertContains(reponse, AVERTISSEMENT)
 
     def test_prix_lus_dans_la_configuration(self):
@@ -229,6 +229,21 @@ class FormuleGratuiteTestCase(TestCase):
         for chemin in ("/parcours/", "/recherche/", "/comptes/mon-compte/"):
             reponse = self.client.get(chemin)
             self.assertEqual(reponse.status_code, 200, chemin)
+        profil = self.client.get(reverse("comptes:page_profil"))
+        self.assertEqual(profil.status_code, 200)
+        self.assertContains(profil, "Formule active : Gratuite")
+        page_abonnement = self.client.get(reverse("parcours:abonnement"))
+        self.assertEqual(page_abonnement.status_code, 200)
+        self.assertContains(page_abonnement, "Abonnement actif")
+        self.assertContains(page_abonnement, "Formule Gratuite")
+
+    def test_texte_abonnement_mentionne_formule_gratuite_temporaire(self):
+        reponse = self.client.get(reverse("parcours:abonnement"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(
+            reponse, "formule Gratuite temporaire est disponible"
+        )
+        self.assertNotContains(reponse, "pas d'accès gratuit, pas d'essai")
 
     def test_avocat_choisit_gratuit(self):
         from paiements.models import Abonnement, Paiement
@@ -250,6 +265,13 @@ class FormuleGratuiteTestCase(TestCase):
         self.assertEqual(Paiement.objects.count(), 0)
         reponse = self.client.get(reverse("dossiers:page_cockpit_avocat_f3"))
         self.assertEqual(reponse.status_code, 200)
+        profil = self.client.get(reverse("comptes:page_profil"))
+        self.assertEqual(profil.status_code, 200)
+        self.assertContains(profil, "Formule active : Gratuite")
+        page_abonnement = self.client.get(reverse("parcours:abonnement"))
+        self.assertEqual(page_abonnement.status_code, 200)
+        self.assertContains(page_abonnement, "Abonnement actif")
+        self.assertContains(page_abonnement, "Formule Gratuite")
 
     def test_mauvais_role_refuse(self):
         utilisateur = _creer_utilisateur("gratuit-refus@test.ma")

@@ -3,8 +3,10 @@ from django.contrib import admin
 from django.contrib.auth.admin import UserAdmin as BaseUserAdmin
 
 from .models import (
+    AlerteConnexion,
     Avocat,
     Citoyen,
+    CodeRecuperation,
     ConventionPilote,
     JetonAPI,
     SessionUtilisateur,
@@ -126,6 +128,32 @@ class SessionUtilisateurAdmin(admin.ModelAdmin):
     list_display = ("utilisateur", "cle_session", "active", "date_expiration")
     list_filter = ("active",)
     search_fields = ("utilisateur__email", "cle_session")
+
+
+@admin.register(CodeRecuperation)
+class CodeRecuperationAdmin(admin.ModelAdmin):
+    """Admin des codes de recuperation : seule l'empreinte est
+    stockee, le code en clair n'est jamais affiche."""
+
+    list_display = ("utilisateur", "utilise", "utilise_le", "cree_le")
+    list_filter = ("utilise",)
+    search_fields = ("utilisateur__email",)
+    readonly_fields = ("code_hache",)
+
+
+@admin.register(AlerteConnexion)
+class AlerteConnexionAdmin(admin.ModelAdmin):
+    list_display = (
+        "utilisateur",
+        "adresse_ip",
+        "appareil",
+        "nouvel_appareil",
+        "nouvelle_adresse_ip",
+        "courriel_envoye",
+        "cree_le",
+    )
+    list_filter = ("nouvel_appareil", "nouvelle_adresse_ip", "courriel_envoye")
+    search_fields = ("utilisateur__email", "adresse_ip", "appareil")
 
 
 @admin.register(ConventionPilote)

@@ -26,9 +26,18 @@
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
   {% for avocat in avocats %}
   <div class="king-card p-5 space-y-2">
-    <div class="text-xs font-bold text-emerald-700 uppercase">Barreau {{ avocat.barreau }}</div>
-    <h2 class="text-lg font-extrabold text-slate-900">{{ avocat.nom_complet }}</h2>
-    <p class="text-xs text-slate-600">{{ avocat.ville }}</p>
+    <div class="flex items-center gap-3">
+      {% if avocat.photo %}
+      <img src="{{ avocat.photo.url }}" alt="Photo de {{ avocat.nom_complet }}" class="w-14 h-14 rounded-full object-cover border border-slate-300 shrink-0">
+      {% else %}
+      <div class="w-14 h-14 rounded-full bg-slate-200 flex items-center justify-center font-extrabold text-xl text-slate-600 shrink-0">{{ avocat.nom_complet|first }}</div>
+      {% endif %}
+      <div>
+        <div class="text-xs font-bold text-emerald-700 uppercase">Barreau {{ avocat.barreau }}</div>
+        <h2 class="text-lg font-extrabold text-slate-900">{{ avocat.nom_complet }}</h2>
+        <p class="text-xs text-slate-600">{{ avocat.ville }}</p>
+      </div>
+    </div>
   </div>
   {% empty %}
   <div class="king-card p-6 col-span-full text-sm text-slate-600">Aucun avocat trouvé pour ces critères. Tu peux consulter l'annuaire officiel du barreau : les avocats qui y figurent ne sont pas partenaires Mizane.</div>

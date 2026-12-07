@@ -1,4 +1,6 @@
 """URLs principales de la plateforme Mizane."""
+from django.conf import settings
+from django.conf.urls.static import static
 from django.contrib import admin
 from django.http import JsonResponse
 from django.urls import include, path
@@ -33,3 +35,11 @@ urlpatterns = [
     path("paiements/", include("paiements.urls")),
     path("corpus/", include("corpus.urls")),
 ]
+
+if settings.DEBUG:
+    # Fichiers televerses servis en developpement seulement
+    # (photos des avocats, pieces). En production, le serveur
+    # web sert MEDIA_ROOT.
+    urlpatterns += static(
+        settings.MEDIA_URL, document_root=settings.MEDIA_ROOT
+    )

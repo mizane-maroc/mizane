@@ -641,10 +641,23 @@ def _indices_coches(request, nom, total):
 
 @require_GET
 def accueil_parcours(request):
-    """GET /parcours/ : situations possibles, soit les domaines du
-    corpus, avec leur nombre de questions."""
+    """GET /parcours/ : connecte, la page Mon espace Mizane avec
+    les premieres etapes guidees selon le role ; sinon l'accueil
+    public, soit les domaines du corpus, avec leur nombre de
+    questions."""
     domaines = Domaine.objects.all().order_by("nom")
     langue = _langue(request)
+    if request.user.is_authenticated:
+        html = render_to_string(
+            "parcours/accueil_connecte.html",
+            {
+                "langue": langue,
+                "textes": TEXTES_ACCUEIL[langue],
+                "role": getattr(request.user, "role", "citoyen"),
+            },
+            request=request,
+        )
+        return HttpResponse(html)
     html = render_to_string(
         "parcours/domaines.html",
         {
@@ -1008,8 +1021,13 @@ def abonnement(request):
                         "l'abonnement s'active après confirmation du paiement."
                     )
     abonnements = []
+    formule_gratuite_active = False
     if request.user.is_authenticated:
         abonnements = list(request.user.abonnements.all()[:5])
+        formule_gratuite_active = bool(
+            getattr(request.user, "formule_gratuite", False)
+            or request.session.get("mizane_formule_gratuite")
+        )
     return render(
         request,
         "parcours/abonnement.html",
@@ -1019,6 +1037,8 @@ def abonnement(request):
             "formules": formules,
             "role_abonnement": role,
             "abonnements": abonnements,
+            "abonnement": abonnements[0] if abonnements else None,
+            "formule_gratuite_active": formule_gratuite_active,
             "message": message,
             "erreur": erreur,
             "langue": _langue(request),

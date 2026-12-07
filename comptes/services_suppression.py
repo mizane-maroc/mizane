@@ -135,7 +135,7 @@ def supprimer_compte(utilisateur, acteur=None):
     # 3. Fichiers a effacer du stockage avant la suppression des
     #    lignes (la suppression en cascade n'efface pas les
     #    fichiers). Pieces du citoyen, notes vocales des idees,
-    #    en-tete de cabinet de l'avocat.
+    #    en-tete de cabinet et photo de profil de l'avocat.
     fichiers_effaces = 0
     if citoyen is not None:
         pieces = Piece.objects.filter(
@@ -151,6 +151,9 @@ def supprimer_compte(utilisateur, acteur=None):
             fichiers_effaces += 1
     if avocat is not None and avocat.en_tete_cabinet:
         _supprimer_fichier(avocat.en_tete_cabinet)
+        fichiers_effaces += 1
+    if avocat is not None and avocat.photo:
+        _supprimer_fichier(avocat.photo)
         fichiers_effaces += 1
     suppressions["fichiers_effaces"] = fichiers_effaces
 

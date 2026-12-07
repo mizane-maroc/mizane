@@ -8,6 +8,7 @@ Regles appliquees (architecture, section 5) :
   (loi 09-08) sur chaque modele.
 """
 from django.contrib.auth.base_user import BaseUserManager
+from django.contrib.auth.hashers import check_password, make_password
 from django.contrib.auth.models import AbstractUser
 from django.db import models
 from django.utils import timezone
@@ -299,6 +300,14 @@ class Avocat(ModeleBase):
         null=True,
         blank=True,
     )
+    photo = models.ImageField(
+        "Photo de profil",
+        upload_to="avocats/photos/",
+        null=True,
+        blank=True,
+        help_text="Photo affichee dans l'annuaire des avocats. "
+        "Avocats seulement : aucun champ photo cote citoyen.",
+    )
     convention_pilote_signee = models.BooleanField(
         "Convention pilote signee",
         default=False,
@@ -325,6 +334,7 @@ class Avocat(ModeleBase):
         "ville",
         "barreau",
         "en_tete_cabinet",
+        "photo",
     ]
 
     class Meta:
@@ -386,6 +396,151 @@ class SessionUtilisateur(ModeleBase):
         """Revoque toutes les sessions actives d'un utilisateur."""
         cls.objects.filter(utilisateur=utilisateur, active=True).update(
             active=False
+        )
+
+
+# Alphabet des codes de recuperation : sans 0, O, 1 et I, pour
+# eviter les confusions a la saisie. Un code a 8 caracteres.
+ALPHABET_CODES_RECUPERATION = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
+NOMBRE_CODES_RECUPERATION = 10
+
+
+class CodeRecuperation(ModeleBase):
+    """Code de recuperation de la double authentification, a usage
+    unique. A utiliser a la connexion quand le code TOTP est perdu
+    (application d'authentification perdue ou telephone change).
+
+    Seule l'empreinte du code est conservee en base (hachage
+    PBKDF2 de Django, comme un mot de passe). Le code en clair
+    n'est affiche qu'une seule fois, au moment de sa generation.
+    Generer de nouveaux codes annule les anciens non utilises.
+    """
+
+    utilisateur = models.ForeignKey(
+        Utilisateur,
+        on_delete=models.CASCADE,
+        related_name="codes_recuperation",
+        verbose_name="Utilisateur",
+    )
+    code_hache = models.CharField(
+        "Code hache",
+        max_length=255,
+    )
+    utilise = models.BooleanField("Utilise", default=False)
+    utilise_le = models.DateTimeField(
+        "Utilise le", null=True, blank=True
+    )
+
+    DONNEES_PERSONNELLES = []
+
+    class Meta:
+        verbose_name = "Code de recuperation"
+        verbose_name_plural = "Codes de recuperation"
+        ordering = ["-cree_le"]
+
+    def __str__(self):
+        return (
+            f"Code de recuperation de {self.utilisateur.email} "
+            f"({'utilise' if self.utilise else 'actif'})"
+        )
+
+    @classmethod
+    def _normaliser(cls, code):
+        """Code saisi : sans tirets ni espaces, en majuscules."""
+        return (
+            str(code or "")
+            .strip()
+            .replace("-", "")
+            .replace(" ", "")
+            .upper()
+        )
+
+    @classmethod
+    def _generer_code_clair(cls):
+        """Un code en clair, affiche sous la forme XXXX-XXXX."""
+        import secrets
+
+        brut = "".join(
+            secrets.choice(ALPHABET_CODES_RECUPERATION)
+            for _ in range(8)
+        )
+        return f"{brut[:4]}-{brut[4:]}"
+
+    @classmethod
+    def generer_pour(cls, utilisateur):
+        """Cree 10 nouveaux codes pour l'utilisateur et annule les
+        anciens non utilises. Renvoie la liste des codes en clair,
+        a afficher une seule fois."""
+        cls.objects.filter(utilisateur=utilisateur, utilise=False).delete()
+        codes_clairs = []
+        for _ in range(NOMBRE_CODES_RECUPERATION):
+            code_clair = cls._generer_code_clair()
+            cls.objects.create(
+                utilisateur=utilisateur,
+                code_hache=make_password(cls._normaliser(code_clair)),
+            )
+            codes_clairs.append(code_clair)
+        return codes_clairs
+
+    @classmethod
+    def verifier(cls, code, utilisateur):
+        """Vrai si le code correspond a un code non utilise de
+        l'utilisateur. Le code est alors marque utilise et ne peut
+        plus servir. Comparaison en temps constant (check_password).
+        """
+        normalise = cls._normaliser(code)
+        if len(normalise) != 8:
+            return False
+        for enregistrement in cls.objects.filter(
+            utilisateur=utilisateur, utilise=False
+        ):
+            if check_password(normalise, enregistrement.code_hache):
+                enregistrement.utilise = True
+                enregistrement.utilise_le = timezone.now()
+                enregistrement.save(
+                    update_fields=["utilise", "utilise_le"]
+                )
+                return True
+        return False
+
+
+class AlerteConnexion(ModeleBase):
+    """Connexion reussie depuis un appareil ou une adresse IP
+    nouvelle pour le compte. Affichee dans la page Securite, et
+    envoyee par courriel quand la configuration SMTP le permet
+    (voir comptes/services_securite.py)."""
+
+    utilisateur = models.ForeignKey(
+        Utilisateur,
+        on_delete=models.CASCADE,
+        related_name="alertes_connexion",
+        verbose_name="Utilisateur",
+    )
+    adresse_ip = models.GenericIPAddressField(
+        "Adresse IP", null=True, blank=True
+    )
+    appareil = models.CharField("Appareil", max_length=200, blank=True)
+    nouvel_appareil = models.BooleanField(
+        "Nouvel appareil", default=False
+    )
+    nouvelle_adresse_ip = models.BooleanField(
+        "Nouvelle adresse IP", default=False
+    )
+    courriel_envoye = models.BooleanField(
+        "Courriel envoye", default=False
+    )
+
+    DONNEES_PERSONNELLES = ["adresse_ip", "appareil"]
+
+    class Meta:
+        verbose_name = "Alerte de connexion"
+        verbose_name_plural = "Alertes de connexion"
+        ordering = ["-cree_le"]
+
+    def __str__(self):
+        return (
+            f"Connexion de {self.utilisateur.email} "
+            f"({self.appareil or 'appareil inconnu'})"
         )
 
 

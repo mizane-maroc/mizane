@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% block titre %}Mon espace Mizane{% endblock %}
+{% block contenu %}
+<section class="king-page-hero rounded-2xl p-6 sm:p-10 my-6 shadow-lg">
+  <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-3">Mon espace Mizane</span>
+  <h1 class="text-2xl sm:text-4xl font-extrabold text-white">Mon espace Mizane</h1>
+  <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl">Mizane, tes options et tes premières étapes, dans l'ordre, jusqu'à ce que ton dossier arrive chez l'avocat.</p>
+  <div class="flex flex-wrap gap-3 mt-5">
+    <a href="{% url 'comptes:page_profil' %}" class="king-btn-primary text-sm">Mon compte</a>
+    <a href="{% url 'recherche:page_recherche' %}" class="king-btn-navy text-sm">Rechercher une réponse</a>
+  </div>
+</section>
+
+<section class="pb-8">
+  <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-5">Premières étapes</h2>
+  {% if role == "avocat" %}
+  <ol class="space-y-4 list-none p-0 m-0">
+    <li class="king-card p-6">
+      <div class="flex items-start gap-4">
+        <span class="w-9 h-9 rounded-full bg-slate-900 text-amber-300 text-sm font-black flex items-center justify-center shrink-0">1</span>
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">Compléter la fiche et le palier</h3>
+          <p class="text-sm text-slate-600 mt-1">Ta fiche vérifiée et ton palier ouvrent tes outils et ta présence dans l'annuaire.</p>
+          <a href="{% url 'comptes:page_profil' %}" class="king-btn-primary text-sm mt-3 inline-block">Compléter ma fiche</a>
+        </div>
+      </div>
+    </li>
+    <li class="king-card p-6">
+      <div class="flex items-start gap-4">
+        <span class="w-9 h-9 rounded-full bg-slate-900 text-amber-300 text-sm font-black flex items-center justify-center shrink-0">2</span>
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">Recevoir les dossiers citoyens</h3>
+          <p class="text-sm text-slate-600 mt-1">Les dossiers prêts arrivent dans ton cockpit, avec le consentement explicite du citoyen.</p>
+          <a href="{% url 'dossiers:page_cockpit_avocat_f3' %}" class="king-btn-primary text-sm mt-3 inline-block">Ouvrir le cockpit</a>
+        </div>
+      </div>
+    </li>
+    <li class="king-card p-6">
+      <div class="flex items-start gap-4">
+        <span class="w-9 h-9 rounded-full bg-slate-900 text-amber-300 text-sm font-black flex items-center justify-center shrink-0">3</span>
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">Accepter et répondre dans le cockpit</h3>
+          <p class="text-sm text-slate-600 mt-1">Accepte le dossier et réponds au citoyen depuis le cockpit, avec les délais et les pièces sous les yeux.</p>
+          <a href="{% url 'dossiers:page_cockpit_avocat_f3' %}" class="king-btn-primary text-sm mt-3 inline-block">Répondre dans le cockpit</a>
+        </div>
+      </div>
+    </li>
+  </ol>
+  {% else %}
+  <ol class="space-y-4 list-none p-0 m-0">
+    <li class="king-card p-6">
+      <div class="flex items-start gap-4">
+        <span class="w-9 h-9 rounded-full bg-slate-900 text-amber-300 text-sm font-black flex items-center justify-center shrink-0">1</span>
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">Décrire le problème</h3>
+          <p class="text-sm text-slate-600 mt-1">Écris ton problème comme tu le raconterais, en darija, en arabe ou en français.</p>
+          <a href="{% url 'recherche:page_recherche' %}" class="king-btn-primary text-sm mt-3 inline-block">Décrire mon problème</a>
+        </div>
+      </div>
+    </li>
+    <li class="king-card p-6">
+      <div class="flex items-start gap-4">
+        <span class="w-9 h-9 rounded-full bg-slate-900 text-amber-300 text-sm font-black flex items-center justify-center shrink-0">2</span>
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">Lire la réponse en 8 points</h3>
+          <p class="text-sm text-slate-600 mt-1">La réponse cite les textes du Bulletin officiel, article par article, avec les délais et les pièces à préparer.</p>
+          <a href="{% url 'recherche:page_recherche' %}" class="king-btn-primary text-sm mt-3 inline-block">Lire une réponse</a>
+        </div>
+      </div>
+    </li>
+    <li class="king-card p-6">
+      <div class="flex items-start gap-4">
+        <span class="w-9 h-9 rounded-full bg-slate-900 text-amber-300 text-sm font-black flex items-center justify-center shrink-0">3</span>
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">Constituer le dossier, passeport de preuves (F8)</h3>
+          <p class="text-sm text-slate-600 mt-1">Classe tes preuves et prépare ton dossier, prêt à transmettre à un avocat.</p>
+          <a href="{% url 'dossiers:page_passeport_preuves' %}" class="king-btn-primary text-sm mt-3 inline-block">Constituer mon dossier</a>
+        </div>
+      </div>
+    </li>
+    <li class="king-card p-6">
+      <div class="flex items-start gap-4">
+        <span class="w-9 h-9 rounded-full bg-slate-900 text-amber-300 text-sm font-black flex items-center justify-center shrink-0">4</span>
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">Envoyer le dossier à un avocat</h3>
+          <p class="text-sm text-slate-600 mt-1">Choisis un avocat vérifié, sans classement payant, et transmets-lui ton dossier.</p>
+          <a href="{% url 'avocats:page_avocats' %}" class="king-btn-primary text-sm mt-3 inline-block">Trouver un avocat</a>
+        </div>
+      </div>
+    </li>
+  </ol>
+  {% endif %}
+</section>
+
+<section class="pb-8">
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+    <a href="{% url 'parcours:mon_historique' %}" class="king-card p-5 no-underline block">
+      <h3 class="text-base font-extrabold text-slate-900">Mon historique</h3>
+      <p class="text-xs text-slate-600 mt-1">Tes parcours et réponses déjà consultés.</p>
+    </a>
+    <a href="{% url 'parcours:mes_favoris' %}" class="king-card p-5 no-underline block">
+      <h3 class="text-base font-extrabold text-slate-900">Mes favoris</h3>
+      <p class="text-xs text-slate-600 mt-1">Tes questions gardées à portée de main.</p>
+    </a>
+    <a href="{% url 'parcours:abonnement' %}" class="king-card p-5 no-underline block">
+      <h3 class="text-base font-extrabold text-slate-900">Mon abonnement</h3>
+      <p class="text-xs text-slate-600 mt-1">Ta formule active et les offres Mizane.</p>
+    </a>
+  </div>
+</section>
+{% endblock %}

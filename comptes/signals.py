@@ -23,3 +23,16 @@ def enregistrer_session(sender, request, user, **kwargs):
             "active": True,
         },
     )
+
+
+@receiver(user_logged_in)
+def enregistrer_alerte_connexion(sender, request, user, **kwargs):
+    """Enregistre une alerte quand la connexion vient d'un appareil
+    ou d'une adresse IP nouvelle pour le compte (page Securite,
+    lots 5 et 6). Sans nouvel appareil ni nouvelle adresse, rien
+    n'est enregistre."""
+    if request is None:
+        return
+    from .services_securite import enregistrer_alerte_connexion
+
+    enregistrer_alerte_connexion(user, request)
