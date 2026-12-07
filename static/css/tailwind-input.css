@@ -1,3 +1,4 @@
+@tailwind base;
 @tailwind components;
 @tailwind utilities;
 
@@ -28,6 +29,18 @@
   background: radial-gradient(circle at 15% 15%, rgba(245, 158, 11, 0.16), transparent 28rem),
               linear-gradient(135deg, #061326 0%, #0b2242 55%, #11305c 100%);
   color: #fff;
+}
+
+#apercu-carte { transition: opacity .45s ease; }
+#apercu-carte.apercu-masque { opacity: 0; }
+.apercu-pill-actif { background: rgba(245, 158, 11, 0.25); border-color: rgba(251, 191, 36, 0.6); color: #ffffff; }
+
+.carte-avocat {
+  background: linear-gradient(135deg, #07182b 0%, #0e2d52 100%);
+  color: #ffffff;
+}
+.carte-avocat h3 {
+  color: #ffffff;
 }
 
 .king-card {
