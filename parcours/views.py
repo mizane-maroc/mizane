@@ -559,11 +559,6 @@ def accueil_parcours(request):
         },
         request=request,
     )
-    if langue != "fr":
-        for francais, traductions in sorted(
-            {**TRADUCTIONS_ACCUEIL, **TRADUCTIONS_DOMAINES}.items(), key=lambda item: len(item[0]), reverse=True
-        ):
-            html = html.replace(francais, traductions[langue])
     return HttpResponse(html)
 
 
@@ -581,11 +576,6 @@ def page_domaines(request):
         },
         request=request,
     )
-    if langue != "fr":
-        for francais, traductions in sorted(
-            {**TRADUCTIONS_ACCUEIL, **TRADUCTIONS_DOMAINES}.items(), key=lambda item: len(item[0]), reverse=True
-        ):
-            html = html.replace(francais, traductions[langue])
     return HttpResponse(html)
 
 
