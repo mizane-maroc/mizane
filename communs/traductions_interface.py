@@ -21665,5 +21665,8 @@ TRADUCTIONS_INTERFACE.update({
  'Calculateur licenciement & délais': {'ar': 'حاسبة الطرد والآجال', 'dar': 'حاسبة الطرد والآجال', 'en': 'Dismissal calculator & deadlines'},
  'Avocat & Cabinet': {'ar': 'محامٍ ومكتب', 'dar': 'محامي ومكتب', 'en': 'Lawyer & Firm'},
  'BO n° 6208 | Art. 14': {'ar': 'الجريدة الرسمية رقم 6208 | المادة 14', 'dar': 'الجريدة الرسمية رقم 6208 | المادة 14', 'en': 'Official Bulletin no. 6208 | Art. 14'},
+ 'Utiliser ce modèle': {'ar': 'استعمل هذا النموذج', 'dar': 'استعمل هاد النموذج', 'en': 'Use this template'},
+ 'Choisir un type d\'acte': {'ar': 'اختر نوع المحرر', 'dar': 'ختار نوع المحرر', 'en': 'Choose a deed type'},
+ 'Ouvrir le rédacteur': {'ar': 'افتح المحرر', 'dar': 'حل المحرر', 'en': 'Open the drafter'},
  'DH': {'ar': 'درهم', 'dar': 'درهم', 'en': 'DH'},
 })
