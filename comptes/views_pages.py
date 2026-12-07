@@ -153,13 +153,45 @@ def page_connexion(request):
         if reponse.status_code == 202:
             if contenu.get("configuration_requise"):
                 return redirect("comptes:double_authentification_configurer")
-            erreurs = ["Code de double authentification requis. Configure ou vérifie ton code pour terminer."]
+            suivant = request.POST.get("next") or request.GET.get("next") or ""
+            url = reverse("comptes:double_authentification_code")
+            if suivant.startswith("/"):
+                url = f"{url}?next={suivant}"
+            return redirect(url)
         else:
             erreurs = _erreurs_texte(contenu)
     return render(
         request,
         "comptes/connexion.html",
         {"erreurs": erreurs, "next": request.GET.get("next") or ""},
+    )
+
+
+def page_verifier_double_auth(request):
+    """Page HTML de saisie du code de double authentification.
+
+    Apres le mot de passe, la connexion s'arrete en 202 en attendant
+    le code TOTP ou un code de recuperation. Cette page donne le
+    champ qui manquait : sans elle, un compte avec 2FA ne pouvait
+    pas se connecter depuis le navigateur.
+    """
+    erreur = ""
+    if request.method == "POST":
+        reponse, _contenu = _appeler_api(
+            request,
+            vues_api.verifier_double_auth,
+            {"code": request.POST.get("code") or ""},
+        )
+        if reponse.status_code == 200:
+            suivant = request.POST.get("next") or request.GET.get("next") or ""
+            if suivant.startswith("/"):
+                return redirect(suivant)
+            return redirect("comptes:page_profil")
+        erreur = "Code incorrect. Essaie ton code de l'application ou un code de récupération."
+    return render(
+        request,
+        "comptes/double_authentification_code.html",
+        {"erreur": erreur, "next": request.GET.get("next") or ""},
     )
 
 
@@ -418,6 +450,13 @@ def page_profil(request):
             "profil": profil,
             "espace_avocat": espace_avocat,
             "espace_citoyen": espace_citoyen,
+            "categories_fonctionnalites": (
+                espace_citoyen["categories"] if espace_citoyen else None
+            ),
+            "formule_gratuite": bool(
+                getattr(request.user, "formule_gratuite", False)
+                or request.session.get("mizane_formule_gratuite")
+            ),
         },
     )
 

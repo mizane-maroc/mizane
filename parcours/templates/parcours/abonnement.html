@@ -4,7 +4,7 @@
 <section class="king-page-hero rounded-2xl p-6 sm:p-10 my-6 shadow-lg text-center">
   <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-3">Tarifs transparents TTC</span>
   <h1 class="text-2xl sm:text-4xl font-extrabold text-white">Un prix clair, avant l'avocat</h1>
-  <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl mx-auto">Citoyens et MRE : 149 DH par mois ou 1 499 DH par an. Tout le monde paie : pas d'accès gratuit, pas d'essai, pas d'exception.</p>
+  <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl mx-auto">Citoyens et MRE : 149 DH par mois ou 1 499 DH par an. La formule Gratuite temporaire est disponible, sans paiement, le temps des tests.</p>
 </section>
 
 {% if erreur %}
@@ -14,7 +14,13 @@
 <div class="mb-6 rounded-xl p-4 bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-semibold">{{ message }}</div>
 {% endif %}
 
-{% if abonnement %}
+{% if formule_gratuite_active %}
+<div class="king-card p-6 mb-8 border-l-4 border-l-emerald-500">
+  <div class="text-xs font-extrabold uppercase text-emerald-700">Abonnement actif</div>
+  <div class="text-lg font-extrabold text-slate-900 mt-1">Formule Gratuite</div>
+  <p class="text-sm text-slate-600 mt-1">Montant : 0 DH | Formule temporaire, sans paiement, le temps des tests.</p>
+</div>
+{% elif abonnement %}
 <div class="king-card p-6 mb-8 border-l-4 border-l-emerald-500">
   <div class="text-xs font-extrabold uppercase text-emerald-700">Abonnement actif</div>
   <div class="text-lg font-extrabold text-slate-900 mt-1">{{ abonnement.get_type_abonnement_display }} · {{ abonnement.statut }}</div>

@@ -21,7 +21,11 @@
 {% include "partials/_modal_disclaimer.html" %}
 <nav class="mobile-action-bar" aria-label="Actions rapides">
   <a href="{% url 'recherche:page_recherche' %}">Rechercher</a>
+  {% if user.is_authenticated %}
+  <a href="{% url 'comptes:page_profil' %}">Mon compte</a>
+  {% else %}
   <a href="{% url 'comptes:page_inscription' %}">Créer un compte</a>
+  {% endif %}
 </nav>
 <script>
 if ("serviceWorker" in navigator) {

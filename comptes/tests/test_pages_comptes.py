@@ -144,6 +144,19 @@ class PagesComptesTests(TestCase):
         self.assertContains(profil, "Citoyen Login")
         self.assertContains(profil, "Mon compte")
 
+    def test_profil_citoyen_affiche_categories_espace_citoyen(self):
+        utilisateur = Utilisateur(email="citoyen.profil@example.ma", role="citoyen")
+        utilisateur.set_password(MOT_DE_PASSE)
+        utilisateur.save()
+        Citoyen.objects.create(utilisateur=utilisateur, nom_complet="Citoyen Profil")
+        self.client.force_login(utilisateur)
+        reponse = self.client.get(reverse("comptes:page_profil"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Comprendre")
+        self.assertContains(reponse, "Rechercher une réponse")
+        self.assertContains(reponse, "Préparer")
+        self.assertContains(reponse, "Passeport de preuves")
+
 
 class AbonnementPageTests(TestCase):
     def test_abonnement_role_citoyen_sans_paliers_avocat(self):

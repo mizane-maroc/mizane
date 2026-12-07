@@ -43,6 +43,44 @@ class ParcoursVuesTestCase(TestCase):
         self.assertEqual(reponse_domaines.status_code, 200)
         self.assertContains(reponse_domaines, "Domaine de test")
 
+    def test_accueil_connecte_citoyen_montre_premieres_etapes(self):
+        self.client.force_login(self.utilisateur)
+        reponse = self.client.get(reverse("parcours:accueil"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Mon espace Mizane")
+        self.assertContains(reponse, "Décrire le problème")
+        self.assertContains(reponse, "Lire la réponse en 8 points")
+        self.assertContains(reponse, "Constituer le dossier")
+        self.assertContains(reponse, "Envoyer le dossier à un avocat")
+        self.assertNotContains(reponse, "Connais ton droit avant")
+
+    def test_accueil_connecte_avocat_montre_etapes_avocat(self):
+        avocat = _creer_utilisateur("avocat@test.ma")
+        avocat.role = "avocat"
+        avocat.save()
+        self.client.force_login(avocat)
+        reponse = self.client.get(reverse("parcours:accueil"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Mon espace Mizane")
+        self.assertContains(reponse, "Compléter la fiche et le palier")
+        self.assertContains(reponse, "Recevoir les dossiers citoyens")
+        self.assertContains(reponse, "Accepter et répondre dans le cockpit")
+        self.assertNotContains(reponse, "Décrire le problème")
+
+    def test_accueil_anonyme_montre_accueil_public(self):
+        reponse = self.client.get(reverse("parcours:accueil"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Connais ton droit avant")
+        self.assertNotContains(reponse, "Mon espace Mizane")
+        self.assertContains(reponse, "Créer un compte")
+
+    def test_barre_mobile_connecte_montre_mon_compte(self):
+        self.client.force_login(self.utilisateur)
+        reponse = self.client.get(reverse("parcours:accueil"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Mon compte")
+        self.assertNotContains(reponse, "Créer un compte")
+
     def test_questions_domaine(self):
         reponse = self.client.get(
             reverse("parcours:questions_domaine", args=["test"])

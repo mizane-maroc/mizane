@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+{% block titre %}Sécurité | Mizane{% endblock %}
+{% block contenu %}
+<section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
+  <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-2">Mon compte</span>
+  <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Sécurité de mon compte</h1>
+  <p class="text-xs sm:text-sm text-slate-300 mt-1">{{ user.email }}</p>
+  <p class="text-xs sm:text-sm text-slate-300 mt-2"><a href="{% url 'comptes:page_profil' %}" class="text-amber-300 underline">Retour à mon compte</a></p>
+</section>
+
+<div class="space-y-6 mb-8">
+
+  <section class="king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-2">Double authentification</h2>
+    {% if double_auth_activee %}
+      <p class="text-sm text-slate-600">Activée. Un code de votre application d'authentification est demandé à chaque connexion.</p>
+    {% elif double_auth_obligatoire %}
+      <p class="text-sm text-slate-600">Obligatoire pour votre compte, mais pas encore configurée. Configurez-la pour pouvoir vous connecter.</p>
+    {% else %}
+      <p class="text-sm text-slate-600">Non activée. La double authentification protège votre compte même si votre mot de passe est volé.</p>
+    {% endif %}
+    <a href="{% url 'comptes:double_authentification_configurer' %}" class="king-btn-primary text-sm inline-block mt-4">{% if double_auth_activee %}Reconfigurer{% else %}Configurer{% endif %} la double authentification</a>
+  </section>
+
+  <section class="king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-2">Codes de récupération</h2>
+    <p class="text-sm text-slate-600">Si vous perdez votre application d'authentification, un code de récupération permet de vous connecter une fois. Chaque code ne sert qu'une fois. Vous avez {{ codes_restants }} code{{ codes_restants|pluralize }} actif{{ codes_restants|pluralize }}.</p>
+    {% if codes_nouveaux %}
+    <div class="mt-4 p-4 rounded-xl bg-amber-50 border border-amber-300">
+      <p class="text-sm font-bold text-amber-900">Notez ces codes maintenant. Ils ne seront plus affichés.</p>
+      <ul class="mt-2 space-y-1">
+        {% for code in codes_nouveaux %}
+        <li><code class="text-sm font-bold text-slate-900">{{ code }}</code></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+    <form method="post" action="{% url 'comptes:generer_codes_recuperation' %}" class="mt-4">
+      {% csrf_token %}
+      <button type="submit" class="king-btn-navy text-sm">Générer 10 nouveaux codes</button>
+      <span class="text-xs text-slate-500 ml-2">Les anciens codes non utilisés sont annulés.</span>
+    </form>
+  </section>
+
+  <section class="king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-2">Sessions actives</h2>
+    <p class="text-sm text-slate-600">Appareils connectés à votre compte. Révoquez une session pour déconnecter cet appareil.</p>
+    <ul class="mt-4 space-y-3">
+      {% for session in sessions %}
+      <li class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200">
+        <div class="text-sm">
+          <div class="font-bold text-slate-900">{{ session.appareil|default:"Appareil inconnu" }}</div>
+          <div class="text-xs text-slate-600">Expire le {{ session.date_expiration|date:"d/m/Y à H:i" }}{% if session.est_courante %} · Session en cours{% endif %}</div>
+        </div>
+        {% if not session.est_courante %}
+        <form method="post" action="{% url 'comptes:revoquer_session' %}" class="m-0">
+          {% csrf_token %}
+          <input type="hidden" name="session_id" value="{{ session.id }}">
+          <button type="submit" class="px-3 py-1.5 rounded-lg bg-red-50 text-red-700 border border-red-200 text-xs font-bold cursor-pointer">Révoquer</button>
+        </form>
+        {% endif %}
+      </li>
+      {% empty %}
+      <li class="text-sm text-slate-600">Aucune session active suivie.</li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-2">Alertes de connexion</h2>
+    <p class="text-sm text-slate-600">Connexions depuis un appareil ou une adresse IP nouvelle. Un courriel d'alerte est envoyé quand la configuration le permet.</p>
+    <ul class="mt-4 space-y-3">
+      {% for alerte in alertes %}
+      <li class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-sm">
+        <div class="font-bold text-slate-900">{{ alerte.appareil|default:"Appareil inconnu" }}</div>
+        <div class="text-xs text-slate-600">{{ alerte.cree_le|date:"d/m/Y à H:i" }} · IP {{ alerte.adresse_ip|default:"inconnue" }}{% if alerte.nouvel_appareil %} · Nouvel appareil{% endif %}{% if alerte.nouvelle_adresse_ip %} · Nouvelle adresse IP{% endif %} · Courriel {% if alerte.courriel_envoye %}envoyé{% else %}non envoyé{% endif %}</div>
+      </li>
+      {% empty %}
+      <li class="text-sm text-slate-600">Aucune alerte de connexion.</li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-2">Mot de passe</h2>
+    <p class="text-sm text-slate-600">Changez votre mot de passe quand vous le souhaitez.</p>
+    <div class="flex flex-wrap gap-2 mt-4">
+      <a href="{% url 'comptes:mot_de_passe_changer' %}" class="king-btn-primary text-sm">Changer mon mot de passe</a>
+      <a href="{% url 'comptes:mot_de_passe_oublie' %}" class="px-4 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm font-bold">Mot de passe oublié</a>
+    </div>
+  </section>
+
+  <section class="king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-2">Mes données</h2>
+    <p class="text-sm text-slate-600">Téléchargez une copie de vos données : identité, rôle, formule et dossiers (loi 09-08, droit d'accès).</p>
+    <a href="{% url 'comptes:telecharger_donnees' %}" class="king-btn-primary text-sm inline-block mt-4">Télécharger mes données (JSON)</a>
+  </section>
+
+  {% if est_avocat %}
+  <section class="king-card p-6">
+    <h2 class="text-lg font-extrabold text-slate-900 mb-2">Photo de profil</h2>
+    <p class="text-sm text-slate-600">Votre photo est affichée dans l'annuaire des avocats. Image de 2 Mo maximum.</p>
+    <div class="mt-4 flex items-center gap-4">
+      {% if avocat.photo %}
+      <img src="{{ avocat.photo.url }}" alt="Photo de {{ avocat.nom_complet }}" class="w-20 h-20 rounded-full object-cover border border-slate-300">
+      {% else %}
+      <div class="w-20 h-20 rounded-full bg-slate-200 flex items-center justify-center font-extrabold text-2xl text-slate-600">{{ avocat.nom_complet|first }}</div>
+      {% endif %}
+      <form method="post" action="{% url 'comptes:televerser_photo' %}" enctype="multipart/form-data" class="space-y-2">
+        {% csrf_token %}
+        <input type="file" name="photo" accept="image/jpeg,image/png,image/webp" class="block text-sm text-slate-700">
+        <div class="flex flex-wrap gap-2">
+          <button type="submit" class="king-btn-primary text-sm">Mettre à jour la photo</button>
+          {% if avocat.photo %}
+          <button type="submit" name="retirer_photo" value="oui" class="px-4 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm font-bold">Retirer la photo</button>
+          {% endif %}
+        </div>
+      </form>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="king-card p-6 border-red-200">
+    <h2 class="text-lg font-extrabold text-red-700 mb-2">Supprimer mon compte</h2>
+    <p class="text-sm text-slate-600">La suppression est définitive : vos données personnelles sont supprimées ou anonymisées, conformément à la loi 09-08. Les journaux légaux obligatoires sont conservés.</p>
+    <form method="post" action="{% url 'comptes:supprimer_mon_compte' %}" class="mt-4 space-y-3">
+      {% csrf_token %}
+      <label class="flex items-start gap-2 text-sm font-semibold text-slate-700">
+        <input type="checkbox" name="confirmation" value="oui" required class="mt-0.5 w-4 h-4 accent-red-700">
+        <span>Je confirme la suppression définitive de mon compte.</span>
+      </label>
+      <button type="submit" class="px-4 py-2 rounded-xl bg-red-700 hover:bg-red-800 text-white text-sm font-bold cursor-pointer">Supprimer définitivement mon compte</button>
+    </form>
+  </section>
+
+</div>
+{% endblock %}

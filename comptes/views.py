@@ -543,6 +543,14 @@ def verifier_double_auth(request):
     code = _lire_code(request, donnees)
     secret = utilisateur.secret_totp()
     if not verifier_code(secret, code):
+        # Code de recuperation a usage unique, quand le code TOTP
+        # est perdu (application perdue, telephone change). Le code
+        # est consomme : il ne peut servir qu'une seule fois.
+        from .models import CodeRecuperation
+
+        if CodeRecuperation.verifier(code, utilisateur):
+            _nettoyer_attente_2fa(request)
+            return _terminer_connexion(request, utilisateur)
         return JsonResponse(
             {"detail": "Code incorrect."}, status=400
         )
