@@ -9,10 +9,10 @@
 
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-8">
   {% for type in types %}
-  <div class="king-card p-4">
+  <a href="{% url 'corpus:page_redacteur' %}?type={{ type.code }}" class="king-card p-4 no-underline block">
     <strong class="text-sm font-extrabold text-slate-900 block">{{ type.libelle }}</strong>
     <span class="text-xs text-slate-500">Pris en charge par le rédacteur Mizane</span>
-  </div>
+  </a>
   {% endfor %}
 </div>
 
@@ -21,7 +21,7 @@
   {% if modeles %}
   <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
     {% for modele in modeles %}
-    <article class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+    <a href="{% url 'corpus:page_redacteur' %}?modele={{ modele.id }}" class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2 no-underline block">
       <div class="flex items-center justify-between gap-2">
         <strong class="text-sm font-extrabold text-slate-900">{{ modele.get_type_acte_display }}</strong>
         {% if modele.date_verification %}<span class="text-[11px] font-semibold text-emerald-700">Vérifié le {{ modele.date_verification|date:"d/m/Y" }}</span>{% endif %}
@@ -31,7 +31,7 @@
       {% else %}
         <p class="text-xs text-slate-700" data-sans-traduction dir="ltr" lang="fr">{{ modele.texte_modele|truncatechars:220 }}</p>
       {% endif %}
-    </article>
+    </a>
     {% endfor %}
   </div>
   {% else %}
