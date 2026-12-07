@@ -44,6 +44,16 @@ def page_redacteur(request):
     apercu = ""
     message = ""
     valeurs = {cle: request.POST.get(cle, "") for cle in ("modele", "langue_modele", "nom", "ville", "date", "objet", "faits", "pieces")}
+    if request.method == "GET":
+        choix_get = request.GET.get("modele", "")
+        if choix_get.isdigit() and modeles.filter(id=choix_get).exists():
+            valeurs["modele"] = choix_get
+        else:
+            type_get = request.GET.get("type", "")
+            if type_get:
+                premier = modeles.filter(type_acte=type_get).order_by("id").first()
+                if premier is not None:
+                    valeurs["modele"] = str(premier.id)
     confirmation_requise = False
     if request.method == "POST" and request.POST.get("action") == "extraire":
         fichier = request.FILES.get("fichier_pieces")
