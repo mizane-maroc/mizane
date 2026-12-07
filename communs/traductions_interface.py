@@ -13294,6 +13294,9 @@ TRADUCTIONS_INTERFACE = {
  'Palier 3': {'ar': 'المستوى 3', 'dar': 'المستوى 3', 'en': 'Tier 3'},
  'Formule réservée aux citoyens.': {'ar': 'صيغة خاصة بالمواطنين.', 'dar': 'صيغة خاصة بالمواطنين.', 'en': 'Plan reserved for citizens.'},
  'Formule réservée aux avocats.': {'ar': 'صيغة خاصة بالمحامين.', 'dar': 'صيغة خاصة بالمحامين.', 'en': 'Plan reserved for lawyers.'},
+ 'Formule gratuite avocat': {'ar': 'الصيغة المجانية للمحامي', 'dar': 'الصيغة المجانية ديال المحامي', 'en': 'Free lawyer plan'},
+ 'Formule gratuite citoyen': {'ar': 'الصيغة المجانية للمواطن', 'dar': 'الصيغة المجانية ديال المواطن', 'en': 'Free citizen plan'},
+ 'Formule gratuite choisie. Ton compte est actif, bonne navigation sur Mizane.': {'ar': 'تم اختيار الصيغة المجانية. حسابك نشط، تصفح موفق على ميزان.', 'dar': 'ختاريتي الصيغة المجانية. الحساب ديالك خدام، تصفح مزيان ف ميزان.', 'en': 'Free plan chosen. Your account is active, enjoy browsing Mizane.'},
  "Avocats : 499, 999 ou 1 999 DH par mois selon le palier. Les frais d'entrée de 999 DH sont convertis en crédit sur le premier trimestre, avec 0 DH pendant le pilote et 0 DH avec l'annuel.": {'ar': 'المحامون: 499 أو 999 أو 1 999 درهماً في الشهر حسب المستوى. تحول رسوم الدخول 999 درهماً إلى رصيد في الثلاثة أشهر الأولى، مع 0 درهم خلال التجربة و0 درهم مع السنوي.', 'dar': 'المحامون: 499 ولا 999 ولا 1 999 درهم في الشهر حسب المستوى. رسوم الدخول 999 درهم كتولي رصيد في الثلاثة أشهر الأولى، مع 0 درهم خلال التجربة و0 درهم مع السنوي.', 'en': 'Lawyers: 499, 999 or 1 999 DH per month by tier. The 999 DH entry fee is converted into credit on the first quarter, with 0 DH during the pilot and 0 DH with annual.'},
  "Mode MRE : Marocains résidant à l'étranger": {'ar': 'وضع مغاربة العالم: المغاربة المقيمون بالخارج', 'dar': 'وضع مغاربة العالم: المغاربة اللي ساكنين برا', 'en': 'MRE mode: Moroccans residing abroad'},
  "Parcours adapté aux Marocains résidant à l'étranger : consulat, procuration, immobilier à distance, divorce à l'étranger, succession.": {'ar': 'مسار ملائم للمغاربة المقيمين بالخارج: القنصلية، الوكالة، العقار عن بعد، الطلاق بالخارج، الإرث.', 'dar': 'مسار ملائم للمغاربة اللي ساكنين برا: القنصلية، الوكالة، العقار عن بعد، الطلاق برا، الإرث.', 'en': 'Path adapted to Moroccans residing abroad: consulate, power of attorney, real estate from a distance, divorce abroad, inheritance.'},
@@ -16391,6 +16394,7 @@ TRADUCTIONS_INTERFACE = {
                                                                              'the list is kept '
                                                                              'only in this '
                                                                              'browser.'},
+ 'Sans paiement · Accès immédiat': {'ar': 'بدون دفع · وصول فوري', 'dar': 'بلا خلاص · دخول فوري', 'en': 'No payment · Immediate access'},
  'Sans domaine': {'ar': 'دون مجال', 'dar': 'بلا مجال', 'en': 'No domain'},
  'Sans objet': {'ar': 'دون موضوع', 'dar': 'بلا موضوع', 'en': 'Not applicable'},
  'Sans ville': {'ar': 'بدون مدينة', 'dar': 'بلا مدينة', 'en': 'No city'},

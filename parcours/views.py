@@ -9,10 +9,12 @@ a un autre utilisateur. L'avertissement permanent est affiche sur
 chaque ecran par le gabarit de base (parcours/base.html).
 """
 from django.conf import settings
+from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.core.paginator import Paginator
 from django.http import HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.urls import reverse
 from django.template.loader import render_to_string
 from django.views.decorators.http import require_GET, require_POST
 
@@ -810,7 +812,10 @@ def basculer_favori(request, question_id):
 def abonnement(request):
     """Page abonnements : prix citoyens et pros, compte requis pour
     initier un paiement en attente. Le paiement reel CMI arrive
-    apres la societe ; aucun acces gratuit n'est simule."""
+    apres la societe. La carte Gratuite (0 DH) est une option
+    temporaire pour les tests, avant la societe : un compte
+    existant peut la choisir ici, sans paiement et sans
+    abonnement payant."""
     from paiements.models import Abonnement as AbonnementPaiement
     from paiements.services import initier_paiement
 
@@ -838,39 +843,77 @@ def abonnement(request):
             "montant_formate": f"{montant:,}".replace(",", " ") if montant is not None else "",
             "pro": pro,
         })
+    if role != "avocat":
+        formules.append({
+            "type": "gratuit_citoyen",
+            "palier": "",
+            "periode": "",
+            "libelle": "Formule gratuite citoyen",
+            "montant_formate": "0 DH",
+            "pro": False,
+            "gratuit": True,
+        })
+    if role != "citoyen":
+        formules.append({
+            "type": "gratuit_avocat",
+            "palier": "",
+            "periode": "",
+            "libelle": "Formule gratuite avocat",
+            "montant_formate": "0 DH",
+            "pro": True,
+            "gratuit": True,
+        })
     message = ""
     erreur = ""
     if request.method == "POST":
         if not request.user.is_authenticated:
             return redirect(f"{reverse('comptes:page_connexion')}?next={reverse('parcours:abonnement')}")
         type_demande = request.POST.get("type_abonnement") or ""
-        if role == "avocat" and not type_demande.startswith("pro_"):
-            resultat = {"statut": "ERREUR", "message": "Formule réservée aux citoyens."}
-        elif role == "citoyen" and type_demande.startswith("pro_"):
-            resultat = {"statut": "ERREUR", "message": "Formule réservée aux avocats."}
-        else:
-            resultat = initier_paiement(
-                request.user,
-                type_demande,
-                request.POST.get("moyen") or "especes",
-            )
-        if resultat.get("statut") == "ERREUR":
-            erreur = resultat.get("message") or "Paiement refusé."
-        else:
-            code = resultat.get("code_reference_agent") or ""
-            message = f"Paiement créé en attente : {resultat.get('montant_total_dh')} DH."
-            if code:
-                from datetime import timedelta
-
-                from django.utils import timezone
-
-                expiration = (timezone.localdate() + timedelta(days=7)).strftime("%d/%m/%Y")
-                message += (
-                    f" Code espèces : {code}. Présente ce code chez un agent "
-                    f"(Cash Plus, Wafacash ou Barid Cash) et paie le montant indiqué. "
-                    f"Code valable jusqu'au {expiration}. Garde ton reçu : "
-                    "l'abonnement s'active après confirmation du paiement."
+        if type_demande in ("gratuit_citoyen", "gratuit_avocat"):
+            attendu = "citoyen" if type_demande == "gratuit_citoyen" else "avocat"
+            if role != attendu:
+                erreur = (
+                    "Formule réservée aux citoyens."
+                    if attendu == "citoyen"
+                    else "Formule réservée aux avocats."
                 )
+            else:
+                request.user.formule_gratuite = True
+                request.user.save(update_fields=["formule_gratuite"])
+                request.session["mizane_formule_gratuite"] = attendu
+                messages.success(
+                    request,
+                    "Formule gratuite choisie. Ton compte est actif, bonne navigation sur Mizane.",
+                )
+                return redirect("comptes:page_profil")
+        else:
+            if role == "avocat" and not type_demande.startswith("pro_"):
+                resultat = {"statut": "ERREUR", "message": "Formule réservée aux citoyens."}
+            elif role == "citoyen" and type_demande.startswith("pro_"):
+                resultat = {"statut": "ERREUR", "message": "Formule réservée aux avocats."}
+            else:
+                resultat = initier_paiement(
+                    request.user,
+                    type_demande,
+                    request.POST.get("moyen") or "especes",
+                )
+            if resultat.get("statut") == "ERREUR":
+                erreur = resultat.get("message") or "Paiement refusé."
+            else:
+                code = resultat.get("code_reference_agent") or ""
+                message = f"Paiement créé en attente : {resultat.get('montant_total_dh')} DH."
+                if code:
+                    from datetime import timedelta
+
+                    from django.utils import timezone
+
+                    expiration = (timezone.localdate() + timedelta(days=7)).strftime("%d/%m/%Y")
+                    message += (
+                        f" Code espèces : {code}. Présente ce code chez un agent "
+                        f"(Cash Plus, Wafacash ou Barid Cash) et paie le montant indiqué. "
+                        f"Code valable jusqu'au {expiration}. Garde ton reçu : "
+                        "l'abonnement s'active après confirmation du paiement."
+                    )
     abonnements = []
     if request.user.is_authenticated:
         abonnements = list(request.user.abonnements.all()[:5])
