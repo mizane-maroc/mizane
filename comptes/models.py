@@ -76,6 +76,13 @@ class Utilisateur(AbstractUser):
         choices=LANGUES,
         default=LANGUE_FR,
     )
+    formule_gratuite = models.BooleanField(
+        "Formule gratuite",
+        default=False,
+        help_text="Vrai quand le compte a choisi la formule gratuite "
+        "temporaire (tests, avant la societe). Aucun paiement, "
+        "aucun abonnement payant.",
+    )
     secret_totp_chiffre = models.CharField(
         "Secret TOTP chiffre",
         max_length=255,

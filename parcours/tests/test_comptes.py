@@ -167,3 +167,106 @@ class AbonnementTestCase(TestCase):
         reponse = self.client.get(reverse("parcours:abonnement"))
         self.assertNotContains(reponse, "<form")
         self.assertNotContains(reponse, "carte bancaire")
+
+
+class FormuleGratuiteTestCase(TestCase):
+    """Carte Gratuite : un compte existant peut la choisir sur la
+    page abonnements, sans paiement et sans abonnement payant."""
+
+    def _creer_avocat(self, email):
+        from comptes.models import Avocat
+
+        utilisateur = _creer_utilisateur(email)
+        utilisateur.role = "avocat"
+        utilisateur.save()
+        Avocat.objects.create(
+            utilisateur=utilisateur,
+            nom_complet="Avocat Gratuit",
+            ville="Casablanca",
+            barreau="Casablanca",
+        )
+        return utilisateur
+
+    def test_cartes_gratuites_visibles_sans_compte(self):
+        reponse = self.client.get(reverse("parcours:abonnement"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Formule gratuite citoyen")
+        self.assertContains(reponse, "Formule gratuite avocat")
+        self.assertContains(reponse, "0 DH")
+        self.assertContains(reponse, "formule=gratuit")
+        self.assertContains(reponse, "palier=gratuit")
+
+    def test_carte_gratuite_filtree_par_role(self):
+        reponse = self.client.get(
+            reverse("parcours:abonnement") + "?role=citoyen"
+        )
+        self.assertContains(reponse, "Formule gratuite citoyen")
+        self.assertNotContains(reponse, "Formule gratuite avocat")
+        reponse = self.client.get(
+            reverse("parcours:abonnement") + "?role=avocat"
+        )
+        self.assertContains(reponse, "Formule gratuite avocat")
+        self.assertNotContains(reponse, "Formule gratuite citoyen")
+
+    def test_citoyen_choisit_gratuit(self):
+        from paiements.models import Abonnement, Paiement
+
+        utilisateur = _creer_utilisateur("gratuit-citoyen@test.ma")
+        self.client.force_login(utilisateur)
+        reponse = self.client.post(
+            reverse("parcours:abonnement"),
+            {"type_abonnement": "gratuit_citoyen"},
+        )
+        self.assertEqual(reponse.status_code, 302)
+        self.assertEqual(reponse.url, reverse("comptes:page_profil"))
+        utilisateur.refresh_from_db()
+        self.assertTrue(utilisateur.formule_gratuite)
+        self.assertEqual(
+            self.client.session.get("mizane_formule_gratuite"), "citoyen"
+        )
+        self.assertEqual(Abonnement.objects.count(), 0)
+        self.assertEqual(Paiement.objects.count(), 0)
+        for chemin in ("/parcours/", "/recherche/", "/comptes/mon-compte/"):
+            reponse = self.client.get(chemin)
+            self.assertEqual(reponse.status_code, 200, chemin)
+
+    def test_avocat_choisit_gratuit(self):
+        from paiements.models import Abonnement, Paiement
+
+        utilisateur = self._creer_avocat("gratuit-avocat@test.ma")
+        self.client.force_login(utilisateur)
+        reponse = self.client.post(
+            reverse("parcours:abonnement"),
+            {"type_abonnement": "gratuit_avocat"},
+        )
+        self.assertEqual(reponse.status_code, 302)
+        self.assertEqual(reponse.url, reverse("comptes:page_profil"))
+        utilisateur.refresh_from_db()
+        self.assertTrue(utilisateur.formule_gratuite)
+        self.assertEqual(
+            self.client.session.get("mizane_formule_gratuite"), "avocat"
+        )
+        self.assertEqual(Abonnement.objects.count(), 0)
+        self.assertEqual(Paiement.objects.count(), 0)
+        reponse = self.client.get(reverse("dossiers:page_cockpit_avocat_f3"))
+        self.assertEqual(reponse.status_code, 200)
+
+    def test_mauvais_role_refuse(self):
+        utilisateur = _creer_utilisateur("gratuit-refus@test.ma")
+        self.client.force_login(utilisateur)
+        reponse = self.client.post(
+            reverse("parcours:abonnement"),
+            {"type_abonnement": "gratuit_avocat"},
+        )
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Formule réservée aux avocats.")
+        utilisateur.refresh_from_db()
+        self.assertFalse(utilisateur.formule_gratuite)
+
+    def test_anonyme_redirige_connexion(self):
+        reponse = self.client.post(
+            reverse("parcours:abonnement"),
+            {"type_abonnement": "gratuit_citoyen"},
+        )
+        self.assertEqual(reponse.status_code, 302)
+        self.assertIn("/comptes/se-connecter/", reponse.url)
