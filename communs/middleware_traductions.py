@@ -109,7 +109,9 @@ def _appliquer(texte, paires):
     for francais, traduit in paires:
         correspondances.setdefault(francais, traduit)
     motif = re.compile(
-        "|".join(re.escape(francais) for francais in correspondances)
+        r"(?<!\w)(?:"
+        + "|".join(re.escape(francais) for francais in correspondances)
+        + r")(?!\w)"
     )
     return motif.sub(
         lambda correspondance: correspondances[correspondance.group(0)],

@@ -21653,4 +21653,12 @@ TRADUCTIONS_INTERFACE.update({
  'Choisis ton espace': {'ar': 'اختر فضاءك', 'dar': 'ختار الفضاء ديالك', 'en': 'Choose your space'},
  'Le même Mizane, trois parcours adaptés': {'ar': 'ميزان واحد، ثلاثة مسارات مكيفة', 'dar': 'ميزان واحد، ثلاثة مسارات مكيفة', 'en': 'One Mizane, three adapted paths'},
  'Ton problème': {'ar': 'مشكلتك', 'dar': 'المشكل ديالك', 'en': 'Your problem'},
+ 'Voir tous les domaines': {'ar': 'عرض كل المجالات', 'dar': 'شوف كل المجالات', 'en': 'View all domains'},
+ 'Radar': {'ar': 'رادار', 'dar': 'رادار', 'en': 'Radar'},
+ '100 Domaines': {'ar': '100 مجال', 'dar': '100 مجال', 'en': '100 Domains'},
+ 'Avocats (0%)': {'ar': 'محامون (0%)', 'dar': 'محامين (0%)', 'en': 'Lawyers (0%)'},
+ 'Calculateur licenciement & délais': {'ar': 'حاسبة الطرد والآجال', 'dar': 'حاسبة الطرد والآجال', 'en': 'Dismissal calculator & deadlines'},
+ 'Avocat & Cabinet': {'ar': 'محامٍ ومكتب', 'dar': 'محامي ومكتب', 'en': 'Lawyer & Firm'},
+ 'BO n° 6208 | Art. 14': {'ar': 'الجريدة الرسمية رقم 6208 | المادة 14', 'dar': 'الجريدة الرسمية رقم 6208 | المادة 14', 'en': 'Official Bulletin no. 6208 | Art. 14'},
+ 'DH': {'ar': 'درهم', 'dar': 'درهم', 'en': 'DH'},
 })

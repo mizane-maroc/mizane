@@ -80,6 +80,70 @@ class TestMultilingueStrict(TestCase):
                 for chaine in CHAINES_FRANCAISES:
                     self.assertNotIn(chaine, html, f"{chaine} en {langue}")
 
+    def test_aucun_fragment_francais_accueil(self):
+        import html as html_module
+        import re
+
+        def texte_visible(page):
+            page = re.sub(r"<script.*?</script>", "", page, flags=re.S)
+            page = re.sub(r"<style.*?</style>", "", page, flags=re.S)
+            page = re.sub(r"<[^>]+>", " ", page)
+            return html_module.unescape(page)
+
+        url = reverse("parcours:accueil")
+        fragments_ar_dar = [
+            "100 المجالs",
+            "مجالs",
+            "المستوىs",
+            "0% commission",
+            "délais",
+            "libre",
+            "abusif",
+            "et héritage",
+            "tous les",
+            "Afficher tous les",
+            "DH/an",
+            "Accès complet",
+            "calculateurs",
+            "coffre-fort",
+            "alertes et parcours",
+            "Cabinet",
+            "rédacteur d'actes",
+            "entre confrères",
+            "Centralise tes dossiers",
+            "Mizane donne",
+            "J ai compris",
+            "Avocats (0%)",
+            "100 Domaines",
+        ]
+        for langue in ("ar", "dar"):
+            html = texte_visible(
+                self.client.get(url, {"langue": langue}).content.decode(
+                    "utf-8"
+                )
+            )
+            for fragment in fragments_ar_dar:
+                self.assertNotIn(fragment, html, f"{fragment} en {langue}")
+        html_en = texte_visible(
+            self.client.get(url, {"langue": "en"}).content.decode("utf-8")
+        )
+        for fragment in (
+            "délais",
+            "Cabinet",
+            "Avocats",
+            "Domaines",
+            "tous les",
+            "entre confrères",
+            "abusif",
+            "libre",
+            "tryears",
+            "Verifiedd",
+            "rédacteur",
+            "DH/an",
+            "Mizane donne",
+        ):
+            self.assertNotIn(fragment, html_en, f"{fragment} en en")
+
     def test_persistance_session(self):
         url = reverse("parcours:accueil")
         self.client.get(url, {"langue": "ar"})
