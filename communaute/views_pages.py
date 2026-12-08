@@ -20,6 +20,7 @@ from communaute.services_bourse import (
     corriger_note_bourse,
     publier_note_bourse,
     signaler_note_bourse,
+    solde_credits_bourse,
 )
 from communaute.services_crise import ErreurSituationCrise, executer_etape_crise
 from communaute.services_idees import soumettre_idee, voter_pour_idee
@@ -179,6 +180,11 @@ def page_bourse(request):
         )
     else:
         notes = NoteBourse.objects.none()
+    solde_bourse = None
+    if request.user.is_authenticated:
+        solde = solde_credits_bourse(request.user)
+        if solde.get("statut") == "OK":
+            solde_bourse = solde
     return render(
         request,
         "communaute/bourse.html",
@@ -191,5 +197,6 @@ def page_bourse(request):
             "disclaimer_bourse": DISCLAIMER_BOURSE_OBLIGATOIRE,
             "motifs_signalement": SignalementNoteBourse.MOTIFS,
             "avocat_connecte": avocat_connecte,
+            "solde_bourse": solde_bourse,
         },
     )

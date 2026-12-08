@@ -76,7 +76,7 @@
       <a href="{{ fonctionnalite.url }}" class="p-4 rounded-xl bg-slate-50 border border-slate-200 hover:bg-amber-50/70 hover:border-amber-300 no-underline block transition">
         <div class="font-bold text-slate-900 text-sm">{{ fonctionnalite.titre }}</div>
         <p class="text-xs text-slate-600 mt-1">{{ fonctionnalite.description }}</p>
-        {% if fonctionnalite.palier_min %}<span class="inline-block mt-2 text-[10px] font-bold px-2 py-0.5 rounded bg-slate-200 text-slate-700">Palier {{ fonctionnalite.palier_min }}+</span>{% endif %}
+        {% if fonctionnalite.ouvert_test %}<span class="inline-block mt-2 text-[10px] font-bold px-2 py-0.5 rounded bg-slate-200 text-slate-700">Palier {{ fonctionnalite.palier_min }}+ · accès ouvert</span>{% elif fonctionnalite.palier_min %}<span class="inline-block mt-2 text-[10px] font-bold px-2 py-0.5 rounded bg-slate-200 text-slate-700">Palier {{ fonctionnalite.palier_min }}+</span>{% endif %}
       </a>
       {% endfor %}
     </div>

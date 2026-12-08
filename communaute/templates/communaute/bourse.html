@@ -2,7 +2,7 @@
 {% load mizane_format %}
 {% block titre %}Bourse avocats | Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Bourse aux Jurisprudences et Tactiques</p><h1>Avocats seulement</h1><p>Publier coûte 5 crédits. Répondre est gratuit. Jamais de mise en avant payante.</p><div class="meta-row"><span class="meta-badge">{{ notes|length }} note(s) publiée(s)</span><span class="meta-badge">Crédits inclus 10, 30 ou 100</span><span class="meta-badge">Pack 50 crédits : 99 DH TTC</span></div>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+<section class="page-hero"><p class="section-kicker">Bourse aux Jurisprudences et Tactiques</p><h1>Avocats seulement</h1><p>Publier coûte 5 crédits. Répondre est gratuit. Jamais de mise en avant payante.</p><div class="meta-row"><span class="meta-badge">{{ notes|length }} note(s) publiée(s)</span><span class="meta-badge">Crédits inclus 10, 30 ou 100</span>{% if solde_bourse %}<span class="meta-badge">Ton solde : {{ solde_bourse.total }} crédit(s) ({{ solde_bourse.inclus_restants }} inclus ce mois-ci, {{ solde_bourse.credits_achetes }} acheté(s))</span>{% endif %}<span class="meta-badge">Pack 50 crédits : 99 DH TTC</span></div>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
 <section class="content-card">
 <h2>Gouvernance qualité</h2>
 <ul>

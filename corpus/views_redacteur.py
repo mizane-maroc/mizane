@@ -57,13 +57,30 @@ CHAMPS_FORMULAIRE = (
 
 
 def _remplir_variables(texte, valeurs):
+    """Remplit les variables {nom} du modele avec les champs du
+    formulaire. Une valeur vide laisse le placeholder en place
+    (signale ensuite comme variable non remplie). Une valeur qui
+    se termine par le meme signe de ponctuation que celui qui
+    suit le placeholder dans le modele perd ce signe en trop :
+    "facture impayee." suivi de "." ne donne plus "impayee..".
+    """
+
     def remplacement(morceau):
         variable = morceau.group(1)
         cle = ALIAS_VARIABLES.get(variable, variable)
         valeur = (valeurs.get(cle) or "").strip()
-        return valeur if valeur else morceau.group(0)
+        if not valeur:
+            return morceau.group(0)
+        suivant = texte[morceau.end() : morceau.end() + 1]
+        if suivant in (".", ",") and valeur.endswith(suivant):
+            valeur = valeur[: -len(suivant)].rstrip()
+        return valeur
 
-    return re.sub(r"\{(\w+)\}", remplacement, texte)
+    rempli = re.sub(r"\{(\w+)\}", remplacement, texte)
+    # Filet de securite : aucun point double ne survit dans
+    # l'acte genere, meme si la valeur contenait deja "..".
+    rempli = re.sub(r"\.{2,}", ".", rempli)
+    return rempli
 
 
 def _variables_non_remplies(texte):

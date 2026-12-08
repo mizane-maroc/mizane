@@ -113,3 +113,35 @@ class TestPageCockpitAvocatF3I4(TestCase):
         self.assertContains(reponse, "Bourse : palier 1")
         self.assertContains(reponse, "Analytics et exports : palier 3")
         self.assertContains(reponse, "Palier 2")
+
+    def test_etiquettes_palier_alignees_sur_l_acces_ouvert(self):
+        """Defaut 6 (test avocat live 2026-12-08) : un avocat
+        Palier 1 voyait des etiquettes "Palier 2" sur des sections
+        qu'il pouvait ouvrir en acces ouvert. En acces ouvert,
+        l'etiquette dit que la section est ouverte a tous les
+        paliers ; hors acces ouvert, elle dit le palier requis."""
+        from django.test import override_settings
+
+        from communs.constantes import PALIER_1
+
+        avocat_palier1 = Utilisateur.objects.create_user(
+            email="avocat.palier1.i4@example.com",
+            password="MotDePasse2026!",
+            role=ROLE_AVOCAT,
+        )
+        Avocat.objects.create(
+            utilisateur=avocat_palier1,
+            nom_complet="Palier Un",
+            ville="Rabat",
+            barreau="Rabat",
+            palier=PALIER_1,
+        )
+        self.client.force_login(avocat_palier1)
+        reponse = self.client.get(self.url)
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Palier 2 · accès ouvert")
+        self.assertContains(reponse, "quel que soit le palier")
+        with override_settings(MIZANE_ACCES_OUVERT=False):
+            reponse_ferme = self.client.get(self.url)
+            self.assertEqual(reponse_ferme.status_code, 200)
+            self.assertNotContains(reponse_ferme, "accès ouvert")

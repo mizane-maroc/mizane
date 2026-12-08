@@ -70,6 +70,9 @@
   <section class="king-card p-6">
     <h2 class="text-lg font-extrabold text-slate-900 mb-2">Alertes de connexion</h2>
     <p class="text-sm text-slate-600">Connexions depuis un appareil ou une adresse IP nouvelle. Un courriel d'alerte est envoyé quand la configuration le permet.</p>
+    {% if not courriel_alerte_actif %}
+    <p class="text-sm font-semibold text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3 mt-3">Les alertes par courriel ne sont pas actives : aucun serveur d'envoi n'est configuré sur le serveur. Aucun courriel d'alerte n'est envoyé. Les alertes restent visibles sur cette page.</p>
+    {% endif %}
     <ul class="mt-4 space-y-3">
       {% for alerte in alertes %}
       <li class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-sm">

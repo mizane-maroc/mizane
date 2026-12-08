@@ -1,11 +1,30 @@
 {% extends "base.html" %}
+{% load mizane_format %}
 {% block titre %}Réception dossiers MRE : Mizane{% endblock %}
 {% block contenu %}
 <section class="content-card">
   <h1>Réception des dossiers MRE</h1>
+  <p class="text-sm text-slate-600">Dossiers de citoyens MRE transmis à ton compte. L'identité du citoyen reste masquée tant que tu n'as pas pris le dossier en charge.</p>
+  {% if message %}<p role="status" class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-sm font-semibold text-slate-900">{{ message }}</p>{% endif %}
   {% if not avocat %}<p>Réservé aux comptes avocats connectés.</p>{% endif %}
   {% for dossier in dossiers %}
-  <article class="domain-card"><strong>{{ dossier.titre }}</strong><span>{{ dossier.citoyen.utilisateur.email }}</span><span>{{ dossier.statut }}</span></article>
+  <article class="domain-card">
+    <div>
+      <strong><a href="{% url 'dossiers:page_reception_mre_detail' dossier_id=dossier.pk %}">{{ dossier.titre }}</a></strong>
+      <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">{{ dossier.get_statut_display }}</span>
+      <span class="text-xs text-slate-600">Citoyen MRE · {{ dossier.ville|default:"ville non renseignée" }}</span>
+    </div>
+    <div class="flex flex-wrap gap-2 mt-2">
+      <a href="{% url 'dossiers:page_reception_mre_detail' dossier_id=dossier.pk %}" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold no-underline">Ouvrir le dossier</a>
+      {% if dossier.statut == "nouveau" %}
+      <form method="post" class="inline">
+        {% csrf_token %}
+        <input type="hidden" name="dossier_id" value="{{ dossier.pk }}">
+        <button type="submit" name="action" value="accepter" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 text-xs font-bold cursor-pointer">Prendre en charge</button>
+      </form>
+      {% endif %}
+    </div>
+  </article>
   {% empty %}{% if avocat %}<p>Aucun dossier MRE reçu.</p>{% endif %}{% endfor %}
 </section>
 {% endblock %}

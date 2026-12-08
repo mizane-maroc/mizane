@@ -154,6 +154,276 @@ CLAUSES_A_RISQUE = {
             "sewwel mohami 9bel ma tseni."
         ),
     },
+    # Angles morts releves au test avocat live du 8 decembre 2026 :
+    # modification unilaterale, renonciation formulee autrement
+    # que "renonciation a tout recours", exoneration de
+    # responsabilite, et autres clauses abusives evidentes.
+    "modification unilaterale": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : l'autre partie peut modifier seule "
+            "le prix ou les conditions du contrat, sans votre accord."
+        ),
+        "alerte_darija": (
+            "7di rassek : taraf lakhor y9der ybeddel taman wla "
+            "chourout bo7do, bla l'mouwafa9a dyalek."
+        ),
+    },
+    "modifier unilateralement": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : l'autre partie peut modifier seule "
+            "le prix ou les conditions du contrat, sans votre accord."
+        ),
+        "alerte_darija": (
+            "7di rassek : taraf lakhor y9der ybeddel taman wla "
+            "chourout bo7do, bla l'mouwafa9a dyalek."
+        ),
+    },
+    "se reserve le droit de modifier": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : l'autre partie se reserve le droit "
+            "de modifier seule le prix ou les conditions."
+        ),
+        "alerte_darija": (
+            "7di rassek : taraf lakhor 7tafd b 7a9o ybeddel taman "
+            "wla chourout bo7do."
+        ),
+    },
+    "renonce a tout recours": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : vous renoncez a saisir le tribunal "
+            "ulterieurement."
+        ),
+        "alerte_darija": (
+            "7di rassek : had l'jomla kat3ni anak katnazel 3la 7a9ek "
+            "bach temchi l'ma7kama."
+        ),
+    },
+    "renonciation a toute action": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : vous renoncez a toute action en "
+            "justice contre l'autre partie."
+        ),
+        "alerte_darija": (
+            "7di rassek : katnazel 3la ay da3wa 9dam l'ma7kama "
+            "ded taraf lakhor."
+        ),
+    },
+    "renonciation a tout droit": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : vous renoncez a tous vos droits "
+            "lies a ce contrat."
+        ),
+        "alerte_darija": (
+            "7di rassek : katnazel 3la ga3 l'7o9o9 dyalek f had "
+            "l'3a9d."
+        ),
+    },
+    "sans recours possible": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : aucun recours ne serait possible "
+            "contre l'autre partie."
+        ),
+        "alerte_darija": (
+            "7di rassek : ma ghadi yb9a 3andek 7ta tri9 bach "
+            "t3tared 3la taraf lakhor."
+        ),
+    },
+    "aucun recours possible": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : aucun recours ne serait possible "
+            "contre l'autre partie."
+        ),
+        "alerte_darija": (
+            "7di rassek : ma ghadi yb9a 3andek 7ta tri9 bach "
+            "t3tared 3la taraf lakhor."
+        ),
+    },
+    "exoneration de responsabilite": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : l'autre partie s'exonere de sa "
+            "responsabilite, meme quand elle est en faute."
+        ),
+        "alerte_darija": (
+            "7di rassek : taraf lakhor kay7eyyed 3lih l'mas2ouliya, "
+            "7ta ila kan ghalet."
+        ),
+    },
+    "exonere de toute responsabilite": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : l'autre partie est exoneree de "
+            "toute responsabilite."
+        ),
+        "alerte_darija": (
+            "7di rassek : taraf lakhor m3fi men ay mas2ouliya."
+        ),
+    },
+    "exoneree de toute responsabilite": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : l'autre partie est exoneree de "
+            "toute responsabilite."
+        ),
+        "alerte_darija": (
+            "7di rassek : taraf lakhor m3fi men ay mas2ouliya."
+        ),
+    },
+    "degage de toute responsabilite": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : l'autre partie se degage de toute "
+            "responsabilite."
+        ),
+        "alerte_darija": (
+            "7di rassek : taraf lakhor kaytberre2 men ay "
+            "mas2ouliya."
+        ),
+    },
+    "decharge de toute responsabilite": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : l'autre partie est dechargee de "
+            "toute responsabilite."
+        ),
+        "alerte_darija": (
+            "7di rassek : taraf lakhor m3fi men ay mas2ouliya."
+        ),
+    },
+    "meme en cas de faute grave": {
+        "niveau": "ROUGE",
+        "alerte_fr": (
+            "Clause critique : l'exoneration s'applique meme en "
+            "cas de faute grave de l'autre partie."
+        ),
+        "alerte_darija": (
+            "7di rassek : l'i3fa2 kaytb9a 7ta ila taraf lakhor "
+            "dar ghalta kbira."
+        ),
+    },
+    "limitation de responsabilite": {
+        "niveau": "ORANGE",
+        "alerte_fr": (
+            "Limitation de responsabilite : verifiez le plafond "
+            "et ce qu'il couvre vraiment."
+        ),
+        "alerte_darija": (
+            "Red l'bal : ta7did l'mas2ouliya, chouf l'7ed "
+            "l'a9sa o ach kayghetti."
+        ),
+    },
+    "responsabilite est limitee": {
+        "niveau": "ORANGE",
+        "alerte_fr": (
+            "Responsabilite limitee : verifiez le plafond "
+            "et ce qu'il couvre vraiment."
+        ),
+        "alerte_darija": (
+            "Red l'bal : l'mas2ouliya m7eddeda, chouf l'7ed "
+            "l'a9sa o ach kayghetti."
+        ),
+    },
+    "tacite reconduction": {
+        "niveau": "ORANGE",
+        "alerte_fr": (
+            "Reconduction tacite : le contrat se renouvelle "
+            "automatiquement si vous ne le denoncez pas a temps. "
+            "Notez la date limite de denonciation."
+        ),
+        "alerte_darija": (
+            "Red l'bal : l'3a9d kaytjedded bo7do ila ma "
+            "l'ghitihch f l'wa9t. 3ellem tarikh l'ilgha2."
+        ),
+    },
+    "resiliation unilaterale": {
+        "niveau": "ORANGE",
+        "alerte_fr": (
+            "Resiliation unilaterale : l'autre partie peut mettre "
+            "fin au contrat seule. Verifiez les conditions et le "
+            "preavis."
+        ),
+        "alerte_darija": (
+            "Red l'bal : taraf lakhor y9der yfsekh l'3a9d bo7do, "
+            "chouf chourout o l'ich3ar."
+        ),
+    },
+    "acompte non remboursable": {
+        "niveau": "ORANGE",
+        "alerte_fr": (
+            "Acompte non remboursable : la somme versee ne serait "
+            "pas rendue, meme en cas d'annulation."
+        ),
+        "alerte_darija": (
+            "Red l'bal : tasbiq ma kayterj3ch, 7ta ila l'gha "
+            "l'3a9d."
+        ),
+    },
+    "arrhes non remboursables": {
+        "niveau": "ORANGE",
+        "alerte_fr": (
+            "Arrhes non remboursables : la somme versee ne serait "
+            "pas rendue, meme en cas d'annulation."
+        ),
+        "alerte_darija": (
+            "Red l'bal : l'3arboun ma kayterj3ch, 7ta ila l'gha "
+            "l'3a9d."
+        ),
+    },
+    "non remboursable": {
+        "niveau": "ORANGE",
+        "alerte_fr": (
+            "Somme non remboursable : la somme versee ne serait "
+            "pas rendue, meme en cas d'annulation."
+        ),
+        "alerte_darija": (
+            "Red l'bal : flouss ma kayterj3ouch, 7ta ila l'gha "
+            "l'3a9d."
+        ),
+    },
+    "aucun droit de retractation": {
+        "niveau": "ORANGE",
+        "alerte_fr": (
+            "Aucun droit de retractation : verifiez si la loi vous "
+            "donne pourtant un delai pour revenir sur votre "
+            "engagement."
+        ),
+        "alerte_darija": (
+            "Red l'bal : ma 3andekch 7a9 tteraje3, sewwel wach "
+            "l'9anoun kay3tik ajal."
+        ),
+    },
+    "sans possibilite de retractation": {
+        "niveau": "ORANGE",
+        "alerte_fr": (
+            "Sans possibilite de retractation : verifiez si la loi "
+            "vous donne pourtant un delai pour revenir sur votre "
+            "engagement."
+        ),
+        "alerte_darija": (
+            "Red l'bal : bla imkanya tteraje3, sewwel wach "
+            "l'9anoun kay3tik ajal."
+        ),
+    },
+    "competence exclusive": {
+        "niveau": "ORANGE",
+        "alerte_fr": (
+            "Competence exclusive : seul un tribunal precise "
+            "serait competent en cas de litige. Verifiez que ce "
+            "tribunal vous convient."
+        ),
+        "alerte_darija": (
+            "Red l'bal : ghir ma7kama wa7da ghadi tkoun "
+            "mokhtassa f 7alat niz3, chouf wach mnasba lik."
+        ),
+    },
 }
 
 

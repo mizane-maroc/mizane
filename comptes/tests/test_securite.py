@@ -121,6 +121,40 @@ class TestsPageSecurite(TestCase):
             "Photo de profil", reponse.content.decode("utf-8")
         )
 
+    def test_page_securite_dit_pourquoi_le_courriel_n_est_pas_envoye(self):
+        # Defaut 8 (test avocat live 2026-12-08) : les alertes
+        # indiquaient "Courriel non envoyé" sans dire pourquoi.
+        # Diagnostic : en production, l'envoi SMTP n'est actif
+        # que si EMAIL_HOST est renseigne (settings_prod) ; sinon
+        # aucun courriel n'est envoye et l'alerte reste dans la
+        # page. La page le dit desormais clairement, sans simuler
+        # un envoi.
+        utilisateur = _creer_citoyen()
+        self.client.force_login(utilisateur)
+        reponse = self.client.get(URL_SECURITE)
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(
+            reponse,
+            "aucun serveur d'envoi n'est configuré sur le serveur",
+        )
+        self.assertContains(reponse, "Aucun courriel d'alerte n'est envoyé")
+
+    def test_page_securite_sans_bandeau_quand_smtp_configure(self):
+        from django.test import override_settings
+
+        utilisateur = _creer_citoyen()
+        self.client.force_login(utilisateur)
+        with override_settings(
+            EMAIL_BACKEND="django.core.mail.backends.smtp.EmailBackend",
+            EMAIL_HOST="smtp.exemple.ma",
+        ):
+            reponse = self.client.get(URL_SECURITE)
+            self.assertEqual(reponse.status_code, 200)
+            self.assertNotContains(
+                reponse,
+                "aucun serveur d'envoi n'est configuré sur le serveur",
+            )
+
 
 class TestsCodesRecuperation(TestCase):
     def test_generation_dix_codes_affiches_une_seule_fois(self):
