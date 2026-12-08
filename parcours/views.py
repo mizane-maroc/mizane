@@ -1033,6 +1033,74 @@ def abonnement(request):
             getattr(request.user, "formule_gratuite", False)
             or request.session.get("mizane_formule_gratuite")
         )
+    # Lot 5 (test avocat live 2026-12-08) : comparatif des paliers
+    # avocat, prix tires de MIZANE_TARIFS. Contenu par palier :
+    # aide du formulaire d'inscription avocat (palier 1 : fiche
+    # verifiee, bibliotheque, Bourse ; palier 2 : reception des
+    # dossiers citoyens et MRE, cockpit et outils ; palier 3 :
+    # analytics marche et exports). Gratuit = contenu du palier 1,
+    # 0 DH, le temps des tests.
+    def _prix_dh(montant):
+        return f"{montant:,}".replace(",", " ") + " DH"
+
+    fonctions_paliers = [
+        "Fiche vérifiée dans l'annuaire",
+        "Bibliothèque (modèles)",
+        "Bourse",
+        "Cockpit avocat",
+        "Outils avocat (Contrôleur, Rédacteur, Traducteur)",
+        "Réception des dossiers citoyens et MRE",
+        "Analytics marché",
+        "Exports CSV / ICS",
+    ]
+    comparatif_paliers = [
+        {
+            "nom": "Gratuit",
+            "prix": "0 DH",
+            "note": "Temporaire, le temps des tests",
+            "inclus": [True, True, True, False, False, False, False, False],
+        },
+        {
+            "nom": "Palier 1",
+            "prix": (
+                f"{_prix_dh(tarifs['pro_palier_1_mensuel_ttc_dh'])}/mois · "
+                f"{_prix_dh(tarifs['pro_palier_1_trimestriel_ttc_dh'])}/3 mois · "
+                f"{_prix_dh(tarifs['pro_palier_1_annuel_ttc_dh'])}/an"
+            ),
+            "note": "",
+            "inclus": [True, True, True, False, False, False, False, False],
+        },
+        {
+            "nom": "Palier 2",
+            "prix": (
+                f"{_prix_dh(tarifs['pro_palier_2_mensuel_ttc_dh'])}/mois · "
+                f"{_prix_dh(tarifs['pro_palier_2_trimestriel_ttc_dh'])}/3 mois · "
+                f"{_prix_dh(tarifs['pro_palier_2_annuel_ttc_dh'])}/an"
+            ),
+            "note": "",
+            "inclus": [True, True, True, True, True, True, False, False],
+        },
+        {
+            "nom": "Palier 3",
+            "prix": (
+                f"{_prix_dh(tarifs['pro_palier_3_mensuel_ttc_dh'])}/mois · "
+                f"{_prix_dh(tarifs['pro_palier_3_trimestriel_ttc_dh'])}/3 mois · "
+                f"{_prix_dh(tarifs['pro_palier_3_annuel_ttc_dh'])}/an"
+            ),
+            "note": "",
+            "inclus": [True, True, True, True, True, True, True, True],
+        },
+    ]
+    lignes_comparatif = [
+        {
+            "fonction": fonction,
+            "inclus": [
+                palier["inclus"][indice]
+                for palier in comparatif_paliers
+            ],
+        }
+        for indice, fonction in enumerate(fonctions_paliers)
+    ]
     return render(
         request,
         "parcours/abonnement.html",
@@ -1047,5 +1115,8 @@ def abonnement(request):
             "message": message,
             "erreur": erreur,
             "langue": _langue(request),
+            "comparatif_paliers": comparatif_paliers,
+            "lignes_comparatif": lignes_comparatif,
+            "frais_entree_dh_formate": _prix_dh(tarifs["frais_entree_avocat_ttc_dh"]),
         },
     )

@@ -87,6 +87,7 @@ def page_cockpit_avocat_f3(request):
             "avertissement": avertissement,
             "erreur_acces": None,
             "cockpit": cockpit,
+            "acces_ouvert": settings.MIZANE_ACCES_OUVERT,
         },
     )
 

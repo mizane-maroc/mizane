@@ -10,12 +10,68 @@ from corpus.models import ModeleActe, ModelePersonnelAvocat
 from corpus.views_modeles_personnels import avocat_connecte
 from dossiers.services_lecture_document_f0 import extraire_texte_document_f0
 
+# Correspondance entre les variables des modeles (anciens modeles
+# 1-4 : nom_expediteur, objet_du_litige... ; modeles bilingues 5-8 :
+# nom, objet...) et les champs du formulaire du redacteur. Sans
+# cette table, le texte genere gardait les placeholders bruts.
+ALIAS_VARIABLES = {
+    "nom_expediteur": "nom",
+    "nom_requerant": "nom",
+    "nom_partie": "nom",
+    "nom_avocat": "nom",
+    "signature": "nom",
+    "adresse_expediteur": "adresse",
+    "adresse_requerant": "adresse",
+    "nom_destinataire": "destinataire_nom",
+    "nom_partie_adverse": "destinataire_nom",
+    "adresse_destinataire": "destinataire_adresse",
+    "adresse_partie_adverse": "destinataire_adresse",
+    "objet_du_litige": "objet",
+    "objet_de_la_requete": "objet",
+    "demande_precise": "demande",
+    "demandes": "demande",
+    "liste_des_pieces": "pieces",
+}
+
+CHAMPS_FORMULAIRE = (
+    "modele",
+    "langue_modele",
+    "nom",
+    "adresse",
+    "ville",
+    "date",
+    "objet",
+    "destinataire_nom",
+    "destinataire_adresse",
+    "demande",
+    "delai",
+    "tribunal",
+    "numero_dossier",
+    "qualite_partie",
+    "arguments",
+    "moyens",
+    "acte_adverse",
+    "faits",
+    "pieces",
+)
+
 
 def _remplir_variables(texte, valeurs):
     def remplacement(morceau):
-        return valeurs.get(morceau.group(1), morceau.group(0))
+        variable = morceau.group(1)
+        cle = ALIAS_VARIABLES.get(variable, variable)
+        valeur = (valeurs.get(cle) or "").strip()
+        return valeur if valeur else morceau.group(0)
 
     return re.sub(r"\{(\w+)\}", remplacement, texte)
+
+
+def _variables_non_remplies(texte):
+    return sorted(set(re.findall(r"\{(\w+)\}", texte or "")))
+
+
+def _contient_latin(texte):
+    return re.search(r"[A-Za-z]{3,}", texte or "") is not None
 
 
 def _extraire_fichier(fichier):
@@ -43,7 +99,7 @@ def page_redacteur(request):
     )
     apercu = ""
     message = ""
-    valeurs = {cle: request.POST.get(cle, "") for cle in ("modele", "langue_modele", "nom", "ville", "date", "objet", "faits", "pieces")}
+    valeurs = {cle: request.POST.get(cle, "") for cle in CHAMPS_FORMULAIRE}
     if request.method == "GET":
         choix_get = request.GET.get("modele", "")
         if choix_get.isdigit() and modeles.filter(id=choix_get).exists():
@@ -93,6 +149,24 @@ def page_redacteur(request):
                         texte = modele.texte_modele
             if texte is not None:
                 apercu = _remplir_variables(texte, valeurs)
+                manquantes = _variables_non_remplies(apercu)
+                if manquantes:
+                    message = (
+                        "Texte préparé, mais des variables restent vides : "
+                        + ", ".join(manquantes)
+                        + ". Complète les champs correspondants avant "
+                        "d'utiliser l'acte."
+                    )
+                if request.POST.get("langue_modele") == "ar" and any(
+                    _contient_latin(valeurs.get(cle, ""))
+                    for cle in ("faits", "objet", "demande", "pieces")
+                ):
+                    notice = (
+                        "Texte libre saisi en français : il n'est pas "
+                        "traduit automatiquement dans le modèle arabe. "
+                        "Vérifie-le avant d'utiliser l'acte."
+                    )
+                    message = f"{message} {notice}".strip() if message else notice
     return render(
         request,
         "corpus/redacteur.html",

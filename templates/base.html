@@ -19,6 +19,7 @@
 </main>
 {% include "partials/_footer.html" %}
 {% include "partials/_modal_disclaimer.html" %}
+{% block barre_action_mobile %}
 <nav class="mobile-action-bar" aria-label="Actions rapides">
   <a href="{% url 'recherche:page_recherche' %}">Rechercher</a>
   {% if user.is_authenticated %}
@@ -27,6 +28,7 @@
   <a href="{% url 'comptes:page_inscription' %}">Créer un compte</a>
   {% endif %}
 </nav>
+{% endblock %}
 <script>
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("/sw.js", {scope: "/"});

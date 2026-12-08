@@ -15,6 +15,7 @@
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'dossiers:page_cockpit_avocat_f3' %}">Cockpit</a>
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'corpus:page_redacteur' %}">{{ textes.redacteur|default:"Rédacteur" }}</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'communaute:page_traducteur_f1' %}">Traducteur</a>
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'communaute:page_bourse' %}">Bourse</a>
       {% elif user.is_authenticated and user.profil_citoyen.est_mre %}
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'mre:accueil' %}">Espace MRE</a>

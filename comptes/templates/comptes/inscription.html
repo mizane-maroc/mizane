@@ -1,5 +1,9 @@
 {% extends "base.html" %}
 {% block titre %}Créer un compte | Mizane{% endblock %}
+{# Barre d'action mobile masquee sur cette page (correctif 2026-12-08) :
+   en mobile, la barre fixe recouvrait le bouton "Creer mon compte"
+   du formulaire. Son lien "Creer un compte" est redondant ici. #}
+{% block barre_action_mobile %}{% endblock %}
 {% block contenu %}
 <section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
   <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-2">Compte Mizane</span>
@@ -80,7 +84,7 @@
           <input name="taille_cabinet" inputmode="numeric" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
         </div>
         <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">Palier</label>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Formule avocat</label>
           <select name="palier_periode" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900">
             <option value="gratuit"{% if valeurs.palier_periode == "gratuit" %} selected{% endif %}>Gratuit</option>
             <option value="1-mensuel"{% if valeurs.palier_periode == "1-mensuel" %} selected{% endif %}>Palier 1 : 499 DH par mois</option>
@@ -121,6 +125,25 @@
 </section>
 <script>
 (function(){
+  var roleSelect=document.querySelector('select[name="role"]');
+  var blocAvocat=document.getElementById('champs-avocat');
+  var blocCitoyen=document.getElementById('champs-citoyen');
+  var blocMre=document.getElementById('champs-mre');
+  function afficherBloc(bloc, visible){
+    if(!bloc){return;}
+    bloc.hidden=!visible;
+    /* display en ligne : la classe Tailwind "flex" du bloc MRE
+       ecrasait sinon l'attribut hidden, le bloc restait visible. */
+    bloc.style.display=visible?"":"none";
+    bloc.querySelectorAll('input,select,textarea').forEach(function(c){c.disabled=!visible;});
+  }
+  function basculerRole(){
+    var estAvocat=roleSelect && roleSelect.value==="avocat";
+    afficherBloc(blocAvocat, estAvocat);
+    afficherBloc(blocCitoyen, !estAvocat);
+    afficherBloc(blocMre, !estAvocat);
+  }
+  if(roleSelect){roleSelect.addEventListener('change',basculerRole); basculerRole();}
   var search=document.querySelector('.specialites-search');
   var choices=Array.prototype.slice.call(document.querySelectorAll('.specialite-choice'));
   var count=document.querySelector('.specialites-count');

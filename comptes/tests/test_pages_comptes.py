@@ -35,6 +35,24 @@ class PagesComptesTests(TestCase):
         self.assertContains(reponse, "149 DH par mois")
         self.assertContains(reponse, "1 499 DH par an")
 
+    def test_inscription_bascule_role_avocat_affiche_barreau(self):
+        # Lot 1 (test avocat live 2026-12-08) : choisir "Avocat" doit
+        # afficher le bloc avocat (barreau, annees, cabinet, palier,
+        # specialites). Le formulaire exige le barreau cote serveur,
+        # il doit donc etre visible cote navigateur des le choix du role.
+        reponse = self.client.get(reverse("comptes:page_inscription"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "basculerRole")
+        self.assertContains(reponse, 'select[name="role"]')
+        self.assertContains(reponse, 'name="barreau"')
+        self.assertContains(reponse, 'id="champs-avocat"')
+        # Correctif 2026-12-08 00:25 (vu par Moulay) : la bascule
+        # utilise display en ligne, car la classe Tailwind "flex"
+        # du bloc MRE ecrasait l'attribut hidden et la case MRE
+        # restait visible avec le role Avocat.
+        self.assertContains(reponse, "afficherBloc")
+        self.assertContains(reponse, 'bloc.style.display')
+
     def test_inscription_citoyen_formule_annuelle_preselectionnee(self):
         reponse = self.client.get(
             reverse("comptes:page_inscription") + "?role=citoyen&formule=citoyen_annuel"

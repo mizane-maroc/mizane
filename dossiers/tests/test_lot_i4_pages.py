@@ -101,3 +101,15 @@ class TestPageCockpitAvocatF3I4(TestCase):
         self.assertContains(reponse, "Alerte I4 rouge (moins de 48h)")
         self.assertContains(reponse, "Identite masquee avant acceptation")
         self.assertContains(reponse, "Khadija Tazi")
+
+    def test_cockpit_affiche_palier_et_sections_par_palier(self):
+        """Lot 5 (test avocat live 2026-12-08) : le cockpit marque
+        le palier du compte et le palier de chaque section."""
+        self.client.force_login(self.user_avocat)
+        reponse = self.client.get(self.url)
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Votre palier : 2")
+        self.assertContains(reponse, "Cockpit et outils")
+        self.assertContains(reponse, "Bourse : palier 1")
+        self.assertContains(reponse, "Analytics et exports : palier 3")
+        self.assertContains(reponse, "Palier 2")
