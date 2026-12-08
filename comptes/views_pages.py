@@ -100,8 +100,12 @@ def page_inscription(request):
                     request.session["mizane_formule_citoyen_choisie"] = formule_citoyen
                 if donnees["role"] == "citoyen" and formule_citoyen == "gratuit":
                     request.session["mizane_formule_gratuite"] = "citoyen"
+                    utilisateur.formule_gratuite = True
+                    utilisateur.save(update_fields=["formule_gratuite"])
                 elif donnees["role"] == "avocat" and (request.POST.get("palier_periode") or "") == "gratuit":
                     request.session["mizane_formule_gratuite"] = "avocat"
+                    utilisateur.formule_gratuite = True
+                    utilisateur.save(update_fields=["formule_gratuite"])
                 messages.success(
                     request,
                     "Compte créé. Tu es connecté, bienvenue sur Mizane.",
@@ -438,6 +442,35 @@ def _espace_citoyen(profil):
     return {"est_mre": est_mre, "categories": categories}
 
 
+def _libelle_formule_active(utilisateur, profil, formule_gratuite):
+    """Libelle clair de la formule active du compte, affiche sur
+    Mon compte : Gratuite, Palier N avec son prix mensuel pour un
+    avocat, ou le type de son abonnement payant pour un citoyen."""
+    if formule_gratuite:
+        return "Gratuite"
+    if profil.get("role") == "avocat":
+        palier = (profil.get("profil") or {}).get("palier") or 1
+        prix = settings.MIZANE_TARIFS.get(
+            f"pro_palier_{palier}_mensuel_ttc_dh"
+        )
+        if prix:
+            return f"Palier {palier} - {prix:,} DH/mois".replace(",", " ")
+        return f"Palier {palier}"
+    from paiements.models import Abonnement
+
+    abonnement = (
+        Abonnement.objects.filter(utilisateur=utilisateur)
+        .order_by("-date_debut", "-pk")
+        .first()
+    )
+    if abonnement is not None:
+        return (
+            f"{abonnement.get_type_abonnement_display()} - "
+            f"{abonnement.montant:.0f} DH"
+        )
+    return None
+
+
 def page_profil(request):
     if not request.user.is_authenticated:
         return redirect(f"{reverse('comptes:page_connexion')}?next={reverse('comptes:page_profil')}")
@@ -448,6 +481,10 @@ def page_profil(request):
         espace_avocat = _espace_avocat(request.user)
     elif profil.get("role") == "citoyen":
         espace_citoyen = _espace_citoyen(profil)
+    formule_gratuite = bool(
+        getattr(request.user, "formule_gratuite", False)
+        or request.session.get("mizane_formule_gratuite")
+    )
     return render(
         request,
         "comptes/profil.html",
@@ -458,9 +495,9 @@ def page_profil(request):
             "categories_fonctionnalites": (
                 espace_citoyen["categories"] if espace_citoyen else None
             ),
-            "formule_gratuite": bool(
-                getattr(request.user, "formule_gratuite", False)
-                or request.session.get("mizane_formule_gratuite")
+            "formule_gratuite": formule_gratuite,
+            "formule_active": _libelle_formule_active(
+                request.user, profil, formule_gratuite
             ),
         },
     )

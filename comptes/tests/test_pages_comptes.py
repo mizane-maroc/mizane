@@ -24,6 +24,26 @@ class PagesComptesTests(TestCase):
         self.assertContains(accueil, "Créer un compte")
         self.assertContains(accueil, "Se connecter")
 
+    def test_en_tete_connexion_visible_en_mobile(self):
+        # Lot 4 : "Se connecter" etait en "hidden sm:inline-flex",
+        # donc invisible sur telephone (plainte de Moulay). Il doit
+        # etre visible a toutes les largeurs, et la barre d'action
+        # mobile doit aussi l'offrir a un visiteur deconnecte.
+        reponse = self.client.get(reverse("parcours:accueil"))
+        self.assertEqual(reponse.status_code, 200)
+        contenu = reponse.content.decode()
+        lien = re.search(
+            r'<a[^>]*href="/comptes/se-connecter/"[^>]*>', contenu
+        )
+        self.assertIsNotNone(lien)
+        self.assertNotIn("hidden", lien.group(0))
+        barre = re.search(
+            r'<nav class="mobile-action-bar".*?</nav>', contenu, re.S
+        )
+        self.assertIsNotNone(barre)
+        self.assertIn("Se connecter", barre.group(0))
+        self.assertIn("Créer un compte", barre.group(0))
+
     def test_inscription_citoyen_masque_champs_avocat(self):
         reponse = self.client.get(reverse("comptes:page_inscription") + "?role=citoyen")
         self.assertEqual(reponse.status_code, 200)
@@ -60,15 +80,18 @@ class PagesComptesTests(TestCase):
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(reponse, 'value="citoyen_annuel" selected')
 
-    def test_inscription_avocat_periodes_mensuel_trimestriel_annuel(self):
+    def test_inscription_avocat_paliers_simples_mensuels_seulement(self):
         reponse = self.client.get(
-            reverse("comptes:page_inscription") + "?role=avocat&palier=2&periode=trimestriel"
+            reverse("comptes:page_inscription") + "?role=avocat&palier=2&periode=mensuel"
         )
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(reponse, "Palier 2 : 999 DH par mois")
-        self.assertContains(reponse, "Palier 2 : 2 759 DH pour 3 mois")
-        self.assertContains(reponse, "Palier 2 : 9 999 DH par an")
-        self.assertContains(reponse, 'value="2-trimestriel" selected')
+        self.assertNotContains(reponse, "2 759 DH pour 3 mois")
+        self.assertNotContains(reponse, "9 999 DH par an")
+        self.assertNotContains(reponse, 'value="2-trimestriel"')
+        self.assertNotContains(reponse, 'value="2-annuel"')
+        self.assertContains(reponse, 'value="2-mensuel" selected')
+        self.assertContains(reponse, 'value="gratuit"')
         self.assertContains(reponse, 'id="champs-avocat"')
         self.assertNotContains(reponse, 'id="champs-avocat" hidden')
         self.assertContains(reponse, 'id="champs-mre" hidden style="display:none"')
@@ -245,3 +268,52 @@ class InscriptionGratuiteParDefautTests(TestCase):
             )
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(reponse, 'value="citoyen_mensuel" selected')
+
+
+class InscriptionGratuitePersisteTests(TestCase):
+    """La Gratuite choisie a l'inscription est enregistree sur le
+    compte (lot 3) : elle survit au changement de navigateur, et
+    Mon compte affiche la formule active."""
+
+    def test_inscription_avocat_gratuit_persiste_en_base(self):
+        reponse = self.client.post(
+            reverse("comptes:page_inscription"),
+            {
+                "role": "avocat",
+                "nom_complet": "Avocat Gratuit Inscrit",
+                "email": "avocat-gratuit-inscrit@example.ma",
+                "mot_de_passe": MOT_DE_PASSE,
+                "ville": "Casablanca",
+                "barreau": "Casablanca",
+                "palier_periode": "gratuit",
+            },
+        )
+        self.assertEqual(reponse.status_code, 302)
+        utilisateur = Utilisateur.objects.get(
+            email="avocat-gratuit-inscrit@example.ma"
+        )
+        self.assertTrue(utilisateur.formule_gratuite)
+        profil = self.client.get(reverse("comptes:page_profil"))
+        self.assertEqual(profil.status_code, 200)
+        self.assertContains(profil, "Formule active : Gratuite")
+
+    def test_inscription_citoyen_gratuit_persiste_en_base(self):
+        reponse = self.client.post(
+            reverse("comptes:page_inscription"),
+            {
+                "role": "citoyen",
+                "nom_complet": "Citoyen Gratuit Inscrit",
+                "email": "citoyen-gratuit-inscrit@example.ma",
+                "mot_de_passe": MOT_DE_PASSE,
+                "ville": "Rabat",
+                "abonnement_citoyen": "gratuit",
+            },
+        )
+        self.assertEqual(reponse.status_code, 302)
+        utilisateur = Utilisateur.objects.get(
+            email="citoyen-gratuit-inscrit@example.ma"
+        )
+        self.assertTrue(utilisateur.formule_gratuite)
+        profil = self.client.get(reverse("comptes:page_profil"))
+        self.assertEqual(profil.status_code, 200)
+        self.assertContains(profil, "Formule active : Gratuite")

@@ -21446,6 +21446,7 @@ TRADUCTIONS_INTERFACE.update({
  '100% sourcé au Bulletin officiel (sgg.gov.ma) | Zéro IA inventée': {'ar': '100% موثق من الجريدة الرسمية (sgg.gov.ma) | صفر ذكاء اصطناعي مختلق', 'dar': '100% موثق من الجريدة الرسمية (sgg.gov.ma) | صفر ذكاء اصطناعي مختلق', 'en': '100% sourced from the Official Bulletin (sgg.gov.ma) | Zero invented AI'},
  '142 juridictions marocaines avec adresses vérifiées.': {'ar': '142 محكمة مغربية بعناوين موثقة.', 'dar': '142 محكمة مغربية بعناوين موثقة.', 'en': '142 Moroccan courts with verified addresses.'},
  'Abonnement actif': {'ar': 'اشتراك نشط', 'dar': 'اشتراك خدام', 'en': 'Active subscription'},
+ 'Formule active': {'ar': 'الصيغة النشطة', 'dar': 'الصيغة الخدامة', 'en': 'Active plan'},
  "Acte d'hérédité, partage, biens au Maroc et procuration.": {'ar': 'عقد الإرث، القسمة، الأملاك في المغرب والوكالة.', 'dar': 'عقد الإرث، القسمة، الأملاك في المغرب والوكالة.', 'en': 'Inheritance deed, sharing, property in Morocco and power of attorney.'},
  'Actes': {'ar': 'العقود', 'dar': 'العقود', 'en': 'Documents'},
  'Preuves': {'ar': 'الأدلة', 'dar': 'الأدلة', 'en': 'Evidence'},

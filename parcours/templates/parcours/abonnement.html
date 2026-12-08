@@ -30,9 +30,10 @@
 
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
   {% for formule in formules %}
-  <div class="king-card p-6 flex flex-col justify-between {% if 'avocat' in formule.type or formule.palier == 2 %}ring-2 ring-amber-400{% endif %}">
+  <div class="king-card p-6 flex flex-col justify-between {% if formule.type == type_formule_active %}ring-2 ring-emerald-500{% elif 'avocat' in formule.type or formule.palier == 2 %}ring-2 ring-amber-400{% endif %}">
     <div>
       <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-bold mb-3">{{ formule.libelle }}</span>
+      {% if formule.type == type_formule_active %}<span class="inline-block px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold mb-3 ml-2">Formule active</span>{% endif %}
       <div class="text-3xl font-black text-slate-900">{{ formule.montant_formate }}</div>
       <p class="text-xs text-slate-500 mt-1">{% if formule.gratuit %}Sans paiement · Accès immédiat{% else %}TTC · Accès immédiat{% endif %}</p>
     </div>

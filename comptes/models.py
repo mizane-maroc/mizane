@@ -7,11 +7,36 @@ Regles appliquees (architecture, section 5) :
 - les donnees personnelles sont marquees par DONNEES_PERSONNELLES
   (loi 09-08) sur chaque modele.
 """
+import re
+
 from django.contrib.auth.base_user import BaseUserManager
 from django.contrib.auth.hashers import check_password, make_password
 from django.contrib.auth.models import AbstractUser
 from django.db import models
 from django.utils import timezone
+
+
+def nettoyer_texte_simple(valeur):
+    """Nettoie un champ texte court (nom, ville, barreau).
+
+    Accepte une chaine ou une liste, deballe une representation
+    de liste Python ("['hamza ']") et coupe les espaces. Ne
+    renvoie jamais une liste : un nom ne s'affiche donc jamais
+    avec crochets ni apostrophe, meme si la valeur stockee ou
+    recue est une representation de liste.
+    """
+    if isinstance(valeur, (list, tuple)):
+        valeur = valeur[0] if valeur else ""
+    if not isinstance(valeur, str):
+        return ""
+    valeur = valeur.strip()
+    correspondance = re.fullmatch(
+        r"\[\s*(['\"])(.*?)\1\s*\]", valeur, flags=re.DOTALL
+    )
+    if correspondance:
+        valeur = correspondance.group(2).strip()
+    return valeur
+
 
 from communs.constantes import (
     LANGUE_FR,
@@ -257,6 +282,11 @@ class Citoyen(ModeleBase):
         verbose_name = "Citoyen"
         verbose_name_plural = "Citoyens"
 
+    def save(self, *args, **kwargs):
+        self.nom_complet = nettoyer_texte_simple(self.nom_complet)
+        self.ville = nettoyer_texte_simple(self.ville)
+        super().save(*args, **kwargs)
+
     def __str__(self):
         return self.nom_complet
 
@@ -340,6 +370,12 @@ class Avocat(ModeleBase):
     class Meta:
         verbose_name = "Avocat"
         verbose_name_plural = "Avocats"
+
+    def save(self, *args, **kwargs):
+        self.nom_complet = nettoyer_texte_simple(self.nom_complet)
+        self.ville = nettoyer_texte_simple(self.ville)
+        self.barreau = nettoyer_texte_simple(self.barreau)
+        super().save(*args, **kwargs)
 
     def __str__(self):
         return f"{self.nom_complet} ({self.ville}, palier {self.palier})"

@@ -125,6 +125,73 @@ class TestsInscription(TestCase):
             Avocat.objects.filter(utilisateur=utilisateur).exists()
         )
 
+    def test_inscription_nom_en_liste_nettoye(self):
+        """Un nom recu comme liste (par exemple ["hamza "]) est
+        nettoye au lieu d'etre stocke ou affiche avec crochets."""
+        reponse = _poster_json(
+            self.client,
+            self.url,
+            {
+                "email": "nom-liste@exemple.ma",
+                "mot_de_passe": MOT_DE_PASSE,
+                "role": "avocat",
+                "nom_complet": ["hamza "],
+                "ville": "Casablanca",
+                "barreau": "Casablanca",
+            },
+        )
+        self.assertEqual(reponse.status_code, 201)
+        self.assertEqual(
+            reponse.json()["utilisateur"]["profil"]["nom_complet"],
+            "hamza",
+        )
+        utilisateur = Utilisateur.objects.get(email="nom-liste@exemple.ma")
+        self.assertEqual(utilisateur.profil_avocat.nom_complet, "hamza")
+
+    def test_inscription_nom_representation_liste_nettoye(self):
+        """Un nom recu comme representation de liste ("['hamza ']")
+        est nettoye avant stockage."""
+        reponse = _poster_json(
+            self.client,
+            self.url,
+            {
+                "email": "nom-repr@exemple.ma",
+                "mot_de_passe": MOT_DE_PASSE,
+                "role": "citoyen",
+                "nom_complet": "['hamza ']",
+                "ville": "Rabat",
+            },
+        )
+        self.assertEqual(reponse.status_code, 201)
+        self.assertEqual(
+            reponse.json()["utilisateur"]["profil"]["nom_complet"],
+            "hamza",
+        )
+        utilisateur = Utilisateur.objects.get(email="nom-repr@exemple.ma")
+        self.assertEqual(utilisateur.profil_citoyen.nom_complet, "hamza")
+
+    def test_serialiseur_nom_corrompu_en_base_affiche_propre(self):
+        """Une ligne deja corrompue en base ("['hamza ']") s'affiche
+        proprement, sans toucher a la base."""
+        utilisateur = _creer_avocat(email="nom-sale@exemple.ma")
+        Avocat.objects.filter(utilisateur=utilisateur).update(
+            nom_complet="['hamza ']"
+        )
+        utilisateur = Utilisateur.objects.get(pk=utilisateur.pk)
+        donnees = serialiser_utilisateur(utilisateur)
+        self.assertEqual(donnees["profil"]["nom_complet"], "hamza")
+
+    def test_page_profil_nom_corrompu_affiche_propre(self):
+        utilisateur = _creer_avocat(email="nom-sale-page@exemple.ma")
+        Avocat.objects.filter(utilisateur=utilisateur).update(
+            nom_complet="['hamza ']"
+        )
+        self.client.force_login(utilisateur)
+        reponse = self.client.get(reverse("comptes:page_profil"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "hamza")
+        self.assertNotContains(reponse, "['hamza ']")
+
     def test_inscription_admin_refusee(self):
         reponse = _poster_json(
             self.client,

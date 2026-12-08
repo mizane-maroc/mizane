@@ -35,7 +35,7 @@ from communs.constantes import (
     ROLE_CITOYEN,
     SPECIALITES,
 )
-from .models import Avocat, Citoyen, SessionUtilisateur, Specialite
+from .models import Avocat, Citoyen, SessionUtilisateur, Specialite, nettoyer_texte_simple
 from .permissions import connexion_requise
 from .totp import (
     formater_secret,
@@ -123,7 +123,7 @@ def serialiser_utilisateur(utilisateur):
         citoyen = getattr(utilisateur, "profil_citoyen", None)
         if citoyen is not None:
             profil = {
-                "nom_complet": citoyen.nom_complet,
+                "nom_complet": nettoyer_texte_simple(citoyen.nom_complet),
                 "ville": citoyen.ville,
                 "pays_residence": citoyen.pays_residence,
                 "est_mre": citoyen.est_mre,
@@ -132,7 +132,7 @@ def serialiser_utilisateur(utilisateur):
         avocat = getattr(utilisateur, "profil_avocat", None)
         if avocat is not None:
             profil = {
-                "nom_complet": avocat.nom_complet,
+                "nom_complet": nettoyer_texte_simple(avocat.nom_complet),
                 "ville": avocat.ville,
                 "barreau": avocat.barreau,
                 "annees_barreau": avocat.annees_barreau,
@@ -164,10 +164,10 @@ def inscription(request):
 
     email = (donnees.get("email") or "").strip().lower()
     mot_de_passe = donnees.get("mot_de_passe") or donnees.get("password") or ""
-    telephone = (donnees.get("telephone") or "").strip() or None
+    telephone = nettoyer_texte_simple(donnees.get("telephone")) or None
     role = (donnees.get("role") or ROLE_CITOYEN).strip()
     langue = (donnees.get("langue_preferee") or LANGUE_FR).strip()
-    nom_complet = (donnees.get("nom_complet") or "").strip()
+    nom_complet = nettoyer_texte_simple(donnees.get("nom_complet"))
 
     erreurs = {}
     if not email:
@@ -185,8 +185,8 @@ def inscription(request):
     if not nom_complet:
         erreurs["nom_complet"] = "Le nom complet est obligatoire."
 
-    ville = (donnees.get("ville") or "").strip()
-    barreau = (donnees.get("barreau") or "").strip()
+    ville = nettoyer_texte_simple(donnees.get("ville"))
+    barreau = nettoyer_texte_simple(donnees.get("barreau"))
     specialites_demandees = donnees.get("specialites") or []
     palier = PALIER_1
     annees_barreau = None
@@ -621,7 +621,7 @@ def liste_avocats(request):
         avocats = avocats.filter(habitue_dossiers_mre=True)
     lignes = [
         {
-            "nom_complet": avocat.nom_complet,
+            "nom_complet": nettoyer_texte_simple(avocat.nom_complet),
             "ville": avocat.ville,
             "barreau": avocat.barreau,
             "habitue_dossiers_mre": avocat.habitue_dossiers_mre,

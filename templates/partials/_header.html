@@ -57,8 +57,8 @@
           <button type="submit" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 whitespace-nowrap cursor-pointer">{{ textes.deconnexion|default:"Déconnexion" }}</button>
         </form>
       {% else %}
-        <a href="{% url 'comptes:page_connexion' %}" class="hidden sm:inline-flex items-center px-2.5 py-1.5 text-sm font-semibold text-slate-700 hover:text-slate-950 whitespace-nowrap no-underline">{{ textes.connexion|default:"Se connecter" }}</a>
-        <a href="{% url 'comptes:page_inscription' %}" class="inline-flex items-center px-3.5 py-2 rounded-lg bg-slate-900 text-white text-xs sm:text-sm font-bold hover:bg-slate-800 shadow-sm whitespace-nowrap no-underline transition">{{ textes.creer_compte|default:"Créer un compte" }}</a>
+        <a href="{% url 'comptes:page_connexion' %}" class="inline-flex items-center px-2 sm:px-2.5 py-1.5 text-xs sm:text-sm font-semibold text-slate-700 hover:text-slate-950 whitespace-nowrap no-underline">{{ textes.connexion|default:"Se connecter" }}</a>
+        <a href="{% url 'comptes:page_inscription' %}" class="hidden sm:inline-flex items-center px-3.5 py-2 rounded-lg bg-slate-900 text-white text-xs sm:text-sm font-bold hover:bg-slate-800 shadow-sm whitespace-nowrap no-underline transition">{{ textes.creer_compte|default:"Créer un compte" }}</a>
       {% endif %}
 
       <button class="lg:hidden inline-flex items-center justify-center px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-800 text-xs font-bold cursor-pointer" type="button" @click="menuOuvert = !menuOuvert" :aria-expanded="menuOuvert" aria-controls="navigation-mobile">
