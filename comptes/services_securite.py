@@ -15,7 +15,11 @@ de double authentification.
 from django.conf import settings
 from django.core.mail import send_mail
 
-from .models import AlerteConnexion, CodeRecuperation
+from .models import (
+    AlerteConnexion,
+    CodeRecuperation,
+    nettoyer_texte_simple,
+)
 
 
 def _adresse_ip(request):
@@ -194,8 +198,8 @@ def exporter_donnees_compte(utilisateur):
     if citoyen is not None:
         donnees["profil"] = {
             "type": "citoyen",
-            "nom_complet": citoyen.nom_complet,
-            "ville": citoyen.ville,
+            "nom_complet": nettoyer_texte_simple(citoyen.nom_complet),
+            "ville": nettoyer_texte_simple(citoyen.ville),
             "pays_residence": citoyen.pays_residence,
             "est_mre": citoyen.est_mre,
         }
@@ -211,7 +215,7 @@ def exporter_donnees_compte(utilisateur):
                     "ville": dossier.ville,
                     "cree_le": dossier.cree_le.isoformat(),
                     "avocat": (
-                        dossier.avocat.nom_complet
+                        nettoyer_texte_simple(dossier.avocat.nom_complet)
                         if dossier.avocat is not None
                         else None
                     ),
@@ -221,9 +225,9 @@ def exporter_donnees_compte(utilisateur):
     if avocat is not None:
         donnees["profil"] = {
             "type": "avocat",
-            "nom_complet": avocat.nom_complet,
-            "ville": avocat.ville,
-            "barreau": avocat.barreau,
+            "nom_complet": nettoyer_texte_simple(avocat.nom_complet),
+            "ville": nettoyer_texte_simple(avocat.ville),
+            "barreau": nettoyer_texte_simple(avocat.barreau),
             "palier": avocat.palier,
             "specialites": sorted(
                 avocat.specialites.values_list("nom", flat=True)
@@ -240,7 +244,9 @@ def exporter_donnees_compte(utilisateur):
                     "statut": dossier.statut,
                     "ville": dossier.ville,
                     "cree_le": dossier.cree_le.isoformat(),
-                    "citoyen": dossier.citoyen.nom_complet,
+                    "citoyen": nettoyer_texte_simple(
+                        dossier.citoyen.nom_complet
+                    ),
                 }
             )
     donnees["securite"] = {

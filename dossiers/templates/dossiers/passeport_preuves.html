@@ -272,7 +272,7 @@
     <p class="text-sm text-slate-800 mt-1">Ton dossier « {{ passeport.dossier_f8.titre }} » est prêt : {{ nombre_faits }} fait(s), {{ nombre_pieces }} pièce(s) rattachée(s).</p>
     <p class="text-sm text-slate-600 mt-1">{{ passeport.dossier_f8.faits_resumes }}</p>
     {% if passeport.statut == "transmis" %}
-    <p class="text-sm font-bold text-slate-900 mt-3">Dossier transmis à {{ passeport.dossier_f8.avocat.nom_complet }}. L'avocat a 72 heures pour accepter ou refuser, tu seras notifié ici.</p>
+    <p class="text-sm font-bold text-slate-900 mt-3">Dossier transmis à {{ passeport.dossier_f8.avocat.nom_complet|nettoyer }}. L'avocat a 72 heures pour accepter ou refuser, tu seras notifié ici.</p>
     {% else %}
     <p class="text-sm font-bold text-slate-900 mt-3">Prochaine action : choisis un avocat et transmets-lui ton dossier, ou crée un autre passeport.</p>
     {% if avocats_transmission %}
@@ -283,7 +283,7 @@
       <div>
         <label for="id_avocat_transmission" class="block text-sm font-bold text-slate-900 mb-2">Avocat destinataire</label>
         <select id="id_avocat_transmission" name="avocat_id" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
-          {% for avocat in avocats_transmission %}<option value="{{ avocat.pk }}"{% if avocat_preselectionne and avocat.pk == avocat_preselectionne.pk %} selected{% endif %}>{{ avocat.nom_complet }} ({{ avocat.ville }}, Barreau {{ avocat.barreau }}, Palier {{ avocat.palier }}){% if not avocat.justificatif_barreau_verifie %} - Non vérifié (test){% endif %}</option>{% endfor %}
+          {% for avocat in avocats_transmission %}<option value="{{ avocat.pk }}"{% if avocat_preselectionne and avocat.pk == avocat_preselectionne.pk %} selected{% endif %}>{{ avocat.nom_complet|nettoyer }} ({{ avocat.ville|nettoyer }}, Barreau {{ avocat.barreau|nettoyer }}, Palier {{ avocat.palier }}){% if not avocat.justificatif_barreau_verifie %} - Non vérifié (test){% endif %}</option>{% endfor %}
         </select>
       </div>
       <label class="flex items-start gap-2 text-sm text-slate-800">

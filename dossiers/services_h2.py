@@ -10,7 +10,7 @@ avocats de specialite `mre` et de palier 2 ou 3 (`PALIER_2`, `PALIER_3`).
 from django.core.exceptions import PermissionDenied
 
 from communs.constantes import PALIER_2, PALIER_3
-from comptes.models import Avocat
+from comptes.models import Avocat, nettoyer_texte_simple
 from dossiers.models import DossierF8, Passeport
 from dossiers.services_f8 import presenter_dossier_pour_avocat
 from journal.models import JournalHorodate
@@ -67,10 +67,14 @@ def obtenir_vue_avocat_mre_h2(avocat):
                 "id": str(passeport.pk),
                 "statut": passeport.statut,
                 "citoyen": {
-                    "nom_complet": passeport.citoyen.nom_complet,
+                    "nom_complet": nettoyer_texte_simple(
+                        passeport.citoyen.nom_complet
+                    ),
                     "est_mre": passeport.citoyen.est_mre,
                     "pays_residence": passeport.citoyen.pays_residence,
-                    "ville": passeport.citoyen.ville,
+                    "ville": nettoyer_texte_simple(
+                        passeport.citoyen.ville
+                    ),
                 },
                 "membres_famille": list(passeport.membres_famille or []),
                 "inventaire_patrimoine": list(

@@ -32,6 +32,7 @@ from communs.constantes import (
     DOSSIER_LIBERE,
     DOSSIER_NOUVEAU,
 )
+from comptes.models import nettoyer_texte_simple
 from journal.models import JournalHorodate, Notification
 
 BASE_LEGALE_ART_143 = (
@@ -233,7 +234,9 @@ def accepter_dossier_f8(dossier, avocat):
         "statut": "ACCEPTE",
         "dossier_id": str(dossier.pk),
         "coordonnees_citoyen": {
-            "nom_complet": dossier.citoyen.nom_complet,
+            "nom_complet": nettoyer_texte_simple(
+                dossier.citoyen.nom_complet
+            ),
             "telephone": dossier.citoyen.telephone,
             "email": dossier.citoyen.utilisateur.email,
         },
@@ -429,7 +432,7 @@ def presenter_dossier_pour_avocat(
         ),
         "citoyen": {
             "nom_complet": (
-                dossier.citoyen.nom_complet
+                nettoyer_texte_simple(dossier.citoyen.nom_complet)
                 if est_accepte
                 else "Identite masquee avant acceptation"
             ),

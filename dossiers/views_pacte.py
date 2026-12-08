@@ -15,7 +15,7 @@ from django.core.exceptions import ValidationError
 from django.http import FileResponse
 from django.shortcuts import get_object_or_404, render
 
-from comptes.models import Citoyen
+from comptes.models import Citoyen, nettoyer_texte_simple
 from corpus.models import QuestionVerifiee
 from dossiers.services_pacte import reference_bo_pour_question
 from dossiers.services_trace_pacte import generer_pacte_et_tracer
@@ -41,7 +41,9 @@ def fiche_pacte(request, question_id):
     citoyen = Citoyen.objects.filter(
         utilisateur=request.user
     ).first()
-    nom_defaut = citoyen.nom_complet if citoyen else ""
+    nom_defaut = (
+        nettoyer_texte_simple(citoyen.nom_complet) if citoyen else ""
+    )
     if request.method == "POST":
         if reference is None:
             return render(

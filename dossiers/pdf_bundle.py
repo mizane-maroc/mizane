@@ -25,6 +25,7 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
 from reportlab.pdfgen import canvas
 
+from comptes.models import nettoyer_texte_simple
 from dossiers.models import DossierF8, Piece
 
 FORMATS_IMAGES_ACCEPTES = (".jpg", ".jpeg", ".png")
@@ -124,7 +125,8 @@ def _creer_page_garde_et_sommaire(
         c.drawString(
             20 * mm,
             y,
-            f"Destinataire : Maitre {dossier.avocat.nom_complet}",
+            f"Destinataire : Maitre "
+            f"{nettoyer_texte_simple(dossier.avocat.nom_complet)}",
         )
         y -= 8 * mm
         c.line(20 * mm, y, largeur - 20 * mm, y)

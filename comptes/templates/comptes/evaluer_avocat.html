@@ -1,13 +1,14 @@
 {% extends "base.html" %}
+{% load mizane_format %}
 {% block titre %}Évaluer un avocat : Mizane{% endblock %}
 {% block contenu %}
 <section class="content-card"><h1>Évaluer un avocat après un rendez-vous confirmé</h1>
 {% if message %}<p>{{ message }}</p>{% endif %}
 <form method="post">{% csrf_token %}
-<label>Avocat<select name="avocat">{% for avocat in avocats %}<option value="{{ avocat.id }}">{{ avocat.nom_complet }}</option>{% endfor %}</select></label>
+<label>Avocat<select name="avocat">{% for avocat in avocats %}<option value="{{ avocat.id }}">{{ avocat.nom_complet|nettoyer }}</option>{% endfor %}</select></label>
 <label>Note sur 5<input type="number" name="note" min="1" max="5" value="5"></label>
 <label>Commentaire<textarea name="commentaire"></textarea></label>
 <label><input type="checkbox" name="rendez_vous_confirme" value="oui"> Mon rendez-vous a été confirmé</label>
 <button type="submit">Enregistrer</button></form>
-{% for avocat in avocats %}<p>{{ avocat.nom_complet }} : {{ avocat.moyenne|default:"aucune note" }} ({{ avocat.nombre }} évaluations)</p>{% empty %}<p>Aucun avocat inscrit pour le moment.</p>{% endfor %}
+{% for avocat in avocats %}<p>{{ avocat.nom_complet|nettoyer }} : {{ avocat.moyenne|default:"aucune note" }} ({{ avocat.nombre }} évaluations)</p>{% empty %}<p>Aucun avocat inscrit pour le moment.</p>{% endfor %}
 </section>{% endblock %}

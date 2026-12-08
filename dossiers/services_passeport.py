@@ -14,6 +14,7 @@ a confirmer par l'avocat, l'art. 143 visant le courtage F8).
 from django.db import transaction
 
 from communs.constantes import PALIER_2, PALIER_3
+from comptes.models import nettoyer_texte_simple
 from dossiers.models import Passeport
 from journal.models import JournalHorodate
 
@@ -171,7 +172,9 @@ def transmettre_passeport_a_avocat(
     return {
         "statut": passeport.statut,
         "passeport_id": passeport.pk,
-        "avocat_destinataire": avocat.nom_complet,
+        "avocat_destinataire": nettoyer_texte_simple(
+            avocat.nom_complet
+        ),
     }
 
 

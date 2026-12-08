@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load mizane_format %}
 {% block titre %}Sécurité | Mizane{% endblock %}
 {% block contenu %}
 <section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
@@ -102,9 +103,9 @@
     <p class="text-sm text-slate-600">Votre photo est affichée dans l'annuaire des avocats. Image de 2 Mo maximum.</p>
     <div class="mt-4 flex items-center gap-4">
       {% if avocat.photo %}
-      <img src="{{ avocat.photo.url }}" alt="Photo de {{ avocat.nom_complet }}" class="w-20 h-20 rounded-full object-cover border border-slate-300">
+      <img src="{{ avocat.photo.url }}" alt="Photo de {{ avocat.nom_complet|nettoyer }}" class="w-20 h-20 rounded-full object-cover border border-slate-300">
       {% else %}
-      <div class="w-20 h-20 rounded-full bg-slate-200 flex items-center justify-center font-extrabold text-2xl text-slate-600">{{ avocat.nom_complet|first }}</div>
+      <div class="w-20 h-20 rounded-full bg-slate-200 flex items-center justify-center font-extrabold text-2xl text-slate-600">{{ avocat.nom_complet|nettoyer|first }}</div>
       {% endif %}
       <form method="post" action="{% url 'comptes:televerser_photo' %}" enctype="multipart/form-data" class="space-y-2">
         {% csrf_token %}

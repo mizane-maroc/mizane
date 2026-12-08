@@ -288,7 +288,7 @@ class Citoyen(ModeleBase):
         super().save(*args, **kwargs)
 
     def __str__(self):
-        return self.nom_complet
+        return nettoyer_texte_simple(self.nom_complet)
 
 
 class Avocat(ModeleBase):
@@ -378,7 +378,11 @@ class Avocat(ModeleBase):
         super().save(*args, **kwargs)
 
     def __str__(self):
-        return f"{self.nom_complet} ({self.ville}, palier {self.palier})"
+        return (
+            f"{nettoyer_texte_simple(self.nom_complet)} "
+            f"({nettoyer_texte_simple(self.ville)}, "
+            f"palier {self.palier})"
+        )
 
     def fiche_complete(self):
         """Fiche remplie : nom, ville, barreau et au moins une

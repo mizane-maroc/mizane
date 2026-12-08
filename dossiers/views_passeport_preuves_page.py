@@ -14,7 +14,7 @@ from django.core.exceptions import ValidationError
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 
-from comptes.models import Citoyen
+from comptes.models import Citoyen, nettoyer_texte_simple
 from comptes.services_annuaire import avocats_listables
 from corpus.models import Domaine
 from dossiers.models import Piece
@@ -89,7 +89,9 @@ def _message_ok(code, passeport, nombre_passeports, nombre_faits):
     if code == "transmis":
         destinataire = ""
         if passeport.dossier_f8_id and passeport.dossier_f8.avocat_id:
-            destinataire = " à %s" % passeport.dossier_f8.avocat.nom_complet
+            destinataire = " à %s" % nettoyer_texte_simple(
+                passeport.dossier_f8.avocat.nom_complet
+            )
         return (
             "Dossier transmis%s. L'avocat a 72 heures pour "
             "accepter ou refuser, tu seras notifié ici."

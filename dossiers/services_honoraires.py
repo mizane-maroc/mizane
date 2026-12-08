@@ -10,6 +10,7 @@ from decimal import Decimal, InvalidOperation
 from django.core.exceptions import PermissionDenied, ValidationError
 from django.utils import timezone
 
+from comptes.models import nettoyer_texte_simple
 from dossiers.models import DocumentHonoraires
 
 MENTION_HONORAIRES = (
@@ -32,12 +33,14 @@ def _montant(valeur):
 
 
 def _texte_document(dossier, avocat, type_document, honoraires, provision):
-    nom_client = dossier.citoyen.nom_complet
+    nom_client = nettoyer_texte_simple(dossier.citoyen.nom_complet)
+    nom_avocat = nettoyer_texte_simple(avocat.nom_complet)
+    barreau_avocat = nettoyer_texte_simple(avocat.barreau)
     if type_document == DocumentHonoraires.TYPE_RECU_PROVISION:
         titre = "Recu de provision"
         corps = (
-            f"Je soussigne {avocat.nom_complet}, avocat au barreau de "
-            f"{avocat.barreau}, atteste avoir recu de {nom_client} une "
+            f"Je soussigne {nom_avocat}, avocat au barreau de "
+            f"{barreau_avocat}, atteste avoir recu de {nom_client} une "
             f"provision de {provision or 'montant a completer'} DH pour "
             f"le dossier {dossier.titre}. La provision est versee "
             "directement a l'avocat. Mizane ne detient pas cet argent."
@@ -45,8 +48,8 @@ def _texte_document(dossier, avocat, type_document, honoraires, provision):
     else:
         titre = "Convention d'honoraires"
         corps = (
-            f"Entre {nom_client} et {avocat.nom_complet}, avocat au "
-            f"barreau de {avocat.barreau}. Objet : {dossier.titre}. "
+            f"Entre {nom_client} et {nom_avocat}, avocat au "
+            f"barreau de {barreau_avocat}. Objet : {dossier.titre}. "
             f"Honoraires convenus : {honoraires or 'montant a completer'} DH. "
             f"Provision visee : {provision or 'aucune provision visee'} DH. "
             "Les honoraires et la provision sont regles directement "
