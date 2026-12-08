@@ -144,6 +144,36 @@ class TestMultilingueStrict(TestCase):
         ):
             self.assertNotIn(fragment, html_en, f"{fragment} en en")
 
+    def test_badge_hero_traduit_entier(self):
+        # Badge hero « 100% sourcé au Bulletin officiel (sgg.gov.ma)
+        # | Zéro IA inventée » : la protection des liens masquait
+        # (sgg.gov.ma avant le passage du dictionnaire, donc seule
+        # « Bulletin officiel » était traduite en ar/dar/en et le
+        # reste du badge restait en français. Le badge doit être
+        # entier dans la langue choisie, dans les 4 langues.
+        badges = {
+            "fr": "100% sourcé au Bulletin officiel (sgg.gov.ma)"
+            " | Zéro IA inventée",
+            "ar": "100% موثق من الجريدة الرسمية (sgg.gov.ma)"
+            " | صفر ذكاء اصطناعي مختلق",
+            "dar": "100% موثق من الجريدة الرسمية (sgg.gov.ma)"
+            " | صفر ذكاء اصطناعي مختلق",
+            "en": "100% sourced from the Official Bulletin (sgg.gov.ma)"
+            " | Zero invented AI",
+        }
+        url = reverse("parcours:accueil")
+        for langue, badge in badges.items():
+            html = self.client.get(url, {"langue": langue}).content.decode(
+                "utf-8"
+            )
+            self.assertIn(badge, html, f"badge en {langue}")
+        for langue in ("ar", "dar", "en"):
+            html = self.client.get(url, {"langue": langue}).content.decode(
+                "utf-8"
+            )
+            self.assertNotIn("100% sourcé au", html, f"badge en {langue}")
+            self.assertNotIn("Zéro IA inventée", html, f"badge en {langue}")
+
     def test_persistance_session(self):
         url = reverse("parcours:accueil")
         self.client.get(url, {"langue": "ar"})

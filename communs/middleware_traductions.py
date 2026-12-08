@@ -159,15 +159,53 @@ _LIEN_OU_FICHIER = re.compile(
 )
 
 
+_TLD_DOMAINE = frozenset(
+    {
+        "ma",
+        "com",
+        "net",
+        "org",
+        "gov",
+        "fr",
+        "ar",
+        "en",
+        "eu",
+        "info",
+        "io",
+        "co",
+    }
+)
+_DOMAINE_ENTRE_PARENTHESES = re.compile(
+    r"^\([\w-]+(?:\.[\w-]+)*\.([A-Za-z]{2,})\)?$"
+)
+
+
 def _proteger_liens(texte):
     """Remplace chaque lien ou nom de fichier visible par une
     marque neutre, pour que le dictionnaire ne traduise jamais un
     mot a l'interieur d'une URL (ex. loi-18-12-accidents-du-travail
     .ar.pdf ne doit pas devenir law-...-employment.ar.pdf).
-    Renvoie (texte protege, {marque: original})."""
+    Renvoie (texte protege, {marque: original}).
+
+    Exception : une mention de domaine entre parentheses, ex.
+    (sgg.gov.ma), n'est pas un lien cliquable, c'est de la prose.
+    La masquer casse les cles de phrase entiere qui la contiennent
+    (ex. le badge « 100% sourcé au Bulletin officiel (sgg.gov.ma)
+    | Zéro IA inventée » ne gardait que « Bulletin officiel »
+    traduit en arabe). Les courriels et les fichiers entre
+    parentheses restent proteges.
+    """
     proteges = {}
 
     def proteger(match):
+        token = match.group(0)
+        if "://" not in token and "/" not in token:
+            correspondance = _DOMAINE_ENTRE_PARENTHESES.match(token)
+            if (
+                correspondance
+                and correspondance.group(1).lower() in _TLD_DOMAINE
+            ):
+                return token
         marque = "\x00" + chr(0xE000 + len(proteges)) + "\x01"
         proteges[marque] = match.group(0)
         return marque
