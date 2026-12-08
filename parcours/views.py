@@ -942,6 +942,12 @@ def abonnement(request):
             continue
         if role == "citoyen" and pro:
             continue
+        # Les cartes avocat n'offrent que le mensuel, comme a
+        # l'inscription (decision 2026-12-08 : paliers simples et
+        # clairs). Les prix trimestriels et annuels du cahier restent
+        # visibles dans le comparatif des paliers, a titre d'information.
+        if pro and not type_abonnement.endswith("mensuel"):
+            continue
         montant = AbonnementPaiement(type_abonnement=type_abonnement).montant_reference()
         formules.append({
             "type": type_abonnement,
@@ -1101,6 +1107,16 @@ def abonnement(request):
         }
         for indice, fonction in enumerate(fonctions_paliers)
     ]
+    # Formule active du compte connecte, pour marquer sa carte :
+    # Gratuite si le drapeau est pose, sinon le type de son
+    # abonnement payant le plus recent.
+    type_formule_active = None
+    if formule_gratuite_active:
+        type_formule_active = (
+            "gratuit_avocat" if role == "avocat" else "gratuit_citoyen"
+        )
+    elif abonnements:
+        type_formule_active = abonnements[0].type_abonnement
     return render(
         request,
         "parcours/abonnement.html",
@@ -1112,6 +1128,7 @@ def abonnement(request):
             "abonnements": abonnements,
             "abonnement": abonnements[0] if abonnements else None,
             "formule_gratuite_active": formule_gratuite_active,
+            "type_formule_active": type_formule_active,
             "message": message,
             "erreur": erreur,
             "langue": _langue(request),

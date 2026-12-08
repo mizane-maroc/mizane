@@ -299,6 +299,56 @@ class FormuleGratuiteTestCase(TestCase):
         self.assertContains(page_abonnement, "Abonnement actif")
         self.assertContains(page_abonnement, "Formule Gratuite")
 
+    def test_cartes_avocat_mensuelles_seulement(self):
+        """Cartes avocat alignees sur l'inscription (decision
+        2026-12-08) : Gratuit + 3 paliers mensuels seulement, pas
+        de cartes trimestrielles ni annuelles."""
+        reponse = self.client.get(
+            reverse("parcours:abonnement") + "?role=avocat"
+        )
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Formule gratuite avocat")
+        self.assertContains(reponse, "Pro palier 1 mensuel")
+        self.assertContains(reponse, "Pro palier 2 mensuel")
+        self.assertContains(reponse, "Pro palier 3 mensuel")
+        for absente in (
+            "Pro palier 1 trimestriel",
+            "Pro palier 1 annuel",
+            "Pro palier 2 trimestriel",
+            "Pro palier 2 annuel",
+            "Pro palier 3 trimestriel",
+            "Pro palier 3 annuel",
+        ):
+            self.assertNotContains(reponse, absente)
+
+    def test_carte_active_marquee_pour_gratuit(self):
+        """La carte de la formule active porte le badge
+        Formule active ; sans compte connecte, aucun badge."""
+        reponse = self.client.get(reverse("parcours:abonnement"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertNotContains(reponse, "Formule active")
+        utilisateur = self._creer_avocat("actif-gratuit@test.ma")
+        utilisateur.formule_gratuite = True
+        utilisateur.save(update_fields=["formule_gratuite"])
+        self.client.force_login(utilisateur)
+        reponse = self.client.get(reverse("parcours:abonnement"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Formule active")
+
+    def test_mon_compte_avocat_affiche_formule_active_palier(self):
+        """Mon compte affiche la formule active d'un avocat sans
+        Gratuite : palier et prix mensuel."""
+        from comptes.models import Avocat
+
+        utilisateur = self._creer_avocat("actif-palier2@test.ma")
+        Avocat.objects.filter(utilisateur=utilisateur).update(palier=2)
+        self.client.force_login(utilisateur)
+        reponse = self.client.get(reverse("comptes:page_profil"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(
+            reponse, "Formule active : Palier 2 - 999 DH/mois"
+        )
+
     def test_mauvais_role_refuse(self):
         utilisateur = _creer_utilisateur("gratuit-refus@test.ma")
         self.client.force_login(utilisateur)
