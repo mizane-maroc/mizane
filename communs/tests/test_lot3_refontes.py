@@ -224,9 +224,11 @@ class PasseportKingTests(TestCase):
                 "titre": "Preuves test lot3",
                 "type_situation": "situation",
             },
+            follow=True,
         )
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(reponse, "Preuves test lot3")
+        self.assertContains(reponse, "Mes passeports")
         reponse = self.client.get(
             reverse("dossiers:page_passeport_preuves"), {"langue": "fr"}
         )

@@ -110,5 +110,30 @@
 
 [dir="rtl"] .modele-fleche { transform: scaleX(-1); }
 
+/* Passeport de preuves : langage visuel nuit + or (visuels LinkedIn).
+   Cadres technologiques a coins or, pastilles icones or sur bleu nuit,
+   chiffres en or. Aucun emoji, icones SVG traits fins uniquement. */
+.pp-tech { position: relative; }
+.pp-tech::before, .pp-tech::after { content: ""; position: absolute; width: 22px; height: 22px; pointer-events: none; z-index: 1; }
+.pp-tech::before { top: -1px; inset-inline-start: -1px; border-top: 2px solid #d9b441; border-inline-start: 2px solid #d9b441; border-start-start-radius: 1.1rem; }
+.pp-tech::after { bottom: -1px; inset-inline-end: -1px; border-bottom: 2px solid #d9b441; border-inline-end: 2px solid #d9b441; border-end-end-radius: 1.1rem; }
+.pp-icone { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 14px; background: linear-gradient(135deg, #0b2242, #112d54); color: #f2d67c; border: 1px solid rgba(217, 180, 65, 0.55); box-shadow: 0 10px 24px rgba(7, 24, 43, 0.25); flex: none; }
+.pp-icone svg { width: 24px; height: 24px; }
+.pp-icone-or { background: linear-gradient(135deg, #d9b441, #f2d67c); color: #0f172a; border-color: #f2d67c; }
+.pp-icone-sm { width: 34px; height: 34px; border-radius: 10px; }
+.pp-icone-sm svg { width: 18px; height: 18px; }
+.pp-donnee { font-variant-numeric: tabular-nums; letter-spacing: 0.01em; }
+.pp-visuel { background: linear-gradient(160deg, rgba(11, 34, 66, 0.92), rgba(6, 19, 38, 0.94)); border: 1px solid rgba(217, 180, 65, 0.45); border-radius: 1.25rem; box-shadow: 0 25px 50px rgba(2, 6, 23, 0.45); }
+.pp-visuel-ligne { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 0.6rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.10); }
+.pp-visuel-ligne:last-child { border-bottom: 0; }
+.pp-visuel-etiquette { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #94a3b8; }
+.pp-visuel-valeur { font-size: 0.95rem; font-weight: 800; color: #f2d67c; text-align: end; }
+.pp-piste { display: flex; align-items: center; gap: 0; margin-top: 1rem; }
+.pp-piste-point { width: 12px; height: 12px; border-radius: 9999px; border: 2px solid #475569; background: #0b2242; flex: none; }
+.pp-piste-point.fait { border-color: #d9b441; background: #d9b441; }
+.pp-piste-point.courant { border-color: #f2d67c; background: #f2d67c; box-shadow: 0 0 0 4px rgba(242, 214, 124, 0.25); }
+.pp-piste-trait { height: 2px; flex: 1; background: #334155; }
+.pp-piste-trait.fait { background: #d9b441; }
+
 .points-8 > li { padding: 1rem; border-radius: 0.75rem; background: #f8fafc; border: 1px solid #e2e8f0; }
 .points-8 > li > strong { display: block; font-size: 0.75rem; font-weight: 800; color: #b45309; text-transform: uppercase; margin-bottom: 0.25rem; }

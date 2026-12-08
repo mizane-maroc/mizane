@@ -1,14 +1,145 @@
 {% extends "base.html" %}
 {% block titre %}Passeport de preuves | Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero passport-violet"><p class="section-kicker">Passeport de preuves</p><h1>Tes faits et tes pièces, en ordre</h1><p>Crée une chronologie factuelle, puis rattache tes pièces depuis ton coffre ou ton dossier. Mizane classe l'état documentaire, sans décider la valeur probante finale.</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
+
+<!-- HERO KING : navy, badge BO, chiffres -->
+<section class="page-hero king-fullbleed hero-grid relative overflow-hidden text-white">
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <div class="grid lg:grid-cols-5 gap-10 items-center">
+    <div class="space-y-5 lg:col-span-3">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-semibold">
+        <span>100% sourcé au Bulletin officiel (sgg.gov.ma) | Zéro IA inventée</span>
+      </div>
+      <p class="section-kicker">Passeport de preuves</p>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">Tes faits et tes pièces, en ordre</h1>
+      <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">Crée une chronologie factuelle, puis rattache tes pièces depuis ton coffre ou ton dossier. Mizane classe l'état documentaire, sans décider la valeur probante finale.</p>
+      <div class="flex flex-wrap items-center gap-3 pt-1">
+        <div class="glass-card rounded-2xl px-5 py-3 flex items-baseline gap-2">
+          <span class="pp-donnee text-2xl sm:text-3xl font-extrabold text-amber-300">{{ nombre_passeports }}</span>
+          <span class="text-xs sm:text-sm font-semibold text-slate-200">passeport(s)</span>
+        </div>
+        <div class="glass-card rounded-2xl px-5 py-3 flex items-baseline gap-2">
+          <span class="pp-donnee text-2xl sm:text-3xl font-extrabold text-amber-300">{{ nombre_faits }}</span>
+          <span class="text-xs sm:text-sm font-semibold text-slate-200">fait(s) dans le passeport ouvert</span>
+        </div>
+        <div class="glass-card rounded-2xl px-5 py-3 flex items-baseline gap-2">
+          <span class="pp-donnee text-2xl sm:text-3xl font-extrabold text-amber-300">{{ nombre_pieces }}</span>
+          <span class="text-xs sm:text-sm font-semibold text-slate-200">pièce(s) rattachée(s)</span>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2">
+      <div class="pp-visuel pp-tech p-5 sm:p-6">
+        <div class="flex items-center gap-3 mb-2">
+          <span class="pp-icone pp-icone-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <p class="text-xs font-extrabold uppercase tracking-widest text-amber-300">Aperçu du dossier</p>
+        </div>
+        <div class="pp-visuel-ligne"><span class="pp-visuel-etiquette">Passeport</span><span class="pp-visuel-valeur">{% if passeport %}{{ passeport.titre }}{% else %}Aucun passeport{% endif %}</span></div>
+        <div class="pp-visuel-ligne"><span class="pp-visuel-etiquette">Domaine</span><span class="pp-visuel-valeur">{% if passeport and passeport.domaine %}{{ passeport.domaine.nom }}{% else %}Sans domaine{% endif %}</span></div>
+        <div class="pp-visuel-ligne"><span class="pp-visuel-etiquette">Faits</span><span class="pp-visuel-valeur pp-donnee">{{ nombre_faits }}</span></div>
+        <div class="pp-visuel-ligne"><span class="pp-visuel-etiquette">Pièces</span><span class="pp-visuel-valeur pp-donnee">{{ nombre_pieces }}</span></div>
+        <div class="pp-visuel-ligne"><span class="pp-visuel-etiquette">Statut</span><span class="pp-visuel-valeur">{% if passeport %}{{ passeport.get_statut_display }}{% else %}A créer{% endif %}</span></div>
+        <div class="pp-piste" aria-hidden="true">
+          <span class="pp-piste-point {% if etape > 1 or passeport.dossier_f8 %}fait{% elif etape == 1 %}courant{% endif %}"></span><span class="pp-piste-trait {% if etape > 1 or passeport.dossier_f8 %}fait{% endif %}"></span>
+          <span class="pp-piste-point {% if etape > 2 or passeport.dossier_f8 %}fait{% elif etape == 2 %}courant{% endif %}"></span><span class="pp-piste-trait {% if etape > 2 or passeport.dossier_f8 %}fait{% endif %}"></span>
+          <span class="pp-piste-point {% if etape > 3 or passeport.dossier_f8 %}fait{% elif etape == 3 %}courant{% endif %}"></span><span class="pp-piste-trait {% if etape > 3 or passeport.dossier_f8 %}fait{% endif %}"></span>
+          <span class="pp-piste-point {% if passeport.dossier_f8 %}fait{% elif etape == 4 %}courant{% endif %}"></span>
+        </div>
+        <p class="text-xs text-slate-400 mt-3">Étape {{ etape }} sur 4{% if passeport.dossier_f8 %} · dossier préparé{% endif %}</p>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+{% if message %}
+<section class="my-6">
+  <p class="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-sm font-semibold">{{ message }}</p>
+</section>
+{% endif %}
 
 {% if user.is_authenticated and citoyen %}
-<section class="king-card p-6 sm:p-8 mb-6">
-  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-amber-500 text-slate-900 text-sm font-black mb-3">1</span>
+
+<!-- PARCOURS EN 4 ETAPES -->
+<section class="my-10">
+  <div class="king-card pp-tech p-6 sm:p-8">
+    <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Ton parcours en 4 étapes</p>
+    <h2 class="text-xl font-extrabold text-slate-900 mb-2">Où tu en es</h2>
+    <p class="text-sm font-bold text-slate-700 mb-2">Étape {{ etape }} sur 4</p>
+    <div class="h-2 rounded-full bg-slate-200 overflow-hidden mb-5" role="progressbar" aria-valuenow="{{ etape }}" aria-valuemin="1" aria-valuemax="4" aria-label="Progression du parcours"><div class="h-full bg-amber-500 rounded-full" style="width: {% widthratio etape 4 100 %}%"></div></div>
+    <ol class="list-none grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <li class="p-4 rounded-xl border {% if etape > 1 or passeport.dossier_f8 %}border-amber-400 bg-amber-50{% elif etape == 1 %}border-slate-900 bg-slate-900 text-white{% else %}border-slate-200 bg-slate-50/70{% endif %}">
+        <span class="pp-icone pp-icone-sm mb-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5.5 16c.6-1.4 1.5-2 2.5-2s1.9.6 2.5 2"/><path d="M14 9h5"/><path d="M14 13h5"/></svg></span>
+        <p class="text-xs font-extrabold uppercase tracking-widest {% if etape == 1 %}text-amber-300{% else %}text-amber-700{% endif %} mb-1">Étape 1 {% if etape > 1 or passeport.dossier_f8 %}· Terminé{% endif %}</p>
+        <p class="text-sm font-extrabold {% if etape == 1 %}text-white{% else %}text-slate-900{% endif %}">Créer le passeport</p>
+        <p class="text-xs {% if etape == 1 %}text-slate-300{% else %}text-slate-500{% endif %} mt-1">Donne un titre et choisis le domaine.</p>
+      </li>
+      <li class="p-4 rounded-xl border {% if etape > 2 or passeport.dossier_f8 %}border-amber-400 bg-amber-50{% elif etape == 2 %}border-slate-900 bg-slate-900 text-white{% else %}border-slate-200 bg-slate-50/70{% endif %}">
+        <span class="pp-icone pp-icone-sm mb-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></span>
+        <p class="text-xs font-extrabold uppercase tracking-widest {% if etape == 2 %}text-amber-300{% else %}text-amber-700{% endif %} mb-1">Étape 2 {% if etape > 2 or passeport.dossier_f8 %}· Terminé{% endif %}</p>
+        <p class="text-sm font-extrabold {% if etape == 2 %}text-white{% else %}text-slate-900{% endif %}">Ajouter des faits</p>
+        <p class="text-xs {% if etape == 2 %}text-slate-300{% else %}text-slate-500{% endif %} mt-1">Date, fait, description. Un fait par ligne de temps.</p>
+      </li>
+      <li class="p-4 rounded-xl border {% if etape > 3 or passeport.dossier_f8 %}border-amber-400 bg-amber-50{% elif etape == 3 %}border-slate-900 bg-slate-900 text-white{% else %}border-slate-200 bg-slate-50/70{% endif %}">
+        <span class="pp-icone pp-icone-sm mb-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg></span>
+        <p class="text-xs font-extrabold uppercase tracking-widest {% if etape == 3 %}text-amber-300{% else %}text-amber-700{% endif %} mb-1">Étape 3 {% if etape > 3 or passeport.dossier_f8 %}· Terminé{% endif %}</p>
+        <p class="text-sm font-extrabold {% if etape == 3 %}text-white{% else %}text-slate-900{% endif %}">Rattacher des pièces</p>
+        <p class="text-xs {% if etape == 3 %}text-slate-300{% else %}text-slate-500{% endif %} mt-1">Relie chaque fait à une pièce de ton coffre.</p>
+      </li>
+      <li class="p-4 rounded-xl border {% if passeport.dossier_f8 %}border-amber-400 bg-amber-50{% elif etape == 4 %}border-slate-900 bg-slate-900 text-white{% else %}border-slate-200 bg-slate-50/70{% endif %}">
+        <span class="pp-icone pp-icone-sm mb-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/><path d="m9 15 2 2 4-4"/></svg></span>
+        <p class="text-xs font-extrabold uppercase tracking-widest {% if etape == 4 and not passeport.dossier_f8 %}text-amber-300{% else %}text-amber-700{% endif %} mb-1">Étape 4 {% if passeport.dossier_f8 %}· Terminé{% endif %}</p>
+        <p class="text-sm font-extrabold {% if etape == 4 and not passeport.dossier_f8 %}text-white{% else %}text-slate-900{% endif %}">Préparer le dossier</p>
+        <p class="text-xs {% if etape == 4 and not passeport.dossier_f8 %}text-slate-300{% else %}text-slate-500{% endif %} mt-1">Verse la chronologie dans un dossier prêt à transmettre.</p>
+      </li>
+    </ol>
+    {% if not passeport %}
+    <p class="text-sm text-slate-600 mt-5">Prochaine étape : crée ton premier passeport ci-dessous.</p>
+    {% elif etape == 2 %}
+    <p class="text-sm text-slate-600 mt-5">Prochaine étape : ajoute ton premier fait dans « {{ passeport.titre }} ».</p>
+    {% elif etape == 3 %}
+    <p class="text-sm text-slate-600 mt-5">Prochaine étape : rattache une pièce à un fait, ou ajoute un autre fait.</p>
+    {% elif etape == 4 and not passeport.dossier_f8 %}
+    <p class="text-sm text-slate-600 mt-5">Prochaine étape : prépare le dossier depuis ton passeport.</p>
+    {% elif passeport.dossier_f8 %}
+    <p class="text-sm text-slate-600 mt-5">Parcours terminé pour ce passeport : le dossier est préparé. Tu peux créer un autre passeport ci-dessous.</p>
+    {% endif %}
+  </div>
+</section>
+
+<!-- MES PASSEPORTS : liste visible, chaque creation apparait ici -->
+<section class="my-10">
+  <div class="king-card pp-tech p-6 sm:p-8">
+    <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Mes passeports</p>
+    <h2 class="text-xl font-extrabold text-slate-900 mb-1 flex items-center gap-3"><span class="pp-icone pp-icone-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5.5 16c.6-1.4 1.5-2 2.5-2s1.9.6 2.5 2"/><path d="M14 9h5"/><path d="M14 13h5"/></svg></span>Tu as {{ nombre_passeports }} passeport(s)</h2>
+    <p class="text-sm text-slate-500 mb-5">Chaque passeport créé apparaît ici. Clique sur « Ouvrir » pour travailler dessus.</p>
+    {% if passeports %}
+    <ul class="list-none grid grid-cols-1 md:grid-cols-2 gap-4">
+    {% for item in passeports %}
+      <li class="p-4 rounded-xl border {% if passeport and item.pk == passeport.pk %}border-amber-500 bg-amber-50{% else %}border-slate-200 bg-white{% endif %}">
+        <p class="text-sm font-extrabold text-slate-900">{{ item.titre }}</p>
+        <p class="text-xs text-slate-500 mt-1">Domaine : {% if item.domaine %}{{ item.domaine.nom }}{% else %}Sans domaine{% endif %} · Statut : {{ item.get_statut_display }} · Créé le {{ item.cree_le|date:"d/m/Y" }}</p>
+        <div class="flex flex-wrap items-center gap-3 mt-3">
+          {% if passeport and item.pk == passeport.pk %}
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-amber-500 text-slate-900 text-xs font-extrabold">Ouvert</span>
+          {% else %}
+          <a href="{% url 'dossiers:page_passeport_preuves' %}?passeport={{ item.pk }}" class="king-btn-navy text-sm no-underline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>Ouvrir</a>
+          {% endif %}
+        </div>
+      </li>
+    {% endfor %}
+    </ul>
+    {% else %}
+    <p class="text-sm text-slate-600">Aucun passeport pour le moment. Crée ton premier passeport ci-dessous.</p>
+    {% endif %}
+  </div>
+</section>
+
+<!-- ETAPE 1 : CREER -->
+<section id="etape-1" class="king-card p-6 sm:p-8 mb-6">
+  <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Étape 1 sur 4</p>
   <h2 class="text-xl font-extrabold text-slate-900 mb-1">Créer un passeport</h2>
-  <p class="text-sm text-slate-500 mb-5">Donne un titre à ton passeport de preuves et choisis le domaine concerné, si besoin.</p>
-  <div>
+  <p class="text-sm text-slate-500 mb-5">Donne un titre à ton passeport de preuves et choisis le domaine concerné, si besoin. Il apparaît ensuite dans « Mes passeports » ci-dessus.</p>
   <form method="post">
   {% csrf_token %}
     <input type="hidden" name="action" value="creer">
@@ -19,7 +150,7 @@
       </div>
       <div>
         <label for="id_type_situation" class="block text-sm font-bold text-slate-900 mb-2">Type de situation</label>
-        <input id="id_type_situation" name="type_situation" value="situation" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+        <input id="id_type_situation" name="type_situation" placeholder="Ex : bail, voisinage, travail" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
       </div>
       <div>
         <label for="id_domaine_id" class="block text-sm font-bold text-slate-900 mb-2">Domaine</label>
@@ -29,19 +160,19 @@
         </select>
       </div>
     </div>
-    <div class="mt-6"><button type="submit" class="king-btn-primary">Créer</button></div>
+    <div class="mt-6 flex flex-wrap items-center gap-3"><button type="submit" class="king-btn-primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Créer</button>{% if passeport %}<a href="#etape-2" class="king-btn-navy text-sm no-underline">Continuer : ajouter un fait</a>{% endif %}</div>
   </form>
-  </div>
 </section>
 
 {% if passeport %}
-<section class="king-card p-6 sm:p-8 mb-6">
-  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-amber-500 text-slate-900 text-sm font-black mb-3">2</span>
+<!-- PASSEPORT OUVERT : ETAPES 2, 3, 4 -->
+<section id="etape-2" class="king-card p-6 sm:p-8 mb-6">
+  <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Passeport ouvert · Étape 2 sur 4</p>
   <h2 class="text-xl font-extrabold text-slate-900 mb-1">{{ passeport.titre }}</h2>
-  <p class="text-sm text-slate-600 mb-5">Statut : {{ passeport.get_statut_display }}</p>
+  <p class="text-sm text-slate-600 mb-5">Domaine : {% if passeport.domaine %}{{ passeport.domaine.nom }}{% else %}Sans domaine{% endif %} · Statut : {{ passeport.get_statut_display }} · {{ nombre_faits }} fait(s) · {{ nombre_pieces }} pièce(s) rattachée(s)</p>
 
+  <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Étape 2</p>
   <h3 class="text-base font-extrabold text-slate-900 mb-3">Ajouter un fait</h3>
-  <div>
   <form method="post">
   {% csrf_token %}
     <input type="hidden" name="action" value="fait">
@@ -49,7 +180,8 @@
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
       <div>
         <label for="id_date_fait" class="block text-sm font-bold text-slate-900 mb-2">Date</label>
-        <input id="id_date_fait" type="date" name="date_fait" lang="{{ lang_champ_date }}" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+        <input id="id_date_fait" type="text" name="date_fait" inputmode="numeric" placeholder="jj/mm/aaaa" pattern="[0-9]{2}/[0-9]{2}/[0-9]{4}" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+        <p class="text-xs text-slate-500 mt-1">Écris la date comme jj/mm/aaaa, par exemple 01/12/2026.</p>
       </div>
       <div class="md:col-span-2">
         <label for="id_intitule" class="block text-sm font-bold text-slate-900 mb-2">Fait</label>
@@ -60,20 +192,21 @@
         <textarea id="id_description" name="description" rows="3" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500"></textarea>
       </div>
     </div>
-    <div class="mt-5"><button type="submit" class="king-btn-navy">Ajouter le fait</button></div>
+    <div class="mt-5"><button type="submit" class="king-btn-navy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Ajouter le fait</button></div>
   </form>
-  </div>
 
   <h3 class="text-base font-extrabold text-slate-900 mt-8 mb-3">Chronologie</h3>
-  <ul class="space-y-4">
+  <ul class="list-none space-y-4">
   {% for fait in chronologie %}
     <li class="p-4 rounded-xl border border-slate-200 bg-slate-50/70">
       <p class="text-sm font-bold text-slate-900">{{ fait.date_fait }} : {{ fait.intitule }}</p>
+      {% if fait.description %}<p class="text-sm text-slate-600 mt-1">{{ fait.description }}</p>{% endif %}
       {% if fait.pieces %}
       <p class="text-sm text-slate-600 mt-1">Pièces : {% for piece in fait.pieces %}{{ piece.nom_fichier }} ({{ piece.statut_documentaire }}){% if not forloop.last %}, {% endif %}{% endfor %}</p>
       {% endif %}
-      <div>
-      <form method="post" class="mt-3">
+      <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mt-4 mb-1">Étape 3</p>
+      {% if pieces_coffre %}
+      <form method="post" class="mt-1">
       {% csrf_token %}
         <input type="hidden" name="action" value="rattacher">
         <input type="hidden" name="passeport_id" value="{{ passeport.pk }}">
@@ -95,18 +228,27 @@
               <option value="photos_logement">Photos du logement</option>
             </select>
           </div>
-          <div><button type="submit" class="king-btn-navy">Rattacher la pièce</button></div>
+          <div><button type="submit" class="king-btn-navy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>Rattacher la pièce</button></div>
         </div>
       </form>
-      </div>
+      {% else %}
+      <p class="text-sm text-slate-600 mt-1">Aucune pièce dans ton coffre pour le moment : <a href="{% url 'coffre:accueil' %}">dépose d'abord une pièce dans ton coffre</a>, puis reviens rattacher ici.</p>
+      {% endif %}
     </li>
   {% empty %}
-    <li class="text-sm text-slate-600">Aucun fait pour le moment.</li>
+    <li class="text-sm text-slate-600">Aucun fait pour le moment. Ajoute ton premier fait ci-dessus.</li>
   {% endfor %}
   </ul>
 
-  <h3 class="text-base font-extrabold text-slate-900 mt-8 mb-3">Cartographie des pièces</h3>
-  <ul class="space-y-2 text-sm text-slate-800">
+  <div class="mt-8"><a href="#etape-3" class="king-btn-navy text-sm no-underline">Continuer : voir les pièces à fournir</a></div>
+</section>
+
+<!-- ETAPE 3 : CARTOGRAPHIE, carte courte -->
+<section id="etape-3" class="king-card p-6 sm:p-8 mb-6">
+  <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Étape 3 sur 4</p>
+  <h3 class="text-base font-extrabold text-slate-900 mb-3">Cartographie des pièces</h3>
+  <p class="text-sm text-slate-500 mb-5">Voici les pièces attendues pour ta situation, et celles déjà rattachées. Une pièce manquante n'empêche pas de préparer le dossier.</p>
+  <ul class="list-none space-y-2 text-sm text-slate-800">
   {% for cat in cartographie.categories %}
     <li>{{ cat.libelle }} : {{ cat.statut }}{% if cat.pieces %} ({{ cat.pieces|join:", " }}){% endif %}</li>
   {% empty %}
@@ -114,18 +256,30 @@
   {% endfor %}
   </ul>
 
-  <h3 class="text-base font-extrabold text-slate-900 mt-8 mb-3">Dossier</h3>
-  <div>
+  <div class="mt-6"><a href="#etape-4" class="king-btn-navy text-sm no-underline">Continuer : préparer le dossier</a></div>
+</section>
+
+<!-- ETAPE 4 : DOSSIER, carte courte -->
+<section id="etape-4" class="king-card p-6 sm:p-8 mb-6">
+  <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Étape 4 sur 4</p>
+  <h3 class="text-base font-extrabold text-slate-900 mb-3">Dossier</h3>
   <form method="post">
   {% csrf_token %}
     <input type="hidden" name="action" value="dossier">
     <input type="hidden" name="passeport_id" value="{{ passeport.pk }}">
-    <button type="submit" class="king-btn-primary">Préparer le dossier</button>
+    <button type="submit" class="king-btn-primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/><path d="m9 15 2 2 4-4"/></svg>Préparer le dossier</button>
   </form>
-  </div>
   {% if passeport.dossier_f8 %}
-  <p class="text-sm text-slate-800 mt-4">Dossier préparé : {{ passeport.dossier_f8.titre }}</p>
-  <p class="text-sm text-slate-600">{{ passeport.dossier_f8.faits_resumes }}</p>
+  <div id="resultat" class="mt-6 p-5 rounded-xl border border-amber-400 bg-amber-50">
+    <p class="text-base font-extrabold text-slate-900">Dossier prêt</p>
+    <p class="text-sm text-slate-800 mt-1">Ton dossier « {{ passeport.dossier_f8.titre }} » est prêt : {{ nombre_faits }} fait(s), {{ nombre_pieces }} pièce(s) rattachée(s).</p>
+    <p class="text-sm text-slate-600 mt-1">{{ passeport.dossier_f8.faits_resumes }}</p>
+    <p class="text-sm font-bold text-slate-900 mt-3">Prochaine action : trouve un avocat pour lui transmettre ton dossier, ou crée un autre passeport.</p>
+    <div class="flex flex-wrap items-center gap-3 mt-4">
+      <a href="{% url 'avocats:page_avocats' %}" class="king-btn-primary text-sm no-underline">Trouver un avocat</a>
+      <a href="#etape-1" class="king-btn-navy text-sm no-underline">Créer un autre passeport</a>
+    </div>
+  </div>
   {% endif %}
 </section>
 {% endif %}
