@@ -1,4 +1,6 @@
 """Tests des pages HTML comptes."""
+import re
+
 from django.contrib.auth import get_user_model
 from django.test import TestCase
 from django.urls import reverse
@@ -190,3 +192,38 @@ class AbonnementPageTests(TestCase):
         self.assertEqual(reponse.status_code, 200)
         self.assertContains(reponse, "Paiement créé en attente")
         self.assertContains(reponse, "Code espèces")
+
+
+class InscriptionGratuiteParDefautTests(TestCase):
+    """En acces ouvert, la formule Gratuite est preselectionnee (lot B1)."""
+
+    def test_gratuite_preselectionnee_citoyen_et_avocat(self):
+        for role in ("citoyen", "avocat"):
+            reponse = self.client.get(
+                reverse("comptes:page_inscription") + "?role=" + role
+            )
+            self.assertEqual(reponse.status_code, 200)
+            self.assertContains(reponse, 'value="gratuit" selected')
+
+    def test_formule_payante_choisie_reste_prioritaire(self):
+        reponse = self.client.get(
+            reverse("comptes:page_inscription")
+            + "?role=citoyen&formule=citoyen_annuel"
+        )
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, 'value="citoyen_annuel" selected')
+        bloc = re.search(
+            r'id="champs-citoyen".*?</select>', reponse.content.decode(), re.S
+        )
+        self.assertIsNotNone(bloc)
+        self.assertNotIn('value="gratuit" selected', bloc.group(0))
+
+    def test_sans_acces_ouvert_mensuel_reste_par_defaut(self):
+        from django.test import override_settings
+
+        with override_settings(MIZANE_ACCES_OUVERT=False):
+            reponse = self.client.get(
+                reverse("comptes:page_inscription") + "?role=citoyen"
+            )
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, 'value="citoyen_mensuel" selected')

@@ -4540,6 +4540,14 @@ TRADUCTIONS_INTERFACE = {
  "Contrat de bail ou preuve d'occupation": {'ar': 'عقد الكراء أو دليل السكن',
                                             'dar': 'عقد الكراء ولا دليل السكن',
                                             'en': 'Lease contract or proof of occupancy'},
+    # Passeport de preuves : categories de rattachement generales.
+    "Statuts de la société": {'ar': 'النظام الأساسي للشركة', 'dar': 'النظام الأساسي ديال الشركة', 'en': 'Company statutes'},
+    "Procès-verbal d'assemblée": {'ar': 'محضر الجمعية', 'dar': 'محضر الجمعية', 'en': 'Meeting minutes'},
+    "Documents de la société": {'ar': 'وثائق الشركة', 'dar': 'وثائق الشركة', 'en': 'Company documents'},
+    "Facture ou preuve de paiement": {'ar': 'فاتورة أو دليل الأداء', 'dar': 'فاتورة ولا دليل الأداء', 'en': 'Invoice or proof of payment'},
+    "Courrier ou lettre": {'ar': 'رسالة أو مراسلة', 'dar': 'رسالة ولا مراسلة', 'en': 'Letter or correspondence'},
+    "Messages du bailleur": {'ar': 'رسائل المؤجر', 'dar': 'رسائل المالك', 'en': 'Landlord messages'},
+    "Photos du logement": {'ar': 'صور السكن', 'dar': 'تصاور ديال السكن', 'en': 'Housing photos'},
  'Contrat de réservation : forme, mentions et rétractation': {'ar': 'عقد الحجز: الشكل والبيانات '
                                                                     'والتراجع',
                                                               'dar': 'عقد الحجز: الشكل والبيانات '
@@ -6012,7 +6020,7 @@ TRADUCTIONS_INTERFACE = {
                                                                                            'it to '
                                                                                            'a '
                                                                                            'lawyer.'},
- 'Dossier prepare depuis le passeport.': {'ar': 'تم إعداد الملف انطلاقا من الجواز.',
+ 'Dossier préparé depuis le passeport.': {'ar': 'تم إعداد الملف انطلاقا من الجواز.',
                                           'dar': 'تجهز الملف من الجواز.',
                                           'en': 'File prepared from the passport.'},
  'Dossier préparé': {'ar': 'ملف معد', 'dar': 'ملف واجد', 'en': 'Prepared file'},
@@ -14079,7 +14087,7 @@ TRADUCTIONS_INTERFACE = {
  'Piece rattachee au dossier': {'ar': 'وثيقة مرتبطة بالملف',
                                 'dar': 'وثيقة مرتبطة بالملف',
                                 'en': 'Document attached to the file'},
- 'Piece rattachee au fait.': {'ar': 'تم ربط الوثيقة بالواقعة.',
+ 'Pièce rattachée au fait.': {'ar': 'تم ربط الوثيقة بالواقعة.',
                               'dar': 'ترابطت الوثيقة بالواقعة.',
                               'en': 'Document attached to the fact.'},
  'Piece rattachee au passeport': {'ar': 'وثيقة مرتبطة بالجواز',
@@ -21646,7 +21654,7 @@ TRADUCTIONS_INTERFACE.update({
  'Voir tous les domaines': {'ar': 'عرض كل المجالات', 'dar': 'شوف كل المجالات', 'en': 'View all domains'},
  'Radar': {'ar': 'رادار', 'dar': 'رادار', 'en': 'Radar'},
  '100 Domaines': {'ar': '100 مجال', 'dar': '100 مجال', 'en': '100 Domains'},
- 'Avocats (0%)': {'ar': 'محامون (0%)', 'dar': 'محامين (0%)', 'en': 'Lawyers (0%)'},
+ 'Avocats (0% commission)': {'ar': 'المحامون (0% عمولة)', 'dar': 'المحامين (0% عمولة)', 'en': 'Lawyers (0% commission)'},
  'Calculateur licenciement & délais': {'ar': 'حاسبة الطرد والآجال', 'dar': 'حاسبة الطرد والآجال', 'en': 'Dismissal calculator & deadlines'},
  'Avocat & Cabinet': {'ar': 'محامٍ ومكتب', 'dar': 'محامي ومكتب', 'en': 'Lawyer & Firm'},
  'BO n° 6208 | Art. 14': {'ar': 'الجريدة الرسمية رقم 6208 | المادة 14', 'dar': 'الجريدة الرسمية رقم 6208 | المادة 14', 'en': 'Official Bulletin no. 6208 | Art. 14'},
@@ -21673,6 +21681,11 @@ TRADUCTIONS_INTERFACE.update({
     "Citoyens et MRE : 149 DH par mois ou 1 499 DH par an. La formule Gratuite temporaire est disponible, sans paiement, le temps des tests.": {"ar": "المواطنون ومغاربة العالم : 149 درهم في الشهر أو 1 499 درهم في السنة. العرض المجاني المؤقت متاح، دون أداء، طوال مدة الاختبارات.", "dar": "المواطنين ومغاربة العالم : 149 درهم في الشهر ولا 1 499 درهم في العام. العرض المجاني المؤقت متاح، بلا أداء، طوال مدة الاختبارات.", "en": "Citizens and MRE: 149 DH per month or 1,499 DH per year. The temporary Free plan is available, without payment, while tests last."},
     # Annuaire avocats, etat vide.
     "Aucun avocat trouvé pour ces critères. Tu peux consulter l'annuaire officiel du barreau : les avocats qui y figurent ne sont pas partenaires Mizane.": {"ar": "لا محامي وُجد لهذه المعايير. يمكنك الاطلاع على الدليل الرسمي لهيئة المحامين : المحامون الواردون فيه ليسوا شركاء ميزان.", "dar": "ما تلقى حتى محامي لهاد المعايير. تقدر تشوف الدليل الرسمي ديال هيئة المحامين : المحامين اللي فيه ماشي شركاء ميزان.", "en": "No lawyer found for these criteria. You can consult the official Bar directory: the lawyers listed there are not Mizane partners."},
+    "Aucun avocat partenaire n'est encore inscrit dans cet annuaire.": {"ar": "لم يُسجَّل بعد أي محامٍ شريك في هذا الدليل.", "dar": "ما تسجل حتى محامي شريك فهاد الدليل.", "en": "No partner lawyer is listed in this directory yet."},
+    "Les premiers avocats partenaires arrivent avec le pilote : ils seront vérifiés un par un avant d'apparaître ici.": {"ar": "أوائل المحامين الشركاء قادمون مع المرحلة التجريبية : سيتم التحقق منهم واحدا واحدا قبل ظهورهم هنا.", "dar": "أول المحامين الشركا جايين مع المرحلة التجريبية : غادي نتحققو منهم واحد بواحد قبل ما يبانو هنا.", "en": "The first partner lawyers are coming with the pilot: they will be verified one by one before appearing here."},
+    "Prochaine étape : prépare ton passeport de preuves, puis reviens ici pour trouver un avocat.": {"ar": "الخطوة التالية : حضّر جواز أدلتك، ثم عُد إلى هنا للعثور على محامٍ.", "dar": "الخطوة الجاية : وجد جواز الأدلة ديالك، ومن بعد رجع لهنا باش تلقى محامي.", "en": "Next step: prepare your evidence passport, then come back here to find a lawyer."},
+    "Tu peux consulter l'annuaire officiel du barreau : les avocats qui y figurent ne sont pas partenaires Mizane.": {"ar": "يمكنك الاطلاع على الدليل الرسمي لهيئة المحامين : المحامون الواردون فيه ليسوا شركاء ميزان.", "dar": "تقدر تشوف الدليل الرسمي ديال هيئة المحامين : المحامين اللي فيه ماشي شركاء ميزان.", "en": "You can consult the official Bar directory: the lawyers listed there are not Mizane partners."},
+    "Voir tous les avocats": {"ar": "عرض جميع المحامين", "dar": "شوف جميع المحامين", "en": "See all lawyers"},
     # Calculateur d'indemnite : libelles du formulaire.
     "Salaire mensuel moyen des 52 dernières semaines (DH) :": {"ar": "متوسط الراتب الشهري لآخر 52 أسبوعا (درهم) :", "dar": "متوسط الراتب الشهري ديال آخر 52 أسبوع (درهم) :", "en": "Average monthly salary over the last 52 weeks (DH):"},
     "Ancienneté : années :": {"ar": "الأقدمية : سنوات :", "dar": "الأقدمية : سنوات :", "en": "Seniority: years:"},

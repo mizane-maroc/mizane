@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load mizane_format %}
 {% block titre %}Mizane : {{ rendu.intitule }}{% endblock %}
 {% block contenu %}
 <section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
@@ -10,7 +11,7 @@
 <div class="king-card p-6 sm:p-8 space-y-6">
   <ol class="points-8 grid grid-cols-1 md:grid-cols-2 gap-4 list-none p-0 m-0">
     {% for point in rendu.points %}
-    <li><strong>{{ t.point }} {{ point.numero }}</strong><span class="block text-sm text-slate-800 leading-relaxed">{{ point.texte }}</span></li>
+    <li><strong>{{ t.point }} {{ point.numero }}</strong><span class="block text-sm text-slate-800 leading-relaxed">{{ point.texte|gras_markdown }}</span></li>
     {% endfor %}
   </ol>
 
@@ -32,7 +33,7 @@
   <div class="flex flex-wrap gap-3 pt-4 border-t border-slate-200">
     <a href="{% url 'calculateurs:delais' %}" class="king-btn-primary text-xs">Calculer un delai lie</a>
     <a href="{% url 'corpus:page_modeles' %}" class="king-btn-navy text-xs">Modèles d'actes</a>
-    <a href="{% url 'avocats:page_avocats' %}" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-800 text-xs font-bold no-underline hover:bg-slate-50">Trouver un avocat (0%)</a>
+    <a href="{% url 'avocats:page_avocats' %}" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-800 text-xs font-bold no-underline hover:bg-slate-50">Trouver un avocat (0% commission)</a>
     <a href="{% url 'recherche:page_recherche' %}?langue={{ langue }}" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs font-bold no-underline hover:bg-slate-50">Nouvelle recherche</a>
     <a href="{% url 'recherche:mes_reponses' %}?langue={{ langue }}" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs font-bold no-underline hover:bg-slate-50">{{ t.mes_reponses|default:"Mes réponses" }}</a>
   </div>

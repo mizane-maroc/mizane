@@ -652,5 +652,14 @@ def page_avocats(request):
     return render(
         request,
         "comptes/avocats.html",
-        {"avocats": avocats, "specialite": specialite or "", "filtre_mre": filtre_mre},
+        {
+            "avocats": avocats,
+            "specialite": specialite or "",
+            "filtre_mre": filtre_mre,
+            "filtre_actif": bool(specialite or filtre_mre),
+            "specialites": [
+                {"slug": code, "nom": nom}
+                for code, nom in SPECIALITES
+            ],
+        },
     )

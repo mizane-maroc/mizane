@@ -40,7 +40,18 @@
     </div>
   </div>
   {% empty %}
-  <div class="king-card p-6 col-span-full text-sm text-slate-600">Aucun avocat trouvé pour ces critères. Tu peux consulter l'annuaire officiel du barreau : les avocats qui y figurent ne sont pas partenaires Mizane.</div>
+  <div class="king-card p-6 col-span-full space-y-3 text-sm text-slate-700">
+    {% if filtre_actif %}
+    <p class="font-extrabold text-slate-900">Aucun avocat trouvé pour ces critères.</p>
+    <p><a href="{% url 'avocats:page_avocats' %}" class="font-bold text-slate-900">Voir tous les avocats</a></p>
+    <p class="text-slate-600">Tu peux consulter l'annuaire officiel du barreau : les avocats qui y figurent ne sont pas partenaires Mizane.</p>
+    {% else %}
+    <p class="font-extrabold text-slate-900">Aucun avocat partenaire n'est encore inscrit dans cet annuaire.</p>
+    <p>Les premiers avocats partenaires arrivent avec le pilote : ils seront vérifiés un par un avant d'apparaître ici.</p>
+    <p>Prochaine étape : prépare ton passeport de preuves, puis reviens ici pour trouver un avocat.</p>
+    <p class="text-slate-600">Tu peux consulter l'annuaire officiel du barreau : les avocats qui y figurent ne sont pas partenaires Mizane.</p>
+    {% endif %}
+  </div>
   {% endfor %}
 </div>
 {% endblock %}

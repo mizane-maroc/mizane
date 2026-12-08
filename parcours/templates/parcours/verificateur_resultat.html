@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load mizane_format %}
 {% block titre %}Vérificateur : points à contrôler | Mizane{% endblock %}
 {% block contenu %}
 <h1>Points à contrôler</h1>
@@ -8,7 +9,7 @@
 <p>Liste des points à contrôler sur ton dossier :</p>
 <ol>
 {% for point in points_a_controler %}
-<li>{{ point.texte }}</li>
+<li>{{ point.texte|gras_markdown }}</li>
 {% endfor %}
 </ol>
 {% else %}

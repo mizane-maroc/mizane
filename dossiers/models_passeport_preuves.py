@@ -24,7 +24,7 @@ class PasseportPreuves(ModeleBase):
     STATUT_TRANSMIS = "transmis"
     STATUTS_PASSEPORT = [
         (STATUT_BROUILLON, "Brouillon"),
-        (STATUT_PRET, "Pret"),
+        (STATUT_PRET, "Prêt"),
         (STATUT_TRANSMIS, "Transmis"),
     ]
 

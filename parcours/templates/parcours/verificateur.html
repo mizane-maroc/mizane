@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load mizane_format %}
 {% block titre %}Vérificateur : {{ question.intitule|truncatechars:60 }} | Mizane{% endblock %}
 {% block contenu %}
 <section class="page-hero">
@@ -15,7 +16,7 @@
 <ol class="checklist">
 {% for point in controles %}
 <li>
-<p>{{ point.texte }}</p>
+<p>{{ point.texte|gras_markdown }}</p>
 <p>
 <label><input type="radio" name="point_{{ point.cle }}" value="controle"> Contrôlé</label>
 <label><input type="radio" name="point_{{ point.cle }}" value="a_controler" checked> À contrôler</label>

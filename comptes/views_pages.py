@@ -1,6 +1,7 @@
 """Pages HTML des comptes : inscription, connexion, profil."""
 import json
 
+from django.conf import settings
 from django.contrib import messages
 from django.contrib.auth import login, logout
 from django.shortcuts import redirect, render
@@ -84,8 +85,6 @@ def page_inscription(request):
                 email=donnees["email"]
             ).first()
             if utilisateur is not None:
-                from django.conf import settings
-
                 login(
                     request,
                     utilisateur,
@@ -130,6 +129,12 @@ def page_inscription(request):
             valeurs["est_mre"] = "1"
         if request.GET.get("formule") in ("gratuit", "citoyen_mensuel", "citoyen_annuel"):
             valeurs["abonnement_citoyen"] = request.GET["formule"]
+        elif getattr(settings, "MIZANE_ACCES_OUVERT", False):
+            valeurs["abonnement_citoyen"] = "gratuit"
+        if "palier_periode" not in valeurs and getattr(
+            settings, "MIZANE_ACCES_OUVERT", False
+        ):
+            valeurs["palier_periode"] = "gratuit"
     return render(
         request,
         "comptes/inscription.html",

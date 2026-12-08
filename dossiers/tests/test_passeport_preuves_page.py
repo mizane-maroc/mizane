@@ -90,7 +90,7 @@ class PasseportPreuvesPageTests(TestCase):
             FaitChronologique.objects.filter(passeport=passeport).count(), 1
         )
         self.assertContains(reponse, "Premier fait")
-        self.assertContains(reponse, "Fait ajoute")
+        self.assertContains(reponse, "Fait ajouté")
 
     def test_fait_date_invalide_message_clair(self):
         self._creer()
@@ -119,7 +119,7 @@ class PasseportPreuvesPageTests(TestCase):
             follow=True,
         )
         self.assertEqual(reponse.status_code, 200)
-        self.assertContains(reponse, "Dossier prepare")
+        self.assertContains(reponse, "Dossier préparé")
         passeport.refresh_from_db()
         self.assertIsNotNone(passeport.dossier_f8_id)
 
@@ -167,3 +167,120 @@ class PasseportPreuvesPageTests(TestCase):
         self.assertContains(reponse, "Créer un autre passeport")
         self.assertContains(reponse, "Continuer : ajouter un fait")
         self.assertContains(reponse, "Étape 4 sur 4")
+
+
+class CorrectionsLiveTests(TestCase):
+    """Corrections apres le test citoyen complet sur le live (2026-12-07)."""
+
+    def setUp(self):
+        self.citoyen = creer_citoyen()
+        self.client.force_login(self.citoyen.utilisateur)
+        self.url = reverse("dossiers:page_passeport_preuves")
+
+    def _creer_passeport(self):
+        self.client.post(
+            self.url,
+            {"action": "creer", "titre": "AUTOSTOGER", "type_situation": "situation"},
+            follow=True,
+        )
+        return PasseportPreuves.objects.filter(citoyen=self.citoyen).first()
+
+    def test_categories_generales_dans_le_select(self):
+        from dossiers.models import Coffre, Piece
+
+        passeport = self._creer_passeport()
+        self.client.post(
+            self.url,
+            {
+                "action": "fait",
+                "passeport_id": str(passeport.pk),
+                "date_fait": "31/03/2023",
+                "intitule": "Faux PV AGE",
+            },
+            follow=True,
+        )
+        coffre = Coffre.objects.create(citoyen=self.citoyen)
+        Piece.objects.create(
+            coffre=coffre,
+            nom_fichier="statuts.pdf",
+            nature="Statuts",
+            source=Piece.SOURCE_COFFRE,
+        )
+        reponse = self.client.get(self.url)
+        self.assertEqual(reponse.status_code, 200)
+        contenu = reponse.content.decode("utf-8")
+        self.assertIn('value="statuts_societe"', contenu)
+        self.assertIn("Statuts de la société", contenu)
+        self.assertIn('value="pv_assemblee"', contenu)
+        self.assertIn("Procès-verbal d&#x27;assemblée", contenu)
+        self.assertIn('value="documents_societe"', contenu)
+        self.assertIn('value="facture"', contenu)
+
+    def test_rattacher_piece_statuts_societe_libelle_cartographie(self):
+        from dossiers.models import Coffre, Piece
+
+        passeport = self._creer_passeport()
+        reponse = self.client.post(
+            self.url,
+            {
+                "action": "fait",
+                "passeport_id": str(passeport.pk),
+                "date_fait": "31/03/2023",
+                "intitule": "Faux PV AGE",
+            },
+            follow=True,
+        )
+        self.assertEqual(reponse.status_code, 200)
+        fait = FaitChronologique.objects.filter(passeport=passeport).first()
+        coffre = Coffre.objects.create(citoyen=self.citoyen)
+        piece = Piece.objects.create(
+            coffre=coffre,
+            nom_fichier="statuts.pdf",
+            nature="Statuts",
+            source=Piece.SOURCE_COFFRE,
+        )
+        reponse = self.client.post(
+            self.url,
+            {
+                "action": "rattacher",
+                "passeport_id": str(passeport.pk),
+                "fait_id": str(fait.pk),
+                "piece_id": str(piece.pk),
+                "code_categorie": "statuts_societe",
+            },
+            follow=True,
+        )
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Pièce rattachée au fait.")
+        self.assertContains(reponse, "Statuts de la société")
+
+    def test_date_chronologie_localisee_fr_et_en(self):
+        passeport = self._creer_passeport()
+        self.client.post(
+            self.url,
+            {
+                "action": "fait",
+                "passeport_id": str(passeport.pk),
+                "date_fait": "31/03/2023",
+                "intitule": "Faux PV AGE",
+            },
+            follow=True,
+        )
+        reponse = self.client.get(self.url, {"langue": "fr"})
+        self.assertContains(reponse, "31/03/2023")
+        self.assertNotContains(reponse, "March 31, 2023")
+        reponse = self.client.get(self.url, {"langue": "en"})
+        self.assertContains(reponse, "03/31/2023")
+
+    def test_dossier_prepare_passe_le_statut_a_pret(self):
+        passeport = self._creer_passeport()
+        self.assertEqual(passeport.statut, "brouillon")
+        reponse = self.client.post(
+            self.url,
+            {"action": "dossier", "passeport_id": str(passeport.pk)},
+            follow=True,
+        )
+        self.assertEqual(reponse.status_code, 200)
+        passeport.refresh_from_db()
+        self.assertEqual(passeport.statut, "pret")
+        self.assertContains(reponse, "Prêt")

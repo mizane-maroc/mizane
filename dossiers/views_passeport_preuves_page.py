@@ -19,6 +19,7 @@ from corpus.models import Domaine
 from dossiers.models import Piece
 from dossiers.models_passeport_preuves import FaitChronologique, PasseportPreuves
 from dossiers.services_passeport_preuves import (
+    CATEGORIES_RATTACHEMENT,
     cartographier_pieces_passeport,
     creer_passeport_preuves,
     enregistrer_fait_chronologique,
@@ -66,23 +67,23 @@ def _message_ok(code, passeport, nombre_passeports, nombre_faits):
     if code == "cree":
         pluriel = "s" if nombre_passeports > 1 else ""
         return (
-            'Passeport "%s" cree (domaine : %s). '
+            'Passeport "%s" créé (domaine : %s). '
             "Tu as maintenant %s passeport%s. "
-            "Prochaine etape : ajoute ton premier fait."
+            "Prochaine étape : ajoute ton premier fait."
             % (passeport.titre, domaine, nombre_passeports, pluriel)
         )
     if code == "fait":
         pluriel = "s" if nombre_faits > 1 else ""
         return (
-            "Fait ajoute a la chronologie. "
+            "Fait ajouté à la chronologie. "
             "Ton passeport compte maintenant %s fait%s. "
-            "Prochaine etape : rattacher une piece a ce fait."
+            "Prochaine étape : rattacher une pièce à ce fait."
             % (nombre_faits, pluriel)
         )
     if code == "rattacher":
-        return "Piece rattachee au fait. Prochaine etape : preparer le dossier."
+        return "Pièce rattachée au fait. Prochaine étape : préparer le dossier."
     if code == "dossier":
-        return "Dossier prepare depuis le passeport. Tu peux le retrouver dans tes dossiers."
+        return "Dossier préparé depuis le passeport. Tu peux le retrouver dans tes dossiers."
     return ""
 
 
@@ -196,6 +197,7 @@ def page_passeport_preuves(request):
             "nombre_faits": len(chronologie),
             "nombre_pieces": nombre_pieces,
             "cartographie": cartographie,
+            "categories_rattachement": CATEGORIES_RATTACHEMENT,
             "etape": etape,
             "domaines": Domaine.objects.order_by("nom")[:100],
             "pieces_coffre": Piece.objects.filter(coffre__citoyen=citoyen).order_by("date_depot", "pk") if citoyen else [],

@@ -35,6 +35,30 @@ EVENEMENT_CHRONO_MODIF = JournalHorodate.EVENEMENT_PP_FAIT_MODIFIE
 EVENEMENT_PIECE_RATTACHEE = JournalHorodate.EVENEMENT_PP_PIECE_RATTACHEE
 EVENEMENT_PASSEPORT_PARTAGE = JournalHorodate.EVENEMENT_PP_PARTAGE_F8
 
+# Categories proposees pour rattacher une piece a un fait. Les
+# categories generales passent avant celles du bail : une piece
+# societe (statuts, proces-verbal) ne doit plus etre classee de
+# force en contrat de bail.
+CATEGORIES_RATTACHEMENT = [
+    {"code_categorie": "statuts_societe", "libelle": "Statuts de la société"},
+    {"code_categorie": "pv_assemblee", "libelle": "Procès-verbal d'assemblée"},
+    {"code_categorie": "documents_societe", "libelle": "Documents de la société"},
+    {"code_categorie": "contrat", "libelle": "Contrat"},
+    {"code_categorie": "facture", "libelle": "Facture ou preuve de paiement"},
+    {"code_categorie": "courrier", "libelle": "Courrier ou lettre"},
+    {"code_categorie": "photo", "libelle": "Photo"},
+    {"code_categorie": "autre", "libelle": "Autre document"},
+    {"code_categorie": "contrat_bail", "libelle": "Contrat de bail"},
+    {"code_categorie": "recus_loyer", "libelle": "Reçus de loyer"},
+    {"code_categorie": "conge_bailleur", "libelle": "Congé du bailleur"},
+    {"code_categorie": "messages_bailleur", "libelle": "Messages du bailleur"},
+    {"code_categorie": "photos_logement", "libelle": "Photos du logement"},
+]
+LIBELLES_CATEGORIES_RATTACHEMENT = {
+    categorie["code_categorie"]: categorie["libelle"]
+    for categorie in CATEGORIES_RATTACHEMENT
+}
+
 _MOTIFS_INTERDITS = (
     re.compile(r"\bgaranti\w*\b", re.IGNORECASE),
     re.compile(r"\brembours\w*\b", re.IGNORECASE),
@@ -342,7 +366,9 @@ def cartographier_pieces_passeport(
         elements.append(
             {
                 "code_categorie": code_cat,
-                "libelle": code_cat.replace("_", " "),
+                "libelle": LIBELLES_CATEGORIES_RATTACHEMENT.get(
+                    code_cat, code_cat.replace("_", " ")
+                ),
                 "source_origine": "piece_rattachee",
                 "reference_origine": code_cat,
                 "statut": STATUT_PRESENTE,
@@ -369,13 +395,19 @@ def verser_vers_dossier_f8(passeport, titre=None, textes_applicables=None):
     chronologie = obtenir_chronologie_ordonnee(passeport)
     lignes_faits = []
     for item in chronologie:
+        date_fait = item["date_fait"]
+        date_affichee = (
+            date_fait.strftime("%d/%m/%Y")
+            if hasattr(date_fait, "strftime")
+            else str(date_fait)
+        )
         noms_pieces = ", ".join(p["nom_fichier"] for p in item["pieces"])
         if noms_pieces:
             lignes_faits.append(
-                f"{item['date_fait']} : {item['intitule']} (Pieces : {noms_pieces})"
+                f"{date_affichee} : {item['intitule']} (Pieces : {noms_pieces})"
             )
         else:
-            lignes_faits.append(f"{item['date_fait']} : {item['intitule']}")
+            lignes_faits.append(f"{date_affichee} : {item['intitule']}")
 
     faits_resumes = "\n".join(lignes_faits) if lignes_faits else passeport.titre
     _verifier_texte_documentaire(faits_resumes)
@@ -401,6 +433,10 @@ def verser_vers_dossier_f8(passeport, titre=None, textes_applicables=None):
         dossier.save(
             update_fields=["titre", "faits_resumes", "textes_applicables", "modifie_le"]
         )
+
+    if passeport.statut == PasseportPreuves.STATUT_BROUILLON:
+        passeport.statut = PasseportPreuves.STATUT_PRET
+        passeport.save(update_fields=["statut", "modifie_le"])
 
     return dossier
 
