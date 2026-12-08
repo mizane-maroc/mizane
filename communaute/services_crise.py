@@ -28,9 +28,9 @@ from coffre.constantes import (
 )
 from coffre.models import DepotCoffre
 from communaute.donnees_sos import (
-    AVERTISSEMENT_SOS,
-    BANDEAU_NUMEROS_URGENCE,
     LANGUES_CRISE,
+    avertissement_sos,
+    bandeau_urgence,
     lister_situations_crise,
     obtenir_situation_crise,
 )
@@ -139,8 +139,8 @@ def executer_etape_crise(
         "etape": session.etape,
         "langue": session.langue,
         "statut": session.statut,
-        "bandeau_urgence": list(BANDEAU_NUMEROS_URGENCE),
-        "avertissement": AVERTISSEMENT_SOS,
+        "bandeau_urgence": bandeau_urgence(lang),
+        "avertissement": avertissement_sos(lang),
         "situations_disponibles": lister_situations_crise(langue=lang),
         "situation": situation_active,
         "interdits_maintenant": (

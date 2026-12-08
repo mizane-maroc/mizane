@@ -157,10 +157,12 @@ class TestsDoubleAuthentification(TestCase):
         self.assertEqual(
             client.get(reverse("comptes:profil")).status_code, 401
         )
-        # Page de configuration : URL otpauth et code manuel.
+        # Page de configuration : QR code et code manuel formate,
+        # jamais l'URI otpauth brute (lot 1, 2026-12-07).
         page = client.get(URL_CONFIGURER)
         self.assertEqual(page.status_code, 200)
-        self.assertContains(page, "otpauth://totp/")
+        self.assertNotContains(page, "otpauth://totp/")
+        self.assertContains(page, "data:image/png;base64,")
         self.assertContains(page, "Code manuel")
         # Code faux refuse, code bon active et connecte.
         reponse = _poster_json(client, URL_CONFIGURER, {"code": "000000"})

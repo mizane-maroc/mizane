@@ -49,8 +49,8 @@
       {% for session in sessions %}
       <li class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200">
         <div class="text-sm">
-          <div class="font-bold text-slate-900">{{ session.appareil|default:"Appareil inconnu" }}</div>
-          <div class="text-xs text-slate-600">Expire le {{ session.date_expiration|date:"d/m/Y à H:i" }}{% if session.est_courante %} · Session en cours{% endif %}</div>
+          <div class="font-bold text-slate-900">{{ session.appareil_lisible|default:"Appareil inconnu" }}</div>
+          <div class="text-xs text-slate-600">Expire le {% if langue == "fr" %}{{ session.date_expiration|date:"d/m/Y à H:i" }}{% else %}{{ session.date_expiration|date:"d/m/Y H:i" }}{% endif %}{% if session.est_courante %} · Session en cours{% endif %}</div>
         </div>
         {% if not session.est_courante %}
         <form method="post" action="{% url 'comptes:revoquer_session' %}" class="m-0">
@@ -72,8 +72,8 @@
     <ul class="mt-4 space-y-3">
       {% for alerte in alertes %}
       <li class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-sm">
-        <div class="font-bold text-slate-900">{{ alerte.appareil|default:"Appareil inconnu" }}</div>
-        <div class="text-xs text-slate-600">{{ alerte.cree_le|date:"d/m/Y à H:i" }} · IP {{ alerte.adresse_ip|default:"inconnue" }}{% if alerte.nouvel_appareil %} · Nouvel appareil{% endif %}{% if alerte.nouvelle_adresse_ip %} · Nouvelle adresse IP{% endif %} · Courriel {% if alerte.courriel_envoye %}envoyé{% else %}non envoyé{% endif %}</div>
+        <div class="font-bold text-slate-900">{{ alerte.appareil_lisible|default:"Appareil inconnu" }}</div>
+        <div class="text-xs text-slate-600">{% if langue == "fr" %}{{ alerte.cree_le|date:"d/m/Y à H:i" }}{% else %}{{ alerte.cree_le|date:"d/m/Y H:i" }}{% endif %} · IP {{ alerte.adresse_ip|default:"inconnue" }}{% if alerte.nouvel_appareil %} · Nouvel appareil{% endif %}{% if alerte.nouvelle_adresse_ip %} · Nouvelle adresse IP{% endif %} · Courriel {% if alerte.courriel_envoye %}envoyé{% else %}non envoyé{% endif %}</div>
       </li>
       {% empty %}
       <li class="text-sm text-slate-600">Aucune alerte de connexion.</li>
@@ -108,7 +108,7 @@
       {% endif %}
       <form method="post" action="{% url 'comptes:televerser_photo' %}" enctype="multipart/form-data" class="space-y-2">
         {% csrf_token %}
-        <input type="file" name="photo" accept="image/jpeg,image/png,image/webp" class="block text-sm text-slate-700">
+        {% include "partials/_champ_fichier.html" with champ_id="id_photo" champ_nom="photo" champ_accept="image/jpeg,image/png,image/webp" %}
         <div class="flex flex-wrap gap-2">
           <button type="submit" class="king-btn-primary text-sm">Mettre à jour la photo</button>
           {% if avocat.photo %}

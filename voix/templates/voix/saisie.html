@@ -13,9 +13,8 @@
     <li>Si la dictee echoue, ecrivez votre question au clavier : le clavier reste le chemin principal.</li>
   </ul>
   <p>
-    Lecture vocale en darija : voix {{ voix_nom }} ({{ voix_id }}, locale {{ voix_locale }}, ecriture arabe),
-    choisie par Moulay le {{ voix_choisie_le }}.
-    Voix disponibles : {% for voix in voix_disponibles %}{{ voix.nom }} ({{ voix.id }}{% if voix.defaut %}, voix par defaut{% else %}, en option{% endif %}){% if not forloop.last %}, {% endif %}{% endfor %}.
+    Lecture vocale en darija : voix {{ voix_nom }}, ecriture arabe.
+    Voix disponibles : {% for voix in voix_disponibles %}{{ voix.nom }}{% if voix.defaut %} (par defaut){% else %} (en option){% endif %}{% if not forloop.last %}, {% endif %}{% endfor %}.
     {% if fournisseur_disponible %}
     Le fournisseur de synthese vocale est branche.
     {% else %}
@@ -205,7 +204,7 @@
         if (!donnees.disponible) {
           html += '<div class="message"><p>' + echapper(donnees.message) + "</p></div>";
         }
-        html += "<p>Voix : " + echapper(donnees.voix.nom) + " (" + echapper(donnees.voix.id) + ", ecriture arabe" + (donnees.voix.defaut ? ", voix par defaut" : ", en option") + ").</p>";
+        html += "<p>Voix : " + echapper(donnees.voix.nom) + " (ecriture arabe" + (donnees.voix.defaut ? ", voix par defaut" : ", en option") + ").</p>";
         if (donnees.lecture_continue && donnees.lecture_continue.mode === "continue_automatique") {
           html += '<div id="lecteur-continu">';
           html += "<h3>Lecture continue</h3>";

@@ -1,10 +1,10 @@
 {% extends "base.html" %}
-{% block titre %}Parcours : {{ question.intitule|truncatechars:60 }} | Mizane{% endblock %}
+{% block titre %}Parcours : {{ contenu.reponse.intitule|truncatechars:60 }} | Mizane{% endblock %}
 {% block contenu %}
 <section class="page-hero">
 <p class="section-kicker">Parcours guidé</p>
-<h1>{{ question.intitule }}</h1>
-<p>Domaine : {{ question.domaine.nom }}. Question {{ question.domaine.slug }} Q{{ question.numero }}.</p>
+<h1>{{ contenu.reponse.intitule }}</h1>
+<p>Domaine : {{ question.domaine.nom }}. Question Q{{ question.numero }}.</p>
 <div class="meta-row"><span class="meta-badge">{{ question.domaine.nom }}</span><span class="meta-badge">Q{{ question.numero }}</span><span class="meta-badge">8 points</span></div>
 </section>
 

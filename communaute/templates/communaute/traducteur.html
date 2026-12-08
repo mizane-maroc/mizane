@@ -1,14 +1,30 @@
 {% extends "base.html" %}
 
 {% block contenu %}
-<h1>Traducteur d'actes</h1>
-<p class="avertissement">{{ avertissement }}</p>
-<p class="avertissement"><strong>{{ mention_obligatoire_traducteur }}</strong></p>
+<!-- HERO KING : navy, badge, guidage -->
+<section class="king-fullbleed hero-grid relative overflow-hidden text-white">
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <div class="space-y-5 max-w-3xl">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-semibold">
+        <span>100% source au Bulletin officiel (sgg.gov.ma) | Zero IA inventee</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">Traducteur d'actes</h1>
+      <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">Colle le texte d'un acte, repère les clauses à risque, puis dépose la pièce au Coffre-fort et crée une alerte de délai.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AVERTISSEMENTS : deux boites, toujours visibles -->
+<section class="my-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+  <div class="p-5 rounded-2xl border border-amber-300 bg-amber-50 text-sm leading-relaxed text-slate-800">{{ avertissement }}</div>
+  <div class="p-5 rounded-2xl border border-red-300 bg-red-50 text-sm leading-relaxed text-slate-800"><strong>{{ mention_obligatoire_traducteur }}</strong></div>
+</section>
 
 {% if erreur_message %}
-<p role="alert">{{ erreur_message }}</p>
+<p role="alert" class="p-4 rounded-2xl border border-red-300 bg-red-50 text-sm font-semibold text-red-800">{{ erreur_message }}</p>
 {% endif %}
 
+<div>
 <form method="post" enctype="multipart/form-data">
 {% csrf_token %}
 <input type="hidden" name="langue" value="{{ langue }}">
@@ -16,72 +32,90 @@
 <input type="hidden" name="coffre_id" value="{{ coffre_utilisateur.id }}">
 {% endif %}
 
-<p>
-<label for="id_texte">Texte de l'acte a analyser</label><br>
-<textarea id="id_texte" name="texte" rows="7" style="width: 100%;">{{ texte_saisi }}</textarea>
-</p>
+<!-- CARTE 1 : LE TEXTE A ANALYSER -->
+<section class="king-card p-6 sm:p-8 mb-6">
+  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-amber-500 text-slate-900 text-sm font-black mb-3">1</span>
+  <h2 class="text-xl font-extrabold text-slate-900 mb-1">Le texte à analyser</h2>
+  <p class="text-sm text-slate-500 mb-5">Colle le texte de l'acte, puis lance l'analyse des clauses.</p>
+  <div class="mb-5">
+    <label for="id_texte" class="block text-sm font-bold text-slate-900 mb-2">Texte de l'acte à analyser</label>
+    <textarea id="id_texte" name="texte" rows="7" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">{{ texte_saisi }}</textarea>
+  </div>
+  <button type="submit" name="action" value="analyser" class="king-btn-primary">Analyser les clauses</button>
+</section>
 
-<button type="submit" name="action" value="analyser">Analyser les clauses</button>
-
-<hr>
-<h2>Actions apres analyse : Coffre-fort et alerte de délai</h2>
-<p>
-<label for="id_fichier_piece">Piece a deposer dans le Coffre-fort</label><br>
-<input id="id_fichier_piece" type="file" name="fichier_piece">
-</p>
-<p>
-<label for="id_nom_fichier">Nom de la piece</label><br>
-<input id="id_nom_fichier" type="text" name="nom_fichier" value="">
-</p>
-<p>
-<label for="id_type_delai">Type de délai</label><br>
-<input id="id_type_delai" type="text" name="type_delai" value="">
-</p>
-<p>
-<label for="id_date_limite_saisie">Date limite (AAAA-MM-JJ, optionnelle)</label><br>
-<input id="id_date_limite_saisie" type="text" name="date_limite_saisie" value="">
-</p>
-<p>
-<label for="id_libelle_alerte">Libelle de l'alerte (optionnel)</label><br>
-<input id="id_libelle_alerte" type="text" name="libelle_alerte" value="">
-</p>
-<p>
-<label for="id_avocat_id">Avocat destinataire de l'alerte</label><br>
-<select id="id_avocat_id" name="avocat_id">
-<option value="">-- Selectionner --</option>
-{% for av in avocats_disponibles %}
-<option value="{{ av.id }}">{{ av.nom_complet }}</option>
-{% endfor %}
-</select>
-</p>
-<button type="submit" name="action" value="actions_aval">Enregistrer au Coffre / Créer l'alerte de délai</button>
+<!-- CARTE 2 : COFFRE-FORT ET ALERTE DE DELAI -->
+<section class="king-card p-6 sm:p-8 mb-6">
+  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-amber-500 text-slate-900 text-sm font-black mb-3">2</span>
+  <h2 class="text-xl font-extrabold text-slate-900 mb-1">Actions après analyse : Coffre-fort et alerte de délai</h2>
+  <p class="text-sm text-slate-500 mb-5">Dépose la pièce dans ton Coffre-fort et crée une alerte de délai, avec un avocat destinataire si besoin.</p>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+    <div>
+      <label for="id_fichier_piece" class="block text-sm font-bold text-slate-900 mb-2">Pièce à déposer dans le Coffre-fort</label>
+      {% include "partials/_champ_fichier.html" with champ_id="id_fichier_piece" champ_nom="fichier_piece" %}
+    </div>
+    <div>
+      <label for="id_nom_fichier" class="block text-sm font-bold text-slate-900 mb-2">Nom de la pièce</label>
+      <input id="id_nom_fichier" type="text" name="nom_fichier" value="" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+    </div>
+    <div>
+      <label for="id_type_delai" class="block text-sm font-bold text-slate-900 mb-2">Type de délai</label>
+      <input id="id_type_delai" type="text" name="type_delai" value="" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+    </div>
+    <div>
+      <label for="id_date_limite_saisie" class="block text-sm font-bold text-slate-900 mb-2">Date limite (AAAA-MM-JJ, optionnelle)</label>
+      <input id="id_date_limite_saisie" type="text" name="date_limite_saisie" value="" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+    </div>
+    <div>
+      <label for="id_libelle_alerte" class="block text-sm font-bold text-slate-900 mb-2">Libellé de l'alerte (optionnel)</label>
+      <input id="id_libelle_alerte" type="text" name="libelle_alerte" value="" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+    </div>
+    <div>
+      <label for="id_avocat_id" class="block text-sm font-bold text-slate-900 mb-2">Avocat destinataire de l'alerte</label>
+      <select id="id_avocat_id" name="avocat_id" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+        <option value="">-- Sélectionner --</option>
+        {% for av in avocats_disponibles %}
+        <option value="{{ av.id }}">{{ av.nom_complet }}</option>
+        {% endfor %}
+      </select>
+    </div>
+  </div>
+  <div class="mt-6">
+    <button type="submit" name="action" value="actions_aval" class="king-btn-navy">Enregistrer au Coffre / Créer l'alerte de délai</button>
+  </div>
+</section>
 </form>
+</div>
 
 {% if analyse %}
-<hr>
-<h2>Resultat de l'analyse</h2>
-<p>Feu : <span class="badge-{% if analyse.feu == "rouge" %}red{% else %}orange{% endif %}">{{ analyse.feu }}</span></p>
-<p>{{ analyse.mention_obligatoire }}</p>
-<ul>
-{% for clause in analyse.clauses_detectees %}
-<li><strong>{{ clause.clause_detectee }}</strong> ({{ clause.feu }}) : {{ clause.alerte_fr }}</li>
-{% empty %}
-<li>Aucune clause connue reperee dans la liste de reference.</li>
-{% endfor %}
-</ul>
+<!-- RESULTAT DE L'ANALYSE -->
+<section class="king-card p-6 sm:p-8 mb-6">
+  <h2 class="text-xl font-extrabold text-slate-900 mb-3">Résultat de l'analyse</h2>
+  <p class="text-sm text-slate-800 mb-2">Feu : <span class="badge-{% if analyse.feu == "rouge" %}red{% else %}orange{% endif %}">{{ analyse.feu }}</span></p>
+  <p class="text-sm text-slate-800 mb-4">{{ analyse.mention_obligatoire }}</p>
+  <ul class="space-y-2 text-sm text-slate-800">
+  {% for clause in analyse.clauses_detectees %}
+    <li><strong>{{ clause.clause_detectee }}</strong> ({{ clause.feu }}) : {{ clause.alerte_fr }}</li>
+  {% empty %}
+    <li>Aucune clause connue repérée dans la liste de référence.</li>
+  {% endfor %}
+  </ul>
+</section>
 {% endif %}
 
 {% if resultat_aval %}
-<hr>
-<h2>Actions effectuees</h2>
-{% if resultat_aval.piece_id %}
-<p>Piece deposee dans le Coffre (id : {{ resultat_aval.piece_id }}).</p>
-{% endif %}
-{% if resultat_aval.alerte_f4 %}
-<p>Alerte de délai créée (id : {{ resultat_aval.alerte_f4.alerte_id }}, niveau : {{ resultat_aval.alerte_f4.niveau }}, echeance : {{ resultat_aval.alerte_f4.date_limite }}).</p>
-{% if resultat_aval.alerte_f4.mention_report %}
-<p>{{ resultat_aval.alerte_f4.mention_report }}</p>
-{% endif %}
-{% endif %}
+<!-- ACTIONS EFFECTUEES -->
+<section class="king-card p-6 sm:p-8 mb-6">
+  <h2 class="text-xl font-extrabold text-slate-900 mb-3">Actions effectuées</h2>
+  {% if resultat_aval.piece_id %}
+  <p class="text-sm text-slate-800 mb-2">Pièce déposée dans le Coffre (id : {{ resultat_aval.piece_id }}).</p>
+  {% endif %}
+  {% if resultat_aval.alerte_f4 %}
+  <p class="text-sm text-slate-800 mb-2">Alerte de délai créée (id : {{ resultat_aval.alerte_f4.alerte_id }}, niveau : {{ resultat_aval.alerte_f4.niveau }}, echeance : {{ resultat_aval.alerte_f4.date_limite }}).</p>
+  {% if resultat_aval.alerte_f4.mention_report %}
+  <p class="text-sm text-slate-800">{{ resultat_aval.alerte_f4.mention_report }}</p>
+  {% endif %}
+  {% endif %}
+</section>
 {% endif %}
 {% endblock %}

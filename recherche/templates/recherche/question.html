@@ -4,7 +4,7 @@
 <section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
   <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold mb-2">{{ t.reponse_verifiee|default:"Réponse vérifiée en 8 points" }}</span>
   <h1 class="text-2xl sm:text-3xl font-extrabold text-white">{{ rendu.intitule }}</h1>
-  <p class="text-xs text-slate-300 mt-2">{{ t.domaine }} : {{ rendu.domaine }} · #{{ rendu.numero }}</p>
+  <p class="text-xs text-slate-300 mt-2">{{ t.domaine }} : {{ rendu.domaine_nom|default:rendu.domaine }} · #{{ rendu.numero }}</p>
 </section>
 
 <div class="king-card p-6 sm:p-8 space-y-6">

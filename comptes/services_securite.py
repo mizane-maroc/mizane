@@ -31,6 +31,66 @@ def _appareil(request):
     return (request.META.get("HTTP_USER_AGENT", "") or "")[:200]
 
 
+def nom_appareil_lisible(user_agent, langue="fr"):
+    """Nom d'appareil lisible a partir d'une chaine User-Agent.
+
+    Lot 1 (2026-12-07) : la chaine brute (Mozilla/5.0, versions,
+    details du systeme) ne doit jamais s'afficher dans
+    l'interface. On n'en garde que le navigateur et le systeme,
+    par exemple "Chrome sur Windows" ou "Safari sur iPhone".
+    La chaine brute reste en base pour la detection d'un nouvel
+    appareil, elle n'est que masquee a l'affichage.
+    Lot 2 : le connecteur ("sur") et "Appareil inconnu" suivent
+    la langue ; sans langue, le francais est conserve.
+    """
+    connecteur = {"fr": "sur", "ar": "على", "dar": "على", "en": "on"}.get(
+        langue, "sur"
+    )
+    inconnu = {
+        "fr": "Appareil inconnu",
+        "ar": "جهاز غير معروف",
+        "dar": "جهاز ما معروفش",
+        "en": "Unknown device",
+    }.get(langue, "Appareil inconnu")
+    chaine = (user_agent or "").strip()
+    if not chaine:
+        return inconnu
+    minuscules = chaine.lower()
+    if "iphone" in minuscules:
+        systeme = "iPhone"
+    elif "ipad" in minuscules:
+        systeme = "iPad"
+    elif "android" in minuscules:
+        systeme = "Android"
+    elif "windows" in minuscules:
+        systeme = "Windows"
+    elif "mac os" in minuscules or "macintosh" in minuscules:
+        systeme = "Mac"
+    elif "linux" in minuscules:
+        systeme = "Linux"
+    else:
+        systeme = ""
+    if "edg/" in minuscules or "edge/" in minuscules:
+        navigateur = "Edge"
+    elif "opr/" in minuscules or "opera" in minuscules:
+        navigateur = "Opera"
+    elif "chrome" in minuscules:
+        navigateur = "Chrome"
+    elif "firefox" in minuscules:
+        navigateur = "Firefox"
+    elif "safari" in minuscules:
+        navigateur = "Safari"
+    else:
+        navigateur = ""
+    if navigateur and systeme:
+        return f"{navigateur} {connecteur} {systeme}"
+    if navigateur:
+        return navigateur
+    if systeme:
+        return systeme
+    return inconnu
+
+
 def _smtp_configure():
     """Vrai quand un envoi SMTP est possible : backend SMTP et
     hote renseigne. En developpement et en test, le backend est
@@ -81,7 +141,7 @@ def enregistrer_alerte_connexion(utilisateur, request):
                     "Bonjour,\n\nUne connexion a votre compte Mizane "
                     "vient d'avoir lieu depuis un appareil ou une "
                     "adresse IP nouvelle.\n\n"
-                    f"Appareil : {appareil or 'inconnu'}\n"
+                    f"Appareil : {nom_appareil_lisible(appareil)}\n"
                     f"Adresse IP : {adresse_ip or 'inconnue'}\n\n"
                     "Si ce n'etait pas vous, changez votre mot de "
                     "passe et revoquez vos sessions dans la page "

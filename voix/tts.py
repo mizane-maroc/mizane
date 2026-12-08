@@ -593,8 +593,6 @@ def preparer_lecture(question, voix_demandee=None):
             "fournie. La voix choisie reste "
             + voix_nom
             + " ("
-            + voix_id
-            + ", "
             + precision_voix
             + ")."
         )
@@ -615,11 +613,6 @@ def preparer_lecture(question, voix_demandee=None):
             "locale": LOCALE_DARIJA_DEFAUT,
             "variante": fournisseur.variante,
             "langue_synthese": fournisseur.langue,
-            "choisie_le": DATE_CHOIX_VOIX,
-            "choisie_par": (
-                "Moulay, choix du 18 novembre 2026 "
-                "(\"Ka nekhtar Jamal\")"
-            ),
             "voix_disponibles": voix_disponibles(),
         },
         "fournisseur": fournisseur.nom,

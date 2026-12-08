@@ -82,8 +82,13 @@ class TestPageCockpitAvocatF3I4(TestCase):
         self.url = reverse("dossiers:page_cockpit_avocat_f3")
 
     def test_acces_refuse_anonyme_et_citoyen(self):
+        # Lot 1 (2026-12-07) : l'anonyme est redirige vers la
+        # connexion, avec retour vers le cockpit, au lieu d'un
+        # 401 brut. Le citoyen connecte reste en 403.
         rep_anon = self.client.get(self.url)
-        self.assertEqual(rep_anon.status_code, 401)
+        self.assertEqual(rep_anon.status_code, 302)
+        self.assertIn("/comptes/se-connecter/", rep_anon["Location"])
+        self.assertIn("next=/dossiers/cockpit-avocat/", rep_anon["Location"])
 
         self.client.force_login(self.user_citoyen)
         rep_citoyen = self.client.get(self.url)

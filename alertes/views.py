@@ -28,6 +28,7 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.utils import timezone
 from django.views.decorators.http import require_GET, require_POST
 
+from communs.constantes import LANGUES_CHAMP_DATE
 from comptes.jeton_api import jeton_api_requis
 from comptes.models import Avocat
 from dossiers.models import AlerteDelai
@@ -136,6 +137,13 @@ def nouvelle_alerte(request):
         if request.GET.get("date_limite"):
             initial["date_limite"] = request.GET["date_limite"]
         formulaire = DelaiForm(initial=initial, avocat=avocat)
+    # Lot 1 (2026-12-07) : les dates s'affichent dans la langue
+    # du site, pas dans celle du navigateur (mm/dd/yyyy).
+    langue = request.GET.get("langue") or request.session.get("langue") or "fr"
+    for champ in ("date_depart", "date_limite"):
+        formulaire.fields[champ].widget.attrs["lang"] = (
+            LANGUES_CHAMP_DATE.get(langue, "fr-FR")
+        )
     contexte = _contexte_commun()
     contexte.update({"avocat": avocat, "form": formulaire})
     return render(request, "alertes/nouvelle.html", contexte)

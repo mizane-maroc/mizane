@@ -49,6 +49,43 @@ def url_otpauth(secret, courriel):
     )
 
 
+def formater_secret(secret):
+    """Secret TOTP lisible, groupe par 4 caracteres.
+
+    Lot 1 (2026-12-07) : l'URI otpauth brute ne s'affiche plus
+    dans l'interface. L'utilisateur scanne le QR code, ou saisit
+    ce secret formate a la main dans son application.
+    """
+    propre = (secret or "").replace(" ", "").replace("-", "")
+    return " ".join(
+        propre[index : index + 4] for index in range(0, len(propre), 4)
+    )
+
+
+def qr_code_base64(url_otpauth):
+    """QR code PNG de l'URL otpauth, en base64 pour l'img.
+
+    L'URL elle-meme n'est jamais affichee : elle est portee par
+    le QR code que l'application d'authentification scanne.
+    """
+    import base64
+    import io
+
+    import qrcode
+
+    code = qrcode.QRCode(
+        error_correction=qrcode.constants.ERROR_CORRECT_M,
+        box_size=8,
+        border=2,
+    )
+    code.add_data(url_otpauth)
+    code.make(fit=True)
+    image = code.make_image(fill_color="black", back_color="white")
+    tampon = io.BytesIO()
+    image.save(tampon, format="PNG")
+    return base64.b64encode(tampon.getvalue()).decode("ascii")
+
+
 def _code_pour_compteur(secret, compteur):
     """Code a 6 chiffres pour un compteur de pas de 30 secondes
     (RFC 4226, troncature dynamique, HMAC-SHA1)."""

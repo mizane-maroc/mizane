@@ -69,12 +69,15 @@
         {% if modele.date_verification %}<span class="text-[11px] font-semibold text-emerald-700">Vérifié le {{ modele.date_verification|date:"d/m/Y" }}</span>{% endif %}
       </div>
       {% if langue == "ar" or langue == "dar" %}
-        {% if modele.texte_modele_ar %}<p class="text-sm text-slate-700 leading-relaxed" data-sans-traduction dir="rtl" lang="ar">{{ modele.texte_modele_ar|truncatechars:220 }}</p>{% else %}<p class="text-sm text-slate-700 leading-relaxed" data-sans-traduction dir="ltr" lang="fr">{{ modele.texte_modele|truncatechars:220 }}</p>{% endif %}
+        {% if modele.texte_modele_ar %}<p class="text-sm text-slate-700 leading-relaxed" dir="rtl" lang="ar"><span data-sans-traduction>{{ modele.texte_modele_ar|truncatechars:220 }}</span></p>{% else %}<p class="text-sm text-slate-700 leading-relaxed" dir="ltr" lang="fr"><span data-sans-traduction>{{ modele.texte_modele|truncatechars:220 }}</span></p>{% endif %}
       {% else %}
-        <p class="text-sm text-slate-700 leading-relaxed" data-sans-traduction dir="ltr" lang="fr">{{ modele.texte_modele|truncatechars:220 }}</p>
+        <p class="text-sm text-slate-700 leading-relaxed" dir="ltr" lang="fr"><span data-sans-traduction>{{ modele.texte_modele|truncatechars:220 }}</span></p>
       {% endif %}
       <div class="flex items-center justify-between gap-2 pt-1 mt-auto">
-        {% if modele.texte_modele_ar %}<span class="inline-block px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 text-[11px] font-bold">FR · AR</span>{% else %}<span></span>{% endif %}
+        <span class="flex items-center gap-2 flex-wrap">
+          {% if modele.texte_modele_ar %}<span class="inline-block px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 text-[11px] font-bold">FR · AR</span>{% endif %}
+          {% if langue == "en" %}<span class="inline-block px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-700 text-[11px] font-bold">Texte source (français)</span>{% elif langue == "ar" or langue == "dar" %}{% if not modele.texte_modele_ar %}<span class="inline-block px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-700 text-[11px] font-bold">Texte source (français)</span>{% endif %}{% endif %}
+        </span>
         <span class="king-btn-primary text-xs px-4 py-2">Utiliser ce modèle</span>
       </div>
     </a>

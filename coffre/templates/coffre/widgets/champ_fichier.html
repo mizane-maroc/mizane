@@ -1,0 +1,6 @@
+{# Gabarit de widget pour le champ fichier du coffre (lot 1) : meme rendu que le partiel _champ_fichier.html, mais sans {% include %} car les gabarits de widget sont rendus par le moteur de formulaires de Django, qui ne connait que ses propres gabarits. #}
+<span class="champ-fichier">
+  <label class="champ-fichier-bouton" for="{{ widget.attrs.id }}">Choisir un fichier</label>
+  <span class="champ-fichier-nom" data-nom-fichier>Aucun fichier choisi</span>
+  <input id="{{ widget.attrs.id }}" type="file" name="{{ widget.name }}"{% if widget.attrs.accept %} accept="{{ widget.attrs.accept }}"{% endif %} class="champ-fichier-input" data-champ-fichier>
+</span>

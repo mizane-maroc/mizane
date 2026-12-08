@@ -6,7 +6,8 @@
 {% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}
 <form method="post" enctype="multipart/form-data">
 {% csrf_token %}
-<label>Fichier, photo ou scan <input type="file" name="fichier" accept=".pdf,.jpg,.jpeg,.png,.txt"></label>
+<label>Fichier, photo ou scan</label>
+{% include "partials/_champ_fichier.html" with champ_id="id_fichier" champ_nom="fichier" champ_accept=".pdf,.jpg,.jpeg,.png,.txt" %}
 <button type="submit" name="action" value="extraire">Lire le fichier</button>
 <label>Texte du document <textarea name="texte" rows="10">{{ texte }}</textarea></label>
 {% if confirmation_requise %}

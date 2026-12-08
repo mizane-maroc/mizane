@@ -32,5 +32,18 @@ if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("/sw.js", {scope: "/"});
 }
 </script>
+<script>
+/* Selecteur de fichier traduit (lot 1) : affiche le nom du
+   fichier choisi dans la zone prevue, sans texte en dur. */
+document.addEventListener("change", function (evenement) {
+  var entree = evenement.target;
+  if (!entree || !entree.matches || !entree.matches("input[type=file][data-champ-fichier]")) { return; }
+  var bloc = entree.closest(".champ-fichier");
+  var zone = bloc ? bloc.querySelector("[data-nom-fichier]") : null;
+  if (!zone) { return; }
+  if (!zone.getAttribute("data-texte-vide")) { zone.setAttribute("data-texte-vide", zone.textContent); }
+  zone.textContent = (entree.files && entree.files.length) ? entree.files[0].name : zone.getAttribute("data-texte-vide");
+});
+</script>
 </body>
 </html>

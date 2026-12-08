@@ -156,12 +156,13 @@ def contenu_parcours(question, langue="fr"):
     delais, _ = question.texte_point(6, langue)
     texte_etapes, _ = question.texte_point(4, langue)
     texte_pieces, _ = question.texte_point(5, langue)
+    retirer = MoteurReponses._retirer_notes_internes
     return {
         "question": question,
-        "faits": faits,
-        "delais": delais,
-        "etapes": decouper_liste(texte_etapes),
-        "pieces": decouper_liste(texte_pieces),
+        "faits": retirer(faits),
+        "delais": retirer(delais),
+        "etapes": decouper_liste(retirer(texte_etapes)),
+        "pieces": decouper_liste(retirer(texte_pieces)),
         "reponse": MoteurReponses().rendre(question, langue),
     }
 

@@ -1,48 +1,203 @@
 {% extends "base.html" %}
 
 {% block contenu %}
-<h1>Graphe de liens juridiques de la question (G2)</h1>
-<p class="avertissement">{{ avertissement }}</p>
+<!-- HERO KING : navy, badge, question et compteurs du graphe -->
+<section class="king-fullbleed hero-grid relative overflow-hidden text-white">
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <div class="space-y-5 max-w-3xl">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-semibold">
+        <span>100% source au Bulletin officiel (sgg.gov.ma) | Zero IA inventee</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">Graphe juridique de la question</h1>
+      {% if question %}
+      <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">{% if langue == "ar" and question.intitule_i18n.ar %}{{ question.intitule_i18n.ar }}{% elif langue == "dar" and question.intitule_i18n.dar %}{{ question.intitule_i18n.dar }}{% elif langue == "en" and question.intitule_i18n.en %}{{ question.intitule_i18n.en }}{% else %}{{ question.intitule }}{% endif %}</p>
+      {% endif %}
+      {% if graphe %}
+      <div class="flex flex-wrap items-center gap-3 pt-1">
+        <div class="glass-card rounded-2xl px-5 py-3 flex items-baseline gap-2">
+          <span class="text-2xl sm:text-3xl font-extrabold text-amber-300">{{ graphe.noeuds|length }}</span>
+          <span class="text-xs sm:text-sm font-semibold text-slate-200">Noeuds du graphe</span>
+        </div>
+        <div class="glass-card rounded-2xl px-5 py-3 flex items-baseline gap-2">
+          <span class="text-2xl sm:text-3xl font-extrabold text-amber-300">{{ graphe.aretes|length }}</span>
+          <span class="text-xs sm:text-sm font-semibold text-slate-200">Liens du graphe</span>
+        </div>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<p class="p-4 my-6 rounded-2xl border border-amber-300 bg-amber-50 text-sm leading-relaxed text-slate-800">{{ avertissement }}</p>
 
 {% if erreur_message %}
-<p role="alert">{{ erreur_message }}</p>
+<p role="alert" class="p-4 rounded-2xl border border-red-300 bg-red-50 text-sm font-semibold text-red-800">{{ erreur_message }}</p>
 {% endif %}
 
 {% if question and graphe %}
-<h2>Question : {{ question.intitule }}</h2>
+<!-- GRAPHE VISUEL : nœuds en cartes, liens traces en SVG -->
+<section class="king-card p-6 sm:p-8 mb-6">
+  <h2 class="text-xl font-extrabold text-slate-900 mb-1">Graphe des liens</h2>
+  <p class="text-sm text-slate-500 mb-6">La question au centre, son domaine et ses articles du Bulletin officiel à droite, les pièces à préparer et les arguments à gauche. Les lignes relient chaque élément à la question.</p>
+  <div class="graphe-visuel" id="graphe-visuel">
+    <svg class="graphe-svg" id="graphe-svg" aria-hidden="true"></svg>
+    <div class="graphe-colonnes">
+      <div class="graphe-colonne">
+        {% for noeud in graphe.noeuds %}{% if noeud.type == "piece_a_preparer" or noeud.type == "argument_miroir" or noeud.type == "trace_pacte" %}{% include "corpus/_noeud_graphe_g2.html" with noeud=noeud %}{% endif %}{% endfor %}
+      </div>
+      <div class="graphe-colonne">
+        {% for noeud in graphe.noeuds %}{% if noeud.type == "question" or noeud.type == "domaine" %}{% include "corpus/_noeud_graphe_g2.html" with noeud=noeud %}{% endif %}{% endfor %}
+      </div>
+      <div class="graphe-colonne">
+        {% for noeud in graphe.noeuds %}{% if noeud.type == "article_bo" %}{% include "corpus/_noeud_graphe_g2.html" with noeud=noeud %}{% endif %}{% endfor %}
+      </div>
+    </div>
+  </div>
+  <div class="graphe-legende">
+    <span><i class="graphe-puce graphe-puce--question"></i>Question</span>
+    <span><i class="graphe-puce graphe-puce--domaine"></i>Domaine</span>
+    <span><i class="graphe-puce graphe-puce--article"></i>Article du Bulletin officiel</span>
+    <span><i class="graphe-puce graphe-puce--piece_a_preparer"></i>Pièce à préparer</span>
+    <span><i class="graphe-puce graphe-puce--argument_miroir"></i>Argument miroir</span>
+    <span><i class="graphe-puce graphe-puce--trace_pacte"></i>Trace de pacte</span>
+  </div>
+</section>
 
-<h3>Noeuds du graphe</h3>
-<ul>
-{% for noeud in graphe.noeuds %}
-<li>[{{ noeud.type }}] {{ noeud.libelle }}</li>
-{% empty %}
-<li>Aucun noeud.</li>
-{% endfor %}
-</ul>
+<!-- LIENS DU GRAPHE : liste lisible, repli sans JavaScript -->
+<section class="king-card p-6 sm:p-8 mb-6">
+  <h2 class="text-xl font-extrabold text-slate-900 mb-4">Liens du graphe</h2>
+  <ul class="space-y-3" id="graphe-aretes">
+  {% for arete in graphe.aretes %}
+    <li class="graphe-arete">
+      <span class="graphe-arete-noeud">{% for noeud in graphe.noeuds %}{% if noeud.id == arete.source %}{% include "corpus/_libelle_noeud_g2.html" with noeud=noeud %}{% endif %}{% endfor %}</span>
+      <span class="graphe-arete-relation">{% if arete.relation == "appartient_au_domaine" %}Appartient au domaine{% elif arete.relation == "cite_article_bo" %}Cite un article du Bulletin officiel{% elif arete.relation == "article_rattache_au_domaine" %}Article rattaché au domaine{% elif arete.relation == "a_argument_miroir" %}A un argument miroir{% elif arete.relation == "miroir_cite_article_bo" %}L'argument miroir cite un article{% elif arete.relation == "a_trace_pacte" %}A une trace de pacte{% elif arete.relation == "requiert_piece_point_5" %}Exige une pièce à préparer{% else %}{{ arete.relation }}{% endif %}</span>
+      <span class="graphe-arete-noeud">{% for noeud in graphe.noeuds %}{% if noeud.id == arete.cible %}{% include "corpus/_libelle_noeud_g2.html" with noeud=noeud %}{% endif %}{% endfor %}</span>
+    </li>
+  {% empty %}
+    <li class="text-sm text-slate-600">Aucun lien.</li>
+  {% endfor %}
+  </ul>
+</section>
 
-<h3>Liens (aretes)</h3>
-<ul>
-{% for arete in graphe.aretes %}
-<li>{{ arete.source }} --({{ arete.relation }})--> {{ arete.cible }}</li>
-{% empty %}
-<li>Aucun lien.</li>
-{% endfor %}
-</ul>
+<!-- PIECES A PREPARER (POINT 5) -->
+<section class="king-card p-6 sm:p-8 mb-6">
+  <h2 class="text-xl font-extrabold text-slate-900 mb-4">Pièces à préparer (point 5)</h2>
+  <ul class="space-y-2 text-sm text-slate-800">
+  {% for piece in graphe.pieces_point_5.elements %}
+    <li>{{ piece }}</li>
+  {% empty %}
+    <li class="text-slate-600">Aucune pièce indiquée au point 5.</li>
+  {% endfor %}
+  </ul>
+</section>
 
-<h3>Pieces a preparer (point 5)</h3>
-<ul>
-{% for piece in graphe.pieces_point_5.elements %}
-<li>{{ piece }}</li>
-{% empty %}
-<li>Aucune piece indiquee au point 5.</li>
-{% endfor %}
-</ul>
+<!-- CATALOGUE DES DELAIS -->
+<section class="king-card p-6 sm:p-8 mb-6">
+  <h2 class="text-xl font-extrabold text-slate-900 mb-1">Catalogue des délais</h2>
+  <p class="text-sm text-slate-500 mb-4">Quatre délais de référence, en texte libre.</p>
+  <ul class="space-y-2 text-sm text-slate-800">
+  {% for delai in graphe.catalogue_delais %}
+    <li><strong>{{ delai.libelle }}</strong> ({{ delai.duree }}) : {{ delai.reference }}</li>
+  {% endfor %}
+  </ul>
+</section>
 
-<h3>Catalogue des delais (4 delais, texte libre)</h3>
-<ul>
-{% for delai in graphe.catalogue_delais %}
-<li>{{ delai.libelle }} ({{ delai.duree }}) : {{ delai.reference }}</li>
-{% endfor %}
-</ul>
+<script>
+(function () {
+  var conteneur = document.getElementById('graphe-visuel');
+  var svg = document.getElementById('graphe-svg');
+  if (!conteneur || !svg) return;
+  function noeudParLibelle(libelle) {
+    var cherche = (libelle || '').trim();
+    var noeuds = conteneur.querySelectorAll('.graphe-noeud-libelle');
+    for (var i = 0; i < noeuds.length; i++) {
+      if (noeuds[i].textContent.trim() === cherche) return noeuds[i].closest('.graphe-noeud');
+    }
+    return null;
+  }
+  function dessiner() {
+    var rect = conteneur.getBoundingClientRect();
+    if (!rect.width) return;
+    svg.setAttribute('width', rect.width);
+    svg.setAttribute('height', rect.height);
+    svg.setAttribute('viewBox', '0 0 ' + rect.width + ' ' + rect.height);
+    svg.innerHTML = '';
+    var ns = 'http://www.w3.org/2000/svg';
+    var defs = document.createElementNS(ns, 'defs');
+    var marqueur = document.createElementNS(ns, 'marker');
+    marqueur.setAttribute('id', 'graphe-fleche');
+    marqueur.setAttribute('viewBox', '0 0 10 10');
+    marqueur.setAttribute('refX', '9');
+    marqueur.setAttribute('refY', '5');
+    marqueur.setAttribute('markerWidth', '7');
+    marqueur.setAttribute('markerHeight', '7');
+    marqueur.setAttribute('orient', 'auto-start-reverse');
+    var pointe = document.createElementNS(ns, 'path');
+    pointe.setAttribute('d', 'M 0 0 L 10 5 L 0 10 z');
+    pointe.setAttribute('fill', '#94a3b8');
+    marqueur.appendChild(pointe);
+    defs.appendChild(marqueur);
+    svg.appendChild(defs);
+    document.querySelectorAll('#graphe-aretes .graphe-arete').forEach(function (ligne) {
+      var etiquettes = ligne.querySelectorAll('.graphe-arete-noeud');
+      if (etiquettes.length < 2) return;
+      var source = noeudParLibelle(etiquettes[0].textContent);
+      var cible = noeudParLibelle(etiquettes[1].textContent);
+      if (!source || !cible) return;
+      var rs = source.getBoundingClientRect();
+      var rc = cible.getBoundingClientRect();
+      var x1, y1, x2, y2, horizontal;
+      if (rs.left === rc.left && rs.width === rc.width) {
+        horizontal = false;
+      } else {
+        horizontal = true;
+      }
+      if (horizontal) {
+        if (rs.left < rc.left) {
+          x1 = rs.right - rect.left; y1 = rs.top + rs.height / 2 - rect.top;
+          x2 = rc.left - rect.left; y2 = rc.top + rc.height / 2 - rect.top;
+        } else {
+          x1 = rs.left - rect.left; y1 = rs.top + rs.height / 2 - rect.top;
+          x2 = rc.right - rect.left; y2 = rc.top + rc.height / 2 - rect.top;
+        }
+      } else {
+        x1 = rs.left + rs.width / 2 - rect.left;
+        x2 = rc.left + rc.width / 2 - rect.left;
+        if (rs.top < rc.top) {
+          y1 = rs.bottom - rect.top; y2 = rc.top - rect.top;
+        } else {
+          y1 = rs.top - rect.top; y2 = rc.bottom - rect.top;
+        }
+      }
+      var mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+      var chemin = document.createElementNS(ns, 'path');
+      var d, cx1, cy1, cx2, cy2;
+      if (horizontal) {
+        cx1 = mx; cy1 = y1; cx2 = mx; cy2 = y2;
+      } else {
+        cx1 = x1; cy1 = my; cx2 = x2; cy2 = my;
+      }
+      d = 'M ' + x1 + ' ' + y1 + ' C ' + cx1 + ' ' + cy1 + ', ' + cx2 + ' ' + cy2 + ', ' + x2 + ' ' + y2;
+      chemin.setAttribute('d', d);
+      chemin.setAttribute('fill', 'none');
+      chemin.setAttribute('stroke', '#94a3b8');
+      chemin.setAttribute('stroke-width', '2');
+      svg.appendChild(chemin);
+      // Pas d'etiquette dans le SVG : les noms des liens sont dans
+      // la liste « Liens du graphe » sous le dessin, ou ils ne se
+      // chevauchent jamais. La fleche indique le sens du lien.
+      chemin.setAttribute('marker-end', 'url(#graphe-fleche)');
+    });
+  }
+  var delai = null;
+  window.addEventListener('resize', function () {
+    if (delai) clearTimeout(delai);
+    delai = setTimeout(dessiner, 150);
+  });
+  window.addEventListener('load', dessiner);
+  setTimeout(dessiner, 300);
+  dessiner();
+})();
+</script>
 {% endif %}
 {% endblock %}

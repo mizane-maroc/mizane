@@ -1282,6 +1282,9 @@ TRADUCTIONS_INTERFACE = {
  'Aucun domaine précis': {'ar': 'لا يوجد مجال محدد',
                           'dar': 'ما كاين حتى مجال محدد',
                           'en': 'No specific domain'},
+ 'Aucun fichier choisi': {'ar': 'لم يتم اختيار أي ملف',
+                          'dar': 'ما كاين حتى ملف مختار',
+                          'en': 'No file chosen'},
  'Aucun dommages-interets en cas de faute grave (Code du travail, art. 61).': {'ar': 'لا تعويضات '
                                                                                      'عن الضرر في '
                                                                                      'حالة الخطأ '
@@ -3005,6 +3008,7 @@ TRADUCTIONS_INTERFACE = {
                                                  'en': 'Choosing the form: SA, SNC, limited '
                                                        'partnership, SAS'},
  'Choisir un domaine': {'ar': 'اختر مجالاً', 'dar': 'اختار مجال', 'en': 'Choose a domain'},
+ 'Choisir un fichier': {'ar': 'اختر ملفاً', 'dar': 'ختار ملف', 'en': 'Choose a file'},
  'Choisir un nouveau mot de passe': {'ar': 'اختيار كلمة مرور جديدة',
                                      'dar': 'اختيار كلمة مرور جديدة',
                                      'en': 'Choose a new password'},
@@ -21242,26 +21246,7 @@ TRADUCTIONS_INTERFACE = {
                                                                                                                                                                                                                                                   'legal '
                                                                                                                                                                                                                                                   'reminder '
                                                                                                                                                                                                                                                   'sheet'},
- "هذه البطاقة غير موجودة بعد. Had l-fiche Miroir ma zal ma kayna. This Mirror sheet does not exist yet. Cette fiche Miroir n'existe pas encore.": {'ar': 'هذه '
-                                                                                                                                                         'البطاقة '
-                                                                                                                                                         'غير '
-                                                                                                                                                         'موجودة '
-                                                                                                                                                         'بعد.',
-                                                                                                                                                   'dar': 'هاد '
-                                                                                                                                                          'الورقة '
-                                                                                                                                                          'ديال '
-                                                                                                                                                          'المرآة '
-                                                                                                                                                          'ما '
-                                                                                                                                                          'زال '
-                                                                                                                                                          'ما '
-                                                                                                                                                          'كاينة.',
-                                                                                                                                                   'en': 'This '
-                                                                                                                                                         'Mirror '
-                                                                                                                                                         'sheet '
-                                                                                                                                                         'does '
-                                                                                                                                                         'not '
-                                                                                                                                                         'exist '
-                                                                                                                                                         'yet.'}}
+}
 
 
 TRADUCTIONS_INTERFACE.update(
@@ -21669,4 +21654,465 @@ TRADUCTIONS_INTERFACE.update({
  'Choisir un type d\'acte': {'ar': 'اختر نوع المحرر', 'dar': 'ختار نوع المحرر', 'en': 'Choose a deed type'},
  'Ouvrir le rédacteur': {'ar': 'افتح المحرر', 'dar': 'حل المحرر', 'en': 'Open the drafter'},
  'DH': {'ar': 'درهم', 'dar': 'درهم', 'en': 'DH'},
+})
+
+# Lot 2 (2026-12-07), audit langues 100 pour cent : formulaires,
+# navigation et pages restes en francais en ar, dar et en.
+# Cles verifiees une par une sur les rendus reels des pages visees.
+TRADUCTIONS_INTERFACE.update({
+    # Navigation (header, desktop et mobile).
+    "Sécurité": {"ar": "الأمان", "dar": "الأمان", "en": "Security"},
+    "Bourse": {"ar": "البورصة", "dar": "البورصة", "en": "Exchange"},
+    "Cockpit": {"ar": "مكتب", "dar": "مكتب", "en": "Cockpit"},
+    "Avocats": {"ar": "المحامون", "dar": "المحامين", "en": "Lawyers"},
+    "Espace personnel · citoyen": {"ar": "فضاء شخصي · مواطن", "dar": "فضاء شخصي · مواطن", "en": "Personal space · citizen"},
+    # Page domaines et page abonnement.
+    "Mizane : les 100 domaines": {"ar": "ميزان : 100 مجال", "dar": "ميزان : 100 مجال", "en": "Mizane: 100 domains"},
+    "les 100 domaines": {"ar": "100 مجال", "dar": "100 مجال", "en": "100 domains"},
+    "Choisis ta situation : chaque parcours suit les étapes de la réponse vérifiée du corpus, dans l'ordre, puis donne la réponse complète en 8 points.": {"ar": "اختر وضعيتك : كل مسار يتبع مراحل الجواب الموثق من المتن، بالترتيب، ثم يعطي الجواب الكامل في 8 نقاط.", "dar": "ختار الوضعية ديالك : كل مسار كيتبع مراحل الجواب الموثق من المتن، بالترتيب، ومن بعد كيعطي الجواب الكامل في 8 نقاط.", "en": "Choose your situation: each path follows the steps of the verified corpus answer, in order, then gives the full answer in 8 points."},
+    "Citoyens et MRE : 149 DH par mois ou 1 499 DH par an. La formule Gratuite temporaire est disponible, sans paiement, le temps des tests.": {"ar": "المواطنون ومغاربة العالم : 149 درهم في الشهر أو 1 499 درهم في السنة. العرض المجاني المؤقت متاح، دون أداء، طوال مدة الاختبارات.", "dar": "المواطنين ومغاربة العالم : 149 درهم في الشهر ولا 1 499 درهم في العام. العرض المجاني المؤقت متاح، بلا أداء، طوال مدة الاختبارات.", "en": "Citizens and MRE: 149 DH per month or 1,499 DH per year. The temporary Free plan is available, without payment, while tests last."},
+    # Annuaire avocats, etat vide.
+    "Aucun avocat trouvé pour ces critères. Tu peux consulter l'annuaire officiel du barreau : les avocats qui y figurent ne sont pas partenaires Mizane.": {"ar": "لا محامي وُجد لهذه المعايير. يمكنك الاطلاع على الدليل الرسمي لهيئة المحامين : المحامون الواردون فيه ليسوا شركاء ميزان.", "dar": "ما تلقى حتى محامي لهاد المعايير. تقدر تشوف الدليل الرسمي ديال هيئة المحامين : المحامين اللي فيه ماشي شركاء ميزان.", "en": "No lawyer found for these criteria. You can consult the official Bar directory: the lawyers listed there are not Mizane partners."},
+    # Calculateur d'indemnite : libelles du formulaire.
+    "Salaire mensuel moyen des 52 dernières semaines (DH) :": {"ar": "متوسط الراتب الشهري لآخر 52 أسبوعا (درهم) :", "dar": "متوسط الراتب الشهري ديال آخر 52 أسبوع (درهم) :", "en": "Average monthly salary over the last 52 weeks (DH):"},
+    "Ancienneté : années :": {"ar": "الأقدمية : سنوات :", "dar": "الأقدمية : سنوات :", "en": "Seniority: years:"},
+    "Ancienneté : mois (0 à 11) :": {"ar": "الأقدمية : أشهر (0 إلى 11) :", "dar": "الأقدمية : شهور (0 حتى 11) :", "en": "Seniority: months (0 to 11):"},
+    "Délégué des salariés ou représentant syndical licencié pendant son mandat :": {"ar": "مندوب الأجراء أو ممثل نقابي مطرود أثناء مهمته :", "dar": "مندوب الخدام ولا ممثل نقابي مطرود أثناء المهمة ديالو :", "en": "Employee delegate or union representative dismissed during their term:"},
+    "Catégorie (pour le préavis) :": {"ar": "الفئة (للإشعار) :", "dar": "الفئة (للإشعار) :", "en": "Category (for the notice):"},
+    "Non renseignée": {"ar": "غير مذكورة", "dar": "ما مذكوراش", "en": "Not provided"},
+    "Cadre et assimilé": {"ar": "إطار وما في حكمه", "dar": "إطار واللي في حكمو", "en": "Executive and equivalent"},
+    "Employé et ouvrier": {"ar": "مستخدم وعامل", "dar": "مستخدم وعامل", "en": "Employee and worker"},
+    "Seulement si tu es connecté. Sans compte, rien n'est envoyé ni enregistré.": {"ar": "فقط إذا كنت متصلا. بدون حساب، لا يتم إرسال أو تسجيل أي شيء.", "dar": "غير إلا كنتي داخل. بلا حساب، حتى حاجة ما كتصيفط ولا كتسجل.", "en": "Only if you are logged in. Without an account, nothing is sent or saved."},
+    # Calculateur d'indemnite : page de resultat.
+    "Simulateur d'indemnité de licenciement": {"ar": "محاكي تعويض الطرد", "dar": "محاكي تعويض الطرد", "en": "Dismissal indemnity simulator"},
+    "Résultat détaillé": {"ar": "النتيجة المفصلة", "dar": "النتيجة المفصلة", "en": "Detailed result"},
+    "Total avec majoration :": {"ar": "المجموع مع الزيادة :", "dar": "المجموع مع الزيادة :", "en": "Total with increase:"},
+    "Total des heures :": {"ar": "مجموع الساعات :", "dar": "مجموع الساعات :", "en": "Total hours:"},
+    "Salaire horaire :": {"ar": "الراتب بالساعة :", "dar": "الراتب بالساعة :", "en": "Hourly salary:"},
+    "Tranche": {"ar": "الشريحة", "dar": "الشريحة", "en": "Band"},
+    "Heures": {"ar": "الساعات", "dar": "الساعات", "en": "Hours"},
+    "Majoration": {"ar": "الزيادة", "dar": "الزيادة", "en": "Increase"},
+    "mois de salaire": {"ar": "أشهر من الراتب", "dar": "شهور من الراتب", "en": "months of salary"},
+    # Calculateur d'indemnite : chaines calculees (services.py).
+    "Ce bareme vaut pour le CDI. Pour un autre contrat, consulte un avocat.": {"ar": "هذا الجدول يخص عقد العمل غير المحدد المدة. لعقد آخر، استشر محاميا.", "dar": "هاد الجدول خاص بعقد العمل غير المحدد المدة. لعقد آخر، استشر محامي.", "en": "This scale applies to permanent contracts. For another contract, consult a lawyer."},
+    "Ce montant est une estimation calculee a partir des informations saisies. Le salaire pris en compte est la moyenne des 52 semaines avant la rupture, pas necessairement ton dernier salaire. Fais verifier le calcul par un avocat avant toute demarche.": {"ar": "هذا المبلغ تقدير محسوب من المعلومات المدخلة. الراتب المعتمد هو متوسط 52 أسبوعا قبل الفسخ، وليس بالضرورة آخر راتب لك. اطلب من محام التحقق من الحساب قبل أي إجراء.", "dar": "هاد المبلغ تقدير محسوب من المعلومات اللي دخلتي. الراتب المعتمد هو متوسط 52 أسبوع قبل الفسخ، ماشي بالضرورة آخر راتب ديالك. طلب من محامي يتحقق من الحساب قبل أي إجراء.", "en": "This amount is an estimate calculated from the information entered. The salary taken into account is the average of the 52 weeks before the termination, not necessarily your last salary. Have a lawyer check the calculation before taking any step."},
+    "Ton contrat, ta convention collective ou ton reglement interieur peuvent prevoir plus favorable : ce calculateur applique le minimum legal.": {"ar": "عقدك أو اتفاقيتك الجماعية أو نظامك الداخلي قد ينص على ما هو أكثر فائدة : هذه الحاسبة تطبق الحد الأدنى القانوني.", "dar": "العقد ديالك ولا الاتفاقية الجماعية ولا النظام الداخلي قد ينص على ما هو أحسن : هاد الحاسبة كتطبق الحد الأدنى القانوني.", "en": "Your contract, collective agreement or internal rules may provide for more: this calculator applies the legal minimum."},
+    "Le calcul utilise le diviseur 190,67. Fais vérifier le résultat par un avocat avant toute démarche.": {"ar": "الحساب يستعمل القاسم 190,67. اطلب من محام التحقق من النتيجة قبل أي إجراء.", "dar": "الحساب كيستعمل القاسم 190,67. طلب من محامي يتحقق من النتيجة قبل أي إجراء.", "en": "The calculation uses the divisor 190.67. Have a lawyer check the result before taking any step."},
+    "Le cumul de l'indemnite de licenciement, des dommages-interets et du preavis (art. 59) n'est pas tranche : les montants sont affiches separement, sans total global. Demande a un avocat.": {"ar": "الجمع بين تعويض الطرد والتعويضات والإشعار (المادة 59) غير محسوم : المبالغ معروضة منفصلة، دون مجموع شامل. اسأل محاميا.", "dar": "الجمع بين تعويض الطرد والتعويضات والإشعار (المادة 59) ما تحسمش : المبالغ معروضة منفصلة، بلا مجموع شامل. سول محامي.", "en": "Whether the dismissal indemnity, damages and notice (art. 59) can be combined is not settled: the amounts are shown separately, with no overall total. Ask a lawyer."},
+    "L'indemnite de perte d'emploi n'est pas calculee ici : son regime n'est pas verifie.": {"ar": "تعويض فقدان الشغل لا يُحسب هنا : نظامه غير موثق.", "dar": "تعويض فقدان الشغل ما كيتحسبش هنا : النظام ديالو ما موثقش.", "en": "Loss-of-employment indemnity is not calculated here: its rules are not verified."},
+    "Seul le tribunal décide si le licenciement est abusif. Ce montant est le maximum que le tribunal peut accorder à ce titre, pas un montant garanti.": {"ar": "المحكمة وحدها تقرر إن كان الطرد تعسفيا. هذا المبلغ هو الحد الأقصى الذي يمكن للمحكمة أن تحكم به بهذا العنوان، وليس مبلغا مضمونا.", "dar": "المحكمة بوحدها كتقرر واش الطرد تعسفي. هاد المبلغ هو الحد الأقصى اللي تقدر المحكمة تحكم بيه بهاد العنوان، ماشي مبلغ مضمون.", "en": "Only the court decides whether the dismissal is abusive. This amount is the maximum the court can award on this ground, not a guaranteed amount."},
+    "salaire mensuel x 12 / 2288 (soit divisé par 190,67)": {"ar": "الراتب الشهري × 12 / 2288 (أي القسمة على 190,67)", "dar": "الراتب الشهري × 12 / 2288 (أي القسمة على 190,67)", "en": "monthly salary x 12 / 2288 (i.e. divided by 190.67)"},
+    "Ancienneté inférieure à 6 mois : aucune indemnité de licenciement n'est due (Code du travail, art. 52).": {"ar": "الأقدمية أقل من 6 أشهر : لا يستحق أي تعويض طرد (مدونة الشغل، المادة 52).", "dar": "الأقدمية أقل من 6 شهور : حتى تعويض طرد ما كيتستحق (مدونة الشغل، المادة 52).", "en": "Less than 6 months of seniority: no dismissal indemnity is due (Labour Code, art. 52)."},
+    "Faute grave retenue : licenciement sans preavis, sans indemnite de licenciement et sans dommages-interets (Code du travail, art. 61).": {"ar": "خطأ جسيم ثابت : طرد دون إشعار، ودون تعويض طرد ودون تعويضات (مدونة الشغل، المادة 61).", "dar": "خطأ جسيم ثابت : طرد بلا إشعار، وبلا تعويض طرد وبلا تعويضات (مدونة الشغل، المادة 61).", "en": "Gross misconduct upheld: dismissal without notice, without dismissal indemnity and without damages (Labour Code, art. 61)."},
+    "Majoration de 100 pour cent : le salarie est delegue des salaries ou representant syndical licencie pendant son mandat.": {"ar": "زيادة 100 في المئة : الأجير مندوب الأجراء أو ممثل نقابي مطرود أثناء مهمته.", "dar": "زيادة 100 في المئة : الأجير مندوب الخدام ولا ممثل نقابي مطرود أثناء المهمة ديالو.", "en": "100 percent increase: the employee is an employee delegate or union representative dismissed during their term."},
+    "Aucun dommages-interets en cas de faute grave (Code du travail, art. 61).": {"ar": "لا تعويضات في حالة خطأ جسيم (مدونة الشغل، المادة 61).", "dar": "حتى تعويضات إلا كان خطأ جسيم (مدونة الشغل، المادة 61).", "en": "No damages in case of gross misconduct (Labour Code, art. 61)."},
+    "Aucun preavis en cas de faute grave (Code du travail, art. 61).": {"ar": "لا إشعار في حالة خطأ جسيم (مدونة الشغل، المادة 61).", "dar": "حتى إشعار إلا كان خطأ جسيم (مدونة الشغل، المادة 61).", "en": "No notice in case of gross misconduct (Labour Code, art. 61)."},
+    "Le preavis court a compter du lendemain de la notification de la decision (art. 44).": {"ar": "يسري الإشعار ابتداء من اليوم الموالي لتبليغ القرار (المادة 44).", "dar": "الإشعار كيبدا من اليوم اللي من بعد تبليغ القرار (المادة 44).", "en": "Notice runs from the day after the decision is notified (art. 44)."},
+    # Calculateur de delais : formulaire.
+    "Date de départ :": {"ar": "تاريخ الانطلاق :", "dar": "تاريخ البداية :", "en": "Start date:"},
+    "Mise en demeure (30 jours)": {"ar": "إنذار (30 يوما)", "dar": "إنذار (30 يوم)", "en": "Formal notice (30 days)"},
+    "Recours contre une decision d'AG de copropriete (2 mois)": {"ar": "طعن ضد قرار جمعية الملاك المشتركين (شهران)", "dar": "طعن ضد قرار جمعية الملاك المشتركين (شهرين)", "en": "Appeal against a condominium general meeting decision (2 months)"},
+    "Action contre le transporteur (1 an)": {"ar": "دعوى ضد الناقل (سنة واحدة)", "dar": "دعوى ضد الناقل (عام واحد)", "en": "Action against the carrier (1 year)"},
+    "Prescription de l'action en reparation (5 ans)": {"ar": "تقادم دعوى التعويض (5 سنوات)", "dar": "تقادم دعوى التعويض (5 سنوات)", "en": "Limitation of the compensation claim (5 years)"},
+    # Calculateur de delais : page de resultat.
+    "Vérifie le point de départ du délai avec ton avocat. Un délai manqué peut faire perdre le droit.": {"ar": "تحقق من بداية الأجل مع محاميك. أجل فائت قد يُفقد الحق.", "dar": "تحقق من بداية الأجل مع المحامي ديالك. أجل فائت يقدر يضيع الحق.", "en": "Check the start of the deadline with your lawyer. A missed deadline can lose the right."},
+    "Les fêtes religieuses dépendent du calendrier lunaire : dates à confirmer chaque année.": {"ar": "الأعياد الدينية تعتمد على التقويم القمري : تواريخ تؤكد كل سنة.", "dar": "الأعياد الدينية كتعتمد على التقويم القمري : التواريخ خاصها تتأكد كل عام.", "en": "Religious holidays depend on the lunar calendar: dates to confirm each year."},
+    "Delai depasse le": {"ar": "انتهى الأجل في", "dar": "سالى الأجل في", "en": "Deadline passed on"},
+    "Date de depart anterieure a aujourd'hui : verifie qu'elle est correcte.": {"ar": "تاريخ الانطلاق قبل اليوم : تحقق من صحته.", "dar": "تاريخ البداية قبل اليوم : تحقق واش صحيح.", "en": "Start date is before today: check that it is correct."},
+    "Date initiale :": {"ar": "التاريخ الأولي :", "dar": "التاريخ الأول :", "en": "Initial date:"},
+    "reportee au": {"ar": "أُجل إلى", "dar": "تأجل لـ", "en": "moved to"},
+    "car jour non ouvrable": {"ar": "لأنه يوم غير عمل", "dar": "حيت يوم ما خدامش", "en": "because it is a non-working day"},
+    ", puis ": {"ar": "، ثم ", "dar": "، ومن بعد ", "en": ", then "},
+    # Nouvelle alerte : formulaire entier.
+    "Nouvelle alerte": {"ar": "تنبيه جديد", "dar": "تنبيه جديد", "en": "New alert"},
+    "Saisissez votre propre délai : soit une date limite connue directement, soit une date de départ et une durée en jours. Si la date limite tombe un samedi, un dimanche ou un jour férié fixe, elle est reportée au premier jour ouvrable suivant, et le report est affiché.": {"ar": "أدخل أجلك بنفسك : إما تاريخا أخيرا معروفا مباشرة، وإما تاريخ انطلاق ومدة بالأيام. إذا وقع التاريخ الأخير يوم سبت أو أحد أو يوم عطلة ثابت، يؤجل إلى أول يوم عمل بعده، ويظهر التأجيل.", "dar": "دخل الأجل ديالك براسك : إما تاريخ أخير معروف مباشرة، وإما تاريخ البداية ومدة بالأيام. إلا طاح التاريخ الأخير يوم سبت ولا حد ولا يوم عطلة ثابت، كيتأجل لأول يوم خدمة من بعد، وكيبان التأجيل.", "en": "Enter your own deadline: either a directly known due date, or a start date and a duration in days. If the due date falls on a Saturday, a Sunday or a fixed public holiday, it is moved to the next working day, and the move is shown."},
+    "Duree (jours) :": {"ar": "المدة (أيام) :", "dar": "المدة (أيام) :", "en": "Duration (days):"},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Changement de mot de passe : formulaire et messages Django.
+    "Ancien mot de passe :": {"ar": "كلمة السر القديمة :", "dar": "كلمة السر القديمة :", "en": "Old password:"},
+    "Nouveau mot de passe :": {"ar": "كلمة السر الجديدة :", "dar": "كلمة السر الجديدة :", "en": "New password:"},
+    "Confirmation du nouveau mot de passe :": {"ar": "تأكيد كلمة السر الجديدة :", "dar": "تأكيد كلمة السر الجديدة :", "en": "Confirmation of the new password:"},
+    "Votre mot de passe ne peut pas trop ressembler à vos autres informations personnelles.": {"ar": "لا يمكن أن تكون كلمة سرك شبيهة جدا بمعلوماتك الشخصية الأخرى.", "dar": "كلمة السر ديالك ما خصهاش تكون شبيهة بزاف بمعلوماتك الشخصية الأخرى.", "en": "Your password cannot be too similar to your other personal information."},
+    "Votre mot de passe doit contenir au minimum 8 caractères.": {"ar": "يجب أن تحتوي كلمة سرك على 8 أحرف على الأقل.", "dar": "كلمة السر ديالك خاصها تكون فيها 8 حروف على الأقل.", "en": "Your password must contain at least 8 characters."},
+    "Votre mot de passe ne peut pas être un mot de passe couramment utilisé.": {"ar": "لا يمكن أن تكون كلمة سرك كلمة سر شائعة الاستعمال.", "dar": "كلمة السر ديالك ما خصهاش تكون كلمة سر كيتستعملوها الناس بزاف.", "en": "Your password cannot be a commonly used password."},
+    "Votre mot de passe ne peut pas être entièrement numérique.": {"ar": "لا يمكن أن تكون كلمة سرك أرقاما فقط.", "dar": "كلمة السر ديالك ما خصهاش تكون أرقام بوحدها.", "en": "Your password cannot be entirely numeric."},
+    # Page securite.
+    "Notez ces codes maintenant. Ils ne seront plus affichés.": {"ar": "سجل هذه الرموز الآن. لن تظهر مجددا.", "dar": "سجل هاد الرموز دابا. ما غاديش يبانو من بعد.", "en": "Write these codes down now. They will not be shown again."},
+    "Aucune session active suivie.": {"ar": "لا جلسة نشطة متتبعة.", "dar": "حتى جلسة نشطة متتبعة.", "en": "No active session tracked."},
+    "Aucune alerte de connexion.": {"ar": "لا تنبيه اتصال.", "dar": "حتى تنبيه اتصال.", "en": "No login alert."},
+    "Photo de profil": {"ar": "صورة الملف", "dar": "صورة الملف", "en": "Profile photo"},
+    "Votre photo est affichée dans l'annuaire des avocats. Image de 2 Mo maximum.": {"ar": "صورتك معروضة في دليل المحامين. الصورة بحد أقصى 2 ميغابايت.", "dar": "الصورة ديالك معروضة في دليل المحامين. الصورة بحد أقصى 2 ميغابايت.", "en": "Your photo is shown in the lawyers directory. Image of 2 MB maximum."},
+    "Mettre à jour la photo": {"ar": "تحديث الصورة", "dar": "تحديث الصورة", "en": "Update the photo"},
+    "Retirer la photo": {"ar": "حذف الصورة", "dar": "حيد الصورة", "en": "Remove the photo"},
+    "Photo de": {"ar": "صورة", "dar": "صورة", "en": "Photo of"},
+    "Vous avez": {"ar": "لديك", "dar": "عندك", "en": "You have"},
+    "codes actifs": {"ar": "رموز نشطة", "dar": "رموز نشطة", "en": "active codes"},
+    "code actif": {"ar": "رمز نشط", "dar": "رمز نشط", "en": "active code"},
+    # Creation de compte : specialites des avocats.
+    "Arbitrage": {"ar": "التحكيم", "dar": "التحكيم", "en": "Arbitration"},
+    "administratif": {"ar": "الإداري", "dar": "الإداري", "en": "administrative"},
+    "affaires": {"ar": "الأعمال", "dar": "الأعمال", "en": "business"},
+    "assurances": {"ar": "التأمينات", "dar": "التأمينات", "en": "insurance"},
+    "civil": {"ar": "المدني", "dar": "المدني", "en": "civil"},
+    "commercial": {"ar": "التجاري", "dar": "التجاري", "en": "commercial"},
+    "famille": {"ar": "الأسرة", "dar": "الأسرة", "en": "family"},
+    "fiscal": {"ar": "الجبائي", "dar": "الجبائي", "en": "tax"},
+    "foncier": {"ar": "العقاري", "dar": "العقاري", "en": "land"},
+    "immobilier": {"ar": "العقاري", "dar": "العقاري", "en": "real estate"},
+    "intellectuelle": {"ar": "الفكرية", "dar": "الفكرية", "en": "intellectual"},
+    "médiation": {"ar": "الوساطة", "dar": "الوساطة", "en": "mediation"},
+    "numérique": {"ar": "الرقمي", "dar": "الرقمي", "en": "digital"},
+    "pénal": {"ar": "الجنائي", "dar": "الجنائي", "en": "criminal"},
+    "social": {"ar": "الاجتماعي", "dar": "الاجتماعي", "en": "labour"},
+    "travail": {"ar": "الشغل", "dar": "الشغل", "en": "employment"},
+    "étrangers": {"ar": "الأجانب", "dar": "الأجانب", "en": "foreigners"},
+    # Mes modeles et migration de modeles.
+    "Tu peux aussi": {"ar": "يمكنك أيضا", "dar": "تقدر حتى", "en": "You can also"},
+    "Ton modèle a été sauvegardé. Tu peux le retrouver dans la page de tes modèles.": {"ar": "تم حفظ نموذجك. يمكنك العثور عليه في صفحة نماذجك.", "dar": "تم حفظ النموذج ديالك. تقدر تلقاه في صفحة النماذج ديالك.", "en": "Your template has been saved. You can find it in your templates page."},
+    "Texte source (français)": {"ar": "نص أصلي (فرنسي)", "dar": "نص أصلي (فرنسي)", "en": "Source text (French)"},
+    "Texte source (arabe du BO)": {"ar": "نص أصلي (عربي من الجريدة الرسمية)", "dar": "نص أصلي (عربي من الجريدة الرسمية)", "en": "Source text (Arabic from the Official Gazette)"},
+    # Intake vocal.
+    "Ta réponse a été reçue et enregistrée.": {"ar": "تم استلام جوابك وتسجيله.", "dar": "تم استلام الجواب ديالك وتسجيلو.", "en": "Your answer has been received and saved."},
+    "Je n'ai pas pu analyser l'audio. Réessaie.": {"ar": "لم أتمكن من تحليل الصوت. حاول مرة أخرى.", "dar": "ما قدرتش نحلل الصوت. عاود حاول.", "en": "I could not analyse the audio. Try again."},
+    "Je n'ai pas compris ta réponse. Réessaie.": {"ar": "لم أفهم جوابك. حاول مرة أخرى.", "dar": "ما فهمتش الجواب ديالك. عاود حاول.", "en": "I did not understand your answer. Try again."},
+    "Je n'ai pas reconnu ta réponse. Réessaie.": {"ar": "لم أتعرف على جوابك. حاول مرة أخرى.", "dar": "ما عرفتش الجواب ديالك. عاود حاول.", "en": "I did not recognise your answer. Try again."},
+    "Ton enregistrement audio est manquant ou corrompu. Réessaie.": {"ar": "تسجيلك الصوتي مفقود أو تالف. حاول مرة أخرى.", "dar": "التسجيل الصوتي ديالك مفقود ولا خاسر. عاود حاول.", "en": "Your audio recording is missing or corrupted. Try again."},
+    # Mois (minuscules et capitales ; ar mois standard, dar mois marocains).
+    "janvier": {"ar": "يناير", "dar": "يناير", "en": "January"},
+    "Janvier": {"ar": "يناير", "dar": "يناير", "en": "January"},
+    "février": {"ar": "فبراير", "dar": "فبراير", "en": "February"},
+    "Février": {"ar": "فبراير", "dar": "فبراير", "en": "February"},
+    "fevrier": {"ar": "فبراير", "dar": "فبراير", "en": "February"},
+    "mars": {"ar": "مارس", "dar": "مارس", "en": "March"},
+    "Mars": {"ar": "مارس", "dar": "مارس", "en": "March"},
+    "avril": {"ar": "أبريل", "dar": "أبريل", "en": "April"},
+    "Avril": {"ar": "أبريل", "dar": "أبريل", "en": "April"},
+    "mai": {"ar": "مايو", "dar": "ماي", "en": "May"},
+    "Mai": {"ar": "مايو", "dar": "ماي", "en": "May"},
+    "juin": {"ar": "يونيو", "dar": "يونيو", "en": "June"},
+    "Juin": {"ar": "يونيو", "dar": "يونيو", "en": "June"},
+    "juillet": {"ar": "يوليو", "dar": "يوليوز", "en": "July"},
+    "Juillet": {"ar": "يوليو", "dar": "يوليوز", "en": "July"},
+    "août": {"ar": "أغسطس", "dar": "غشت", "en": "August"},
+    "Août": {"ar": "أغسطس", "dar": "غشت", "en": "August"},
+    "aout": {"ar": "أغسطس", "dar": "غشت", "en": "August"},
+    "septembre": {"ar": "سبتمبر", "dar": "شتنبر", "en": "September"},
+    "Septembre": {"ar": "سبتمبر", "dar": "شتنبر", "en": "September"},
+    "octobre": {"ar": "أكتوبر", "dar": "أكتوبر", "en": "October"},
+    "Octobre": {"ar": "أكتوبر", "dar": "أكتوبر", "en": "October"},
+    "novembre": {"ar": "نوفمبر", "dar": "نونبر", "en": "November"},
+    "Novembre": {"ar": "نوفمبر", "dar": "نونبر", "en": "November"},
+    "décembre": {"ar": "ديسمبر", "dar": "دجنبر", "en": "December"},
+    "Décembre": {"ar": "ديسمبر", "dar": "دجنبر", "en": "December"},
+    "decembre": {"ar": "ديسمبر", "dar": "دجنبر", "en": "December"},
+    # Jours de semaine (dates longues du calculateur de delais).
+    "lundi": {"ar": "الاثنين", "dar": "الاثنين", "en": "Monday"},
+    "mardi": {"ar": "الثلاثاء", "dar": "الثلاثاء", "en": "Tuesday"},
+    "mercredi": {"ar": "الأربعاء", "dar": "الأربعاء", "en": "Wednesday"},
+    "jeudi": {"ar": "الخميس", "dar": "الخميس", "en": "Thursday"},
+    "vendredi": {"ar": "الجمعة", "dar": "الجمعة", "en": "Friday"},
+    "samedi": {"ar": "السبت", "dar": "السبت", "en": "Saturday"},
+    "dimanche": {"ar": "الأحد", "dar": "الحد", "en": "Sunday"},
+    "1er": {"ar": "1", "dar": "1", "en": "1"},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Codes et lois (titres de la bibliotheque et references).
+    "Code du travail": {"ar": "مدونة الشغل", "dar": "مدونة الشغل", "en": "Labour Code"},
+    "Code pénal": {"ar": "القانون الجنائي", "dar": "القانون الجنائي", "en": "Criminal Code"},
+    "Code de commerce": {"ar": "مدونة التجارة", "dar": "مدونة التجارة", "en": "Commercial Code"},
+    "Code de la famille": {"ar": "مدونة الأسرة", "dar": "مدونة الأسرة", "en": "Family Code"},
+    "Code des assurances": {"ar": "مدونة التأمينات", "dar": "مدونة التأمينات", "en": "Insurance Code"},
+    "Code de procédure civile": {"ar": "قانون المسطرة المدنية", "dar": "قانون المسطرة المدنية", "en": "Code of Civil Procedure"},
+    "Code de procédure pénale": {"ar": "قانون المسطرة الجنائية", "dar": "قانون المسطرة الجنائية", "en": "Code of Criminal Procedure"},
+    "Code des douanes": {"ar": "مدونة الجمارك", "dar": "مدونة الجمارك", "en": "Customs Code"},
+    "Code des droits réels": {"ar": "مدونة الحقوق العينية", "dar": "مدونة الحقوق العينية", "en": "Real Rights Code"},
+    "Constitution de 2011": {"ar": "دستور 2011", "dar": "دستور 2011", "en": "Constitution of 2011"},
+    "Code de la nationalité": {"ar": "قانون الجنسية", "dar": "قانون الجنسية", "en": "Nationality Code"},
+    "Code de la presse": {"ar": "مدونة الصحافة والنشر", "dar": "مدونة الصحافة والنشر", "en": "Press Code"},
+    "Code des juridictions financières": {"ar": "مدونة المحاكم المالية", "dar": "مدونة المحاكم المالية", "en": "Code of Financial Courts"},
+    "Code des habous": {"ar": "مدونة الأوقاف", "dar": "مدونة الأوقاف", "en": "Code of Habous"},
+    "Code de commerce maritime": {"ar": "مدونة التجارة البحرية", "dar": "مدونة التجارة البحرية", "en": "Maritime Commercial Code"},
+    "loi-cadre": {"ar": "قانون إطار", "dar": "قانون إطار", "en": "framework law"},
+    "Loi 02-03 relative a l entree et au sejour des etrangers au Royaume du Maroc, a l emigration et l immigration irregulieres": {"ar": "القانون 02-03 المتعلق بدخول وإقامة الأجانب بالمملكة المغربية وبالهجرة غير الشرعية", "dar": "القانون 02-03 المتعلق بدخول وإقامة الأجانب بالمملكة المغربية وبالهجرة غير الشرعية", "en": "Law 02-03 on the entry and residence of foreigners in the Kingdom of Morocco, on emigration and irregular immigration"},
+    "Loi 09-08 relative a la protection des personnes physiques a l egard du traitement des donnees a caractere personnel": {"ar": "القانون 09-08 المتعلق بحماية الأشخاص الذاتيين تجاه معالجة المعطيات ذات الطابع الشخصي", "dar": "القانون 09-08 المتعلق بحماية الأشخاص الذاتيين تجاه معالجة المعطيات ذات الطابع الشخصي", "en": "Law 09-08 on the protection of individuals with regard to the processing of personal data"},
+    # Miroir : cle propre (remplace la cle parasite concatenee retiree).
+    "Cette fiche Miroir n'existe pas encore.": {"ar": "هذه البطاقة غير موجودة بعد.", "dar": "هاد الورقة ديال المرآة ما زال ما كاينة.", "en": "This Mirror sheet does not exist yet."},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Mode crise : mention de verification BO des fiches SOS.
+    "Vérifié au Bulletin officiel (18 novembre 2026, corrections C1-C9)": {"ar": "تم التحقق في الجريدة الرسمية (18 نوفمبر 2026، التصحيحات C1-C9)", "dar": "تم التحقق في الجريدة الرسمية (18 نوفمبر 2026، التصحيحات C1-C9)", "en": "Verified in the Official Gazette (18 November 2026, corrections C1-C9)"},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Page securite : fragments de la liste des sessions et alertes.
+    "Expire le": {"ar": "ينتهي في", "dar": "كيسالي في", "en": "Expires on"},
+    "Session en cours": {"ar": "جلسة جارية", "dar": "جلسة جارية", "en": "Current session"},
+    "Nouvel appareil": {"ar": "جهاز جديد", "dar": "جهاز جديد", "en": "New device"},
+    "Nouvelle adresse IP": {"ar": "عنوان IP جديد", "dar": "عنوان IP جديد", "en": "New IP address"},
+    "envoyé": {"ar": "مرسل", "dar": "مصيفط", "en": "sent"},
+    "non envoyé": {"ar": "غير مرسل", "dar": "ما مصيفطش", "en": "not sent"},
+    "inconnue": {"ar": "غير معروف", "dar": "ما معروفاش", "en": "unknown"},
+    "Courriel": {"ar": "البريد الإلكتروني", "dar": "الإيميل", "en": "Email"},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Variantes sans deux-points : Django rend les libelles de
+    # formulaire avec une espace insecable avant les deux-points
+    # (label_suffix "\xa0:"), que le motif du middleware (espace
+    # simple) ne peut pas atteindre. La cle sans deux-points
+    # correspond, les deux-points restant affiches tels quels.
+    "Salaire mensuel moyen des 52 dernières semaines (DH)": {"ar": "متوسط الراتب الشهري لآخر 52 أسبوعا (درهم)", "dar": "متوسط الراتب الشهري ديال آخر 52 أسبوع (درهم)", "en": "Average monthly salary over the last 52 weeks (DH)"},
+    "Ancienneté : années": {"ar": "الأقدمية : سنوات", "dar": "الأقدمية : سنوات", "en": "Seniority: years"},
+    "Ancienneté : mois (0 à 11)": {"ar": "الأقدمية : أشهر (0 إلى 11)", "dar": "الأقدمية : شهور (0 حتى 11)", "en": "Seniority: months (0 to 11)"},
+    "Délégué des salariés ou représentant syndical licencié pendant son mandat": {"ar": "مندوب الأجراء أو ممثل نقابي مطرود أثناء مهمته", "dar": "مندوب الخدام ولا ممثل نقابي مطرود أثناء المهمة ديالو", "en": "Employee delegate or union representative dismissed during their term"},
+    "Catégorie (pour le préavis)": {"ar": "الفئة (للإشعار)", "dar": "الفئة (للإشعار)", "en": "Category (for the notice)"},
+    "Date de départ": {"ar": "تاريخ الانطلاق", "dar": "تاريخ البداية", "en": "Start date"},
+    "Duree (jours)": {"ar": "المدة (أيام)", "dar": "المدة (أيام)", "en": "Duration (days)"},
+    "Ancien mot de passe": {"ar": "كلمة السر القديمة", "dar": "كلمة السر القديمة", "en": "Old password"},
+    "Nouveau mot de passe": {"ar": "كلمة السر الجديدة", "dar": "كلمة السر الجديدة", "en": "New password"},
+    "Confirmation du nouveau mot de passe": {"ar": "تأكيد كلمة السر الجديدة", "dar": "تأكيد كلمة السر الجديدة", "en": "Confirmation of the new password"},
+    # Changement de mot de passe : phrases du gabarit.
+    "Changer mon mot de passe": {"ar": "تغيير كلمة سري", "dar": "تبديل كلمة السر ديالي", "en": "Change my password"},
+    "Saisissez votre mot de passe actuel, puis le nouveau mot de passe deux fois.": {"ar": "أدخل كلمة سرك الحالية، ثم كلمة السر الجديدة مرتين.", "dar": "دخل كلمة السر الحالية ديالك، ومن بعد كلمة السر الجديدة جوج مرات.", "en": "Enter your current password, then the new password twice."},
+    "Saisissez le même mot de passe que précédemment, pour vérification.": {"ar": "أدخل نفس كلمة السر كما سبق، للتحقق.", "dar": "دخل نفس كلمة السر كما سبق، للتحقق.", "en": "Enter the same password as before, for verification."},
+    "Retour à la page": {"ar": "العودة إلى صفحة", "dar": "الرجوع لصفحة", "en": "Back to the"},
+    # Page securite : phrases entieres.
+    "Sécurité de mon compte": {"ar": "أمان حسابي", "dar": "الأمان ديال الحساب ديالي", "en": "Security of my account"},
+    "Retour à mon compte": {"ar": "العودة إلى حسابي", "dar": "الرجوع للحساب ديالي", "en": "Back to my account"},
+    "Double authentification": {"ar": "المصادقة الثنائية", "dar": "المصادقة الثنائية", "en": "Two-factor authentication"},
+    "Non activée. La double authentification protège votre compte même si votre mot de passe est volé.": {"ar": "غير مفعلة. المصادقة الثنائية تحمي حسابك حتى لو سُرقت كلمة سرك.", "dar": "ما مفعلةش. المصادقة الثنائية كتحمي الحساب ديالك حتى إلا تسرقات كلمة السر ديالك.", "en": "Not enabled. Two-factor authentication protects your account even if your password is stolen."},
+    "Configurer la double authentification": {"ar": "إعداد المصادقة الثنائية", "dar": "إعداد المصادقة الثنائية", "en": "Set up two-factor authentication"},
+    "Codes de récupération": {"ar": "رموز الاسترداد", "dar": "رموز الاسترداد", "en": "Recovery codes"},
+    "Si vous perdez votre application d'authentification, un code de récupération permet de vous connecter une fois. Chaque code ne sert qu'une fois.": {"ar": "إذا فقدت تطبيق المصادقة الخاص بك، يسمح لك رمز استرداد بالاتصال مرة واحدة. كل رمز يصلح لمرة واحدة فقط.", "dar": "إلا فقدتي تطبيق المصادقة ديالك، رمز استرداد كيسمح ليك تدخل مرة وحدة. كل رمز كيصلح لمرة وحدة بوحدها.", "en": "If you lose your authenticator app, a recovery code lets you log in once. Each code works only once."},
+    "Générer 10 nouveaux codes": {"ar": "إنشاء 10 رموز جديدة", "dar": "إنشاء 10 رموز جديدة", "en": "Generate 10 new codes"},
+    "Les anciens codes non utilisés sont annulés.": {"ar": "الرموز القديمة غير المستعملة تُلغى.", "dar": "الرموز القديمة اللي ما تستعملاتش كتلغى.", "en": "Old unused codes are cancelled."},
+    "Sessions actives": {"ar": "الجلسات النشطة", "dar": "الجلسات النشطة", "en": "Active sessions"},
+    "Appareils connectés à votre compte. Révoquez une session pour déconnecter cet appareil.": {"ar": "الأجهزة المتصلة بحسابك. ألغِ جلسة لفصل هذا الجهاز.", "dar": "الأجهزة المتصلة بالحساب ديالك. ألغي جلسة باش تفصل هاد الجهاز.", "en": "Devices connected to your account. Revoke a session to disconnect that device."},
+    "Révoquer": {"ar": "إلغاء", "dar": "إلغاء", "en": "Revoke"},
+    "Alertes de connexion": {"ar": "تنبيهات الاتصال", "dar": "تنبيهات الاتصال", "en": "Login alerts"},
+    "Connexions depuis un appareil ou une adresse IP nouvelle. Un courriel d'alerte est envoyé quand la configuration le permet.": {"ar": "اتصالات من جهاز أو عنوان IP جديد. يُرسل بريد تنبيه عندما تسمح الإعدادات بذلك.", "dar": "اتصالات من جهاز ولا عنوان IP جديد. كيتصيفط إيميل تنبيه إلا سمحات الإعدادات.", "en": "Logins from a new device or IP address. An alert email is sent when the settings allow it."},
+    "Mot de passe": {"ar": "كلمة السر", "dar": "كلمة السر", "en": "Password"},
+    "Changez votre mot de passe quand vous le souhaitez.": {"ar": "غير كلمة سرك متى شئت.", "dar": "بدل كلمة السر ديالك إمتى بغيتي.", "en": "Change your password whenever you like."},
+    "Mot de passe oublié": {"ar": "نسيت كلمة السر", "dar": "نسيت كلمة السر", "en": "Forgot password"},
+    "Mes données": {"ar": "بياناتي", "dar": "البيانات ديالي", "en": "My data"},
+    "Téléchargez une copie de vos données : identité, rôle, formule et dossiers (loi 09-08, droit d'accès).": {"ar": "نزل نسخة من بياناتك : الهوية، الدور، العرض والملفات (القانون 09-08، حق الوصول).", "dar": "نزل نسخة من البيانات ديالك : الهوية، الدور، العرض والملفات (القانون 09-08، حق الوصول).", "en": "Download a copy of your data: identity, role, plan and files (Law 09-08, right of access)."},
+    "Télécharger mes données (JSON)": {"ar": "تنزيل بياناتي (JSON)", "dar": "تنزيل البيانات ديالي (JSON)", "en": "Download my data (JSON)"},
+    "Supprimer mon compte": {"ar": "حذف حسابي", "dar": "حذف الحساب ديالي", "en": "Delete my account"},
+    "La suppression est définitive : vos données personnelles sont supprimées ou anonymisées, conformément à la loi 09-08. Les journaux légaux obligatoires sont conservés.": {"ar": "الحذف نهائي : بياناتك الشخصية تُحذف أو تُجهل، وفقا للقانون 09-08. وتُحفظ السجلات القانونية الإلزامية.", "dar": "الحذف نهائي : البيانات الشخصية ديالك كتحذف ولا كتجهل، وفقا للقانون 09-08. والسجلات القانونية الإلزامية كتحفظ.", "en": "Deletion is permanent: your personal data is deleted or anonymised, in accordance with Law 09-08. Mandatory legal logs are kept."},
+    "Je confirme la suppression définitive de mon compte.": {"ar": "أؤكد الحذف النهائي لحسابي.", "dar": "كنأكد الحذف النهائي ديال الحساب ديالي.", "en": "I confirm the permanent deletion of my account."},
+    "Supprimer définitivement mon compte": {"ar": "حذف حسابي نهائيا", "dar": "حذف الحساب ديالي نهائيا", "en": "Permanently delete my account"},
+    # Creation de compte : familles de specialites (noms entiers).
+    "Droit de la famille": {"ar": "قانون الأسرة", "dar": "قانون الأسرة", "en": "Family law"},
+    "Droit pénal": {"ar": "القانون الجنائي", "dar": "القانون الجنائي", "en": "Criminal law"},
+    "Droit des affaires et droit commercial": {"ar": "قانون الأعمال والقانون التجاري", "dar": "قانون الأعمال والقانون التجاري", "en": "Business and commercial law"},
+    "Droit du travail et droit social": {"ar": "قانون الشغل والقانون الاجتماعي", "dar": "قانون الشغل والقانون الاجتماعي", "en": "Employment and social law"},
+    "Droit immobilier et foncier": {"ar": "القانون العقاري وقانون العقار", "dar": "القانون العقاري وقانون العقار", "en": "Real estate and land law"},
+    "Droit civil et des assurances": {"ar": "القانون المدني وقانون التأمينات", "dar": "القانون المدني وقانون التأمينات", "en": "Civil and insurance law"},
+    "Droit administratif et fiscal": {"ar": "القانون الإداري والجبائي", "dar": "القانون الإداري والجبائي", "en": "Administrative and tax law"},
+    "Droit des étrangers": {"ar": "قانون الأجانب", "dar": "قانون الأجانب", "en": "Foreigners' law"},
+    "Propriété intellectuelle et numérique": {"ar": "الملكية الفكرية والرقمية", "dar": "الملكية الفكرية والرقمية", "en": "Intellectual and digital property"},
+    "Arbitrage et médiation": {"ar": "التحكيم والوساطة", "dar": "التحكيم والوساطة", "en": "Arbitration and mediation"},
+    "Médiation et arbitrage": {"ar": "الوساطة والتحكيم", "dar": "الوساطة والتحكيم", "en": "Mediation and arbitration"},
+    "Citoyen, MRE ou avocat. Le compte avocat est vérifié avant la transmission de dossiers et l'accès à la Bourse.": {"ar": "مواطن أو مغربي مقيم بالخارج أو محام. حساب المحامي يُتحقق منه قبل إرسال الملفات والوصول إلى البورصة.", "dar": "مواطن ولا مغربي مقيم بالخارج ولا محامي. حساب المحامي كيتحقق منو قبل إرسال الملفات والوصول للبورصة.", "en": "Citizen, MRE or lawyer. The lawyer account is verified before files can be sent and the Exchange accessed."},
+    "Pays de résidence": {"ar": "بلد الإقامة", "dar": "بلد الإقامة", "en": "Country of residence"},
+    "Taille du cabinet": {"ar": "حجم المكتب", "dar": "حجم المكتب", "en": "Firm size"},
+    "Formule citoyen": {"ar": "عرض المواطن", "dar": "عرض المواطن", "en": "Citizen plan"},
+    "par mois": {"ar": "في الشهر", "dar": "في الشهر", "en": "per month"},
+    "par an": {"ar": "في السنة", "dar": "في العام", "en": "per year"},
+    "pour 3 mois": {"ar": "لمدة 3 أشهر", "dar": "لمدة 3 شهور", "en": "for 3 months"},
+    # Mes modeles et migration.
+    "Mes modèles": {"ar": "نماذجي", "dar": "النماذج ديالي", "en": "My templates"},
+    "Mes modèles personnels": {"ar": "نماذجي الشخصية", "dar": "النماذج الشخصية ديالي", "en": "My personal templates"},
+    "Enregistre tes propres modèles d'actes et documents de travail. Ils restent dans ton compte, visibles par toi seul, et tu les retrouves dans le rédacteur d'actes.": {"ar": "سجل نماذجك الخاصة من السندات ووثائق العمل. تبقى في حسابك، مرئية لك وحدك، وتجدها في محرر السندات.", "dar": "سجل النماذج الخاصة ديالك من السندات ووثائق الخدمة. كتبقى في الحساب ديالك، مرئية ليك بوحدك، وكتلقاها في محرر السندات.", "en": "Save your own templates for legal documents and working documents. They stay in your account, visible only to you, and you will find them in the legal document editor."},
+    "Migration assistée : importer en-tête et modèles, puis contrôler avant activation": {"ar": "ترحيل بمساعدة : استيراد الترويسة والنماذج، ثم المراقبة قبل التفعيل", "dar": "ترحيل بمساعدة : استيراد الترويسة والنماذج، ثم المراقبة قبل التفعيل", "en": "Assisted migration: import letterhead and templates, then check before activation"},
+    "Migration de mes modèles": {"ar": "ترحيل نماذجي", "dar": "ترحيل النماذج ديالي", "en": "Migration of my templates"},
+    "Migration assistée de mes modèles": {"ar": "ترحيل نماذجي بمساعدة", "dar": "ترحيل النماذج ديالي بمساعدة", "en": "Assisted migration of my templates"},
+    "Importe ton en-tête et tes modèles personnels. Chaque modèle importé reste à contrôler avant activation dans le rédacteur.": {"ar": "استورد ترويستك ونماذجك الشخصية. كل نموذج مستورد يبقى للمراقبة قبل التفعيل في المحرر.", "dar": "استورد الترويسة ديالك والنماذج الشخصية ديالك. كل نموذج مستورد كيبقى للمراقبة قبل التفعيل في المحرر.", "en": "Import your letterhead and personal templates. Each imported template still needs checking before activation in the editor."},
+    "En-tête du cabinet": {"ar": "ترويسة المكتب", "dar": "ترويسة المكتب", "en": "Firm letterhead"},
+    "à déposer": {"ar": "للإيداع", "dar": "للإيداع", "en": "to upload"},
+    "Importer un modèle": {"ar": "استيراد نموذج", "dar": "استيراد نموذج", "en": "Import a template"},
+    "Mise en demeure": {"ar": "إنذار", "dar": "إنذار", "en": "Formal notice"},
+    "Requete": {"ar": "طلب", "dar": "طلب", "en": "Application"},
+    "Conclusions": {"ar": "مذكرات ختامية", "dar": "مذكرات ختامية", "en": "Submissions"},
+    "Memoire en defense": {"ar": "مذكرة دفاع", "dar": "مذكرة دفاع", "en": "Defence memorandum"},
+    "Autre document": {"ar": "وثيقة أخرى", "dar": "وثيقة أخرى", "en": "Other document"},
+    "Texte du modèle": {"ar": "نص النموذج", "dar": "نص النموذج", "en": "Template text"},
+    "Fichier texte du modèle": {"ar": "ملف نص النموذج", "dar": "ملف نص النموذج", "en": "Template text file"},
+    "Demander une configuration assistée": {"ar": "طلب إعداد بمساعدة", "dar": "طلب إعداد بمساعدة", "en": "Request assisted setup"},
+    "Importer pour contrôle": {"ar": "استيراد للمراقبة", "dar": "استيراد للمراقبة", "en": "Import for checking"},
+    "Contrôle avant activation": {"ar": "مراقبة قبل التفعيل", "dar": "مراقبة قبل التفعيل", "en": "Check before activation"},
+    "Actif dans le redacteur": {"ar": "نشط في المحرر", "dar": "نشط في المحرر", "en": "Active in the editor"},
+    "Saisie directe": {"ar": "إدخال مباشر", "dar": "إدخال مباشر", "en": "Direct entry"},
+    "Statut": {"ar": "الحالة", "dar": "الحالة", "en": "Status"},
+    "Source": {"ar": "المصدر", "dar": "المصدر", "en": "Source"},
+    "Titre present": {"ar": "العنوان موجود", "dar": "العنوان موجود", "en": "Title present"},
+    "Texte present": {"ar": "النص موجود", "dar": "النص موجود", "en": "Text present"},
+    "Type d'acte choisi": {"ar": "نوع السند المختار", "dar": "نوع السند المختار", "en": "Act type chosen"},
+    "En-tete du cabinet depose": {"ar": "ترويسة المكتب مودعة", "dar": "ترويسة المكتب مودعة", "en": "Firm letterhead uploaded"},
+    "Variables detectees": {"ar": "المتغيرات المكتشفة", "dar": "المتغيرات المكتشفة", "en": "Variables detected"},
+    "Aucune variable": {"ar": "لا متغير", "dar": "حتى متغير", "en": "No variable"},
+    "modifié le": {"ar": "عُدل في", "dar": "تعدل في", "en": "modified on"},
+    # Intake vocal.
+    "Note vocale darija": {"ar": "ملاحظة صوتية بالدارجة", "dar": "ملاحظة صوتية بالدارجة", "en": "Darija voice note"},
+    "Enregistre ta note vocale. Mizane produit une transcription candidate. Tu confirmes ou corriges avant toute création F8. Aucune analyse n'est faite sur une transcription non confirmée.": {"ar": "سجل ملاحظتك الصوتية. ميزان ينتج نسخة مرشحة. تؤكد أو تصحح قبل أي إنشاء F8. لا يُجرى أي تحليل على نسخة غير مؤكدة.", "dar": "سجل الملاحظة الصوتية ديالك. ميزان كينتج نسخة مرشحة. كتأكد ولا كتصحح قبل أي إنشاء F8. حتى تحليل ما كيتدار على نسخة ما مؤكداش.", "en": "Record your voice note. Mizane produces a candidate transcription. You confirm or correct before any F8 creation. No analysis is done on an unconfirmed transcription."},
+    "Transcription candidate": {"ar": "نسخة مرشحة", "dar": "نسخة مرشحة", "en": "Candidate transcription"},
+    "Créer la transcription candidate": {"ar": "إنشاء النسخة المرشحة", "dar": "إنشاء النسخة المرشحة", "en": "Create the candidate transcription"},
+    # Mon compte.
+    "Délais calculés avec date et règle vérifiées.": {"ar": "آجال محسوبة بتاريخ وقاعدة موثقة.", "dar": "آجال محسوبة بتاريخ وقاعدة موثقة.", "en": "Deadlines calculated with a verified date and rule."},
+    "Note vocale en darija": {"ar": "ملاحظة صوتية بالدارجة", "dar": "ملاحظة صوتية بالدارجة", "en": "Voice note in Darija"},
+    "Ton abonnement citoyen et ses accès.": {"ar": "اشتراكك كمواطن وصلاحياته.", "dar": "الاشتراك ديالك كمواطن والصلاحيات ديالو.", "en": "Your citizen subscription and its access."},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Page de reponse : lien vers le calculateur de delais.
+    "Calculer un delai lie": {"ar": "حساب أجل مرتبط", "dar": "حساب أجل مرتبط", "en": "Calculate a related deadline"},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Lot 3 (2026-12-07) : refonte King du redacteur.
+    "Prépare ton acte à partir d'un modèle vérifié : choisis le modèle, remplis tes informations, puis prépare le texte. Le texte préparé reste modifiable avant de terminer.": {"ar": "أعدّ مستندك انطلاقا من نموذج موثق: اختر النموذج، واملأ معلوماتك، ثم أعدّ النص. يبقى النص المعدّ قابلا للتعديل قبل الانتهاء.", "dar": "وجّد الوثيقة ديالك من نموذج موثق: ختار النموذج، عمّر المعلومات ديالك، من بعد وجّد النص. النص الموجّد كيبقى قابل للتعديل قبل ما تسالي.", "en": "Prepare your act from a verified template: choose the template, fill in your information, then prepare the text. The prepared text stays editable before you finish."},
+    "Voir les modèles": {"ar": "عرض النماذج", "dar": "شوف النماذج", "en": "See the templates"},
+    "Étape 1": {"ar": "الخطوة 1", "dar": "الخطوة 1", "en": "Step 1"},
+    "Étape 2": {"ar": "الخطوة 2", "dar": "الخطوة 2", "en": "Step 2"},
+    "Étape 3": {"ar": "الخطوة 3", "dar": "الخطوة 3", "en": "Step 3"},
+    "Choisir le modèle": {"ar": "اختيار النموذج", "dar": "ختار النموذج", "en": "Choose the template"},
+    "Modèles Mizane vérifiés, ou tes modèles personnels si tu es avocat.": {"ar": "نماذج ميزان الموثقة، أو نماذجك الشخصية إذا كنت محاميا.", "dar": "نماذج ميزان الموثقة، ولا النماذج الشخصية ديالك إلا كنتي محامي.", "en": "Verified Mizane templates, or your personal templates if you are a lawyer."},
+    "Modèle": {"ar": "النموذج", "dar": "النموذج", "en": "Template"},
+    "Modèles Mizane": {"ar": "نماذج ميزان", "dar": "نماذج ميزان", "en": "Mizane templates"},
+    "Langue du modèle bilingue": {"ar": "لغة النموذج ثنائي اللغة", "dar": "لغة النموذج ثنائي اللغة", "en": "Language of the bilingual template"},
+    "Français": {"ar": "الفرنسية", "dar": "الفرنسية", "en": "French"},
+    "Arabe": {"ar": "العربية", "dar": "العربية", "en": "Arabic"},
+    "Tes informations": {"ar": "معلوماتك", "dar": "المعلومات ديالك", "en": "Your information"},
+    "Ces informations remplissent les variables du modèle choisi.": {"ar": "هذه المعلومات تملأ متغيرات النموذج المختار.", "dar": "هاد المعلومات كتعمّر المتغيرات ديال النموذج المختار.", "en": "This information fills in the variables of the chosen template."},
+    "Nom": {"ar": "الاسم", "dar": "السمية", "en": "Name"},
+    "Ville": {"ar": "المدينة", "dar": "المدينة", "en": "City"},
+    "Date": {"ar": "التاريخ", "dar": "التاريخ", "en": "Date"},
+    "Objet": {"ar": "الموضوع", "dar": "الموضوع", "en": "Subject"},
+    "Faits": {"ar": "الوقائع", "dar": "الوقائع", "en": "Facts"},
+    "Pièces": {"ar": "الوثائق", "dar": "الوثائق", "en": "Documents"},
+    "Les faits et les pièces": {"ar": "الوقائع والوثائق", "dar": "الوقائع والوثائق", "en": "Facts and documents"},
+    "Tu peux écrire les pièces ou joindre un fichier, une photo ou un scan.": {"ar": "يمكنك كتابة الوثائق أو إرفاق ملف أو صورة أو نسخة ممسوحة ضوئيا.", "dar": "تقدر تكتب الوثائق ولا ترفق ملف ولا تصويرة ولا سكان.", "en": "You can write the documents or attach a file, a photo or a scan."},
+    "Document, photo ou scan à ajouter": {"ar": "مستند أو صورة أو نسخة ممسوحة لإضافتها", "dar": "وثيقة ولا تصويرة ولا سكان باش تزيدها", "en": "Document, photo or scan to add"},
+    "Lire le fichier": {"ar": "قراءة الملف", "dar": "قرا الملف", "en": "Read the file"},
+    "Je confirme que le texte lu est correct.": {"ar": "أؤكد أن النص المقروء صحيح.", "dar": "كنأكد أن النص المقري صحيح.", "en": "I confirm that the text read is correct."},
+    "Préparer": {"ar": "إعداد", "dar": "وجّد", "en": "Prepare"},
+    "Le texte préparé reste modifiable avant de terminer.": {"ar": "يبقى النص المعدّ قابلا للتعديل قبل الانتهاء.", "dar": "النص الموجّد كيبقى قابل للتعديل قبل ما تسالي.", "en": "The prepared text stays editable before you finish."},
+    "Texte préparé": {"ar": "النص المعدّ", "dar": "النص الموجّد", "en": "Prepared text"},
+    "Tu peux modifier, ajouter ou retirer du texte avant de terminer.": {"ar": "يمكنك تعديل النص أو إضافة نص إليه أو حذف نص منه قبل الانتهاء.", "dar": "تقدر تبدّل النص ولا تزيد فيه ولا تحيد منو قبل ما تسالي.", "en": "You can edit, add or remove text before you finish."},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Lot 3 (2026-12-07) : refonte King du verificateur.
+    "Choisis le sujet de ton document : les points de contrôle viennent de la réponse vérifiée du corpus sur ce sujet.": {"ar": "اختر موضوع مستندك: تأتي نقاط المراقبة من الإجابة الموثقة في المجموعة حول هذا الموضوع.", "dar": "ختار الموضوع ديال الوثيقة ديالك: نقاط المراقبة كيجيو من الجواب الموثق في المجموعة على هاد الموضوع.", "en": "Choose the subject of your document: the check points come from the verified corpus answer on that subject."},
+    "Le vérificateur ne donne ni pièce ni conclusion.": {"ar": "المدقق لا يقدم وثيقة ولا خلاصة.", "dar": "المدقق ما كيعطي لا وثيقة لا خلاصة.", "en": "The checker gives neither a document nor a conclusion."},
+    "domaines": {"ar": "مجال", "dar": "مجال", "en": "domains"},
+    "Comment ça marche": {"ar": "كيف يعمل", "dar": "كيفاش كيخدم", "en": "How it works"},
+    "Trois étapes, puis fais vérifier par un avocat avant de signer.": {"ar": "ثلاث خطوات، ثم اجعل محاميا يتحقق قبل التوقيع.", "dar": "تلاتة ديال الخطوات، من بعد خلي محامي يتحقق قبل ما توقّع.", "en": "Three steps, then have a lawyer check before you sign."},
+    "Choisis ton sujet": {"ar": "اختر موضوعك", "dar": "ختار الموضوع ديالك", "en": "Choose your subject"},
+    "Choisis le sujet de ton document dans la liste des domaines.": {"ar": "اختر موضوع مستندك من قائمة المجالات.", "dar": "ختار الموضوع ديال الوثيقة ديالك من لائحة المجالات.", "en": "Choose the subject of your document from the list of domains."},
+    "Choisis ta question": {"ar": "اختر سؤالك", "dar": "ختار السؤال ديالك", "en": "Choose your question"},
+    "Pour vérifier un sujet, ouvre sa liste de questions, puis le lien de vérification sur la question choisie.": {"ar": "للتحقق من موضوع، افتح قائمة أسئلته، ثم رابط التحقق على السؤال المختار.", "dar": "باش تتحقق من موضوع، حل لائحة الأسئلة ديالو، من بعد رابط التحقق على السؤال المختار.", "en": "To check a subject, open its list of questions, then the verification link on the chosen question."},
+    "Contrôle avant de signer": {"ar": "المراقبة قبل التوقيع", "dar": "المراقبة قبل التوقيع", "en": "Check before signing"},
+    "Le résultat est une liste de points à contrôler, rien de plus. Fais vérifier par un avocat avant de signer.": {"ar": "النتيجة هي قائمة بنقاط يجب مراقبتها، لا أكثر. اجعل محاميا يتحقق قبل التوقيع.", "dar": "النتيجة هي لائحة ديال نقاط خاصك تراقبها، صافي. خلي محامي يتحقق قبل ما توقّع.", "en": "The result is a list of points to check, nothing more. Have a lawyer check before you sign."},
+    "Choisir un sujet": {"ar": "اختيار موضوع", "dar": "ختار موضوع", "en": "Choose a subject"},
+    "Filtrer un domaine": {"ar": "تصفية مجال", "dar": "فلتر مجال", "en": "Filter a domain"},
+    "Filtrer un domaine (ex : bail, travail, famille)...": {"ar": "صفِّ مجالا (مثال: كراء، شغل، عائلة)...", "dar": "فلتر مجال (مثال: الكراء، الخدمة، العائلة)...", "en": "Filter a domain (e.g. lease, work, family)..."},
+    "Publié": {"ar": "منشور", "dar": "منشور", "en": "Published"},
+    "En vérification": {"ar": "قيد التحقق", "dar": "قيد التحقق", "en": "Under verification"},
+    "À re-vérifier": {"ar": "لإعادة التحقق", "dar": "لإعادة التحقق", "en": "To re-check"},
+    "Voir les questions": {"ar": "عرض الأسئلة", "dar": "شوف الأسئلة", "en": "See the questions"},
+    "Aucun domaine pour le moment.": {"ar": "لا يوجد مجال في الوقت الحالي.", "dar": "حتى مجال دابا.", "en": "No domain for the moment."},
+    "Aucun domaine ne correspond à ce filtre.": {"ar": "لا يوجد مجال يطابق هذا التصفية.", "dar": "حتى مجال ما كيطابق هاد الفلتر.", "en": "No domain matches this filter."},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Lot 3 (2026-12-07) : mot "questions" pour les compteurs de cartes (verificateur).
+    "questions": {"ar": "أسئلة", "dar": "أسئلة", "en": "questions"},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Lot 3 : libelles de statut sans accent, tels que rendus par get_statut_display.
+    "Publie": {"ar": "منشور", "dar": "منشور", "en": "Published"},
+    "En verification": {"ar": "قيد التحقق", "dar": "قيد التحقق", "en": "Under verification"},
+    "A re-verifier": {"ar": "لإعادة التحقق", "dar": "لإعادة التحقق", "en": "To re-check"},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Lot 3 : traducteur d'actes.
+    "Traducteur d'actes": {"ar": "مترجم العقود", "dar": "مترجم العقود", "en": "Deeds translator"},
+    "Colle le texte d'un acte, repère les clauses à risque, puis dépose la pièce au Coffre-fort et crée une alerte de délai.": {"ar": "الصق نص عقد، وحدد البنود الخطرة، ثم أودع الوثيقة في الخزنة وأنشئ تنبيه أجل.", "dar": "لصق نص ديال عقد، وحدد البنود اللي فيها خطر، ومن بعد حط الوثيقة فالخزنة ودير تنبيه ديال الأجل.", "en": "Paste the text of a deed, spot the risky clauses, then file the document in the Vault and create a deadline alert."},
+    "Le texte à analyser": {"ar": "النص المراد تحليله", "dar": "النص اللي خاصو يتحلل", "en": "The text to analyse"},
+    "Colle le texte de l'acte, puis lance l'analyse des clauses.": {"ar": "الصق نص العقد، ثم أطلق تحليل البنود.", "dar": "لصق نص العقد، ومن بعد بدا تحليل البنود.", "en": "Paste the text of the deed, then run the clause analysis."},
+    "Texte de l'acte à analyser": {"ar": "نص العقد المراد تحليله", "dar": "نص العقد اللي خاصو يتحلل", "en": "Text of the deed to analyse"},
+    "Analyser les clauses": {"ar": "تحليل البنود", "dar": "حلل البنود", "en": "Analyse the clauses"},
+    "Actions après analyse : Coffre-fort et alerte de délai": {"ar": "إجراءات بعد التحليل : الخزنة وتنبيه الأجل", "dar": "الإجراءات من بعد التحليل : الخزنة وتنبيه الأجل", "en": "Actions after analysis: Vault and deadline alert"},
+    "Dépose la pièce dans ton Coffre-fort et crée une alerte de délai, avec un avocat destinataire si besoin.": {"ar": "أودع الوثيقة في خزنتك وأنشئ تنبيه أجل، مع محام كمستلم عند الحاجة.", "dar": "حط الوثيقة فالخزنة ديالك ودير تنبيه ديال الأجل، مع محامي كيستلم إلا كان ضروري.", "en": "File the document in your Vault and create a deadline alert, with a lawyer as recipient if needed."},
+    "Pièce à déposer dans le Coffre-fort": {"ar": "الوثيقة المراد إيداعها في الخزنة", "dar": "الوثيقة اللي خاصها تتحط فالخزنة", "en": "Document to file in the Vault"},
+    "Nom de la pièce": {"ar": "اسم الوثيقة", "dar": "سمية الوثيقة", "en": "Document name"},
+    "Type de délai": {"ar": "نوع الأجل", "dar": "نوع الأجل", "en": "Deadline type"},
+    "Date limite (AAAA-MM-JJ, optionnelle)": {"ar": "التاريخ النهائي (سنة-شهر-يوم، اختياري)", "dar": "التاريخ النهائي (سنة-شهر-يوم، اختياري)", "en": "Deadline (YYYY-MM-DD, optional)"},
+    "Libellé de l'alerte (optionnel)": {"ar": "عنوان التنبيه (اختياري)", "dar": "عنوان التنبيه (اختياري)", "en": "Alert label (optional)"},
+    "Avocat destinataire de l'alerte": {"ar": "المحامي المستلم للتنبيه", "dar": "المحامي اللي غادي يستلم التنبيه", "en": "Lawyer receiving the alert"},
+    "-- Sélectionner --": {"ar": "-- اختر --", "dar": "-- اختار --", "en": "-- Select --"},
+    "Enregistrer au Coffre / Créer l'alerte de délai": {"ar": "حفظ في الخزنة / إنشاء تنبيه الأجل", "dar": "حفظ فالخزنة / دير تنبيه الأجل", "en": "Save to the Vault / Create the deadline alert"},
+    "Résultat de l'analyse": {"ar": "نتيجة التحليل", "dar": "نتيجة التحليل", "en": "Analysis result"},
+    "Feu :": {"ar": "الإشارة :", "dar": "الإشارة :", "en": "Light:"},
+    "Aucune clause connue repérée dans la liste de référence.": {"ar": "لم يتم العثور على أي بند معروف في القائمة المرجعية.", "dar": "ما تلقاش حتى بند معروف فاللائحة المرجعية.", "en": "No known clause found in the reference list."},
+    "Actions effectuées": {"ar": "الإجراءات المنجزة", "dar": "الإجراءات اللي تدارت", "en": "Actions completed"},
+    "Pièce déposée dans le Coffre (id :": {"ar": "وثيقة مودعة في الخزنة (المعرف :", "dar": "وثيقة تحطات فالخزنة (المعرف :", "en": "Document filed in the Vault (id:"},
+    "Alerte de délai créée (id :": {"ar": "تم إنشاء تنبيه الأجل (المعرف :", "dar": "تنبيه الأجل تدار (المعرف :", "en": "Deadline alert created (id:"},
+    "niveau :": {"ar": "المستوى :", "dar": "المستوى :", "en": "level:"},
+    "échéance :": {"ar": "تاريخ الانتهاء :", "dar": "تاريخ الانتهاء :", "en": "due date:"},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Lot 3 : passeport et passeport de preuves (cles manquantes seulement).
+    "Membres de famille": {"ar": "أفراد الأسرة", "dar": "أفراد العائلة", "en": "Family members"},
+    "Éléments de patrimoine": {"ar": "عناصر الممتلكات", "dar": "عناصر الممتلكات", "en": "Assets"},
+    "Pièce du coffre": {"ar": "وثيقة الخزنة", "dar": "وثيقة الخزنة", "en": "Vault document"},
+    "Rattacher la pièce": {"ar": "إرفاق الوثيقة", "dar": "أرفق الوثيقة", "en": "Attach the document"},
+    "Préparer le dossier": {"ar": "تحضير الملف", "dar": "وجد الملف", "en": "Prepare the file"},
+    "Aucune catégorie pour le moment.": {"ar": "لا توجد أي فئة حاليا.", "dar": "ما كاينة حتى فئة دابا.", "en": "No category for the moment."},
+    "Reçus de loyer": {"ar": "إيصالات الكراء", "dar": "إيصالات لكرا", "en": "Rent receipts"},
+    "Congé du bailleur": {"ar": "إشعار الإخلاء من المكري", "dar": "إشعار الإخلاء من المكري", "en": "Notice to vacate from the landlord"},
+    "Pièces :": {"ar": "الوثائق :", "dar": "الوثائق :", "en": "Documents:"},
+    "Dossier préparé :": {"ar": "الملف المحضر :", "dar": "الملف اللي توجد :", "en": "File prepared:"},
+    "Renseigne les personnes et les biens à protéger, puis enregistre ton brouillon ou marque le passeport prêt.": {"ar": "أدخل الأشخاص والممتلكات المراد حمايتها، ثم احفظ مسودتك أو علم الجواز كجاهز.", "dar": "عمر الناس والممتلكات اللي خاصها تحمى، ومن بعد سجل المسودة ولا علم الجواز جاهز.", "en": "Enter the people and assets to protect, then save your draft or mark the passport as ready."},
+    "Donne un titre à ton passeport de preuves et choisis le domaine concerné, si besoin.": {"ar": "أعط عنوانا لجواز أدلتك واختر المجال المعني، عند الحاجة.", "dar": "عطي سمية لجواز الأدلة ديالك واختار المجال المعني، إلا كان ضروري.", "en": "Give your evidence passport a title and choose the relevant domain, if needed."},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Lot 3 : statuts de passeport tels que rendus par get_statut_display.
+    "Brouillon": {"ar": "مسودة", "dar": "مسودة", "en": "Draft"},
+    "Pret": {"ar": "جاهز", "dar": "جاهز", "en": "Ready"},
+    "Transmis": {"ar": "مرسل", "dar": "مرسل", "en": "Sent"},
+})
+
+TRADUCTIONS_INTERFACE.update({
+    # Lot 3 : graphe juridique G2 (nœuds, relations, sections).
+    "Graphe juridique de la question": {"ar": "الرسم القانوني للسؤال", "dar": "الرسم القانوني ديال السؤال", "en": "Legal graph of the question"},
+    "Noeuds du graphe": {"ar": "عقد الرسم", "dar": "عقد الرسم", "en": "Graph nodes"},
+    "Liens du graphe": {"ar": "روابط الرسم", "dar": "روابط الرسم", "en": "Graph links"},
+    "Graphe des liens": {"ar": "رسم الروابط", "dar": "رسم الروابط", "en": "Link graph"},
+    "La question au centre, son domaine et ses articles du Bulletin officiel à droite, les pièces à préparer et les arguments à gauche. Les lignes relient chaque élément à la question.": {"ar": "السؤال في الوسط، ومجاله ومواد الجريدة الرسمية على اليمين، والوثائق المراد تحضيرها والحجج على اليسار. الخطوط تربط كل عنصر بالسؤال.", "dar": "السؤال فالوسط، والمجال ديالو ومواد الجريدة الرسمية على اليمين، والوثائق اللي خاصها تتحضر والحجج على اليسار. الخطوط كتربط كل عنصر بالسؤال.", "en": "The question in the centre, its domain and its Official Bulletin articles on the right, the documents to prepare and the arguments on the left. The lines connect each element to the question."},
+    "Article du Bulletin officiel": {"ar": "مادة من الجريدة الرسمية", "dar": "مادة من الجريدة الرسمية", "en": "Official Bulletin article"},
+    "Argument miroir": {"ar": "الحجة المرآة", "dar": "الحجة المرآة", "en": "Mirror argument"},
+    "Trace de pacte": {"ar": "أثر الميثاق", "dar": "أثر الميثاق", "en": "Pact trace"},
+    "Pièce à préparer": {"ar": "وثيقة للتحضير", "dar": "وثيقة خاصها تتحضر", "en": "Document to prepare"},
+    "Délai du catalogue": {"ar": "أجل من الكتالوج", "dar": "أجل من الكتالوج", "en": "Catalogue deadline"},
+    "Pièces à préparer (point 5)": {"ar": "الوثائق المراد تحضيرها (النقطة 5)", "dar": "الوثائق اللي خاصها تتحضر (النقطة 5)", "en": "Documents to prepare (point 5)"},
+    "Catalogue des délais": {"ar": "كتالوج الآجال", "dar": "كتالوج الآجال", "en": "Deadline catalogue"},
+    "Quatre délais de référence, en texte libre.": {"ar": "أربعة آجال مرجعية، في نص حر.", "dar": "ربعة ديال الآجال المرجعية، فنص حر.", "en": "Four reference deadlines, in free text."},
+    "Aucune pièce indiquée au point 5.": {"ar": "لا توجد أي وثيقة مذكورة في النقطة 5.", "dar": "ما كاينة حتى وثيقة مذكورة فالنقطة 5.", "en": "No document indicated in point 5."},
+    "Appartient au domaine": {"ar": "ينتمي إلى المجال", "dar": "كينتمي للمجال", "en": "Belongs to the domain"},
+    "Cite un article du Bulletin officiel": {"ar": "يستشهد بمادة من الجريدة الرسمية", "dar": "كيستشهد بمادة من الجريدة الرسمية", "en": "Cites an Official Bulletin article"},
+    "Article rattaché au domaine": {"ar": "المادة مرتبطة بالمجال", "dar": "المادة مرتبطة بالمجال", "en": "Article attached to the domain"},
+    "A un argument miroir": {"ar": "له حجة مرآة", "dar": "عندو حجة مرآة", "en": "Has a mirror argument"},
+    "L'argument miroir cite un article": {"ar": "الحجة المرآة تستشهد بمادة", "dar": "الحجة المرآة كتستشهد بمادة", "en": "The mirror argument cites an article"},
+    "A une trace de pacte": {"ar": "له أثر ميثاق", "dar": "عندو أثر ميثاق", "en": "Has a pact trace"},
+    "Exige une pièce à préparer": {"ar": "يتطلب وثيقة للتحضير", "dar": "كيطلب وثيقة خاصها تتحضر", "en": "Requires a document to prepare"},
 })

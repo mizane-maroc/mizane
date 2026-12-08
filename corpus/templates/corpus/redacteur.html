@@ -1,20 +1,131 @@
 {% extends "base.html" %}
 {% block titre %}Rédacteur d'actes : Mizane{% endblock %}
 {% block contenu %}
-<section class="content-card"><h1>Rédacteur d'actes</h1>
-{% if not modeles and not modeles_personnels %}<p>Aucun modèle d'acte n'est publié pour le moment.</p>{% else %}
-{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}
-<div class="editor-panes"><form method="post" enctype="multipart/form-data">{% csrf_token %}<label>Modèle<select name="modele">
-<optgroup label="Modèles Mizane">{% for modele in modeles %}<option value="{{ modele.id }}"{% if valeurs.modele == modele.id|stringformat:"s" %} selected{% endif %}>{{ modele.get_type_acte_display }}{% if modele.texte_modele_ar %} | {{ modele.get_domaine_modele_display }} bilingue{% endif %}</option>{% endfor %}</optgroup>
-{% if modeles_personnels %}<optgroup label="Mes modèles">{% for modele in modeles_personnels %}<option value="perso-{{ modele.id }}"{% if valeurs.modele == "perso-"|add:modele.id|stringformat:"s" %} selected{% endif %}>{{ modele.titre }}</option>{% endfor %}</optgroup>{% endif %}
-</select></label>
-<label>Langue du modèle bilingue<select name="langue_modele"><option value="fr"{% if valeurs.langue_modele != "ar" %} selected{% endif %}>Français</option><option value="ar"{% if valeurs.langue_modele == "ar" %} selected{% endif %}>Arabe</option></select></label>
-<label>Nom<input name="nom" value="{{ valeurs.nom }}"></label><label>Ville<input name="ville" value="{{ valeurs.ville }}"></label><label>Date<input name="date" value="{{ valeurs.date }}"></label><label>Objet<input name="objet" value="{{ valeurs.objet }}"></label><label>Faits<textarea name="faits">{{ valeurs.faits }}</textarea></label>
-<label>Pièces<textarea name="pieces">{{ valeurs.pieces }}</textarea></label>
-<p>Tu peux écrire les pièces ou joindre un fichier, une photo ou un scan.</p>
-<label>Document, photo ou scan à ajouter<input type="file" name="fichier_pieces" accept=".pdf,.jpg,.jpeg,.png,.txt"></label>
-<button type="submit" name="action" value="extraire">Lire le fichier</button>
-{% if confirmation_requise %}<input type="hidden" name="extraction_en_cours" value="1"><label><input type="checkbox" name="confirmation_texte" value="1"> Je confirme que le texte lu est correct.</label>{% endif %}
-<button type="submit">Préparer</button></form>
-</div>{% if apercu %}<label>Texte préparé. Tu peux modifier, ajouter ou retirer du texte avant de terminer.<textarea name="texte_final" rows="12">{{ apercu }}</textarea></label>{% endif %}{% endif %}
-</section>{% endblock %}
+
+<!-- HERO KING : navy, badge BO, chiffres -->
+<section class="king-fullbleed hero-grid relative overflow-hidden text-white">
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <div class="space-y-5 max-w-3xl">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-semibold">
+        <span>100% sourcé au Bulletin officiel (sgg.gov.ma) | Zéro IA inventée</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">Rédacteur d'actes</h1>
+      <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">Prépare ton acte à partir d'un modèle vérifié : choisis le modèle, remplis tes informations, puis prépare le texte. Le texte préparé reste modifiable avant de terminer.</p>
+      <div class="flex flex-wrap items-center gap-3 pt-1">
+        <div class="glass-card rounded-2xl px-5 py-3 flex items-baseline gap-2">
+          <span class="text-2xl sm:text-3xl font-extrabold text-amber-300">{{ modeles|length }}</span>
+          <span class="text-xs sm:text-sm font-semibold text-slate-200">modèle(s) vérifié(s)</span>
+        </div>
+        <a href="{% url 'corpus:page_modeles' %}" class="king-btn-primary text-sm no-underline">Voir les modèles</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% if not modeles and not modeles_personnels %}
+<section class="my-10">
+  <div class="king-card p-6 sm:p-8">
+    <p class="text-sm text-slate-500">Aucun modèle d'acte n'est publié pour le moment.</p>
+  </div>
+</section>
+{% else %}
+{% if message %}
+<section class="my-6">
+  <p class="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-sm font-semibold">{{ message }}</p>
+</section>
+{% endif %}
+
+<div class="my-10">
+<form method="post" enctype="multipart/form-data" class="space-y-6">{% csrf_token %}
+  <section class="king-card p-6 sm:p-8">
+    <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Étape 1</p>
+    <h2 class="text-xl font-extrabold text-slate-900 mb-1">Choisir le modèle</h2>
+    <p class="text-sm text-slate-500 mb-5">Modèles Mizane vérifiés, ou tes modèles personnels si tu es avocat.</p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div>
+        <label for="id_modele" class="block text-sm font-extrabold text-slate-900 mb-2">Modèle</label>
+        <select id="id_modele" name="modele" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+          {# Les libelles d'optgroup sont des attributs : le middleware ne les traduit pas, on les rend dans la langue du site. #}
+          <optgroup label="{% if langue == 'en' %}Mizane templates{% elif langue == 'ar' %}نماذج ميزان{% elif langue == 'dar' %}نماذج ميزان{% else %}Modèles Mizane{% endif %}">{% for modele in modeles %}<option value="{{ modele.id }}"{% if valeurs.modele == modele.id|stringformat:"s" %} selected{% endif %}>{{ modele.get_type_acte_display }}{% if modele.texte_modele_ar %} | {{ modele.get_domaine_modele_display }} bilingue{% endif %}</option>{% endfor %}</optgroup>
+          {% if modeles_personnels %}<optgroup label="{% if langue == 'en' %}My templates{% elif langue == 'ar' %}نماذجي الخاصة{% elif langue == 'dar' %}النماذج ديالي{% else %}Mes modèles{% endif %}">{% for modele in modeles_personnels %}<option value="perso-{{ modele.id }}"{% if valeurs.modele == "perso-"|add:modele.id|stringformat:"s" %} selected{% endif %}>{{ modele.titre }}</option>{% endfor %}</optgroup>{% endif %}
+        </select>
+      </div>
+      <div>
+        <label for="id_langue_modele" class="block text-sm font-extrabold text-slate-900 mb-2">Langue du modèle bilingue</label>
+        <select id="id_langue_modele" name="langue_modele" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+          <option value="fr"{% if valeurs.langue_modele != "ar" %} selected{% endif %}>Français</option>
+          <option value="ar"{% if valeurs.langue_modele == "ar" %} selected{% endif %}>Arabe</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <section class="king-card p-6 sm:p-8">
+    <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Étape 2</p>
+    <h2 class="text-xl font-extrabold text-slate-900 mb-1">Tes informations</h2>
+    <p class="text-sm text-slate-500 mb-5">Ces informations remplissent les variables du modèle choisi.</p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div>
+        <label for="id_nom" class="block text-sm font-extrabold text-slate-900 mb-2">Nom</label>
+        <input id="id_nom" name="nom" value="{{ valeurs.nom }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_ville" class="block text-sm font-extrabold text-slate-900 mb-2">Ville</label>
+        <input id="id_ville" name="ville" value="{{ valeurs.ville }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_date" class="block text-sm font-extrabold text-slate-900 mb-2">Date</label>
+        <input id="id_date" name="date" value="{{ valeurs.date }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_objet" class="block text-sm font-extrabold text-slate-900 mb-2">Objet</label>
+        <input id="id_objet" name="objet" value="{{ valeurs.objet }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+    </div>
+  </section>
+
+  <section class="king-card p-6 sm:p-8">
+    <p class="text-xs font-extrabold uppercase tracking-widest text-amber-700 mb-1">Étape 3</p>
+    <h2 class="text-xl font-extrabold text-slate-900 mb-1">Les faits et les pièces</h2>
+    <p class="text-sm text-slate-500 mb-5">Tu peux écrire les pièces ou joindre un fichier, une photo ou un scan.</p>
+    <div class="space-y-5">
+      <div>
+        <label for="id_faits" class="block text-sm font-extrabold text-slate-900 mb-2">Faits</label>
+        <textarea id="id_faits" name="faits" rows="5" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">{{ valeurs.faits }}</textarea>
+      </div>
+      <div>
+        <label for="id_pieces" class="block text-sm font-extrabold text-slate-900 mb-2">Pièces</label>
+        <textarea id="id_pieces" name="pieces" rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">{{ valeurs.pieces }}</textarea>
+      </div>
+      <div>
+        <span class="block text-sm font-extrabold text-slate-900 mb-2">Document, photo ou scan à ajouter</span>
+        {% include "partials/_champ_fichier.html" with champ_id="id_fichier_pieces" champ_nom="fichier_pieces" champ_accept=".pdf,.jpg,.jpeg,.png,.txt" %}
+        <div class="mt-3">
+          <button type="submit" name="action" value="extraire" class="king-btn-navy text-sm">Lire le fichier</button>
+        </div>
+      </div>
+      {% if confirmation_requise %}
+      <div class="p-4 rounded-xl bg-amber-50 border border-amber-200">
+        <input type="hidden" name="extraction_en_cours" value="1">
+        <label class="flex items-center gap-3 text-sm font-bold text-slate-900"><input type="checkbox" name="confirmation_texte" value="1" class="w-5 h-5"> Je confirme que le texte lu est correct.</label>
+      </div>
+      {% endif %}
+      <div class="flex flex-wrap items-center gap-3 pt-1">
+        <button type="submit" class="king-btn-primary text-sm">Préparer</button>
+        <span class="text-xs text-slate-500">Le texte préparé reste modifiable avant de terminer.</span>
+      </div>
+    </div>
+  </section>
+</form>
+</div>
+
+{% if apercu %}
+<section class="king-card p-6 sm:p-8 my-10">
+  <h2 class="text-xl font-extrabold text-slate-900 mb-1">Texte préparé</h2>
+  <p class="text-sm text-slate-500 mb-5">Tu peux modifier, ajouter ou retirer du texte avant de terminer.</p>
+  <label for="id_texte_final" class="sr-only">Texte préparé</label>
+  <textarea id="id_texte_final" name="texte_final" rows="12" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">{{ apercu }}</textarea>
+</section>
+{% endif %}
+{% endif %}
+{% endblock %}

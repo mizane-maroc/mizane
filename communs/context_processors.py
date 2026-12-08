@@ -61,10 +61,17 @@ def langue_globale(request):
     langue = request.GET.get("langue") or request.session.get("langue")
     if langue not in LANGUES_VALIDES:
         langue = "fr"
+    from communs.constantes import LANGUES_CHAMP_DATE
     from communs.textes import textes_interface, textes_recherche
 
     return {
         "langue": langue,
+        # Lot 1 (2026-12-07) : langue a poser sur les champs de
+        # saisie de date, pour que le navigateur affiche la date
+        # dans la langue du site (jj/mm/aaaa en francais) au lieu
+        # de son propre format (mm/dd/yyyy). La darija utilise
+        # l'arabe, comme pour le reste de l'interface.
+        "lang_champ_date": LANGUES_CHAMP_DATE.get(langue, "fr-FR"),
         "textes": textes_interface(langue),
         "textes_recherche": textes_recherche(langue),
         "breadcrumb_items": _breadcrumb_items(request),

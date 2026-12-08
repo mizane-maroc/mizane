@@ -10,7 +10,7 @@
 <p>{{ ligne.cree_le|date:"d/m/Y H:i" }} : {% if ligne.statut_reponse == "reponse" %}réponse{% elif ligne.statut_reponse == "liste_proches" %}liste de questions proches{% else %}je ne sais pas{% endif %}{% if ligne.question_selectionnee %} : <a href="{% url 'parcours:detail_parcours' question_id=ligne.question_selectionnee.id %}">{{ ligne.question_selectionnee.intitule }}</a>{% endif %}</p>
 </li>
 {% empty %}
-<li>{% include "partials/_empty_state.html" with empty_titre="Aucune recherche" empty_texte="Aucune recherche pour le moment." %}</li>
+<li class="list-none">{% include "partials/_empty_state.html" with empty_titre="Aucune recherche" empty_texte="Aucune recherche pour le moment." %}</li>
 {% endfor %}
 </ul>
 {% if page.has_previous or page.has_next %}

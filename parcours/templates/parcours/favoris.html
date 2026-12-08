@@ -14,7 +14,7 @@
 </form>
 </li>
 {% empty %}
-<li>{% include "partials/_empty_state.html" with empty_titre="Aucun favori" empty_texte="Aucun favori pour le moment." %}</li>
+<li class="list-none">{% include "partials/_empty_state.html" with empty_titre="Aucun favori" empty_texte="Aucun favori pour le moment." %}</li>
 {% endfor %}
 </ul>
 {% if page.has_previous or page.has_next %}

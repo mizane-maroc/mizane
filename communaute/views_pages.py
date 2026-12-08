@@ -6,8 +6,9 @@ Boîte à idées et Bourse avocats. Elles ne créent aucune donnée fictive.
 from django.shortcuts import get_object_or_404, render
 
 from communaute.donnees_sos import (
-    AVERTISSEMENT_SOS,
     FICHES_SOS,
+    avertissement_sos,
+    fiche_sos_localisee,
     lister_situations_crise,
     obtenir_situation_crise,
 )
@@ -33,10 +34,18 @@ def _langue(request):
 
 
 def page_sos(request):
+    langue = _langue(request)
     return render(
         request,
         "communaute/sos.html",
-        {"fiches": FICHES_SOS, "avertissement": AVERTISSEMENT_SOS},
+        {
+            "fiches": [
+                fiche_sos_localisee(fiche, langue=langue)
+                for fiche in FICHES_SOS
+            ],
+            "avertissement": avertissement_sos(langue),
+            "langue": langue,
+        },
     )
 
 
@@ -75,7 +84,7 @@ def page_crise(request):
             "langue": langue,
             "resultat": resultat,
             "message": message,
-            "avertissement": AVERTISSEMENT_SOS,
+            "avertissement": avertissement_sos(langue),
         },
     )
 
