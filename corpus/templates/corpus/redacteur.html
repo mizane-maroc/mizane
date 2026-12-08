@@ -70,6 +70,10 @@
         <input id="id_nom" name="nom" value="{{ valeurs.nom }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
       </div>
       <div>
+        <label for="id_adresse" class="block text-sm font-extrabold text-slate-900 mb-2">Adresse</label>
+        <input id="id_adresse" name="adresse" value="{{ valeurs.adresse }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
         <label for="id_ville" class="block text-sm font-extrabold text-slate-900 mb-2">Ville</label>
         <input id="id_ville" name="ville" value="{{ valeurs.ville }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
       </div>
@@ -81,7 +85,48 @@
         <label for="id_objet" class="block text-sm font-extrabold text-slate-900 mb-2">Objet</label>
         <input id="id_objet" name="objet" value="{{ valeurs.objet }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
       </div>
+      <div>
+        <label for="id_destinataire_nom" class="block text-sm font-extrabold text-slate-900 mb-2">Nom du destinataire / partie adverse</label>
+        <input id="id_destinataire_nom" name="destinataire_nom" value="{{ valeurs.destinataire_nom }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_destinataire_adresse" class="block text-sm font-extrabold text-slate-900 mb-2">Adresse du destinataire / partie adverse</label>
+        <input id="id_destinataire_adresse" name="destinataire_adresse" value="{{ valeurs.destinataire_adresse }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_demande" class="block text-sm font-extrabold text-slate-900 mb-2">Demande précise</label>
+        <input id="id_demande" name="demande" value="{{ valeurs.demande }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_delai" class="block text-sm font-extrabold text-slate-900 mb-2">Délai (jours)</label>
+        <input id="id_delai" name="delai" value="{{ valeurs.delai }}" inputmode="numeric" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_tribunal" class="block text-sm font-extrabold text-slate-900 mb-2">Tribunal</label>
+        <input id="id_tribunal" name="tribunal" value="{{ valeurs.tribunal }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_numero_dossier" class="block text-sm font-extrabold text-slate-900 mb-2">Numéro de dossier</label>
+        <input id="id_numero_dossier" name="numero_dossier" value="{{ valeurs.numero_dossier }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_qualite_partie" class="block text-sm font-extrabold text-slate-900 mb-2">Qualité de la partie</label>
+        <input id="id_qualite_partie" name="qualite_partie" value="{{ valeurs.qualite_partie }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_arguments" class="block text-sm font-extrabold text-slate-900 mb-2">Arguments</label>
+        <input id="id_arguments" name="arguments" value="{{ valeurs.arguments }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_moyens" class="block text-sm font-extrabold text-slate-900 mb-2">Moyens</label>
+        <input id="id_moyens" name="moyens" value="{{ valeurs.moyens }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_acte_adverse" class="block text-sm font-extrabold text-slate-900 mb-2">Acte adverse</label>
+        <input id="id_acte_adverse" name="acte_adverse" value="{{ valeurs.acte_adverse }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
     </div>
+    <p class="text-xs text-slate-500 mt-4">Remplis seulement les champs utiles pour le modèle choisi. Les champs vides sont signalés dans le texte préparé.</p>
   </section>
 
   <section class="king-card p-6 sm:p-8">

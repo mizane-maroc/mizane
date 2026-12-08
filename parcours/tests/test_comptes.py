@@ -168,6 +168,32 @@ class AbonnementTestCase(TestCase):
         self.assertNotContains(reponse, "<form")
         self.assertNotContains(reponse, "carte bancaire")
 
+    def test_comparatif_paliers_avocat(self):
+        """Lot 5 (test avocat live 2026-12-08) : la page Abonnement
+        affiche le comparatif des paliers avocat, prix tires de
+        MIZANE_TARIFS."""
+        reponse = self.client.get(
+            reverse("parcours:abonnement") + "?role=avocat"
+        )
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Que contient chaque palier avocat ?")
+        self.assertContains(reponse, "Palier 1")
+        self.assertContains(reponse, "Palier 2")
+        self.assertContains(reponse, "Palier 3")
+        self.assertContains(reponse, "499 DH/mois")
+        self.assertContains(reponse, "999 DH/mois")
+        self.assertContains(reponse, "1 999 DH/mois")
+        self.assertContains(reponse, "Exports CSV / ICS")
+        self.assertContains(reponse, "999 DH")
+        self.assertContains(reponse, "Frais d'entrée")
+
+    def test_comparatif_paliers_absent_pour_citoyen(self):
+        reponse = self.client.get(
+            reverse("parcours:abonnement") + "?role=citoyen"
+        )
+        self.assertEqual(reponse.status_code, 200)
+        self.assertNotContains(reponse, "Que contient chaque palier avocat ?")
+
 
 class FormuleGratuiteTestCase(TestCase):
     """Carte Gratuite : un compte existant peut la choisir sur la

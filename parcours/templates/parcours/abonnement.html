@@ -61,4 +61,38 @@
   </div>
   {% endfor %}
 </div>
+
+{% if role_abonnement != "citoyen" and comparatif_paliers %}
+<section class="mt-10" aria-label="Comparatif des paliers avocat">
+  <h2 class="text-xl font-extrabold text-slate-900 mb-1">Que contient chaque palier avocat ?</h2>
+  <p class="text-sm text-slate-600 mb-4">Frais d'entrée : {{ frais_entree_dh_formate }} TTC, convertis en crédit sur le premier trimestre, 0 DH pendant le pilote et 0 DH avec l'annuel.</p>
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm bg-white rounded-2xl border border-slate-200 overflow-hidden">
+      <thead>
+        <tr class="bg-slate-900 text-white">
+          <th class="text-start p-3 font-bold">Fonction</th>
+          {% for palier in comparatif_paliers %}
+          <th class="text-center p-3 font-bold">
+            {{ palier.nom }}<br>
+            <span class="text-xs font-semibold text-amber-300">{{ palier.prix }}</span>
+            {% if palier.note %}<br><span class="text-xs font-semibold text-slate-300">{{ palier.note }}</span>{% endif %}
+          </th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for ligne in lignes_comparatif %}
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-semibold text-slate-900">{{ ligne.fonction }}</td>
+          {% for inclus in ligne.inclus %}
+          <td class="p-3 text-center">{% if inclus %}<span class="text-emerald-700 font-black" aria-label="Inclus">✓</span>{% else %}<span class="text-slate-300 font-black" aria-label="Non inclus">✕</span>{% endif %}</td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="text-xs text-slate-500 mt-3">Accès ouvert le temps des tests : toutes les sections sont visibles, quel que soit le palier.</p>
+</section>
+{% endif %}
 {% endblock %}

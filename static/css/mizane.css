@@ -853,7 +853,7 @@ body::before { background-image: url("../img/logo-mizane-transparent.png"); }
   .site-head .main-nav.nav-ouverte a { text-align: center; }
 }
 @media (max-width: 760px) {
-  body { padding-bottom: 118px; }
+  body { padding-bottom: 150px; }
   main { padding-bottom: 24px; }
   .mobile-action-bar { bottom: calc(10px + env(safe-area-inset-bottom)); }
   .mobile-action-bar a { min-height: 48px; }

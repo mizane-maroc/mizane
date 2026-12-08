@@ -297,6 +297,90 @@ class TraducteurTests(TestCase):
             self.assertTrue(alerte["alerte_fr"])
             self.assertTrue(alerte["alerte_darija"])
 
+    def test_clauses_abusives_test_avocat_live(self):
+        """Lot 3 (test avocat live 2026-12-08) : le texte factice
+        manifestement abusif sortait ORANGE avec zero clause
+        detectee. Les trois clauses doivent etre signalees."""
+        texte = (
+            "Penalite de 50 000 DH pour 1 jour de retard. "
+            "Expulsion sans decision de justice. "
+            "Depot de garantie de 6 mois jamais rembourse."
+        )
+        resultat = analyser_clauses_avant_signature(texte)
+        self.assertEqual(resultat["feu"], "ROUGE")
+        clauses = [
+            alerte["clause_detectee"]
+            for alerte in resultat["clauses_detectees"]
+        ]
+        # Le texte live dit "penalite ... pour 1 jour de retard" :
+        # la formule exacte "penalite de retard" n'y est pas, c'est
+        # le mot "penalite" qui la signale.
+        self.assertIn("penalite", clauses)
+        self.assertIn("expulsion sans decision de justice", clauses)
+        self.assertIn("depot de garantie", clauses)
+        self.assertIn("jamais rembourse", clauses)
+        # La formule courte incluse dans la longue ne double pas
+        # l'alerte : une seule alerte expulsion.
+        self.assertNotIn("sans decision de justice", clauses)
+        for alerte in resultat["clauses_detectees"]:
+            self.assertTrue(alerte["alerte_fr"])
+            self.assertTrue(alerte["alerte_darija"])
+        # La formule longue exacte, quand elle est ecrite, sort
+        # seule, sans doublon avec le mot court.
+        resultat_long = analyser_clauses_avant_signature(
+            "Penalite de retard de 2 % par jour."
+        )
+        clauses_long = [
+            alerte["clause_detectee"]
+            for alerte in resultat_long["clauses_detectees"]
+        ]
+        self.assertEqual(clauses_long, ["penalite de retard"])
+
+    def test_sans_preavis_et_resiliation_immediate(self):
+        resultat = analyser_clauses_avant_signature(
+            "Le bailleur peut mettre fin au contrat sans preavis, "
+            "resiliation immediate."
+        )
+        self.assertEqual(resultat["feu"], "ORANGE")
+        clauses = [
+            alerte["clause_detectee"]
+            for alerte in resultat["clauses_detectees"]
+        ]
+        self.assertIn("sans preavis", clauses)
+        self.assertIn("resiliation immediate", clauses)
+
+
+class TraducteurVisibleTests(TestCase):
+    """Lot 4 (test avocat live 2026-12-08) : l'outil existe
+    (route communaute:page_traducteur_f1) mais aucun lien n'y
+    menait. Il doit etre visible depuis le cockpit, la navigation
+    avocat, la page d'accueil et l'index des outils."""
+
+    def setUp(self):
+        self.avocat = creer_avocat("avocat-traducteur@example.ma")
+
+    def test_liens_vers_traducteur(self):
+        from django.urls import reverse
+
+        url_traducteur = reverse("communaute:page_traducteur_f1")
+        # Index des outils (public).
+        reponse = self.client.get(reverse("calculateurs:index"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, url_traducteur)
+        # Page d'accueil publique (gabarit domaines.html, vitrine
+        # des outils).
+        reponse = self.client.get(reverse("parcours:accueil"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, url_traducteur)
+        # Cockpit avocat et navigation avocat.
+        self.client.force_login(self.avocat.utilisateur)
+        reponse = self.client.get(
+            reverse("dossiers:page_cockpit_avocat_f3")
+        )
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, url_traducteur)
+        self.assertContains(reponse, "Traducteur d'actes")
+
 
 class SosDonneesTests(TestCase):
     def test_cinq_fiches_trois_reflexes(self):
