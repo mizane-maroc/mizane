@@ -271,7 +271,31 @@
     <p class="text-base font-extrabold text-slate-900">Dossier prêt</p>
     <p class="text-sm text-slate-800 mt-1">Ton dossier « {{ passeport.dossier_f8.titre }} » est prêt : {{ nombre_faits }} fait(s), {{ nombre_pieces }} pièce(s) rattachée(s).</p>
     <p class="text-sm text-slate-600 mt-1">{{ passeport.dossier_f8.faits_resumes }}</p>
-    <p class="text-sm font-bold text-slate-900 mt-3">Prochaine action : trouve un avocat pour lui transmettre ton dossier, ou crée un autre passeport.</p>
+    {% if passeport.statut == "transmis" %}
+    <p class="text-sm font-bold text-slate-900 mt-3">Dossier transmis à {{ passeport.dossier_f8.avocat.nom_complet }}. L'avocat a 72 heures pour accepter ou refuser, tu seras notifié ici.</p>
+    {% else %}
+    <p class="text-sm font-bold text-slate-900 mt-3">Prochaine action : choisis un avocat et transmets-lui ton dossier, ou crée un autre passeport.</p>
+    {% if avocats_transmission %}
+    <form method="post" class="mt-4 space-y-3">
+    {% csrf_token %}
+      <input type="hidden" name="action" value="transmettre">
+      <input type="hidden" name="passeport_id" value="{{ passeport.pk }}">
+      <div>
+        <label for="id_avocat_transmission" class="block text-sm font-bold text-slate-900 mb-2">Avocat destinataire</label>
+        <select id="id_avocat_transmission" name="avocat_id" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+          {% for avocat in avocats_transmission %}<option value="{{ avocat.pk }}"{% if avocat_preselectionne and avocat.pk == avocat_preselectionne.pk %} selected{% endif %}>{{ avocat.nom_complet }} ({{ avocat.ville }}, Barreau {{ avocat.barreau }}, Palier {{ avocat.palier }}){% if not avocat.justificatif_barreau_verifie %} - Non vérifié (test){% endif %}</option>{% endfor %}
+        </select>
+      </div>
+      <label class="flex items-start gap-2 text-sm text-slate-800">
+        <input type="checkbox" name="consentement" value="oui" class="w-4 h-4 mt-0.5 accent-slate-900">
+        <span>Je consens explicitement à transmettre ce dossier à l'avocat choisi. Aucune commission, 0%.</span>
+      </label>
+      <button type="submit" class="king-btn-primary">Transmettre le dossier</button>
+    </form>
+    {% else %}
+    <p class="text-sm text-slate-600 mt-3">Aucun avocat listable pour le moment : aucun avocat n'a encore complété sa fiche (nom, ville, barreau, spécialité). Prépare ton dossier, il restera prêt ici en attendant.</p>
+    {% endif %}
+    {% endif %}
     <div class="flex flex-wrap items-center gap-3 mt-4">
       <a href="{% url 'avocats:page_avocats' %}" class="king-btn-primary text-sm no-underline">Trouver un avocat</a>
       <a href="#etape-1" class="king-btn-navy text-sm no-underline">Créer un autre passeport</a>

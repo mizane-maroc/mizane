@@ -380,6 +380,18 @@ class Avocat(ModeleBase):
     def __str__(self):
         return f"{self.nom_complet} ({self.ville}, palier {self.palier})"
 
+    def fiche_complete(self):
+        """Fiche remplie : nom, ville, barreau et au moins une
+        specialite. Ne dit rien de la verification du barreau,
+        qui reste une etape de back-office."""
+        if not (self.nom_complet or "").strip():
+            return False
+        if not (self.ville or "").strip():
+            return False
+        if not (self.barreau or "").strip():
+            return False
+        return self.specialites.exists()
+
     def peut_recevoir_f8(self):
         """Seuls les paliers 2 et 3 recoivent des dossiers F8."""
         from django.conf import settings

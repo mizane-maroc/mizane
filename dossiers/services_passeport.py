@@ -116,7 +116,9 @@ def transmettre_passeport_a_avocat(
     citoyen, avocat, consentement_explicite
 ):
     """Transmet le passeport PRET a un avocat palier 2 ou 3 choisi
-    librement (statut TRANSMIS)."""
+    librement (statut TRANSMIS). En acces ouvert (mode test),
+    tous les paliers peuvent recevoir, comme pour les dossiers
+    F8 (Avocat.peut_recevoir_f8)."""
     if not consentement_explicite:
         return {
             "statut": "ERREUR",
@@ -124,11 +126,19 @@ def transmettre_passeport_a_avocat(
             "avant transmission.",
         }
 
-    if avocat is None or avocat.palier not in (PALIER_2, PALIER_3):
+    from django.conf import settings
+
+    if not getattr(settings, "MIZANE_ACCES_OUVERT", False):
+        if avocat is None or avocat.palier not in (PALIER_2, PALIER_3):
+            return {
+                "statut": "REFUSE",
+                "message": "Transmission reservee aux avocats partenaires "
+                "des paliers 2 et 3.",
+            }
+    elif avocat is None:
         return {
-            "statut": "REFUSE",
-            "message": "Transmission reservee aux avocats partenaires "
-            "des paliers 2 et 3.",
+            "statut": "ERREUR",
+            "message": "Avocat introuvable.",
         }
 
     passeport = _passeport_du_citoyen(citoyen)

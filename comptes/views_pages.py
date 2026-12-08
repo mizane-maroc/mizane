@@ -485,6 +485,25 @@ def page_profil(request):
         getattr(request.user, "formule_gratuite", False)
         or request.session.get("mizane_formule_gratuite")
     )
+    dossiers_prets = []
+    avocats_transmission = []
+    if profil.get("role") == "citoyen":
+        from comptes.services_annuaire import avocats_listables
+        from dossiers.models_passeport_preuves import PasseportPreuves
+
+        citoyen = getattr(request.user, "profil_citoyen", None)
+        if citoyen is not None:
+            dossiers_prets = list(
+                PasseportPreuves.objects.filter(
+                    citoyen=citoyen, dossier_f8__isnull=False
+                )
+                .exclude(statut=PasseportPreuves.STATUT_TRANSMIS)
+                .order_by("cree_le", "pk")
+            )
+            if dossiers_prets:
+                avocats_transmission = list(
+                    avocats_listables().prefetch_related("specialites")
+                )
     return render(
         request,
         "comptes/profil.html",
@@ -495,6 +514,8 @@ def page_profil(request):
             "categories_fonctionnalites": (
                 espace_citoyen["categories"] if espace_citoyen else None
             ),
+            "dossiers_prets": dossiers_prets,
+            "avocats_transmission": avocats_transmission,
             "formule_gratuite": formule_gratuite,
             "formule_active": _libelle_formule_active(
                 request.user, profil, formule_gratuite

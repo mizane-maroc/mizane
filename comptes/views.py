@@ -602,18 +602,23 @@ def liste_avocats(request):
 
     Regles :
     - seuls les avocats dont le justificatif d'inscription au
-      barreau est verifie sont listes ;
+      barreau est verifie sont listes ; en acces ouvert (mode
+      test), les avocats a fiche complete mais non encore
+      verifies sont aussi listes, marques comme tels ;
     - tri alphabetique fixe sur le nom complet, puis sur la cle
       primaire : aucun ordre lie au palier, au paiement ou a un
       autre critere ;
     - filtre optionnel ?specialite=<nom exact de Specialite> ;
     - la reponse ne contient que des faits (nom, ville, barreau,
-      habitue dossiers MRE declare, specialites), sans classement
-      ni mise en avant.
+      habitue dossiers MRE declare, specialites, verification),
+      sans classement ni mise en avant.
     """
-    avocats = Avocat.objects.filter(
-        justificatif_barreau_verifie=True
-    ).order_by("nom_complet", "pk")
+    from django.conf import settings
+
+    from comptes.services_annuaire import avocats_listables
+
+    acces_ouvert = getattr(settings, "MIZANE_ACCES_OUVERT", False)
+    avocats = avocats_listables()
     specialite = request.GET.get("specialite")
     if specialite:
         avocats = avocats.filter(specialites__nom=specialite)
@@ -625,6 +630,11 @@ def liste_avocats(request):
             "ville": avocat.ville,
             "barreau": avocat.barreau,
             "habitue_dossiers_mre": avocat.habitue_dossiers_mre,
+            "verifie": avocat.justificatif_barreau_verifie,
+            "mode_test": bool(
+                acces_ouvert
+                and not avocat.justificatif_barreau_verifie
+            ),
             "specialites": sorted(
                 specialite.nom
                 for specialite in avocat.specialites.all()
@@ -640,9 +650,11 @@ def liste_avocats(request):
 @require_GET
 def page_avocats(request):
     """Page publique Trouver un avocat, mêmes règles que l'API."""
-    avocats = Avocat.objects.filter(
-        justificatif_barreau_verifie=True
-    ).order_by("nom_complet", "pk").prefetch_related("specialites")
+    from django.conf import settings
+
+    from comptes.services_annuaire import avocats_listables
+
+    avocats = avocats_listables().prefetch_related("specialites")
     specialite = request.GET.get("specialite")
     if specialite:
         avocats = avocats.filter(specialites__nom=specialite)
@@ -657,6 +669,11 @@ def page_avocats(request):
             "specialite": specialite or "",
             "filtre_mre": filtre_mre,
             "filtre_actif": bool(specialite or filtre_mre),
+            "acces_ouvert": getattr(
+                settings, "MIZANE_ACCES_OUVERT", False
+            ),
+            "est_citoyen": request.user.is_authenticated
+            and hasattr(request.user, "profil_citoyen"),
             "specialites": [
                 {"slug": code, "nom": nom}
                 for code, nom in SPECIALITES
