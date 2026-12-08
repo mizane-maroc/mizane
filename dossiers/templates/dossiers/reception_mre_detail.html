@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% load mizane_format %}
+{% block titre %}Dossier MRE : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card">
+  <p><a href="{% url 'dossiers:page_reception_mre' %}">&larr; Retour à la réception MRE</a></p>
+  {% if message %}<p role="status" class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-sm font-semibold text-slate-900">{{ message }}</p>{% endif %}
+  {% if not avocat %}
+    <p>Réservé aux comptes avocats connectés.</p>
+  {% elif dossier %}
+    <h1>{{ dossier.titre }}</h1>
+    <p>
+      <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">{{ dossier.get_statut_display }}</span>
+      <span class="text-xs text-slate-600">Spécialité : {{ presentation.specialite|default:"non renseignée" }} · Ville : {{ presentation.ville|default:"non renseignée" }}</span>
+    </p>
+
+    <h2 class="text-lg font-extrabold text-slate-900 mt-6">Faits résumés</h2>
+    <p class="text-sm text-slate-800">{{ presentation.faits_resumes }}</p>
+
+    <h2 class="text-lg font-extrabold text-slate-900 mt-6">Textes applicables</h2>
+    {% if textes_applicables %}
+    <ul class="text-sm text-slate-800">
+      {% for texte in textes_applicables %}<li>{{ texte }}</li>{% endfor %}
+    </ul>
+    {% else %}
+    <p class="text-sm text-slate-600">Aucun texte applicable renseigné.</p>
+    {% endif %}
+
+    <h2 class="text-lg font-extrabold text-slate-900 mt-6">Délais</h2>
+    <p class="text-sm text-slate-800">
+      Envoyé le {{ presentation.date_envoi|slice:":10" }}.
+      {% if presentation.date_limite_acceptation %}
+        Date limite de réponse : {{ presentation.date_limite_acceptation|slice:":10" }} à {{ presentation.date_limite_acceptation|slice:"11:16" }}.
+        {% if presentation.heures_restantes is not None %}Il reste {{ presentation.heures_restantes }} heure(s).{% endif %}
+      {% else %}
+        Aucune date limite de réponse.
+      {% endif %}
+    </p>
+    {% if presentation.budget_declare_mad %}
+    <p class="text-sm text-slate-800">Budget déclaré par le citoyen : {{ presentation.budget_declare_mad }} DH.</p>
+    {% endif %}
+    <p class="text-xs text-slate-600">Aucune commission perçue. Forfait fixe uniquement (loi 66-23, art. 143). Mizane ne détient jamais d'argent.</p>
+
+    <h2 class="text-lg font-extrabold text-slate-900 mt-6">Citoyen</h2>
+    <p class="text-sm text-slate-800">Nom : {{ presentation.citoyen.nom_complet|nettoyer }}</p>
+    <p class="text-sm text-slate-800">Téléphone : {{ presentation.citoyen.telephone }}</p>
+    {% if courriel_citoyen %}
+    <p class="text-sm text-slate-800">Courriel : {{ courriel_citoyen }}</p>
+    <a href="mailto:{{ courriel_citoyen }}?subject=Dossier Mizane : {{ dossier.titre }}" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold no-underline">Contacter le citoyen</a>
+    {% else %}
+    <p class="text-xs text-slate-600">Identité et coordonnées masquées avant acceptation du dossier.</p>
+    {% endif %}
+
+    {% if dossier.statut == "nouveau" %}
+    <div class="flex flex-wrap gap-2 mt-6">
+      <form method="post" class="inline">
+        {% csrf_token %}
+        <button type="submit" name="action" value="accepter" class="px-4 py-2 rounded-xl bg-amber-500 text-slate-950 text-sm font-bold cursor-pointer">Prendre en charge</button>
+      </form>
+      <form method="post" class="inline">
+        {% csrf_token %}
+        <button type="submit" name="action" value="refuser" class="px-4 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm font-bold cursor-pointer">Refuser (libéré sans pénalité)</button>
+      </form>
+    </div>
+    {% endif %}
+  {% endif %}
+</section>
+{% endblock %}

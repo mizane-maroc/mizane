@@ -124,6 +124,16 @@ class PagesFonctionnellesTests(TestCase):
         self.assertNotContains(reponse, "Contenu prive Bourse")
         self.assertNotContains(reponse, "Maître Test Pages")
 
+    def test_bourse_affiche_le_solde_personnel_de_l_avocat(self):
+        # Defaut 5 (test avocat live 2026-12-08) : la page
+        # n'affichait que le texte generique "Credits inclus 10,
+        # 30 ou 100", jamais le solde de l'avocat connecte.
+        self.client.force_login(self.avocat_user)
+        reponse = self.client.get(reverse("communaute:page_bourse"))
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Ton solde : 30 crédit(s)")
+        self.assertContains(reponse, "30 inclus ce mois-ci")
+
     def test_bourse_html_avocat_verifie_voit_auteur_et_disclaimer(self):
         self._creer_note_bourse_publiee()
         self.client.force_login(self.avocat_user)

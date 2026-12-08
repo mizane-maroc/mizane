@@ -9,7 +9,7 @@
       <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Cockpit avocat</h1>
       <p class="text-xs sm:text-sm text-slate-300 mt-1">{{ avertissement }}</p>
       {% if cockpit %}
-      <p class="text-xs text-amber-300 mt-2 font-bold">Votre palier : {{ cockpit.palier }} · Cockpit et outils (Contrôleur, Rédacteur, Traducteur) : palier 2 · Bourse : palier 1 · Analytics et exports : palier 3{% if acces_ouvert %} · Accès ouvert le temps des tests : toutes les sections sont visibles{% endif %}</p>
+      <p class="text-xs text-amber-300 mt-2 font-bold">Votre palier : {{ cockpit.palier }} · Cockpit et outils (Contrôleur, Rédacteur, Traducteur) : palier 2 · Bourse : palier 1 · Analytics et exports : palier 3{% if acces_ouvert %} · Accès ouvert le temps des tests : toutes les sections sont visibles, quel que soit le palier{% endif %}</p>
       {% endif %}
     </div>
     <nav class="flex flex-wrap gap-2" aria-label="Outils avocat">
@@ -47,7 +47,7 @@
     <div class="king-card p-6">
       <div class="flex flex-wrap items-center gap-2 mb-3">
         <h2 class="text-lg font-extrabold text-slate-900">Alertes de délais triées par urgence</h2>
-        <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">Palier 2</span>
+        <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">{% if acces_ouvert %}Palier 2 · accès ouvert{% else %}Palier 2{% endif %}</span>
       </div>
       <ul class="space-y-2.5 list-none p-0 m-0">
         {% for alerte in cockpit.alertes_f4 %}
@@ -64,7 +64,7 @@
     {% if cockpit.palier3 %}
     <div class="king-card p-6 space-y-4">
       <div class="flex items-center justify-between">
-        <h2 class="text-lg font-extrabold text-slate-900">Palier 3 : analytics marché</h2>
+        <h2 class="text-lg font-extrabold text-slate-900">Palier 3 : analytics marché{% if acces_ouvert %} · accès ouvert{% endif %}</h2>
         <div class="flex gap-2">
           <a href="{% url 'dossiers:export_dossiers_palier3' %}" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold no-underline">CSV</a>
           <a href="{% url 'dossiers:export_calendrier_palier3' %}" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 text-xs font-bold no-underline">ICS</a>
@@ -85,7 +85,7 @@
   <div class="king-card p-6">
     <div class="flex flex-wrap items-center gap-2 mb-4">
       <h2 class="text-lg font-extrabold text-slate-900">Dossiers triés par urgence</h2>
-      <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">Palier 2</span>
+      <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">{% if acces_ouvert %}Palier 2 · accès ouvert{% else %}Palier 2{% endif %}</span>
     </div>
     <div class="space-y-3">
       {% for item in cockpit.dossiers_f8 %}

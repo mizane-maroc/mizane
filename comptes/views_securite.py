@@ -18,6 +18,7 @@ from django.views.decorators.http import require_POST
 
 from .models import Avocat, CodeRecuperation, SessionUtilisateur
 from .services_securite import (
+    _smtp_configure,
     exporter_donnees_compte,
     generer_codes_recuperation as generer_codes_service,
     nom_appareil_lisible,
@@ -86,6 +87,7 @@ def page_securite(request):
             "codes_nouveaux": codes_nouveaux,
             "sessions": sessions,
             "alertes": alertes,
+            "courriel_alerte_actif": _smtp_configure(),
             "est_avocat": avocat is not None,
             "avocat": avocat,
             "formulaire_photo": FormulairePhotoAvocat(instance=avocat)

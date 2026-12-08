@@ -99,6 +99,11 @@ urlpatterns = [
         name="page_reception_mre",
     ),
     path(
+        "reception-mre/<int:dossier_id>/",
+        views_pack_heritier.page_reception_mre_detail,
+        name="page_reception_mre_detail",
+    ),
+    path(
         "passeport-preuves/",
         views_passeport_preuves_page.page_passeport_preuves,
         name="page_passeport_preuves",

@@ -88,3 +88,29 @@ class TestPageTraducteurF1I2(TestCase):
         self.assertEqual(Piece.objects.filter(coffre=self.coffre).count(), 1)
         self.assertEqual(AlerteDelai.objects.filter(avocat=self.avocat).count(), 1)
         self.assertContains(reponse, "ROUGE")
+
+    def test_page_precise_que_ce_n_est_pas_une_traduction_de_langue(self):
+        # Defaut 3 (test avocat live 2026-12-08) : la page se
+        # presentait comme un traducteur sans preciser qu'elle
+        # analyse les clauses (cahier F1 : Traducteur d'actes
+        # officiels par photo), pas une traduction francais-arabe.
+        reponse = self.client.get(self.url)
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(
+            reponse,
+            "ce n'est pas une traduction d'une langue à l'autre",
+        )
+
+    def test_menu_avocat_destinataire_affiche_le_nom_propre(self):
+        # Defaut 9 (test avocat live 2026-12-08) : le menu
+        # "Avocat destinataire" affichait la valeur brute
+        # "['hamza ']". Le filtre "nettoyer" du PR 22 doit le
+        # couvrir ici aussi : la ligne corrompue en base (ecrite
+        # sans passer par save) s'affiche propre.
+        Avocat.objects.filter(pk=self.avocat.pk).update(
+            nom_complet="['hamza ']"
+        )
+        reponse = self.client.get(self.url)
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, ">hamza<")
+        self.assertNotContains(reponse, "['hamza ']")
