@@ -10,6 +10,7 @@ from django.db import transaction
 from django.utils import timezone
 
 from communs.constantes import ROLE_ADMIN, ROLE_AVOCAT
+from comptes.models import nettoyer_texte_simple
 from communaute.constantes import (
     COUT_PUBLICATION_NOTE_BOURSE,
     CREDITS_BOURSE_INCLUS_PAR_PALIER,
@@ -278,9 +279,9 @@ def lister_notes_bourse_espace_prive(demandeur, domaine_id=None):
                 "contenu": note.contenu,
                 "auteur_visible_membres_uniquement": (
                     "Maître "
-                    + note.avocat.nom_complet
+                    + nettoyer_texte_simple(note.avocat.nom_complet)
                     + " (Barreau de "
-                    + note.avocat.barreau
+                    + nettoyer_texte_simple(note.avocat.barreau)
                     + ")"
                 ),
                 "disclaimer": DISCLAIMER_BOURSE_OBLIGATOIRE,

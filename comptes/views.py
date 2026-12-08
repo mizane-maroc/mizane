@@ -124,7 +124,7 @@ def serialiser_utilisateur(utilisateur):
         if citoyen is not None:
             profil = {
                 "nom_complet": nettoyer_texte_simple(citoyen.nom_complet),
-                "ville": citoyen.ville,
+                "ville": nettoyer_texte_simple(citoyen.ville),
                 "pays_residence": citoyen.pays_residence,
                 "est_mre": citoyen.est_mre,
             }
@@ -133,8 +133,8 @@ def serialiser_utilisateur(utilisateur):
         if avocat is not None:
             profil = {
                 "nom_complet": nettoyer_texte_simple(avocat.nom_complet),
-                "ville": avocat.ville,
-                "barreau": avocat.barreau,
+                "ville": nettoyer_texte_simple(avocat.ville),
+                "barreau": nettoyer_texte_simple(avocat.barreau),
                 "annees_barreau": avocat.annees_barreau,
                 "taille_cabinet": avocat.taille_cabinet,
                 "palier": avocat.palier,
@@ -627,8 +627,8 @@ def liste_avocats(request):
     lignes = [
         {
             "nom_complet": nettoyer_texte_simple(avocat.nom_complet),
-            "ville": avocat.ville,
-            "barreau": avocat.barreau,
+            "ville": nettoyer_texte_simple(avocat.ville),
+            "barreau": nettoyer_texte_simple(avocat.barreau),
             "habitue_dossiers_mre": avocat.habitue_dossiers_mre,
             "verifie": avocat.justificatif_barreau_verifie,
             "mode_test": bool(

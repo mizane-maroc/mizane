@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load mizane_format %}
 
 {% block contenu %}
 <!-- HERO KING : navy, badge, guidage -->
@@ -75,7 +76,7 @@
       <select id="id_avocat_id" name="avocat_id" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
         <option value="">-- Sélectionner --</option>
         {% for av in avocats_disponibles %}
-        <option value="{{ av.id }}">{{ av.nom_complet }}</option>
+        <option value="{{ av.id }}">{{ av.nom_complet|nettoyer }}</option>
         {% endfor %}
       </select>
     </div>

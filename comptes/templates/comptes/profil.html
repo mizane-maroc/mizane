@@ -1,11 +1,12 @@
 {% extends "base.html" %}
+{% load mizane_format %}
 {% block titre %}Mon compte | Mizane{% endblock %}
 {% block contenu %}
 <section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
   <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
     <div>
       <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-2">Espace personnel · {{ profil.role }}</span>
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">{{ profil.profil.nom_complet|default:profil.email }}</h1>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">{{ profil.profil.nom_complet|nettoyer|default:profil.email }}</h1>
       <p class="text-xs sm:text-sm text-slate-300 mt-1">{{ profil.email }}</p>
       {% if formule_active %}
       <p class="text-xs sm:text-sm text-amber-300 font-bold mt-2">Formule active : {{ formule_active }}</p>
@@ -52,7 +53,7 @@
     <ul class="list-none space-y-2 mt-3">
       {% for avocat in avocats_transmission %}
       <li class="flex flex-wrap items-center justify-between gap-2 text-sm">
-        <span class="text-slate-800">{{ avocat.nom_complet }} ({{ avocat.ville }}, Barreau {{ avocat.barreau }}, Palier {{ avocat.palier }}){% if not avocat.justificatif_barreau_verifie %} <span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800">Non vérifié (test)</span>{% endif %}</span>
+        <span class="text-slate-800">{{ avocat.nom_complet|nettoyer }} ({{ avocat.ville|nettoyer }}, Barreau {{ avocat.barreau|nettoyer }}, Palier {{ avocat.palier }}){% if not avocat.justificatif_barreau_verifie %} <span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800">Non vérifié (test)</span>{% endif %}</span>
         <a href="{% url 'dossiers:page_passeport_preuves' %}?passeport={{ dossier.pk }}&avocat={{ avocat.pk }}" class="king-btn-primary text-xs no-underline">Transmettre à cet avocat</a>
       </li>
       {% endfor %}

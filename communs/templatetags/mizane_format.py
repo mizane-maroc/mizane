@@ -4,6 +4,9 @@
   laisser passer de HTML saisi (echappement d'abord).
 - date_langue : formate une date selon la langue choisie
   (jj/mm/aaaa en fr, ar et dar ; mm/jj/aaaa en en).
+- nettoyer : affiche un champ texte court sans representation
+  de liste (une ligne corrompue en base "['hamza ']" s'affiche
+  "hamza", sans toucher a la base).
 """
 import re
 from datetime import date, datetime
@@ -11,6 +14,8 @@ from datetime import date, datetime
 from django import template
 from django.utils.html import escape
 from django.utils.safestring import mark_safe
+
+from comptes.models import nettoyer_texte_simple
 
 register = template.Library()
 
@@ -22,6 +27,17 @@ def gras_markdown(valeur):
     """Echappe le texte puis rend **gras** en <strong>."""
     texte = escape(str(valeur or ""))
     return mark_safe(_GRAS.sub(r"<strong>\1</strong>", texte))
+
+
+@register.filter(name="nettoyer")
+def nettoyer(valeur):
+    """Affiche un champ texte court sans representation de liste.
+
+    Une ligne deja corrompue en base ("['hamza ']") s'affiche
+    proprement ("hamza"), sans toucher a la base. Les valeurs
+    propres passent telles quelles.
+    """
+    return nettoyer_texte_simple(valeur)
 
 
 _FORMATS_DATE = {

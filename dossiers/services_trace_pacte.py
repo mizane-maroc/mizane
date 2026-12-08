@@ -29,7 +29,7 @@ import hashlib
 from django.core.exceptions import ValidationError
 
 from communs.validateurs import verifier_url_bo_officielle
-from comptes.models import Avocat, Citoyen
+from comptes.models import Avocat, Citoyen, nettoyer_texte_simple
 from dossiers.models import TraceGenerationPacte
 from dossiers.services_pacte import generer_fiche_pacte
 
@@ -41,12 +41,12 @@ def _nom_citoyen_pour_utilisateur(utilisateur):
         utilisateur=utilisateur
     ).first()
     if citoyen:
-        return citoyen.nom_complet
+        return nettoyer_texte_simple(citoyen.nom_complet)
     avocat = Avocat.objects.filter(
         utilisateur=utilisateur
     ).first()
     if avocat:
-        return avocat.nom_complet
+        return nettoyer_texte_simple(avocat.nom_complet)
     return ""
 
 
