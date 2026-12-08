@@ -148,3 +148,50 @@ class ListeAvocatsTests(TestCase):
         self.assertEqual(noms, ["Karim Mansouri", "Zahra Bennis"])
         reponse = self.client.get(url, {"specialite": "inexistante"})
         self.assertEqual(reponse.json()["avocats"], [])
+
+
+class PageAvocatsTests(TestCase):
+    """Page HTML : les 10 familles de pratique dans le filtre, etat vide clair."""
+
+    def test_page_affiche_les_dix_specialites(self):
+        reponse = self.client.get(reverse("avocats:page_avocats"))
+        self.assertEqual(reponse.status_code, 200)
+        contenu = reponse.content.decode("utf-8")
+        for code, _nom in [
+            ("famille", ""),
+            ("penal", ""),
+            ("affaires", ""),
+            ("travail", ""),
+            ("immobilier", ""),
+            ("civil_assurances", ""),
+            ("administratif_fiscal", ""),
+            ("etrangers", ""),
+            ("propriete_intellectuelle", ""),
+            ("arbitrage_mediation", ""),
+        ]:
+            self.assertIn('value="%s"' % code, contenu)
+
+    def test_page_vide_explique_le_pilote(self):
+        reponse = self.client.get(reverse("avocats:page_avocats"))
+        self.assertEqual(reponse.status_code, 200)
+        contenu = reponse.content.decode("utf-8")
+        self.assertIn(
+            "Aucun avocat partenaire n'est encore inscrit dans cet annuaire.",
+            contenu,
+        )
+        self.assertIn("arrivent avec le pilote", contenu)
+        self.assertIn("passeport de preuves", contenu)
+
+    def test_page_filtre_specialite_et_etat_vide_filtre(self):
+        famille = Specialite.objects.create(nom="famille")
+        creer_avocat(
+            "zahra@example.com", "Zahra Bennis", specialites=[famille]
+        )
+        url = reverse("avocats:page_avocats")
+        reponse = self.client.get(url, {"specialite": "famille"})
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Zahra Bennis")
+        reponse = self.client.get(url, {"specialite": "travail"})
+        self.assertEqual(reponse.status_code, 200)
+        self.assertContains(reponse, "Aucun avocat trouvé pour ces critères.")
+        self.assertContains(reponse, "Voir tous les avocats")

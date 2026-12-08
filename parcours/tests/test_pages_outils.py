@@ -59,6 +59,7 @@ class PagesOutilsTests(TestCase):
                 "type_situation": "travail",
                 "domaine_id": str(self.domaine.pk),
             },
+            follow=True,
         )
         self.assertEqual(reponse.status_code, 200)
         passeport = PasseportPreuves.objects.get()
@@ -71,6 +72,7 @@ class PagesOutilsTests(TestCase):
                 "intitule": "Premier fait",
                 "description": "Description factuelle",
             },
+            follow=True,
         )
         self.assertEqual(reponse.status_code, 200)
         self.assertEqual(FaitChronologique.objects.count(), 1)

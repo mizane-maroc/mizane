@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load mizane_format %}
 {% block contenu %}
 <section class="king-page-hero rounded-2xl p-6 sm:p-10 my-6 shadow-lg">
   <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold mb-3">Recherche juridique sourcée BO</span>
@@ -41,7 +42,7 @@
 
       <ol class="points-8 grid grid-cols-1 md:grid-cols-2 gap-4 list-none p-0 m-0">
         {% for point in resultat.points %}
-        <li><strong>{{ t.point }} {{ point.numero }}</strong><span class="block text-sm text-slate-800 leading-relaxed">{{ point.texte }}{% if point.traduction_manquante %} <em class="text-slate-500">{{ t.traduction_manquante }}</em>{% endif %}</span></li>
+        <li><strong>{{ t.point }} {{ point.numero }}</strong><span class="block text-sm text-slate-800 leading-relaxed">{{ point.texte|gras_markdown }}{% if point.traduction_manquante %} <em class="text-slate-500">{{ t.traduction_manquante }}</em>{% endif %}</span></li>
         {% endfor %}
       </ol>
 

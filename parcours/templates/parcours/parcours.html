@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load mizane_format %}
 {% block titre %}Parcours : {{ contenu.reponse.intitule|truncatechars:60 }} | Mizane{% endblock %}
 {% block contenu %}
 <section class="page-hero">
@@ -68,7 +69,7 @@
 <h2>5. Réponse complète en 8 points</h2>
 <div class="point-grid">
 {% for point in contenu.reponse.points %}
-<article class="point-card"><h3><span class="point-num">{{ point.numero }}</span> Point {{ point.numero }}</h3><p>{{ point.texte }}</p></article>
+<article class="point-card"><h3><span class="point-num">{{ point.numero }}</span> Point {{ point.numero }}</h3><p>{{ point.texte|gras_markdown }}</p></article>
 {% endfor %}
 </div>
 {% if contenu.reponse.sources %}
