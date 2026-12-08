@@ -22116,3 +22116,45 @@ TRADUCTIONS_INTERFACE.update({
     "A une trace de pacte": {"ar": "له أثر ميثاق", "dar": "عندو أثر ميثاق", "en": "Has a pact trace"},
     "Exige une pièce à préparer": {"ar": "يتطلب وثيقة للتحضير", "dar": "كيطلب وثيقة خاصها تتحضر", "en": "Requires a document to prepare"},
 })
+
+
+TRADUCTIONS_INTERFACE.update({
+    "Ton parcours en 4 étapes": {"ar": "مسارك في 4 خطوات", "dar": "المسار ديالك في 4 خطوات", "en": "Your 4-step path"},
+    "Où tu en es": {"ar": "أين وصلت", "dar": "فين وصلتي", "en": "Where you stand"},
+    "Créer le passeport": {"ar": "إنشاء الجواز", "dar": "صاوب الجواز", "en": "Create the passport"},
+    "Ajouter des faits": {"ar": "إضافة وقائع", "dar": "زيد وقائع", "en": "Add facts"},
+    "Rattacher des pièces": {"ar": "إرفاق الوثائق", "dar": "ربط الوثائق", "en": "Attach documents"},
+    "Préparer le dossier": {"ar": "تحضير الملف", "dar": "وجد الملف", "en": "Prepare the file"},
+    "Mes passeports": {"ar": "جوازاتي", "dar": "الجوازات ديالي", "en": "My passports"},
+    "Ouvrir": {"ar": "فتح", "dar": "حل", "en": "Open"},
+    "Ouvert": {"ar": "مفتوح", "dar": "محلول", "en": "Open"},
+    "Passeport ouvert": {"ar": "الجواز المفتوح", "dar": "الجواز المحلول", "en": "Open passport"},
+    "Écris la date comme jj/mm/aaaa, par exemple 01/12/2026.": {"ar": "اكتب التاريخ بهذا الشكل يوم/شهر/سنة، مثلا 01/12/2026.", "dar": "كتب التاريخ بهاد الشكل نهار/شهر/عام، مثلا 01/12/2026.", "en": "Write the date as dd/mm/yyyy, for example 01/12/2026."},
+    "Aucun passeport pour le moment. Crée ton premier passeport ci-dessous.": {"ar": "لا يوجد جواز بعد. أنشئ أول جواز لك أدناه.", "dar": "ما كاين حتى جواز دابا. صاوب أول جواز ديالك لتحت.", "en": "No passport yet. Create your first passport below."},
+})
+
+
+TRADUCTIONS_INTERFACE.update({
+    "APERÇU DU DOSSIER": {"ar": "نظرة على الملف", "dar": "نظرة على الملف", "en": "FILE OVERVIEW"},
+    "PASSEPORT": {"ar": "الجواز", "dar": "الجواز", "en": "PASSPORT"},
+    "passeport(s)": {"ar": "جواز(ات)", "dar": "جواز(ات)", "en": "passport(s)"},
+    "fait(s) dans le passeport ouvert": {"ar": "واقعة (وقائع) في الجواز المفتوح", "dar": "واقعة (وقائع) في الجواز المحلول", "en": "fact(s) in the open passport"},
+    "pièce(s) rattachée(s)": {"ar": "وثيقة (وثائق) مرفقة", "dar": "وثيقة (وثائق) مربوطة", "en": "document(s) attached"},
+    "Étape 1 sur 4": {"ar": "الخطوة 1 من 4", "dar": "الخطوة 1 من 4", "en": "Step 1 of 4"},
+    "Étape 2 sur 4": {"ar": "الخطوة 2 من 4", "dar": "الخطوة 2 من 4", "en": "Step 2 of 4"},
+    "Étape 3 sur 4": {"ar": "الخطوة 3 من 4", "dar": "الخطوة 3 من 4", "en": "Step 3 of 4"},
+    "Étape 4 sur 4": {"ar": "الخطوة 4 من 4", "dar": "الخطوة 4 من 4", "en": "Step 4 of 4"},
+    "dossier préparé": {"ar": "الملف جاهز", "dar": "الملف واجد", "en": "file prepared"},
+    "A créer": {"ar": "لينشأ", "dar": "خاصو يتصاوب", "en": "To create"},
+    "Prochaine étape": {"ar": "الخطوة التالية", "dar": "الخطوة الجاية", "en": "Next step"},
+    "Ex : bail, voisinage, travail": {"ar": "مثلا : كراء، جيران، شغل", "dar": "مثلا : كرا، جيران، خدمة", "en": "E.g.: tenancy, neighbours, work"},
+})
+
+
+TRADUCTIONS_INTERFACE.update({
+    "Continuer : ajouter un fait": {"ar": "تابع : أضف واقعة", "dar": "كمل : زيد واقعة", "en": "Continue: add a fact"},
+    "Continuer : voir les pièces à fournir": {"ar": "تابع : اعرض الوثائق المطلوبة", "dar": "كمل : شوف الوثائق المطلوبة", "en": "Continue: see the documents to provide"},
+    "Continuer : préparer le dossier": {"ar": "تابع : حضر الملف", "dar": "كمل : وجد الملف", "en": "Continue: prepare the file"},
+    "Dossier prêt": {"ar": "الملف جاهز", "dar": "الملف واجد", "en": "File ready"},
+    "Créer un autre passeport": {"ar": "إنشاء جواز آخر", "dar": "صاوب جواز آخر", "en": "Create another passport"},
+})
