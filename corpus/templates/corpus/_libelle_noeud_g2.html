@@ -1,0 +1,1 @@
+{% if noeud.type == "question" %}{% if langue == "ar" and question.intitule_i18n.ar %}{{ question.intitule_i18n.ar }}{% elif langue == "dar" and question.intitule_i18n.dar %}{{ question.intitule_i18n.dar }}{% elif langue == "en" and question.intitule_i18n.en %}{{ question.intitule_i18n.en }}{% else %}{{ question.intitule }}{% endif %}{% else %}{{ noeud.libelle }}{% endif %}

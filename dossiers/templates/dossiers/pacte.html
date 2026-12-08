@@ -3,7 +3,7 @@
 {% block contenu %}
 <h1>Fiche de Rappel Légal</h1>
 <p>Document rédigé par le citoyen, à partir des informations vérifiées de Mizane. Ce document ne vient d'aucune autorité. Il n'a aucune valeur officielle. Il rappelle seulement ce que dit la loi, pour régler une situation à l'amiable.</p>
-<p>Sujet : {{ question.domaine.nom }}. Question {{ question.domaine.slug }} Q{{ question.numero }} : {{ question.intitule }}</p>
+<p>Sujet : {{ question.domaine.nom }}. Question Q{{ question.numero }} : {{ question.intitule }}</p>
 
 {% if erreur %}
 <p>{{ erreur }}</p>

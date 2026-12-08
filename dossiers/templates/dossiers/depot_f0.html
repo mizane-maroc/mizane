@@ -14,7 +14,7 @@
 <input type="hidden" name="langue" value="{{ langue }}">
 <p>
 <label for="id_fichier">Fichier a lire (PDF, image ou texte)</label><br>
-<input id="id_fichier" type="file" name="fichier">
+{% include "partials/_champ_fichier.html" with champ_id="id_fichier" champ_nom="fichier" %}
 </p>
 <button type="submit">Extraire le texte</button>
 </form>

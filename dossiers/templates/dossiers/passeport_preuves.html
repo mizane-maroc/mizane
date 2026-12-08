@@ -2,43 +2,141 @@
 {% block titre %}Passeport de preuves | Mizane{% endblock %}
 {% block contenu %}
 <section class="page-hero passport-violet"><p class="section-kicker">Passeport de preuves</p><h1>Tes faits et tes pièces, en ordre</h1><p>Crée une chronologie factuelle, puis rattache tes pièces depuis ton coffre ou ton dossier. Mizane classe l'état documentaire, sans décider la valeur probante finale.</p>{% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}</section>
-<section class="content-card">
+
 {% if user.is_authenticated and citoyen %}
-<h2>Créer un passeport</h2>
-<form method="post">
-{% csrf_token %}
-<input type="hidden" name="action" value="creer">
-<label>Titre <input name="titre" value="Mon passeport de preuves"></label>
-<label>Type de situation <input name="type_situation" value="situation"></label>
-<label>Domaine <select name="domaine_id"><option value="">Sans domaine</option>{% for domaine in domaines %}<option value="{{ domaine.pk }}">{{ domaine.nom }}</option>{% endfor %}</select></label>
-<button type="submit">Créer</button>
-</form>
-{% if passeport %}
-<h2>{{ passeport.titre }}</h2>
-<p>Statut : {{ passeport.get_statut_display }}</p>
-<h3>Ajouter un fait</h3>
-<form method="post">
-{% csrf_token %}
-<input type="hidden" name="action" value="fait">
-<input type="hidden" name="passeport_id" value="{{ passeport.pk }}">
-<label>Date <input type="date" name="date_fait" required></label>
-<label>Fait <input name="intitule" required></label>
-<label>Description <textarea name="description" rows="3"></textarea></label>
-<button type="submit">Ajouter le fait</button>
-</form>
-<h3>Chronologie</h3>
-<ul>{% for fait in chronologie %}<li>{{ fait.date_fait }} : {{ fait.intitule }}{% if fait.pieces %}<br>Pieces : {% for piece in fait.pieces %}{{ piece.nom_fichier }} ({{ piece.statut_documentaire }}){% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}
-<form method="post">{% csrf_token %}<input type="hidden" name="action" value="rattacher"><input type="hidden" name="passeport_id" value="{{ passeport.pk }}"><input type="hidden" name="fait_id" value="{{ fait.fait_id }}"><label>Piece du coffre <select name="piece_id">{% for piece in pieces_coffre %}<option value="{{ piece.pk }}">{{ piece.nom_fichier }}</option>{% endfor %}</select></label><label>Categorie <select name="code_categorie"><option value="contrat_bail">Contrat de bail</option><option value="recus_loyer">Recus de loyer</option><option value="conge_bailleur">Conge du bailleur</option><option value="messages_bailleur">Messages du bailleur</option><option value="photos_logement">Photos du logement</option></select></label><button type="submit">Rattacher la piece</button></form></li>{% empty %}<li>Aucun fait pour le moment.</li>{% endfor %}</ul>
-<h3>Cartographie des pièces</h3>
-<ul>{% for cat in cartographie.categories %}<li>{{ cat.libelle }} : {{ cat.statut }}{% if cat.pieces %} ({{ cat.pieces|join:", " }}){% endif %}</li>{% empty %}<li>Aucune categorie pour le moment.</li>{% endfor %}</ul>
-<h3>Dossier</h3>
-<form method="post">{% csrf_token %}<input type="hidden" name="action" value="dossier"><input type="hidden" name="passeport_id" value="{{ passeport.pk }}"><button type="submit">Preparer le dossier</button></form>
-{% if passeport.dossier_f8 %}<p>Dossier prepare : {{ passeport.dossier_f8.titre }}</p><p>{{ passeport.dossier_f8.faits_resumes }}</p>{% endif %}
-{% endif %}
-{% elif user.is_authenticated %}
-<p>Cette page est réservée aux comptes citoyens.</p>
-{% else %}
-<p><a href="{% url 'comptes:page_connexion' %}?next={% url 'dossiers:page_passeport_preuves' %}">Connecte-toi pour créer ton passeport de preuves</a></p>
-{% endif %}
+<section class="king-card p-6 sm:p-8 mb-6">
+  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-amber-500 text-slate-900 text-sm font-black mb-3">1</span>
+  <h2 class="text-xl font-extrabold text-slate-900 mb-1">Créer un passeport</h2>
+  <p class="text-sm text-slate-500 mb-5">Donne un titre à ton passeport de preuves et choisis le domaine concerné, si besoin.</p>
+  <div>
+  <form method="post">
+  {% csrf_token %}
+    <input type="hidden" name="action" value="creer">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div>
+        <label for="id_titre" class="block text-sm font-bold text-slate-900 mb-2">Titre</label>
+        <input id="id_titre" name="titre" value="Mon passeport de preuves" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_type_situation" class="block text-sm font-bold text-slate-900 mb-2">Type de situation</label>
+        <input id="id_type_situation" name="type_situation" value="situation" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_domaine_id" class="block text-sm font-bold text-slate-900 mb-2">Domaine</label>
+        <select id="id_domaine_id" name="domaine_id" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+          <option value="">Sans domaine</option>
+          {% for domaine in domaines %}<option value="{{ domaine.pk }}">{{ domaine.nom }}</option>{% endfor %}
+        </select>
+      </div>
+    </div>
+    <div class="mt-6"><button type="submit" class="king-btn-primary">Créer</button></div>
+  </form>
+  </div>
 </section>
+
+{% if passeport %}
+<section class="king-card p-6 sm:p-8 mb-6">
+  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-amber-500 text-slate-900 text-sm font-black mb-3">2</span>
+  <h2 class="text-xl font-extrabold text-slate-900 mb-1">{{ passeport.titre }}</h2>
+  <p class="text-sm text-slate-600 mb-5">Statut : {{ passeport.get_statut_display }}</p>
+
+  <h3 class="text-base font-extrabold text-slate-900 mb-3">Ajouter un fait</h3>
+  <div>
+  <form method="post">
+  {% csrf_token %}
+    <input type="hidden" name="action" value="fait">
+    <input type="hidden" name="passeport_id" value="{{ passeport.pk }}">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div>
+        <label for="id_date_fait" class="block text-sm font-bold text-slate-900 mb-2">Date</label>
+        <input id="id_date_fait" type="date" name="date_fait" lang="{{ lang_champ_date }}" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div class="md:col-span-2">
+        <label for="id_intitule" class="block text-sm font-bold text-slate-900 mb-2">Fait</label>
+        <input id="id_intitule" name="intitule" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div class="md:col-span-3">
+        <label for="id_description" class="block text-sm font-bold text-slate-900 mb-2">Description</label>
+        <textarea id="id_description" name="description" rows="3" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500"></textarea>
+      </div>
+    </div>
+    <div class="mt-5"><button type="submit" class="king-btn-navy">Ajouter le fait</button></div>
+  </form>
+  </div>
+
+  <h3 class="text-base font-extrabold text-slate-900 mt-8 mb-3">Chronologie</h3>
+  <ul class="space-y-4">
+  {% for fait in chronologie %}
+    <li class="p-4 rounded-xl border border-slate-200 bg-slate-50/70">
+      <p class="text-sm font-bold text-slate-900">{{ fait.date_fait }} : {{ fait.intitule }}</p>
+      {% if fait.pieces %}
+      <p class="text-sm text-slate-600 mt-1">Pièces : {% for piece in fait.pieces %}{{ piece.nom_fichier }} ({{ piece.statut_documentaire }}){% if not forloop.last %}, {% endif %}{% endfor %}</p>
+      {% endif %}
+      <div>
+      <form method="post" class="mt-3">
+      {% csrf_token %}
+        <input type="hidden" name="action" value="rattacher">
+        <input type="hidden" name="passeport_id" value="{{ passeport.pk }}">
+        <input type="hidden" name="fait_id" value="{{ fait.fait_id }}">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 items-end">
+          <div>
+            <label for="id_piece_{{ fait.fait_id }}" class="block text-sm font-bold text-slate-900 mb-2">Pièce du coffre</label>
+            <select id="id_piece_{{ fait.fait_id }}" name="piece_id" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+              {% for piece in pieces_coffre %}<option value="{{ piece.pk }}">{{ piece.nom_fichier }}</option>{% endfor %}
+            </select>
+          </div>
+          <div>
+            <label for="id_categorie_{{ fait.fait_id }}" class="block text-sm font-bold text-slate-900 mb-2">Catégorie</label>
+            <select id="id_categorie_{{ fait.fait_id }}" name="code_categorie" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+              <option value="contrat_bail">Contrat de bail</option>
+              <option value="recus_loyer">Reçus de loyer</option>
+              <option value="conge_bailleur">Congé du bailleur</option>
+              <option value="messages_bailleur">Messages du bailleur</option>
+              <option value="photos_logement">Photos du logement</option>
+            </select>
+          </div>
+          <div><button type="submit" class="king-btn-navy">Rattacher la pièce</button></div>
+        </div>
+      </form>
+      </div>
+    </li>
+  {% empty %}
+    <li class="text-sm text-slate-600">Aucun fait pour le moment.</li>
+  {% endfor %}
+  </ul>
+
+  <h3 class="text-base font-extrabold text-slate-900 mt-8 mb-3">Cartographie des pièces</h3>
+  <ul class="space-y-2 text-sm text-slate-800">
+  {% for cat in cartographie.categories %}
+    <li>{{ cat.libelle }} : {{ cat.statut }}{% if cat.pieces %} ({{ cat.pieces|join:", " }}){% endif %}</li>
+  {% empty %}
+    <li class="text-slate-600">Aucune catégorie pour le moment.</li>
+  {% endfor %}
+  </ul>
+
+  <h3 class="text-base font-extrabold text-slate-900 mt-8 mb-3">Dossier</h3>
+  <div>
+  <form method="post">
+  {% csrf_token %}
+    <input type="hidden" name="action" value="dossier">
+    <input type="hidden" name="passeport_id" value="{{ passeport.pk }}">
+    <button type="submit" class="king-btn-primary">Préparer le dossier</button>
+  </form>
+  </div>
+  {% if passeport.dossier_f8 %}
+  <p class="text-sm text-slate-800 mt-4">Dossier préparé : {{ passeport.dossier_f8.titre }}</p>
+  <p class="text-sm text-slate-600">{{ passeport.dossier_f8.faits_resumes }}</p>
+  {% endif %}
+</section>
+{% endif %}
+
+{% elif user.is_authenticated %}
+<section class="king-card p-6 sm:p-8 mb-6">
+  <p class="text-sm text-slate-600">Cette page est réservée aux comptes citoyens.</p>
+</section>
+{% else %}
+<section class="king-card p-6 sm:p-8 mb-6">
+  <p class="text-sm text-slate-600"><a href="{% url 'comptes:page_connexion' %}?next={% url 'dossiers:page_passeport_preuves' %}">Connecte-toi pour créer ton passeport de preuves</a></p>
+</section>
+{% endif %}
 {% endblock %}

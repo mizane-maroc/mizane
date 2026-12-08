@@ -28,6 +28,17 @@ LANGUES = [
     (LANGUE_EN, _("English")),
 ]
 
+# Lot 1 (2026-12-07) : langue a poser sur les champs de saisie de
+# date, pour que le navigateur affiche la date dans la langue du
+# site au lieu de son propre format (mm/dd/yyyy). La darija
+# utilise l'arabe, comme pour le reste de l'interface.
+LANGUES_CHAMP_DATE = {
+    LANGUE_FR: "fr-FR",
+    LANGUE_EN: "en-GB",
+    LANGUE_AR: "ar",
+    LANGUE_DARIJA: "ar",
+}
+
 # Paliers des avocats (architecture, section 3.3).
 PALIER_1 = 1
 PALIER_2 = 2

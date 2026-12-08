@@ -1,0 +1,4 @@
+<div class="graphe-noeud graphe-noeud--{% if noeud.type == "article_bo" %}article{% else %}{{ noeud.type }}{% endif %}">
+  <span class="graphe-noeud-type">{% if noeud.type == "question" %}Question{% elif noeud.type == "domaine" %}Domaine{% elif noeud.type == "article_bo" %}Article du Bulletin officiel{% elif noeud.type == "argument_miroir" %}Argument miroir{% elif noeud.type == "trace_pacte" %}Trace de pacte{% elif noeud.type == "piece_a_preparer" %}Pièce à préparer{% elif noeud.type == "delai_catalogue" %}Délai du catalogue{% else %}{{ noeud.type }}{% endif %}</span>
+  <span class="graphe-noeud-libelle">{% include "corpus/_libelle_noeud_g2.html" with noeud=noeud %}</span>
+</div>

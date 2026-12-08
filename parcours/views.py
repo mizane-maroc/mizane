@@ -699,13 +699,18 @@ def questions_domaine(request, slug):
     )
     paginateur = Paginator(questions, TAILLE_PAGE)
     page = paginateur.get_page(request.GET.get("page", 1))
+    langue = _langue(request)
+    for question in page.object_list:
+        question.titre_affiche = (question.intitule_i18n or {}).get(
+            langue
+        ) or question.intitule
     return render(
         request,
         "parcours/questions_domaine.html",
         {
             "domaine": domaine,
             "page": page,
-            "langue": _langue(request),
+            "langue": langue,
         },
     )
 

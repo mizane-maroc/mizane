@@ -3,7 +3,8 @@
 from django.conf import settings
 from django.core.exceptions import PermissionDenied
 from django.http import HttpResponse
-from django.shortcuts import render
+from django.shortcuts import redirect, render
+from django.urls import reverse
 from django.views.decorators.http import require_GET
 
 from communs.constantes import LANGUES, LANGUE_FR, ROLE_AVOCAT
@@ -37,19 +38,12 @@ def page_cockpit_avocat_f3(request):
     )
 
     if not getattr(request.user, "is_authenticated", False):
-        return render(
-            request,
-            "dossiers/cockpit_avocat.html",
-            {
-                "t": _texte_ui_i4(),
-                "langue": langue,
-                "langues": LANGUES,
-                "avertissement": avertissement,
-                "erreur_acces": "Connexion avocat requise pour accéder au cockpit.",
-                "cockpit": None,
-            },
-            status=401,
-        )
+        # Lot 1 (2026-12-07) : un visiteur anonyme est redirige
+        # vers la connexion, avec retour vers le cockpit, au lieu
+        # d'un 401 brut. Le 403 reste pour le compte connecte qui
+        # n'est pas avocat.
+        url_connexion = reverse("comptes:page_connexion")
+        return redirect(f"{url_connexion}?next={request.path}")
 
     if getattr(request.user, "role", None) != ROLE_AVOCAT:
         return render(

@@ -8,7 +8,8 @@
   <form method="post" enctype="multipart/form-data">{% csrf_token %}
     <label>Personne de confiance (nom)<input name="personne_confiance_nom" value="{{ valeurs.personne_confiance_nom|default:'' }}"></label>
     <label>Contact<input name="personne_confiance_contact" value="{{ valeurs.personne_confiance_contact|default:'' }}"></label>
-    <label>Document, photo ou scan à ajouter<input type="file" name="fichier" accept=".pdf,.jpg,.jpeg,.png,.txt"></label>
+    <label>Document, photo ou scan à ajouter</label>
+    {% include "partials/_champ_fichier.html" with champ_id="id_fichier" champ_nom="fichier" champ_accept=".pdf,.jpg,.jpeg,.png,.txt" %}
     <button type="submit" name="action" value="extraire">Lire le fichier</button>
     <label>Dossier préparé<textarea name="dossier_prepare">{{ valeurs.dossier_prepare|default:'' }}</textarea></label>
     {% if confirmation_requise %}

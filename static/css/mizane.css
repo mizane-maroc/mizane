@@ -1,3 +1,10 @@
+/* Regle lot 1 (2026-12-07) : ne jamais redefinir .block ici. C'est
+   l'utilitaire Tailwind display:block, utilise partout dans les
+   gabarits (libelles, cartes, spans). Les anciennes regles
+   .block avec marge de 56px et remplissage de 54px ajoutaient
+   ces espacements a chaque element .block et creaient les grands
+   vides verticaux des pages. Pour un espacement de section,
+   utiliser une classe dediee. */
 :root {
   --navy: #0E2A47;
   --navy-deep: #0A1F36;
@@ -238,7 +245,6 @@ footer p { max-width: 1120px; margin: 0 auto; }
 .proof-bar b { color: var(--navy); display: block; font-size: 1.55rem; line-height: 1; }
 .proof-bar span { color: var(--muted); font-size: 0.86rem; font-weight: 700; }
 
-.block { padding: 54px 0 8px; }
 .sec-head {
   align-items: end;
   display: flex;
@@ -710,7 +716,12 @@ main > form .searchbox, .searchbox form { background: transparent; border: 0; ma
 .hero-examples a:hover { border-color: #e7c65a; }
 .hero-note-maquette { color: #c9d6e2; margin: 0 0 14px; }
 .hero-stats { color: #fff; font-weight: 800; margin: 0; }
-.sr-only { height: 1px; left: -9999px; overflow: hidden; position: absolute; width: 1px; }
+/* Lot 3 (2026-12-07) : l'ancien left: -9999px elargissait la zone
+   defilante en RTL (body.scrollWidth de 11 360 px en arabe sur les
+   pages avec un libelle sr-only, dont le verificateur) : un element
+   hors ecran a gauche etend le defilement horizontal en RTL. Motif
+   standard sans decalage, comme dans tailwind.css. */
+.sr-only { border: 0; clip: rect(0, 0, 0, 0); height: 1px; margin: -1px; overflow: hidden; padding: 0; position: absolute; white-space: nowrap; width: 1px; }
 @media (max-width: 900px) {
   .head-top { grid-template-columns: 1fr; justify-items: center; }
   .hero-examples { grid-template-columns: 1fr; }
@@ -751,7 +762,6 @@ body{background:radial-gradient(circle at 8% 0,rgba(217,180,65,.16),transparent 
 .king-trust span{border:1px solid rgba(255,255,255,.24);border-radius:999px;background:rgba(255,255,255,.09);padding:9px 13px;font-weight:800;color:#fff;backdrop-filter:blur(12px)}
 .proof-bar{max-width:1120px;margin:-34px auto 42px;position:relative;z-index:2;background:rgba(255,255,255,.88);border:1px solid rgba(217,180,65,.32);border-radius:26px;box-shadow:var(--king-shadow);backdrop-filter:blur(18px);padding:22px}
 .proof-bar b{font-size:1.55rem;color:var(--king-navy)}
-.block{max-width:1240px}
 .sec-head h2{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.03em;color:var(--king-navy)}
 .section-kicker{color:#8a6a12;letter-spacing:.12em}
 .tool-grid,.role-grid,.pricing-grid{gap:18px}
@@ -943,7 +953,6 @@ th{background:#f1f5f9;color:var(--navy)}
 .hero-maquette h1{font-size:clamp(2.4rem,6vw,4.2rem);letter-spacing:-.02em}
 .hero-preview{box-shadow:0 24px 60px rgba(2,6,23,.35);border:1px solid rgba(255,255,255,.5)}
 .hero-search input{box-shadow:0 12px 30px rgba(2,6,23,.25)}
-.block{margin:44px 0}
 .sec-head h2{letter-spacing:-.015em}
 .tool-card strong,.role-card strong,.domain-card strong{color:var(--navy)}
 .domain-mark{background:var(--indigo);color:#fff;border-radius:10px;padding:2px 8px;font-weight:800}
@@ -1008,7 +1017,6 @@ main{max-width:1240px;padding:0 20px 72px}
 .preview-points span{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;flex:none;border-radius:50%;background:#0f172a;color:#fff;font-size:.7rem;font-weight:800}
 .preview-audio{display:inline-flex;align-items:center;gap:8px;background:#0f172a;color:#fff;font-weight:800;font-size:.9rem;text-decoration:none;border-radius:999px;padding:11px 20px}
 .preview-audio:hover{background:#1e293b}
-.block{margin:56px 0}
 .sec-head{margin-bottom:24px}
 .sec-head h2{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.02em}
 .content-card,.answer-card,.result-card,.search-panel,.question-card,.domain-card,.tool-card,.role-card,.feature-card,.price-card{border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
@@ -1209,6 +1217,14 @@ html,body{overflow-x:hidden}
 .passport-vert b{background:#047857}
 .passport-violet{background:#eef2ff;border-color:#c7d2fe;border-top:1px solid #c7d2fe}
 .passport-violet b{background:#4338ca}
+/* Lot 1 (2026-12-07) : les heros passeport utilisent ces fonds
+   pales, mais .page-hero impose un titre blanc. Sur fond menthe
+   ou lavande pale, le titre blanc etait illisible : texte sombre
+   sur ces deux heros seulement. */
+.page-hero.passport-vert h1,.page-hero.passport-violet h1{color:#0f172a}
+.page-hero.passport-vert p,.page-hero.passport-violet p{color:#334155}
+.page-hero.passport-vert .section-kicker{color:#047857}
+.page-hero.passport-violet .section-kicker{color:#4338ca}
 @media(max-width:1080px){
 .head-bar{padding:0 20px}
 .hero-grid2{grid-template-columns:1fr;gap:32px;padding:48px 24px}
@@ -1230,7 +1246,6 @@ main{padding:0 16px 72px}
 .hero-counters{grid-template-columns:1fr 1fr;gap:18px;margin-top:36px;padding-top:24px}
 .preview-points{grid-template-columns:1fr}
 .mre-passports{grid-template-columns:1fr}
-.block{margin:40px 0}
 }
 
 /* Refonte v3.1 : header une ligne partout, resultat lisible */
@@ -1340,3 +1355,52 @@ header nav a{white-space:nowrap}
 .hero-counters{margin-top:16px;gap:12px;margin-bottom:88px}
 .hero-counters div{padding:10px 12px}
 }
+
+/* Selecteur de fichier traduit (lot 1, 2026-12-07) : l'entree
+   native est masquee, le libelle fait office de bouton traduit.
+   Ne pas remettre l'entree native visible : le navigateur
+   afficherait "Choose File / No file chosen" en anglais. */
+.champ-fichier{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.champ-fichier-input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.champ-fichier label.champ-fichier-bouton{display:inline-block;padding:9px 16px;border-radius:999px;background:#0f172a;color:#fff;font-weight:800;font-size:.85rem;cursor:pointer}
+.champ-fichier label.champ-fichier-bouton:hover{background:#1e293b}
+.champ-fichier-nom{font-size:.85rem;color:#475569}
+
+/* Lot 3 (2026-12-07) : graphe visuel G2, nœuds en cartes et liens SVG. */
+.graphe-visuel { position: relative; }
+.graphe-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.graphe-colonnes { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 96px; }
+.graphe-colonne { display: flex; flex-direction: column; justify-content: flex-start; gap: 18px; }
+.graphe-noeud { background: #fff; border: 2px solid #cbd5e1; border-radius: 14px; padding: 12px 14px; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08); }
+.graphe-noeud-type { display: block; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #64748b; margin-bottom: 4px; }
+.graphe-noeud-libelle { display: block; font-size: 14px; font-weight: 700; line-height: 1.45; color: #0f172a; overflow-wrap: anywhere; }
+.graphe-noeud--question { border-color: #0f172a; background: #0f172a; }
+.graphe-noeud--question .graphe-noeud-type { color: #fbbf24; }
+.graphe-noeud--question .graphe-noeud-libelle { color: #fff; }
+.graphe-noeud--domaine { border-color: #d97706; }
+.graphe-noeud--domaine .graphe-noeud-type { color: #92400e; }
+.graphe-noeud--article { border-color: #059669; }
+.graphe-noeud--article .graphe-noeud-type { color: #065f46; }
+.graphe-noeud--piece_a_preparer { border-color: #0284c7; }
+.graphe-noeud--piece_a_preparer .graphe-noeud-type { color: #075985; }
+.graphe-noeud--argument_miroir { border-color: #7c3aed; }
+.graphe-noeud--argument_miroir .graphe-noeud-type { color: #5b21b6; }
+.graphe-noeud--trace_pacte { border-color: #475569; }
+.graphe-noeud--trace_pacte .graphe-noeud-type { color: #334155; }
+.graphe-legende { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 20px; font-size: 13px; font-weight: 600; color: #334155; }
+.graphe-legende span { display: inline-flex; align-items: center; gap: 6px; }
+.graphe-puce { display: inline-block; width: 12px; height: 12px; border-radius: 4px; border: 2px solid #cbd5e1; }
+.graphe-puce--question { background: #0f172a; border-color: #0f172a; }
+.graphe-puce--domaine { background: #fff; border-color: #d97706; }
+.graphe-puce--article { background: #fff; border-color: #059669; }
+.graphe-puce--piece_a_preparer { background: #fff; border-color: #0284c7; }
+.graphe-puce--argument_miroir { background: #fff; border-color: #7c3aed; }
+.graphe-puce--trace_pacte { background: #fff; border-color: #475569; }
+.graphe-arete { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; }
+.graphe-arete-noeud { font-weight: 700; color: #0f172a; background: #f1f5f9; border-radius: 8px; padding: 4px 10px; }
+.graphe-arete-relation { font-weight: 600; color: #92400e; }
+.graphe-arete-etiquette { font-size: 12px; font-weight: 700; fill: #475569; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+@media (max-width: 820px) {
+  .graphe-colonnes { grid-template-columns: 1fr; gap: 48px; }
+}
+.graphe-arete-fond { fill: #fff; fill-opacity: 0.92; }

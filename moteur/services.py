@@ -980,6 +980,7 @@ class MoteurReponses:
         return {
             "question_id": question.id,
             "domaine": question.domaine.slug,
+            "domaine_nom": question.domaine.nom,
             "numero": question.numero,
             "intitule": intitule_traduit or question.intitule,
             "intitule_traduction_manquante": intitule_traduit is None
@@ -1069,6 +1070,7 @@ class MoteurReponses:
             question_resume = {
                 "id": question.id,
                 "domaine": question.domaine.slug,
+                "domaine_nom": question.domaine.nom,
                 "numero": question.numero,
                 "intitule": rendu["intitule"],
             }
@@ -1093,6 +1095,7 @@ class MoteurReponses:
                     {
                         "id": proche.id,
                         "domaine": proche.domaine.slug,
+                        "domaine_nom": proche.domaine.nom,
                         "numero": proche.numero,
                         "intitule": intitule or proche.intitule,
                         "score": score,

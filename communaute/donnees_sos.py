@@ -187,6 +187,248 @@ FICHES_SOS = [
 
 
 # ---------------------------------------------------------------------------
+# Traductions des fiches SOS (Lot 2, langues 100 pour cent).
+# Les champs francais ci-dessus restent la source ; ces traductions
+# sont choisies par langue dans lister_situations_crise et page_sos.
+# Le script_darija et la note restent en darija romanisee : ce sont
+# des textes a dire a voix haute, pas de l'interface.
+# ---------------------------------------------------------------------------
+
+AVERTISSEMENT_SOS_I18N = {
+    "fr": (
+        "Ces informations te donnent le droit marocain de facon "
+        "generale pour te proteger dans les moments de danger. Mizane "
+        "ne remplace pas l'avocat : des que cette situation est "
+        "passee, envoie ton dossier a un avocat pour qu'il suive "
+        "tes demarches."
+    ),
+    "ar": (
+        "هذه المعلومات تعطيك القانون المغربي بشكل عام لتحمي نفسك في "
+        "لحظات الخطر. ميزان لا يعوض المحامي : بمجرد انتهاء هذه "
+        "الوضعية، أرسل ملفك إلى محام ليتابع إجراءاتك."
+    ),
+    "dar": AVERTISSEMENT_SOS,
+    "en": (
+        "This information gives you Moroccan law in general terms to "
+        "protect yourself in moments of danger. Mizane does not "
+        "replace a lawyer: as soon as this situation is over, send "
+        "your file to a lawyer so they can follow your steps."
+    ),
+}
+
+
+def avertissement_sos(langue="fr"):
+    """Avertissement SOS dans la langue demandee (repli francais)."""
+    return AVERTISSEMENT_SOS_I18N.get(langue) or AVERTISSEMENT_SOS_I18N["fr"]
+
+
+BANDEAU_NUMEROS_URGENCE_I18N = {
+    "Protection civile (pompiers / ambulance)": {
+        "ar": "الوقاية المدنية (الإطفاء / الإسعاف)",
+        "dar": "الوقاية المدنية (المطافي / الإسعاف)",
+        "en": "Civil Protection (fire / ambulance)",
+    },
+    "Police secours": {
+        "ar": "شرطة النجدة",
+        "dar": "شرطة النجدة",
+        "en": "Emergency police",
+    },
+    "Gendarmerie royale": {
+        "ar": "الدرك الملكي",
+        "dar": "الدرك الملكي",
+        "en": "Royal Gendarmerie",
+    },
+    "Urgence depuis un mobile": {
+        "ar": "الطوارئ من الهاتف المحمول",
+        "dar": "الطوارئ من التيليفون",
+        "en": "Emergency from a mobile",
+    },
+}
+
+
+def bandeau_urgence(langue="fr"):
+    """Bandeau des numeros d'urgence avec le service traduit."""
+    bandeau = []
+    for entree in BANDEAU_NUMEROS_URGENCE:
+        service = entree["service"]
+        traductions = BANDEAU_NUMEROS_URGENCE_I18N.get(service, {})
+        bandeau.append(
+            {
+                "service": traductions.get(langue, service)
+                if langue != "fr"
+                else service,
+                "numero": entree["numero"],
+            }
+        )
+    return bandeau
+
+
+TRADUCTIONS_FICHES_SOS = {
+    "SOS_1_CONTROLE_POLICE": {
+        "titre": {
+            "ar": "مراقبة الهوية أو الحراسة النظرية",
+            "dar": "مراقبة الهوية ولا الحراسة النظرية",
+            "en": "Identity check or police custody",
+        },
+        "carte_courte": {
+            "ar": "ابق هادئا ولا تقاوم أبدا جسديا أي مراقبة. لك الحق في معرفة سبب توقيفك وإشعار أسرتك ومحاميك. لا توقع أي محضر دون قراءته أو الاستماع إلى قراءته كاملة.",
+            "dar": "بقى هادي وما تقاومش أبدا جسديا أي مراقبة. عندك الحق تعرف سبب التوقيف ديالك وتخبر العائلة ديالك والمحامي ديالك. ما توقع حتى محضر بلا ما تقراه ولا يتقرا ليك كامل.",
+            "en": "Stay calm and never physically resist a check. You have the right to know the reason for your arrest and to notify your family and your lawyer. Do not sign any report without reading it or having it read in full.",
+        },
+        "reflexes": {
+            "ar": [
+                "ابق هادئا ومهذبا : لا تعارض جسديا أبدا ولا تهن أي عنصر، لتفادي أي متابعة بتهمة الإهانة.",
+                "اطلب إشعار قريب ومحام : عبر بهدوء عن حقك في إخبار أسرتك وطلب مساعدة محام. يمكنك الاتصال بمحاميك من الساعة الأولى من حراستك النظرية، لمدة 30 دقيقة كحد أقصى. وفي حالات استثنائية (الإرهاب والجرائم الخطيرة)، يمكن تأخير هذا الاتصال.",
+                "اقرأ قبل توقيع المحضر : لا توقع أبدا محضرا بالعربية دون قراءته كلمة كلمة (أو الاستماع إلى قراءته بصوت عال). وإذا كان النص لا يعكس أقوالك، ارفض التوقيع واطلب تسجيل سبب رفضك.",
+            ],
+            "dar": [
+                "بقى هادي ومحترم : ما تعارضش جسديا أبدا وما تهين حتى عنصر، باش تتفادى أي متابعة بتهمة الإهانة.",
+                "طلب تخبر قريب ومحامي : عبر بهدوء على الحق ديالك باش تخبر العائلة ديالك وتطلب المساعدة ديال محامي. تقدر تتصل بالمحامي ديالك من الساعة الأولى ديال الحراسة النظرية، لمدة 30 دقيقة كحد أقصى. وفي حالات استثنائية (الإرهاب والجرائم الخطيرة)، هاد الاتصال يقدر يتأخر.",
+                "قرا قبل ما توقع المحضر : ما توقع أبدا محضر بالعربية بلا ما تقراه كلمة بكلمة (ولا يتقرا ليك بصوت عالي). وإلا كان النص ما كيعكسش الأقوال ديالك، رفض توقع وطلب يتسجل سبب الرفض ديالك.",
+            ],
+            "en": [
+                "Stay calm and polite: never physically resist or insult an officer, to avoid prosecution for contempt.",
+                "Ask to notify a relative and a lawyer: calmly state your right to inform your family and request a lawyer's assistance. You can contact your lawyer from the first hour of your custody, for a maximum of 30 minutes. In exceptional cases (terrorism and serious crimes), this contact may be delayed.",
+                "Read before signing the report: never sign a report in Arabic without reading it word for word (or having it read aloud). If the text does not reflect your words, refuse to sign and ask for the reason for your refusal to be recorded.",
+            ],
+        },
+    },
+    "SOS_2_LICENCIEMENT_SUR_CHAMP": {
+        "titre": {
+            "ar": "الطرد الفوري",
+            "dar": "الطرد في الحين",
+            "en": "Dismissal on the spot",
+        },
+        "carte_courte": {
+            "ar": "لا تغادر منصبك دون إشعار كتابي يحدد سبب الطرد. لا توقع أبدا إبراء لذمة (تصفية الحساب) ولا استقالة تحت الضغط. توجه في نفس اليوم إلى مفتشية الشغل لمعاينة الوضعية.",
+            "dar": "ما تخرجش من الخدمة بلا ورقة مكتوبة كتبين سبب الطرد. ما توقع أبدا إبراء لذمة (تصفية الحساب) ولا استقالة تحت الضغط. سير في نفس النهار عند مفتشية الشغل باش تعاين الوضعية.",
+            "en": "Do not leave your post without written notice stating the reason for dismissal. Never sign a final settlement receipt or a resignation under pressure. Go the same day to the labour inspectorate to have the situation recorded.",
+        },
+        "reflexes": {
+            "ar": [
+                "لا توقع شيئا تحت الضغط : ارفض توقيع رسالة استقالة مفروضة أو إبراء لذمة (تصفية الحساب) في الحين. وحتى إذا وقعت تحت الضغط، فلديك 60 يوما للتراجع، برسالة مضمونة أو أمام المحكمة، مع تحديد المبالغ التي ما زلت تطالب بها.",
+                "احتفظ بدليل على حضورك : إذا أخرجك المشغل دون كتابة، احتفظ بدليل مؤرخ على حضورك في مكان العمل في خزانتك في ميزان.",
+                "اتصل بمفتش الشغل في نفس اليوم : توجه فورا إلى مفتشية الشغل في مدينتك للتصريح بالطرد. انتبه : لديك 90 يوما من استلام قرار الطرد لرفع الدعوى أمام المحكمة، وإلا فقدت حقك. ويجب أن يكون هذا الأجل مكتوبا على القرار.",
+            ],
+            "dar": [
+                "ما توقع حتى حاجة تحت الضغط : رفض توقع رسالة استقالة مفروضة ولا إبراء لذمة (تصفية الحساب) في الحين. وحتى إلا وقعتي تحت الضغط، عندك 60 يوم باش تتراجع، برسالة مضمونة ولا قدام المحكمة، مع تحديد المبالغ اللي ما زال كتطالب بيها.",
+                "حافظ على دليل على الحضور ديالك : إلا خرجك المشغل بلا ورقة، حافظ على دليل مؤرخ على الحضور ديالك في مكان الخدمة في الخزانة ديالك في ميزان.",
+                "اتصل بمفتش الشغل في نفس النهار : سير فورا عند مفتشية الشغل في المدينة ديالك باش تصرح بالطرد. رد البال : عندك 90 يوم من استلام قرار الطرد باش ترفع الدعوى قدام المحكمة، وإلا ضيعتي الحق ديالك. وهاد الأجل خاصو يكون مكتوب على القرار.",
+            ],
+            "en": [
+                "Sign nothing under pressure: refuse to sign a forced resignation letter or a final settlement receipt on the spot. Even if you signed under pressure, you have 60 days to retract, by registered letter or before the court, stating the sums you still claim.",
+                "Keep proof of your presence: if the employer throws you out without anything in writing, keep time-stamped proof of your presence at the workplace in your Mizane vault.",
+                "Contact the labour inspector the same day: go immediately to the labour inspectorate in your city to declare the dismissal. Beware: you have 90 days from receiving the dismissal decision to bring the case before the court, otherwise you lose your right. This deadline must be written on the decision.",
+            ],
+        },
+    },
+    "SOS_3_EXPULSION_LOGEMENT": {
+        "titre": {
+            "ar": "إفراغ المسكن من طرف المالك",
+            "dar": "الإفراغ من الدار من طرف مول الدار",
+            "en": "Eviction from the home by the landlord",
+        },
+        "carte_courte": {
+            "ar": "لا يحق للمالك أبدا أن يفرغك أو يغير القفل دون حكم من المحكمة. لا تكسر الباب بنفسك إذا كان الدخول مغلقا. اجعل الوقائع تعاين فورا من طرف مفوض قضائي أو الشرطة.",
+            "dar": "مول الدار ما عندوش الحق أبدا يفرغك ولا يبدل القفل بلا حكم من المحكمة. ما تكسرش الباب براسك إلا كان الدخول مسدود. خلي الوقائع تتعاين فورا من طرف مفوض قضائي ولا البوليس.",
+            "en": "A landlord never has the right to evict you or change the lock without a court judgment. Do not force the door yourself if access is blocked. Have the facts recorded immediately by a judicial commissioner or the police.",
+        },
+        "reflexes": {
+            "ar": [
+                "لا تكسر القفل بنفسك : إذا غير القفل في غيابك، لا تخرب شيئا لتفادي أن تضع نفسك في خطأ.",
+                "اجعل محضرا رسميا يحرر : اتصل فورا بمفوض قضائي أو بالشرطة لمعاينة تغيير القفل أو قطع الماء والكهرباء.",
+                "اجمع أدلة الدفع : احفظ عقد الكراء ووصولات الكراء في خزانتك في ميزان.",
+            ],
+            "dar": [
+                "ما تكسرش القفل براسك : إلا تبدل القفل في الغياب ديالك، ما تخرب حتى حاجة باش ما تحطش راسك في الغلط.",
+                "خلي محضر رسمي يتحرر : اتصل فورا بمفوض قضائي ولا بالبوليس باش يعاينو تبديل القفل ولا قطع الما والضو.",
+                "جمع أدلة الدفع : حافظ على عقد الكرا ووصولات الكرا في الخزانة ديالك في ميزان.",
+            ],
+            "en": [
+                "Do not force the lock yourself: if the lock was changed in your absence, do not damage anything, to avoid putting yourself in the wrong.",
+                "Have an official report drawn up: immediately call a judicial commissioner or the police to record the lock change or the water and electricity cut-off.",
+                "Gather your payment evidence: save your lease and rent receipts in your Mizane vault.",
+            ],
+        },
+    },
+    "SOS_4_ACCIDENT_CIRCULATION": {
+        "titre": {
+            "ar": "حادثة سير",
+            "dar": "حادثة سير",
+            "en": "Road accident",
+        },
+        "carte_courte": {
+            "ar": "إذا كان هناك أي جريح، اتصل فورا بالشرطة ولا تكتف أبدا بمحضر ودي بسيط. وفي حالة أضرار مادية فقط، خذ صورا واسعة قبل تحريك العربات. وأعد قراءة كل خانة معلمة بعناية قبل توقيع المحضر.",
+            "dar": "إلا كان شي واحد مجروح، عيط فورا للبوليس وما تديرش أبدا محضر ودي بسيط. وفي حالة أضرار مادية بوحدها، خد صور واسعة قبل ما تحرك الطوموبيلات. وعاود قرا كل خانة معلمة بعناية قبل ما توقع المحضر.",
+            "en": "If anyone is injured, call the police immediately and never settle for a simple amicable report. For material damage only, take wide photos before moving the vehicles. Carefully re-read every ticked box before signing the report.",
+        },
+        "reflexes": {
+            "ar": [
+                "جريح = الشرطة إلزامية : في حالة إصابة (ولو خفيفة)، اطلب محضرا للشرطة أو الدرك واحصل على شهادة طبية أولية في نفس اليوم بالمستشفى.",
+                "صور قبل التحريك (أضرار مادية) : خذ صورا تظهر اللوحات ونقاط الاصطدام وموضع العربات على الطريق قبل إخلاء الطريق.",
+                "تحقق من الخانات المعلمة : أعد قراءة الصلبان المعلمة على المحضر الودي بعناية قبل التوقيع، لأن خانة واحدة معلمة خطأ قد تقلب المسؤوليات.",
+            ],
+            "dar": [
+                "مجروح = البوليس إلزامي : في حالة إصابة (ولو خفيفة)، طلب محضر البوليس ولا الدرك وخد شهادة طبية أولية في نفس النهار في السبيطار.",
+                "صور قبل التحريك (أضرار مادية) : خد صور كتبين اللوحات ونقاط الاصطدام وموضع الطوموبيلات في الطريق قبل ما تخوي الطريق.",
+                "تحقق من الخانات المعلمة : عاود قرا الصلبان المعلمة على المحضر الودي بعناية قبل التوقيع، حيت خانة وحدة معلمة غلط تقدر تقلب المسؤوليات.",
+            ],
+            "en": [
+                "Injured = police mandatory: in case of injury (even slight), demand a police or gendarmerie report and obtain an initial medical certificate the same day at the hospital.",
+                "Photos before moving (material damage): take photos showing the plates, the impact points and the position of the vehicles on the road before clearing the road.",
+                "Check the ticked boxes: carefully re-read the crosses ticked on the amicable report before signing, because a single wrongly ticked box can reverse liability.",
+            ],
+        },
+    },
+    "SOS_5_COMMISSAIRE_JUSTICE": {
+        "titre": {
+            "ar": "مرور مفوض قضائي",
+            "dar": "مرور مفوض قضائي",
+            "en": "Visit from a judicial commissioner",
+        },
+        "carte_courte": {
+            "ar": "اطلب رؤية البطاقة المهنية للمفوض القضائي ونسخة من السند أو الحكم. خذ دائما الوثيقة المسلمة، لأن رفض استلامها لا يوقف الإجراء. سجل ساعة الاستلام بالضبط وامسح الورقة في ميزان للتحقق من آجالك.",
+            "dar": "طلب تشوف البطاقة المهنية ديال المفوض القضائي ونسخة من السند ولا الحكم. خد دائما الوثيقة المسلمة، حيت رفض الاستلام ديالها ما كيوقفش الإجراء. سجل ساعة الاستلام بالضبط وسكاني الورقة في ميزان باش تتحقق من الآجال ديالك.",
+            "en": "Ask to see the judicial commissioner's professional card and a copy of the deed or judgment. Always take the document handed to you, because refusing to receive it does not stop the procedure. Note the exact time of receipt and scan the paper in Mizane to check your deadlines.",
+        },
+        "reflexes": {
+            "ar": [
+                "خذ الوثيقة دون معارضة : خذ الوثيقة دائما. وإذا رفضت استلامها، يعتبرها القانون مسلمة في اليوم العاشر بعد رفضك، وتبدأ آجالك من ذلك اليوم، دون أن تعرف مضمونها ولا موعد الجلسة. وبأخذها، تعرف المضمون وتحافظ على أجلك الكامل.",
+                "سجل التاريخ والساعة بالضبط : الأجل القانوني للطعن يعتمد على طبيعة السند ويبدأ من تسليم الوثيقة. الآجال تعتمد على السند : 30 يوما للاستئناف ضد حكم، 15 يوما للتعرض على حكم غيابي، 10 أيام للطعن في الاختصاص. لذلك يجب تسجيل التاريخ والساعة بالضبط وجعل السند يتحقق منه فورا.",
+                "امسح الوثيقة مع F10 : استعمل مدقق الوثيقة المستلمة في ميزان لتحديد طبيعة السند وإرساله بسرعة إلى محام.",
+            ],
+            "dar": [
+                "خد الوثيقة بلا معارضة : خد الوثيقة دائما. وإلا رفضتي تستلمها، القانون كيعتبرها مسلمة في اليوم العاشر من بعد الرفض ديالك، والآجال ديالك كتبدا من داك النهار، بلا ما تعرف شنو فيها ولا إمتى الجلسة. وبأخذها، كتعرف المضمون وكتحافظ على الأجل الكامل ديالك.",
+                "سجل التاريخ والساعة بالضبط : الأجل القانوني للطعن كيعتمد على طبيعة السند وكيبدا من تسليم الوثيقة. الآجال كتعتمد على السند : 30 يوم باش تستأنف حكم، 15 يوم باش تعارض حكم غيابي، 10 أيام باش تطعن في الاختصاص. لذاك خاصك تسجل التاريخ والساعة بالضبط وتخلي السند يتحقق منو فورا.",
+                "سكاني الوثيقة مع F10 : استعمل مدقق الوثيقة المستلمة في ميزان باش تحدد طبيعة السند وتصيفطو بسرعة لمحامي.",
+            ],
+            "en": [
+                "Take the document without objecting: always take the document. If you refuse to receive it, the law treats it as delivered on the 10th day after your refusal, and your deadlines start running from that day, without you knowing what it contains or when the hearing is. By taking it, you know the content and keep your full deadline.",
+                "Note the exact date and time: the statutory appeal deadline depends on the nature of the deed and starts running when the document is delivered. Deadlines depend on the deed: 30 days to appeal a judgment, 15 days to oppose a default judgment, 10 days to challenge jurisdiction. That is why you must note the exact date and time and have the deed checked right away.",
+                "Scan the document with F10: use the Mizane received-document checker to identify the nature of the deed and send it quickly to a lawyer.",
+            ],
+        },
+    },
+}
+
+
+def fiche_sos_localisee(fiche, langue="fr"):
+    """Copie d'une fiche SOS avec titre, carte et reflexes traduits."""
+    lang = langue if langue in LANGUES_CRISE else "fr"
+    copie = dict(fiche)
+    traductions = TRADUCTIONS_FICHES_SOS.get(fiche["code"], {})
+    if lang != "fr" and traductions:
+        copie["titre"] = traductions["titre"].get(lang, fiche["titre"])
+        copie["carte_courte"] = traductions["carte_courte"].get(
+            lang, fiche["carte_courte"]
+        )
+        copie["reflexes"] = list(
+            traductions["reflexes"].get(lang, fiche.get("reflexes", []))
+        )
+    return copie
+
+
+# ---------------------------------------------------------------------------
 # Correspondance Mode crise (paquet 4, MVP) : table deterministe portee
 # par les donnees, SANS duplication des fiches ci-dessus. Les interdits
 # sont des reformulations fidele des 3 reflexes verifies de chaque
@@ -537,6 +779,7 @@ def lister_situations_crise(langue: str = "fr") -> list[dict[str, Any]]:
     lang = langue if langue in LANGUES_CRISE else "fr"
     situations: list[dict[str, Any]] = []
     for fiche in FICHES_SOS:
+        fiche = fiche_sos_localisee(fiche, langue=lang)
         code = fiche["code"]
         meta = _CORRESPONDANCE_PAR_CODE.get(code, {})
         audio_ok, audio_url = verifier_audio_disponible(meta.get("audio_fichier"))

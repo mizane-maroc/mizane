@@ -9,6 +9,14 @@ from coffre.constantes import (
 from corpus.models import Domaine
 
 
+class ChampFichierTraduit(forms.FileInput):
+    """Champ fichier au libelle traduit (lot 1, 2026-12-07) :
+    le bouton natif "Choose File" du navigateur est remplace
+    par un libelle traduit par le middleware."""
+
+    template_name = "coffre/widgets/champ_fichier.html"
+
+
 class DepotPieceForm(forms.Form):
     """Depot : fichier, domaine choisi, nature facultative.
 
@@ -19,6 +27,7 @@ class DepotPieceForm(forms.Form):
 
     fichier = forms.FileField(
         label="Fichier a deposer",
+        widget=ChampFichierTraduit(),
         help_text=(
             "Taille maximale : " + TAILLE_MAX_LIBELLE + ". Formats "
             "acceptes : PDF, JPG, JPEG, PNG, DOC, DOCX, TXT."

@@ -37,7 +37,13 @@ from communs.constantes import (
 )
 from .models import Avocat, Citoyen, SessionUtilisateur, Specialite
 from .permissions import connexion_requise
-from .totp import generer_secret, url_otpauth, verifier_code
+from .totp import (
+    formater_secret,
+    generer_secret,
+    qr_code_base64,
+    url_otpauth,
+    verifier_code,
+)
 
 Utilisateur = get_user_model()
 
@@ -511,8 +517,10 @@ def configurer_double_auth(request):
         request,
         "comptes/double_authentification_configurer.html",
         {
-            "url_otpauth": url_otpauth(secret, utilisateur.email),
-            "code_manuel": secret,
+            "qr_code_base64": qr_code_base64(
+                url_otpauth(secret, utilisateur.email)
+            ),
+            "code_manuel": formater_secret(secret),
             "obligatoire": utilisateur.double_auth_obligatoire,
             "en_attente": en_attente,
         },

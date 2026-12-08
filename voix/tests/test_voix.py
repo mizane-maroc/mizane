@@ -85,9 +85,13 @@ class VoixVuesTestCase(TestCase):
             "jamais a partir de la transcription brute", contenu
         )
         self.assertIn("Jamal", contenu)
-        self.assertIn("ar-MA-JamalNeural", contenu)
+        # Lot 1 (2026-12-07) : les identifiants techniques des
+        # voix ne s'affichent plus dans l'interface, seuls les
+        # noms restent visibles.
+        self.assertNotIn("ar-MA-JamalNeural", contenu)
+        self.assertNotIn("ar-MA-MounaNeural", contenu)
+        self.assertNotIn("Moulay", contenu)
         self.assertIn("Mouna", contenu)
-        self.assertIn("ar-MA-MounaNeural", contenu)
         self.assertNotIn("Helio", contenu)
         self.assertIn("Information juridique générale", contenu)
         self.assertIn("ni enregistree ni conservee", contenu)
@@ -111,6 +115,61 @@ class VoixVuesTestCase(TestCase):
         )
         self.assertEqual(reponse.status_code, 401)
         self.assertIn("Token", reponse.json()["detail"])
+
+    def test_repondre_web_get_405(self):
+        """GET /voix/repondre-web/ : 405, POST seulement."""
+        reponse = self.client.get("/voix/repondre-web/")
+        self.assertEqual(reponse.status_code, 405)
+
+    def test_repondre_web_json_vide_400(self):
+        """POST JSON vide : 400 avec message clair."""
+        reponse = self.client.post(
+            "/voix/repondre-web/",
+            data=json.dumps({}),
+            content_type="application/json",
+        )
+        self.assertEqual(reponse.status_code, 400)
+        self.assertIn("texte_corrige", reponse.json()["erreur"])
+
+    def test_repondre_web_formulaire_vide_400_pas_500(self):
+        """Lot 1 (2026-12-07) : POST avec corps de formulaire
+        (pas JSON) : 400 propre, jamais 500. Avant la correction,
+        request.body levait RawPostDataException."""
+        reponse = self.client.post("/voix/repondre-web/", data={})
+        self.assertEqual(reponse.status_code, 400)
+        self.assertIn("erreur", reponse.json())
+
+    def test_repondre_web_json_valide_inchange(self):
+        """POST JSON valide : comportement inchange, reponse en
+        8 points avec la source declaree."""
+        reponse = self.client.post(
+            "/voix/repondre-web/",
+            data=json.dumps(
+                {
+                    "texte_corrige": "Question de test sur le bail de test",
+                    "langue": "fr",
+                }
+            ),
+            content_type="application/json",
+        )
+        self.assertEqual(reponse.status_code, 200)
+        donnees = reponse.json()
+        self.assertEqual(donnees["statut"], "reponse")
+        self.assertEqual(donnees["question"]["id"], self.question_bail.id)
+        self.assertEqual(len(donnees["points"]), 8)
+        self.assertEqual(donnees["source_reponse"], "texte_corrige")
+
+    def test_lecture_web_sans_mention_interne(self):
+        """Lot 1 (2026-12-07) : le JSON de lecture ne porte plus
+        la mention interne sur le choix de la voix."""
+        reponse = self.client.get(
+            f"/voix/lecture-web/{self.question_bail.id}/"
+        )
+        self.assertEqual(reponse.status_code, 200)
+        donnees = reponse.json()
+        self.assertNotIn("choisie_le", donnees["voix"])
+        self.assertNotIn("choisie_par", donnees["voix"])
+        self.assertNotIn("Moulay", reponse.content.decode("utf-8"))
 
     def test_lecture_sans_jeton_401(self):
         reponse = self.client.get(

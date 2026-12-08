@@ -10,8 +10,10 @@
 <label>Titre<input name="titre" required></label>
 <label>Type<select name="type_acte">{% for valeur, libelle in types_acte %}<option value="{{ valeur }}">{{ libelle }}</option>{% endfor %}</select></label>
 <label>Texte du modèle<textarea name="texte" rows="8"></textarea></label>
-<label>Fichier texte du modèle<input type="file" name="fichier_modele" accept=".txt,.md"></label>
-<label>En-tête du cabinet<input type="file" name="en_tete_cabinet" accept=".pdf,.png,.jpg,.jpeg"></label>
+<label>Fichier texte du modèle</label>
+{% include "partials/_champ_fichier.html" with champ_id="id_fichier_modele" champ_nom="fichier_modele" champ_accept=".txt,.md" %}
+<label>En-tête du cabinet</label>
+{% include "partials/_champ_fichier.html" with champ_id="id_en_tete_cabinet" champ_nom="en_tete_cabinet" champ_accept=".pdf,.png,.jpg,.jpeg" %}
 <label><input type="checkbox" name="assistance" value="oui"> Demander une configuration assistée</label>
 <button type="submit">Importer pour contrôle</button></form>
 <h2>Contrôle avant activation</h2>

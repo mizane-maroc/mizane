@@ -20,6 +20,7 @@ from .models import Avocat, CodeRecuperation, SessionUtilisateur
 from .services_securite import (
     exporter_donnees_compte,
     generer_codes_recuperation as generer_codes_service,
+    nom_appareil_lisible,
 )
 from .services_suppression import supprimer_compte
 
@@ -53,11 +54,22 @@ def page_securite(request):
     une seule fois, puis retires de la session."""
     utilisateur = request.user
     cle_courante = request.session.session_key
+    langue = request.GET.get("langue") or request.session.get("langue") or "fr"
+    if langue not in ("fr", "ar", "dar", "en"):
+        langue = "fr"
     sessions = SessionUtilisateur.objects.filter(
         utilisateur=utilisateur, active=True
     ).order_by("-cree_le")
     for session in sessions:
         session.est_courante = session.cle_session == cle_courante
+        session.appareil_lisible = nom_appareil_lisible(
+            session.appareil, langue=langue
+        )
+    alertes = list(utilisateur.alertes_connexion.all()[:20])
+    for alerte in alertes:
+        alerte.appareil_lisible = nom_appareil_lisible(
+            alerte.appareil, langue=langue
+        )
     codes_nouveaux = request.session.pop(
         "codes_recuperation_nouveaux", None
     )
@@ -73,7 +85,7 @@ def page_securite(request):
             ).count(),
             "codes_nouveaux": codes_nouveaux,
             "sessions": sessions,
-            "alertes": utilisateur.alertes_connexion.all()[:20],
+            "alertes": alertes,
             "est_avocat": avocat is not None,
             "avocat": avocat,
             "formulaire_photo": FormulairePhotoAvocat(instance=avocat)

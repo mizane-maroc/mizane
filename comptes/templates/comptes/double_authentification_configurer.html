@@ -7,8 +7,8 @@
 {% else %}
 <p>La double authentification est optionnelle pour votre compte. Elle protege votre compte avec un code en plus du mot de passe.</p>
 {% endif %}
-<p>Dans votre application d'authentification (par exemple Google Authenticator), ajoutez ce compte avec l'adresse ci-dessous, ou saisissez le code manuel.</p>
-<p>URL otpauth : <code>{{ url_otpauth }}</code></p>
+<p>Dans votre application d'authentification (par exemple Google Authenticator), scannez ce QR code pour ajouter ce compte. Si le scan est impossible, saisissez le code manuel ci-dessous.</p>
+{% if qr_code_base64 %}<p><img src="data:image/png;base64,{{ qr_code_base64 }}" alt="QR code de configuration de la double authentification" width="200" height="200"></p>{% endif %}
 <p>Code manuel : <code>{{ code_manuel }}</code></p>
 <p>Ensuite, saisissez le code a 6 chiffres affiche par l'application.</p>
 <form method="post">

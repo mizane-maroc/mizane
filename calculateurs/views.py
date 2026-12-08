@@ -22,6 +22,7 @@ from calculateurs.services import (
     calculer_delai,
     calculer_indemnite,
 )
+from communs.constantes import LANGUES_CHAMP_DATE
 from comptes.jeton_api import jeton_api_requis
 from dossiers.models import Calcul
 
@@ -75,6 +76,12 @@ def delais(request):
     message = None
     enregistre = False
     formulaire = DelaiForm(request.POST or None)
+    # Lot 1 (2026-12-07) : la date s'affiche dans la langue du
+    # site, pas dans celle du navigateur (mm/dd/yyyy).
+    langue = request.GET.get("langue") or request.session.get("langue") or "fr"
+    formulaire.fields["date_depart"].widget.attrs["lang"] = (
+        LANGUES_CHAMP_DATE.get(langue, "fr-FR")
+    )
     if request.method == "POST" and formulaire.is_valid():
         date_depart = formulaire.cleaned_data["date_depart"]
         delai_id = formulaire.cleaned_data["delai"]

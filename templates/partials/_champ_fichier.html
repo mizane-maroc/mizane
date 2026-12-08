@@ -1,0 +1,6 @@
+{# Selecteur de fichier traduit (lot 1) : le champ natif affiche "Choose File" dans la langue du navigateur ; ici l'entree est masquee et declenchee par un libelle traduit. Variables : champ_id, champ_nom, champ_accept. #}
+<span class="champ-fichier">
+  <label class="champ-fichier-bouton" for="{{ champ_id }}">Choisir un fichier</label>
+  <span class="champ-fichier-nom" data-nom-fichier>Aucun fichier choisi</span>
+  <input id="{{ champ_id }}" type="file" name="{{ champ_nom }}"{% if champ_accept %} accept="{{ champ_accept }}"{% endif %} class="champ-fichier-input" data-champ-fichier>
+</span>

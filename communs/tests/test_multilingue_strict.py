@@ -150,3 +150,216 @@ class TestMultilingueStrict(TestCase):
         html = self.client.get(url).content.decode("utf-8")
         self.assertIn('dir="rtl"', html)
         self.assertIn('lang="ar"', html)
+
+
+# Lot 2 (2026-12-07), langues 100 pour cent : les pages et formulaires
+# corriges par le lot rendent en 4 langues sans fragment francais,
+# les titres et points de la question 1 sont traduits, les fiches SOS
+# sont localisees, et le nom d'appareil suit la langue.
+from comptes.services_securite import nom_appareil_lisible
+from communaute.donnees_sos import (
+    avertissement_sos,
+    bandeau_urgence,
+    fiche_sos_localisee,
+    lister_situations_crise,
+)
+from corpus.models import Domaine, QuestionVerifiee
+
+PAGES_LOT2 = [
+    "calculateurs:indemnite",
+    "calculateurs:delais",
+    "comptes:page_inscription",
+    "parcours:abonnement",
+    "parcours:page_domaines",
+    "corpus:page_modeles",
+    "communaute:page_sos",
+    "communaute:page_crise",
+    "corpus:page_bibliotheque",
+    "avocats:page_avocats",
+    "comptes:page_connexion",
+    "parcours:accueil",
+]
+
+FRAGMENTS_LOT2 = [
+    "Salaire mensuel moyen",
+    "Ancienneté",
+    "Délégué des salariés",
+    "Catégorie (pour le préavis)",
+    "Mise en demeure",
+    "Sécurité de mon compte",
+    "Codes de récupération",
+    "Sessions actives",
+    "Révoquer",
+    "Droit de la famille",
+    "Droit pénal",
+    "Migration assistée",
+    "Transcription candidate",
+    "Note vocale darija",
+    "Contrôle d'identité ou garde à vue",
+    "Licenciement sur-le-champ",
+    "Expulsion du logement",
+    "Accident de la circulation",
+    "Passage d'un commissaire de justice",
+    "Had l'ma3loumat kat3tik",
+]
+
+
+class TestMultilingueLot2(TestCase):
+    def test_pages_lot2_quatre_langues_sans_francais(self):
+        import html as html_module
+        import re
+
+        def texte_visible(page):
+            page = re.sub(r"<script.*?</script>", "", page, flags=re.S)
+            page = re.sub(r"<style.*?</style>", "", page, flags=re.S)
+            page = re.sub(
+                r'<span\b[^>]*data-sans-traduction[^>]*>.*?</span>',
+                " ",
+                page,
+                flags=re.S | re.I,
+            )
+            page = re.sub(r"<[^>]+>", " ", page)
+            return html_module.unescape(page)
+
+        for nom in PAGES_LOT2:
+            url = reverse(nom)
+            for langue in ("fr", "en", "ar", "dar"):
+                reponse = self.client.get(url, {"langue": langue})
+                self.assertEqual(
+                    reponse.status_code, 200, f"{nom} langue={langue}"
+                )
+                html = reponse.content.decode("utf-8")
+                if langue in ("ar", "dar"):
+                    self.assertIn('dir="rtl"', html, f"{nom} {langue}")
+                else:
+                    self.assertIn('dir="ltr"', html, f"{nom} {langue}")
+                if langue != "fr":
+                    texte = texte_visible(html)
+                    for fragment in FRAGMENTS_LOT2:
+                        # L'avertissement SOS en dar EST la darija
+                        # romanisee (constante AVERTISSEMENT_SOS) :
+                        # ce n'est pas un residu francais.
+                        if langue == "dar" and fragment.startswith("Had l'"):
+                            continue
+                        self.assertNotIn(
+                            fragment, texte, f"{fragment} sur {nom} en {langue}"
+                        )
+
+    def test_question_traduite_titre_et_points(self):
+        domaine = Domaine.objects.create(
+            slug="test-lot2",
+            nom="Test lot 2",
+            nom_i18n={"ar": "اختبار", "dar": "اختبار", "en": "Test"},
+        )
+        question = QuestionVerifiee.objects.create(
+            domaine=domaine,
+            numero=1,
+            intitule="Question de test ?",
+            intitule_i18n={
+                "ar": "سؤال اختبار ؟",
+                "dar": "سؤال اختبار ؟",
+                "en": "Test question?",
+            },
+            points={
+                str(numero): {
+                    "fr": f"Point {numero} en francais.",
+                    "ar": f"النقطة {numero} بالعربية.",
+                    "dar": f"النقطة {numero} بالدارجة.",
+                    "en": f"Point {numero} in English.",
+                }
+                for numero in range(1, 9)
+            },
+        )
+        for langue, titre in (
+            ("ar", "سؤال اختبار ؟"),
+            ("dar", "سؤال اختبار ؟"),
+            ("en", "Test question?"),
+        ):
+            html = self.client.get(
+                reverse("parcours:detail_parcours", args=[question.pk]),
+                {"langue": langue},
+            ).content.decode("utf-8")
+            self.assertIn(titre, html, f"titre {langue}")
+            self.assertNotIn("Question de test ?", html, f"titre fr en {langue}")
+            self.assertNotIn(
+                "Point 1 en francais.", html, f"point fr en {langue}"
+            )
+        html = self.client.get(
+            reverse("parcours:questions_domaine", args=[domaine.slug]),
+            {"langue": "en"},
+        ).content.decode("utf-8")
+        self.assertIn("Test question?", html)
+        self.assertNotIn("Question de test ?", html)
+
+    def test_fiches_sos_localisees(self):
+        for langue, titre in (
+            ("ar", "مراقبة الهوية أو الحراسة النظرية"),
+            ("dar", "مراقبة الهوية ولا الحراسة النظرية"),
+            ("en", "Identity check or police custody"),
+        ):
+            situations = lister_situations_crise(langue=langue)
+            self.assertEqual(len(situations), 5)
+            self.assertEqual(situations[0]["titre"], titre)
+            self.assertNotIn(
+                "Contrôle d'identité", situations[0]["titre"]
+            )
+            fiche = fiche_sos_localisee(
+                {
+                    "code": "SOS_1_CONTROLE_POLICE",
+                    "titre": "Contrôle d'identité ou garde à vue",
+                    "carte_courte": "Reste calme.",
+                    "reflexes": ["Rester calme."],
+                },
+                langue=langue,
+            )
+            self.assertEqual(fiche["titre"], titre)
+        self.assertIn("Mizane ma kat3awadch", avertissement_sos("dar"))
+        self.assertNotIn("Mizane ma kat3awadch", avertissement_sos("fr"))
+        self.assertNotIn("Mizane ma kat3awadch", avertissement_sos("en"))
+        bandeau = bandeau_urgence("en")
+        self.assertEqual(bandeau[0]["service"], "Civil Protection (fire / ambulance)")
+        self.assertEqual(bandeau[0]["numero"], "15")
+
+    def test_nom_appareil_multilingue(self):
+        agent = (
+            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+        )
+        self.assertEqual(nom_appareil_lisible(agent), "Chrome sur Linux")
+        self.assertEqual(
+            nom_appareil_lisible(agent, langue="en"), "Chrome on Linux"
+        )
+        self.assertEqual(
+            nom_appareil_lisible(agent, langue="ar"), "Chrome على Linux"
+        )
+        self.assertEqual(nom_appareil_lisible(""), "Appareil inconnu")
+        self.assertEqual(
+            nom_appareil_lisible("", langue="en"), "Unknown device"
+        )
+
+    def test_urls_visibles_non_traduites(self):
+        """Les mots du dictionnaire ne doivent jamais etre traduits
+        a l'interieur d'un lien ou d'un nom de fichier visible :
+        loi-18-12-accidents-du-travail.ar.pdf reste intact en ar et
+        en, alors que les mots autour sont traduits."""
+        from communs.middleware_traductions import _traduire_html
+
+        html = (
+            "<p>Voir le fichier "
+            "loi-18-12-accidents-du-travail.ar.pdf "
+            "ou https://www.sgg.gov.ma/BO/bo_ar/2024/bo_6208_ar.pdf"
+            "</p>"
+        )
+        for langue in ("en", "ar", "dar"):
+            traduit = _traduire_html(html, langue)
+            self.assertIn(
+                "loi-18-12-accidents-du-travail.ar.pdf", traduit
+            )
+            self.assertIn(
+                "https://www.sgg.gov.ma/BO/bo_ar/2024/bo_6208_ar.pdf",
+                traduit,
+            )
+            self.assertNotIn("law-18-12", traduit)
+            self.assertNotIn("employment.ar.pdf", traduit)
+        traduit_en = _traduire_html(html, "en")
+        self.assertIn("View le fichier", traduit_en)

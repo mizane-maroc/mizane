@@ -32,6 +32,7 @@ import json
 
 from django.conf import settings
 from django.http import JsonResponse
+from django.http.request import RawPostDataException
 from django.shortcuts import render
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_GET, require_POST
@@ -40,8 +41,6 @@ from comptes.jeton_api import jeton_api_requis
 from corpus.models import QuestionVerifiee
 from moteur.services import MoteurReponses
 from voix.tts import (
-    DATE_CHOIX_VOIX,
-    LOCALE_DARIJA_DEFAUT,
     VOIX_DARIJA_NOMS,
     fournisseur_tts,
     preparer_lecture,
@@ -52,6 +51,62 @@ from voix.tts import (
 def _erreur(message, statut=400):
     """Reponse d'erreur JSON, avec un message clair."""
     return JsonResponse({"erreur": message}, status=statut)
+
+
+def _lire_donnees(request):
+    """Lit le corps JSON d'une requete POST.
+
+    Un POST avec un corps de formulaire (pas JSON) ne doit pas
+    declencher d'erreur 500 : Django refuse alors l'acces a
+    request.body une fois le flux lu (RawPostDataException).
+    Dans ce cas, on lit les champs du formulaire quand ils sont
+    presents, sinon on renvoie une erreur 400 claire. Renvoie
+    (donnees, reponse_erreur) avec un seul des deux renseigne.
+    """
+    type_contenu = (request.content_type or "").lower()
+    if "application/json" not in type_contenu and request.POST:
+        return (
+            {
+                "texte_corrige": request.POST.get("texte_corrige"),
+                "langue": request.POST.get("langue") or "fr",
+                "transcription_brute": request.POST.get(
+                    "transcription_brute"
+                ),
+            },
+            None,
+        )
+    try:
+        donnees = json.loads(request.body.decode("utf-8"))
+    except RawPostDataException:
+        if request.POST:
+            return (
+                {
+                    "texte_corrige": request.POST.get("texte_corrige"),
+                    "langue": request.POST.get("langue") or "fr",
+                    "transcription_brute": request.POST.get(
+                        "transcription_brute"
+                    ),
+                },
+                None,
+            )
+        return (
+            None,
+            _erreur(
+                "Le corps de la requete doit etre du JSON : "
+                "envoyez un objet JSON avec le champ texte_corrige."
+            ),
+        )
+    except (ValueError, UnicodeDecodeError):
+        return (
+            None,
+            _erreur("Le corps de la requete n'est pas du JSON valide."),
+        )
+    if not isinstance(donnees, dict):
+        return (
+            None,
+            _erreur("Le corps de la requete doit etre un objet JSON."),
+        )
+    return donnees, None
 
 
 def _avertissement(langue="fr"):
@@ -72,11 +127,8 @@ def saisie_vocale(request):
     fournisseur = fournisseur_tts()
     contexte = {
         "avertissement": _avertissement("fr"),
-        "voix_id": fournisseur.voix_id,
         "voix_nom": VOIX_DARIJA_NOMS[fournisseur.voix_id],
-        "voix_locale": LOCALE_DARIJA_DEFAUT,
         "voix_disponibles": voix_disponibles(),
-        "voix_choisie_le": DATE_CHOIX_VOIX,
         "fournisseur_disponible": fournisseur.disponible(),
     }
     return render(request, "voix/saisie.html", contexte)
@@ -88,12 +140,9 @@ def repondre_voix_web(request):
     page web publique. Protégée par le jeton CSRF de la page, sans
     jeton API : le navigateur de l'utilisateur ne détient pas de
     jeton API."""
-    try:
-        donnees = json.loads(request.body.decode("utf-8"))
-    except (ValueError, UnicodeDecodeError):
-        return _erreur("Le corps de la requete n'est pas du JSON valide.")
-    if not isinstance(donnees, dict):
-        return _erreur("Le corps de la requete doit etre un objet JSON.")
+    donnees, erreur = _lire_donnees(request)
+    if erreur is not None:
+        return erreur
     texte_corrige = donnees.get("texte_corrige")
     if texte_corrige is None or not str(texte_corrige).strip():
         return _erreur(
@@ -136,12 +185,9 @@ def repondre_voix(request):
     (Authorization: Token <cle>), obligatoire depuis la decision
     Lot 1 n. 9 (18 novembre 2026).
     """
-    try:
-        donnees = json.loads(request.body.decode("utf-8"))
-    except (ValueError, UnicodeDecodeError):
-        return _erreur("Le corps de la requete n'est pas du JSON valide.")
-    if not isinstance(donnees, dict):
-        return _erreur("Le corps de la requete doit etre un objet JSON.")
+    donnees, erreur = _lire_donnees(request)
+    if erreur is not None:
+        return erreur
     texte_corrige = donnees.get("texte_corrige")
     if texte_corrige is None or not str(texte_corrige).strip():
         return _erreur(

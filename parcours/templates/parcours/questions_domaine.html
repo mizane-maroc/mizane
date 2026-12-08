@@ -17,7 +17,7 @@
   <div class="king-card p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
     <div>
       <span class="text-xs font-bold text-amber-700">Question #{{ question.numero|default:forloop.counter }}</span>
-      <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">{{ question.intitule }}</h2>
+      <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">{{ question.titre_affiche|default:question.intitule }}</h2>
     </div>
     <div class="flex flex-wrap gap-2 shrink-0">
       <a href="{% url 'parcours:detail_parcours' question_id=question.id %}" class="king-btn-primary text-xs py-2 px-4">Ouvrir le parcours</a>
