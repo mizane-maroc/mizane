@@ -1,7 +1,7 @@
 """Tests Lot 6 : Passeport familial et calculateur successoral
 Moudawana (critere 4.14.8)."""
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import TestCase, override_settings
 
 from comptes.models import Avocat, Citoyen
 from dossiers.models import Passeport
@@ -265,9 +265,12 @@ class PasseportCycleTests(TestCase):
         )
         self.assertEqual(resultat["statut"], "ERREUR")
 
+    @override_settings(MIZANE_ACCES_OUVERT=False)
     def test_transmission_palier_1_refusee(self):
-        """Correction B1 : la transmission est reservee aux
-        paliers 2 et 3 (Avocat.palier, pas un role AVOCAT_*)."""
+        """Correction B1 : hors acces ouvert, la transmission
+        est reservee aux paliers 2 et 3 (Avocat.palier, pas un
+        role AVOCAT_*). En acces ouvert, tous les paliers
+        peuvent recevoir, comme pour les dossiers F8."""
         self._brouillon_complet()
         marquer_passeport_pret(self.citoyen)
         resultat = transmettre_passeport_a_avocat(

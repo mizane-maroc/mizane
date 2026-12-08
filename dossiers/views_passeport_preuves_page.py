@@ -15,6 +15,7 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 
 from comptes.models import Citoyen
+from comptes.services_annuaire import avocats_listables
 from corpus.models import Domaine
 from dossiers.models import Piece
 from dossiers.models_passeport_preuves import FaitChronologique, PasseportPreuves
@@ -25,6 +26,7 @@ from dossiers.services_passeport_preuves import (
     enregistrer_fait_chronologique,
     obtenir_chronologie_ordonnee,
     rattacher_piece_au_fait,
+    transmettre_passeport_preuves_f8,
     verser_vers_dossier_f8,
 )
 
@@ -84,6 +86,15 @@ def _message_ok(code, passeport, nombre_passeports, nombre_faits):
         return "Pièce rattachée au fait. Prochaine étape : préparer le dossier."
     if code == "dossier":
         return "Dossier préparé depuis le passeport. Tu peux le retrouver dans tes dossiers."
+    if code == "transmis":
+        destinataire = ""
+        if passeport.dossier_f8_id and passeport.dossier_f8.avocat_id:
+            destinataire = " à %s" % passeport.dossier_f8.avocat.nom_complet
+        return (
+            "Dossier transmis%s. L'avocat a 72 heures pour "
+            "accepter ou refuser, tu seras notifié ici."
+            % destinataire
+        )
     return ""
 
 
@@ -140,6 +151,37 @@ def page_passeport_preuves(request):
                     )
                     verser_vers_dossier_f8(passeport)
                     return _rediriger(passeport, "dossier", "resultat")
+                elif action == "transmettre":
+                    passeport = get_object_or_404(
+                        PasseportPreuves,
+                        pk=request.POST.get("passeport_id"),
+                        citoyen=citoyen,
+                    )
+                    if passeport.statut == PasseportPreuves.STATUT_TRANSMIS:
+                        message = "Ce dossier a déjà été transmis à un avocat."
+                    elif not passeport.dossier_f8_id:
+                        message = "Prépare d'abord le dossier avant de le transmettre."
+                    elif request.POST.get("consentement") != "oui":
+                        message = "Le consentement explicite est obligatoire avant transmission."
+                    else:
+                        avocat = avocats_listables().filter(
+                            pk=request.POST.get("avocat_id")
+                        ).first()
+                        if avocat is None:
+                            message = "Avocat introuvable dans l'annuaire."
+                        else:
+                            resultat = transmettre_passeport_preuves_f8(
+                                passeport,
+                                avocat,
+                                consentement_explicite=True,
+                            )
+                            if resultat.get("statut") == "TRANSMIS":
+                                return _rediriger(
+                                    passeport, "transmis", "resultat"
+                                )
+                            message = resultat.get(
+                                "message", "Transmission impossible."
+                            )
                 elif action == "fait":
                     passeport = get_object_or_404(
                         PasseportPreuves,
@@ -175,6 +217,23 @@ def page_passeport_preuves(request):
                 code_ok, passeport, len(passeports), len(chronologie)
             )
     nombre_pieces = sum(len(fait.get("pieces") or []) for fait in chronologie)
+    avocats_transmission = []
+    avocat_preselectionne = None
+    if (
+        citoyen
+        and passeport
+        and passeport.dossier_f8_id
+        and passeport.statut != PasseportPreuves.STATUT_TRANSMIS
+    ):
+        avocats_transmission = list(
+            avocats_listables().prefetch_related("specialites")
+        )
+        demande = request.GET.get("avocat")
+        if demande:
+            for candidat in avocats_transmission:
+                if str(candidat.pk) == str(demande):
+                    avocat_preselectionne = candidat
+                    break
     if not passeport:
         etape = 1
     elif passeport.dossier_f8_id:
@@ -200,6 +259,8 @@ def page_passeport_preuves(request):
             "categories_rattachement": CATEGORIES_RATTACHEMENT,
             "etape": etape,
             "domaines": Domaine.objects.order_by("nom")[:100],
+            "avocats_transmission": avocats_transmission,
+            "avocat_preselectionne": avocat_preselectionne,
             "pieces_coffre": Piece.objects.filter(coffre__citoyen=citoyen).order_by("date_depot", "pk") if citoyen else [],
             "message": message,
         },

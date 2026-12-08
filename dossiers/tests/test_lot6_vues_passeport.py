@@ -2,7 +2,7 @@
 import json
 
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.urls import reverse
 
 from comptes.models import Avocat, Citoyen, JetonAPI
@@ -127,7 +127,11 @@ class PasseportVueTests(TestCase):
         )
         self.assertEqual(reponse.status_code, 400)
 
+    @override_settings(MIZANE_ACCES_OUVERT=False)
     def test_transmettre_palier_1_403(self):
+        """Hors acces ouvert, la transmission du passeport
+        familial est reservee aux paliers 2 et 3 (403). En
+        acces ouvert, tous les paliers peuvent recevoir."""
         self._poster_json(
             reverse("dossiers:api_passeport_brouillon"),
             {

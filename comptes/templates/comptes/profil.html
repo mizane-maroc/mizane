@@ -41,6 +41,30 @@
 </div>
 {% endif %}
 
+{% if dossiers_prets %}
+<div class="king-card p-6 mb-6">
+  <h2 class="text-lg font-extrabold text-slate-900 mb-2">Transmettre ton dossier prêt</h2>
+  <p class="text-sm text-slate-600 mb-4">Ton dossier est prêt. Choisis un avocat pour le lui transmettre, avec ton consentement explicite. Aucune commission, 0%.</p>
+  {% for dossier in dossiers_prets %}
+  <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 mb-3">
+    <p class="font-bold text-slate-900 text-sm">« {{ dossier.titre }} »</p>
+    {% if avocats_transmission %}
+    <ul class="list-none space-y-2 mt-3">
+      {% for avocat in avocats_transmission %}
+      <li class="flex flex-wrap items-center justify-between gap-2 text-sm">
+        <span class="text-slate-800">{{ avocat.nom_complet }} ({{ avocat.ville }}, Barreau {{ avocat.barreau }}, Palier {{ avocat.palier }}){% if not avocat.justificatif_barreau_verifie %} <span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800">Non vérifié (test)</span>{% endif %}</span>
+        <a href="{% url 'dossiers:page_passeport_preuves' %}?passeport={{ dossier.pk }}&avocat={{ avocat.pk }}" class="king-btn-primary text-xs no-underline">Transmettre à cet avocat</a>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="text-sm text-slate-600 mt-2">Aucun avocat listable pour le moment : aucun avocat n'a encore complété sa fiche (nom, ville, barreau, spécialité). Ton dossier reste prêt ici en attendant.</p>
+    {% endif %}
+  </div>
+  {% endfor %}
+</div>
+{% endif %}
+
 {% if categories_fonctionnalites %}
 <div class="space-y-6">
   {% for categorie in categories_fonctionnalites %}

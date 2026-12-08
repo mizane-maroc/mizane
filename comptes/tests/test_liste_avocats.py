@@ -6,7 +6,7 @@ listes, aucun classement ni mise en avant, filtre optionnel par
 specialite. Route publique, sans authentification.
 """
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.urls import reverse
 
 from comptes.models import Avocat, Specialite
@@ -90,6 +90,8 @@ class ListeAvocatsTests(TestCase):
                     "ville",
                     "barreau",
                     "habitue_dossiers_mre",
+                    "verifie",
+                    "mode_test",
                     "specialites",
                 },
             )
@@ -171,6 +173,7 @@ class PageAvocatsTests(TestCase):
         ]:
             self.assertIn('value="%s"' % code, contenu)
 
+    @override_settings(MIZANE_ACCES_OUVERT=False)
     def test_page_vide_explique_le_pilote(self):
         reponse = self.client.get(reverse("avocats:page_avocats"))
         self.assertEqual(reponse.status_code, 200)

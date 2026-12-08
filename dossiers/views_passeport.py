@@ -158,7 +158,9 @@ def api_passeport_pret(request):
 def api_passeport_transmettre(request):
     """POST JSON : {"avocat_id": 2, "consentement_explicite":
     true}. Reserve au citoyen proprietaire. Consentement
-    explicite obligatoire. Avocat palier 2 ou 3 seulement."""
+    explicite obligatoire. Avocat palier 2 ou 3 seulement,
+    sauf en acces ouvert (mode test) ou tous les paliers
+    peuvent recevoir."""
     donnees, erreur = _corps_json(request)
     if erreur is not None:
         return erreur

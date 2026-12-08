@@ -3,8 +3,8 @@
 {% block contenu %}
 <section class="king-page-hero rounded-2xl p-6 sm:p-10 my-6 shadow-lg">
   <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold mb-3">0% commission · Sans classement payant</span>
-  <h1 class="text-2xl sm:text-4xl font-extrabold text-white">Trouver un avocat vérifié</h1>
-  <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl">Annuaire neutre des avocats inscrits au Barreau au Maroc. Aucun classement sponsorisé.</p>
+  <h1 class="text-2xl sm:text-4xl font-extrabold text-white">{% if acces_ouvert %}Trouver un avocat{% else %}Trouver un avocat vérifié{% endif %}</h1>
+  <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl">Annuaire neutre des avocats inscrits au Barreau au Maroc. Aucun classement sponsorisé.{% if acces_ouvert %} Pendant les tests, les avocats à fiche complète mais non encore vérifiés sont marqués « Non vérifié (test) ».{% endif %}</p>
 </section>
 
 <div class="king-card p-5 mb-6">
@@ -36,8 +36,15 @@
         <div class="text-xs font-bold text-emerald-700 uppercase">Barreau {{ avocat.barreau }}</div>
         <h2 class="text-lg font-extrabold text-slate-900">{{ avocat.nom_complet }}</h2>
         <p class="text-xs text-slate-600">{{ avocat.ville }}</p>
+        {% if not avocat.justificatif_barreau_verifie %}
+        <p class="mt-1"><span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800">Non vérifié (test)</span></p>
+        {% endif %}
       </div>
     </div>
+    <p class="text-xs text-slate-600">Palier {{ avocat.palier }} · {{ avocat.specialites.all|join:", "|default:"Spécialités à préciser" }}</p>
+    {% if est_citoyen %}
+    <a href="{% url 'dossiers:page_passeport_preuves' %}?avocat={{ avocat.pk }}" class="king-btn-primary text-sm no-underline inline-block mt-2">Transmettre mon dossier à cet avocat</a>
+    {% endif %}
   </div>
   {% empty %}
   <div class="king-card p-6 col-span-full space-y-3 text-sm text-slate-700">
@@ -47,7 +54,11 @@
     <p class="text-slate-600">Tu peux consulter l'annuaire officiel du barreau : les avocats qui y figurent ne sont pas partenaires Mizane.</p>
     {% else %}
     <p class="font-extrabold text-slate-900">Aucun avocat partenaire n'est encore inscrit dans cet annuaire.</p>
+    {% if acces_ouvert %}
+    <p>Pour apparaître ici pendant les tests, un avocat doit compléter sa fiche : nom, ville, barreau et au moins une spécialité. La vérification du barreau par Mizane reste obligatoire avant le lancement.</p>
+    {% else %}
     <p>Les premiers avocats partenaires arrivent avec le pilote : ils seront vérifiés un par un avant d'apparaître ici.</p>
+    {% endif %}
     <p>Prochaine étape : prépare ton passeport de preuves, puis reviens ici pour trouver un avocat.</p>
     <p class="text-slate-600">Tu peux consulter l'annuaire officiel du barreau : les avocats qui y figurent ne sont pas partenaires Mizane.</p>
     {% endif %}
