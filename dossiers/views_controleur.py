@@ -18,7 +18,7 @@ from comptes.models import Avocat
 from dossiers.services_lecture_document_f0 import extraire_texte_document_f0
 
 
-def _analyser(request):
+def _analyser(request, destinataire="citoyen"):
     texte = (request.POST.get("texte") or "").strip()
     resultat = None
     message = ""
@@ -57,8 +57,16 @@ def _analyser(request):
         elif confirmation_requise and request.POST.get("confirmer_texte") != "1":
             message = "Confirme le texte lu avant le contrôle."
         else:
-            resultat = analyser_clauses_avant_signature(texte)
-            message = "Contrôle terminé. Lis les alertes avant de signer."
+            resultat = analyser_clauses_avant_signature(
+                texte, destinataire=destinataire
+            )
+            if destinataire == "avocat":
+                message = (
+                    "Contrôle terminé. Vérifier les alertes et conseiller "
+                    "le client avant signature."
+                )
+            else:
+                message = "Contrôle terminé. Lis les alertes avant de signer."
             confirmation_requise = False
     return texte, resultat, message, confirmation_requise
 
@@ -75,6 +83,7 @@ def page_controleur_citoyen(request):
             "message": message,
             "confirmation_requise": confirmation_requise,
             "titre_page": "Contrôleur de document avant signature",
+            "destinataire": "citoyen",
         },
     )
 
@@ -86,7 +95,9 @@ def page_controleur_avocat(request):
             f"{reverse('comptes:page_connexion')}?next="
             f"{reverse('dossiers:page_controleur_avocat')}"
         )
-    texte, resultat, message, confirmation_requise = _analyser(request)
+    texte, resultat, message, confirmation_requise = _analyser(
+        request, destinataire="avocat"
+    )
     return render(
         request,
         "dossiers/controleur.html",
@@ -96,5 +107,6 @@ def page_controleur_avocat(request):
             "message": message,
             "confirmation_requise": confirmation_requise,
             "titre_page": "Contrôleur de clauses, espace avocat",
+            "destinataire": "avocat",
         },
     )

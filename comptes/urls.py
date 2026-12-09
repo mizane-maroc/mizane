@@ -22,6 +22,7 @@ urlpatterns = [
     path("creer-compte/", views_pages.page_inscription, name="page_inscription"),
     path("se-connecter/", views_pages.page_connexion, name="page_connexion"),
     path("mon-compte/", views_pages.page_profil, name="page_profil"),
+    path("notifications/", views_pages.page_notifications, name="page_notifications"),
     path("se-deconnecter/", views_pages.page_deconnexion, name="page_deconnexion"),
     path("inscription/", views.inscription, name="inscription"),
     path("connexion/", views.connexion, name="connexion"),

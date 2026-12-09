@@ -323,6 +323,19 @@ class ModeleActe(ModeleBase):
         ("autre", "Autre"),
     ]
 
+    # Libelle de domaine affiche sur les cartes de la page Modeles :
+    # "autre" est le modele simple, dit "General", les autres sont
+    # nommes par leur matiere pour que deux cartes du meme type
+    # d'acte ne se ressemblent plus (ex. les trois mises en
+    # demeure : General, Droit du travail, Baux).
+    LIBELLES_DOMAINE_MODELE = {
+        "autre": "Général",
+        "travail": "Droit du travail",
+        "baux": "Baux",
+        "moudawana": "Moudawana",
+        "societe": "Droit des sociétés",
+    }
+
     type_acte = models.CharField(
         "Type d'acte", max_length=30, choices=TYPES_ACTE
     )
@@ -369,6 +382,21 @@ class ModeleActe(ModeleBase):
     class Meta:
         verbose_name = "Modele d'acte"
         verbose_name_plural = "Modeles d'actes"
+
+    @property
+    def libelle_domaine_modele(self):
+        """Libelle de domaine affiche sur la carte du modele."""
+        return self.LIBELLES_DOMAINE_MODELE.get(
+            self.domaine_modele, self.get_domaine_modele_display()
+        )
+
+    @property
+    def libelle_complet(self):
+        """Type d'acte et domaine, ex. "Mise en demeure - Baux".
+        C'est le libelle affiche sur chaque carte de la page
+        Modeles et dans la liste du redacteur : deux modeles du
+        meme type ne portent plus jamais le meme libelle."""
+        return f"{self.get_type_acte_display()} - {self.libelle_domaine_modele}"
 
     def __str__(self):
         return f"{self.get_type_acte_display()} ({self.statut})"

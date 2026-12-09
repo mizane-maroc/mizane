@@ -65,7 +65,7 @@
     {% for modele in modeles %}
     <a href="{% url 'corpus:page_redacteur' %}?modele={{ modele.id }}" class="king-card p-5 no-underline flex flex-col gap-3">
       <div class="flex items-center justify-between gap-2">
-        <span class="inline-block px-3 py-1 rounded-full bg-amber-500/15 text-amber-700 text-xs font-extrabold">{{ modele.get_type_acte_display }}</span>
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-500/15 text-amber-700 text-xs font-extrabold">{{ modele.libelle_complet }}</span>
         {% if modele.date_verification %}<span class="text-[11px] font-semibold text-emerald-700">Vérifié le {{ modele.date_verification|date:"d/m/Y" }}</span>{% endif %}
       </div>
       {% if langue == "ar" or langue == "dar" %}

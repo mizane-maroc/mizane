@@ -7,6 +7,9 @@
 - nettoyer : affiche un champ texte court sans representation
   de liste (une ligne corrompue en base "['hamza ']" s'affiche
   "hamza", sans toucher a la base).
+- barreau_affiche : n'affiche un barreau que s'il ressemble a
+  un vrai barreau marocain (liste fermee des 17 barreaux),
+  sinon renvoie "" pour afficher « Barreau non renseigné ».
 """
 import re
 from datetime import date, datetime
@@ -38,6 +41,18 @@ def nettoyer(valeur):
     propres passent telles quelles.
     """
     return nettoyer_texte_simple(valeur)
+
+
+@register.filter(name="barreau_affiche")
+def barreau_affiche(valeur):
+    """Affiche un barreau seulement s'il ressemble a un vrai
+    barreau marocain (liste fermee des 17 barreaux). Sinon ""
+    : le gabarit affiche alors « Barreau non renseigné », sans
+    jamais inventer un barreau ni toucher a la base.
+    """
+    from comptes.services_annuaire import barreau_affiche as _barreau_affiche
+
+    return _barreau_affiche(valeur)
 
 
 _FORMATS_DATE = {

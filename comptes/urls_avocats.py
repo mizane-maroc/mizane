@@ -13,4 +13,5 @@ app_name = "avocats"
 urlpatterns = [
     path("", views.liste_avocats, name="liste_avocats"),
     path("page/", views.page_avocats, name="page_avocats"),
+    path("<int:avocat_id>/", views.detail_avocat, name="detail_avocat"),
 ]
