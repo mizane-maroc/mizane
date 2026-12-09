@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% load mizane_format %}
+{% block titre %}{{ avocat.nom_complet|nettoyer }} | Mizane{% endblock %}
+{% block contenu %}
+<section class="king-page-hero rounded-2xl p-6 sm:p-10 my-6 shadow-lg">
+  <p class="text-sm text-slate-300 mb-3"><a href="{% url 'avocats:page_avocats' %}" class="text-amber-300 font-bold no-underline">← Retour à l'annuaire</a></p>
+  <div class="flex items-center gap-4">
+    {% if avocat.photo %}
+    <img src="{{ avocat.photo.url }}" alt="Photo de {{ avocat.nom_complet|nettoyer }}" class="w-20 h-20 rounded-full object-cover border border-slate-300 shrink-0">
+    {% else %}
+    <div class="w-20 h-20 rounded-full bg-slate-200 flex items-center justify-center font-extrabold text-3xl text-slate-600 shrink-0">{{ avocat.nom_complet|nettoyer|first }}</div>
+    {% endif %}
+    <div>
+      {% if barreau %}
+      <div class="text-xs font-bold text-emerald-300 uppercase">Barreau {{ barreau }}</div>
+      {% else %}
+      <div class="text-xs font-bold text-slate-400 uppercase">Barreau non renseigné</div>
+      {% endif %}
+      <h1 class="text-2xl sm:text-4xl font-extrabold text-white">{{ avocat.nom_complet|nettoyer }}</h1>
+      <p class="text-sm text-slate-300 mt-1">{{ avocat.ville|nettoyer }}</p>
+      {% if avocat.justificatif_barreau_verifie %}
+      <p class="mt-2"><span class="inline-block text-xs font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300">Vérifié</span></p>
+      {% elif acces_ouvert %}
+      <p class="mt-2"><span class="inline-block text-xs font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800">Non vérifié (test)</span></p>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<div class="king-card p-6 mb-6 space-y-4">
+  <div>
+    <h2 class="text-lg font-extrabold text-slate-900 mb-2">Spécialités</h2>
+    {% if avocat.specialites.all %}
+    <ul class="list-disc list-inside text-sm text-slate-700">
+      {% for specialite in avocat.specialites.all %}
+      <li>{{ specialite.nom }}</li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="text-sm text-slate-600">Spécialités à préciser</p>
+    {% endif %}
+  </div>
+  {% if avocat.habitue_dossiers_mre %}
+  <p class="text-sm text-slate-700">Habitué aux dossiers MRE</p>
+  {% endif %}
+  {% if est_citoyen %}
+  <a href="{% url 'dossiers:page_passeport_preuves' %}?avocat={{ avocat.pk }}" class="king-btn-primary text-sm no-underline inline-block">Transmettre mon dossier à cet avocat</a>
+  {% endif %}
+  <p class="text-xs text-slate-500">Annuaire neutre, sans classement ni mise en avant. Aucune commission, 0%.</p>
+</div>
+{% endblock %}

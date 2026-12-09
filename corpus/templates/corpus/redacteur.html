@@ -46,7 +46,7 @@
         <label for="id_modele" class="block text-sm font-extrabold text-slate-900 mb-2">Modèle</label>
         <select id="id_modele" name="modele" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
           {# Les libelles d'optgroup sont des attributs : le middleware ne les traduit pas, on les rend dans la langue du site. #}
-          <optgroup label="{% if langue == 'en' %}Mizane templates{% elif langue == 'ar' %}نماذج ميزان{% elif langue == 'dar' %}نماذج ميزان{% else %}Modèles Mizane{% endif %}">{% for modele in modeles %}<option value="{{ modele.id }}"{% if valeurs.modele == modele.id|stringformat:"s" %} selected{% endif %}>{{ modele.get_type_acte_display }}{% if modele.texte_modele_ar %} | {{ modele.get_domaine_modele_display }} bilingue{% endif %}</option>{% endfor %}</optgroup>
+          <optgroup label="{% if langue == 'en' %}Mizane templates{% elif langue == 'ar' %}نماذج ميزان{% elif langue == 'dar' %}نماذج ميزان{% else %}Modèles Mizane{% endif %}">{% for modele in modeles %}<option value="{{ modele.id }}"{% if valeurs.modele == modele.id|stringformat:"s" %} selected{% endif %}>{{ modele.libelle_complet }}{% if modele.texte_modele_ar %} bilingue{% endif %}</option>{% endfor %}</optgroup>
           {% if modeles_personnels %}<optgroup label="{% if langue == 'en' %}My templates{% elif langue == 'ar' %}نماذجي الخاصة{% elif langue == 'dar' %}النماذج ديالي{% else %}Mes modèles{% endif %}">{% for modele in modeles_personnels %}<option value="perso-{{ modele.id }}"{% if valeurs.modele == "perso-"|add:modele.id|stringformat:"s" %} selected{% endif %}>{{ modele.titre }}</option>{% endfor %}</optgroup>{% endif %}
         </select>
       </div>
@@ -56,6 +56,44 @@
           <option value="fr"{% if valeurs.langue_modele != "ar" %} selected{% endif %}>Français</option>
           <option value="ar"{% if valeurs.langue_modele == "ar" %} selected{% endif %}>Arabe</option>
         </select>
+      </div>
+    </div>
+  </section>
+
+  <section class="king-card p-6 sm:p-8">
+    <h2 class="text-xl font-extrabold text-slate-900 mb-1">Aperçu de ton en-tête</h2>
+    <p class="text-sm text-slate-500 mb-5">Tel qu'il apparaîtra en haut de tes actes. Pour le modifier, utilise les champs ci-dessous.</p>
+    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 leading-relaxed">
+      <p>{{ valeurs.en_tete_nom|default:"Non renseigné" }}</p>
+      <p>{{ valeurs.en_tete_adresse|default:"Non renseigné" }}</p>
+      <p>Tél. : {{ valeurs.en_tete_telephone|default:"Non renseigné" }}, Courriel : {{ valeurs.en_tete_courriel|default:"Non renseigné" }}</p>
+      <p>Barreau : {{ valeurs.en_tete_barreau|default:"Non renseigné" }}</p>
+    </div>
+  </section>
+
+  <section class="king-card p-6 sm:p-8">
+    <h2 class="text-xl font-extrabold text-slate-900 mb-1">En-tête du cabinet</h2>
+    <p class="text-sm text-slate-500 mb-5">Ces informations apparaissent en haut de chaque acte préparé. Elles sont pré-remplies depuis ton profil avocat quand il existe, et modifiables ici. Sans adresse postale dans ton profil, la ville est utilisée.</p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div>
+        <label for="id_en_tete_nom" class="block text-sm font-extrabold text-slate-900 mb-2">Nom du cabinet / avocat</label>
+        <input id="id_en_tete_nom" name="en_tete_nom" value="{{ valeurs.en_tete_nom }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_en_tete_adresse" class="block text-sm font-extrabold text-slate-900 mb-2">Adresse</label>
+        <input id="id_en_tete_adresse" name="en_tete_adresse" value="{{ valeurs.en_tete_adresse }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_en_tete_telephone" class="block text-sm font-extrabold text-slate-900 mb-2">Téléphone</label>
+        <input id="id_en_tete_telephone" name="en_tete_telephone" value="{{ valeurs.en_tete_telephone }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_en_tete_courriel" class="block text-sm font-extrabold text-slate-900 mb-2">Courriel</label>
+        <input id="id_en_tete_courriel" name="en_tete_courriel" value="{{ valeurs.en_tete_courriel }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
+      </div>
+      <div>
+        <label for="id_en_tete_barreau" class="block text-sm font-extrabold text-slate-900 mb-2">Barreau</label>
+        <input id="id_en_tete_barreau" name="en_tete_barreau" value="{{ valeurs.en_tete_barreau }}" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:border-amber-500">
       </div>
     </div>
   </section>
@@ -159,6 +197,15 @@
         <button type="submit" class="king-btn-primary text-sm">Préparer</button>
         <span class="text-xs text-slate-500">Le texte préparé reste modifiable avant de terminer.</span>
       </div>
+      {% if apercu %}
+      <div class="pt-4 border-t border-slate-200">
+        <p class="text-sm font-semibold text-slate-900 mb-3">Document généré depuis un modèle vérifié au BO. L'avocat demeure seul auteur et responsable après relecture.</p>
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="submit" name="action" value="telecharger_docx" class="king-btn-navy text-sm">Télécharger en .docx (modifiable)</button>
+          <button type="submit" name="action" value="telecharger_pdf" class="king-btn-navy text-sm">Télécharger en .pdf</button>
+        </div>
+      </div>
+      {% endif %}
     </div>
   </section>
 </form>

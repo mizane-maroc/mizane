@@ -8,6 +8,7 @@ francais decoupe sur le point-virgule, et pas de BOM UTF-8.
 
 import csv
 import io
+from datetime import timezone as fuseau_utc
 
 from django.test import TestCase
 from django.utils import timezone
@@ -93,3 +94,83 @@ class TestExportCsvExcelFrancais(TestCase):
         self.assertIn("END:VEVENT", contenu)
         self.assertTrue(contenu.rstrip("\r\n").endswith("END:VCALENDAR"))
         self.assertIn("\r\n", contenu)
+
+    def test_ics_dossier_accepte_produit_vevent_avec_bonne_date(self):
+        # Cause du defaut 4 (9 decembre 2026) : le cockpit affichait
+        # la limite F8 du dossier accepte, mais l'export ICS ne
+        # listait que les AlerteDelai : calendrier vide (77 octets).
+        self.dossier.refresh_from_db()
+        self.assertIsNotNone(self.dossier.date_limite_acceptation)
+        contenu = exporter_calendrier_ics_palier3(self.avocat)
+        debut_attendu = self.dossier.date_limite_acceptation.astimezone(
+            fuseau_utc.utc
+        ).strftime("%Y%m%dT%H%M%SZ")
+        self.assertIn(f"UID:mizane-dossier-{self.dossier.id}@mizane", contenu)
+        self.assertIn(f"DTSTART:{debut_attendu}", contenu)
+        self.assertIn("DTEND:", contenu)
+        self.assertIn("SUMMARY:Limite d'acceptation : Dossier CsvFr", contenu)
+        self.assertIn(
+            "DESCRIPTION:Dossier Mizane : Dossier CsvFr (Accepte)",
+            contenu,
+        )
+
+    def test_ics_dossier_en_attente_aussi_inclus(self):
+        DossierF8.objects.create(
+            citoyen=self.citoyen,
+            avocat=self.avocat,
+            specialite=self.specialite,
+            titre="Dossier en attente",
+            ville="Rabat",
+            faits_resumes="Faits.",
+            statut="nouveau",
+            consentement=True,
+        )
+        contenu = exporter_calendrier_ics_palier3(self.avocat)
+        self.assertIn("SUMMARY:Limite d'acceptation : Dossier en attente", contenu)
+
+    def test_ics_alertes_actives_toujours_presentes(self):
+        alerte = AlerteDelai.objects.create(
+            avocat=self.avocat,
+            dossier=self.dossier,
+            libelle="Audience, salle 3 ; confirmer",
+            date_limite=timezone.now() + timezone.timedelta(days=2),
+        )
+        contenu = exporter_calendrier_ics_palier3(self.avocat)
+        self.assertIn(f"UID:mizane-alerte-{alerte.id}@mizane", contenu)
+        self.assertIn("SUMMARY:Audience\\, salle 3 \\; confirmer", contenu)
+        self.assertEqual(contenu.count("BEGIN:VEVENT"), 2)
+
+    def test_ics_summary_echappe_sans_casser_la_structure(self):
+        DossierF8.objects.create(
+            citoyen=self.citoyen,
+            avocat=self.avocat,
+            specialite=self.specialite,
+            titre="Dossier, test ; urgent \\ relance",
+            ville="Casablanca",
+            faits_resumes="Faits.",
+            statut=DOSSIER_ACCEPTE,
+            consentement=True,
+        )
+        contenu = exporter_calendrier_ics_palier3(self.avocat)
+        self.assertIn(
+            "SUMMARY:Limite d'acceptation : Dossier\\, test \\; urgent "
+            "\\\\ relance",
+            contenu,
+        )
+        for ligne in contenu.split("\r\n"):
+            if not ligne.startswith("SUMMARY:"):
+                continue
+            corps = ligne[len("SUMMARY:"):]
+            corps = (
+                corps.replace("\\\\", "").replace("\\,", "").replace("\\;", "")
+            )
+            self.assertNotIn(",", corps)
+            self.assertNotIn(";", corps)
+
+    def test_ics_vide_quand_rien_a_signaler(self):
+        DossierF8.objects.all().delete()
+        AlerteDelai.objects.all().delete()
+        contenu = exporter_calendrier_ics_palier3(self.avocat)
+        self.assertTrue(contenu.startswith("BEGIN:VCALENDAR"))
+        self.assertNotIn("BEGIN:VEVENT", contenu)
+        self.assertTrue(contenu.rstrip("\r\n").endswith("END:VCALENDAR"))

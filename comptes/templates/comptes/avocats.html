@@ -34,8 +34,14 @@
       <div class="w-14 h-14 rounded-full bg-slate-200 flex items-center justify-center font-extrabold text-xl text-slate-600 shrink-0">{{ avocat.nom_complet|nettoyer|first }}</div>
       {% endif %}
       <div>
-        <div class="text-xs font-bold text-emerald-700 uppercase">Barreau {{ avocat.barreau|nettoyer }}</div>
-        <h2 class="text-lg font-extrabold text-slate-900">{{ avocat.nom_complet|nettoyer }}</h2>
+        {% with barreau_affiche=avocat.barreau|barreau_affiche %}
+        {% if barreau_affiche %}
+        <div class="text-xs font-bold text-emerald-700 uppercase">Barreau {{ barreau_affiche }}</div>
+        {% else %}
+        <div class="text-xs font-bold text-slate-500 uppercase">Barreau non renseigné</div>
+        {% endif %}
+        {% endwith %}
+        <h2 class="text-lg font-extrabold text-slate-900"><a href="{% url 'avocats:detail_avocat' avocat.pk %}" class="text-slate-900 hover:text-amber-700 no-underline">{{ avocat.nom_complet|nettoyer }}</a></h2>
         <p class="text-xs text-slate-600">{{ avocat.ville|nettoyer }}</p>
         {% if not avocat.justificatif_barreau_verifie %}
         <p class="mt-1"><span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800">Non vérifié (test)</span></p>

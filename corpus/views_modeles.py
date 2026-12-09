@@ -6,7 +6,9 @@ from corpus.models import ModeleActe
 
 def page_modeles(request):
     """Liste les types de modèles et les modèles actifs vérifiés."""
-    modeles = ModeleActe.objects.filter(statut="actif").order_by("type_acte")
+    modeles = ModeleActe.objects.filter(statut="actif").order_by(
+        "type_acte", "id"
+    )
     types = [
         {"code": code, "libelle": libelle}
         for code, libelle in ModeleActe.TYPES_ACTE

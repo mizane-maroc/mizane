@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block titre %}Notifications | Mizane{% endblock %}
+{% block contenu %}
+<section class="king-page-hero rounded-2xl p-6 sm:p-8 my-6 shadow-lg">
+  <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Notifications</h1>
+  <p class="text-xs sm:text-sm text-slate-300 mt-1">Les alertes de tes dossiers et les nouveautés Mizane, plus récentes d'abord.</p>
+</section>
+
+{% if notifications %}
+<div class="space-y-3">
+  {% for notification in notifications %}
+  <div class="king-card p-5">
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <span class="inline-block text-xs font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-800">{{ notification.get_type_notification_display }}</span>
+      <span class="text-xs text-slate-500">{{ notification.cree_le|date:"d/m/Y H:i" }}{% if notification.statut == "lue" %} · Lue{% endif %}</span>
+    </div>
+    <p class="text-sm text-slate-800 mt-2">{{ notification.contenu }}</p>
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<div class="king-card p-6 space-y-3 text-sm text-slate-700">
+  <p class="font-extrabold text-slate-900">Aucune notification pour le moment. Les alertes de tes dossiers sont dans ton cockpit.</p>
+  {% if est_avocat %}
+  <p><a href="{% url 'dossiers:page_cockpit_avocat_f3' %}" class="king-btn-navy text-sm no-underline inline-block">Ouvrir le cockpit</a></p>
+  {% else %}
+  <p><a href="{% url 'comptes:page_profil' %}" class="king-btn-navy text-sm no-underline inline-block">Ouvrir mon espace</a></p>
+  {% endif %}
+</div>
+{% endif %}
+{% endblock %}

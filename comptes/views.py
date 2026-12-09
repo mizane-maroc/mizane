@@ -615,7 +615,7 @@ def liste_avocats(request):
     """
     from django.conf import settings
 
-    from comptes.services_annuaire import avocats_listables
+    from comptes.services_annuaire import avocats_listables, barreau_affiche
 
     acces_ouvert = getattr(settings, "MIZANE_ACCES_OUVERT", False)
     avocats = avocats_listables()
@@ -628,7 +628,7 @@ def liste_avocats(request):
         {
             "nom_complet": nettoyer_texte_simple(avocat.nom_complet),
             "ville": nettoyer_texte_simple(avocat.ville),
-            "barreau": nettoyer_texte_simple(avocat.barreau),
+            "barreau": barreau_affiche(avocat.barreau),
             "habitue_dossiers_mre": avocat.habitue_dossiers_mre,
             "verifie": avocat.justificatif_barreau_verifie,
             "mode_test": bool(
@@ -678,5 +678,38 @@ def page_avocats(request):
                 {"slug": code, "nom": nom}
                 for code, nom in SPECIALITES
             ],
+        },
+    )
+
+
+@require_GET
+def detail_avocat(request, avocat_id):
+    """Fiche publique d'un avocat de l'annuaire.
+
+    Mêmes règles que la liste : seuls les avocats listables
+    ont une fiche (404 sinon). La fiche n'expose que des faits
+    publics (nom, ville, barreau, spécialités, vérification) :
+    jamais le courriel ni le téléphone.
+    """
+    from django.conf import settings
+    from django.shortcuts import get_object_or_404
+
+    from comptes.services_annuaire import avocats_listables, barreau_affiche
+
+    avocat = get_object_or_404(
+        avocats_listables().prefetch_related("specialites"),
+        pk=avocat_id,
+    )
+    return render(
+        request,
+        "comptes/avocat_detail.html",
+        {
+            "avocat": avocat,
+            "barreau": barreau_affiche(avocat.barreau),
+            "acces_ouvert": getattr(
+                settings, "MIZANE_ACCES_OUVERT", False
+            ),
+            "est_citoyen": request.user.is_authenticated
+            and hasattr(request.user, "profil_citoyen"),
         },
     )

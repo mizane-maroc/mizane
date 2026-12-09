@@ -2,10 +2,13 @@
 
 import csv
 import io
+from datetime import timedelta, timezone as dt_timezone
 
 from django.core.exceptions import PermissionDenied
 from django.db.models import Count
+from django.utils import timezone
 
+from communs.constantes import DOSSIER_ACCEPTE, DOSSIER_NOUVEAU
 from corpus.models import VeilleBO
 from dossiers.models import AlerteDelai, DossierF8
 
@@ -88,20 +91,91 @@ def exporter_dossiers_csv_palier3(avocat):
     return sortie.getvalue()
 
 
+def _echapper_ics(texte):
+    """Echappe les caracteres reserves RFC 5545 pour les champs texte .ics."""
+    chaine = str(texte or "")
+    return (
+        chaine.replace("\\", "\\\\")
+        .replace(";", "\\;")
+        .replace(",", "\\,")
+        .replace("\r\n", "\\n")
+        .replace("\n", "\\n")
+    )
+
+
+def _formater_date_ics(moment):
+    """Formate une date en UTC avec suffixe Z (RFC 5545).
+
+    Une date naive (sans fuseau) est rendue telle quelle, sans Z.
+    """
+    if moment is None:
+        return ""
+    if moment.tzinfo is None:
+        return moment.strftime("%Y%m%dT%H%M%S")
+    return moment.astimezone(dt_timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+
+
 def exporter_calendrier_ics_palier3(avocat):
     _exiger_palier3(avocat)
     lignes = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Mizane//Palier 3//FR"]
+    horodatage = timezone.now().strftime("%Y%m%dT%H%M%SZ")
     alertes = AlerteDelai.objects.filter(
         avocat=avocat, statut=AlerteDelai.STATUT_ACTIVE
     ).order_by("date_limite", "id")
     for alerte in alertes:
-        debut = alerte.date_limite.strftime("%Y%m%dT%H%M%S")
+        debut = _formater_date_ics(alerte.date_limite)
+        fin = _formater_date_ics(
+            alerte.date_limite + timedelta(hours=1)
+            if alerte.date_limite
+            else None
+        )
         lignes.extend(
             [
                 "BEGIN:VEVENT",
                 f"UID:mizane-alerte-{alerte.id}@mizane",
+                f"DTSTAMP:{horodatage}",
                 f"DTSTART:{debut}",
-                f"SUMMARY:{alerte.libelle}",
+                f"DTEND:{fin}",
+                f"SUMMARY:{_echapper_ics(alerte.libelle)}",
+                "DESCRIPTION:"
+                + _echapper_ics(
+                    f"Alerte delai Mizane ({alerte.get_statut_display()})"
+                ),
+                "END:VEVENT",
+            ]
+        )
+    # Les echeances affichees dans le cockpit ne sont pas que des
+    # alertes : la limite d'acceptation F8 de chaque dossier de
+    # l'avocat est une echeance reelle, meme sans AlerteDelai.
+    dossiers = (
+        DossierF8.objects.filter(
+            avocat=avocat,
+            statut__in=(DOSSIER_NOUVEAU, DOSSIER_ACCEPTE),
+            date_limite_acceptation__isnull=False,
+        )
+        .order_by("date_limite_acceptation", "id")
+    )
+    for dossier in dossiers:
+        debut = _formater_date_ics(dossier.date_limite_acceptation)
+        fin = _formater_date_ics(
+            dossier.date_limite_acceptation + timedelta(hours=1)
+        )
+        lignes.extend(
+            [
+                "BEGIN:VEVENT",
+                f"UID:mizane-dossier-{dossier.id}@mizane",
+                f"DTSTAMP:{horodatage}",
+                f"DTSTART:{debut}",
+                f"DTEND:{fin}",
+                "SUMMARY:"
+                + _echapper_ics(
+                    f"Limite d'acceptation : {dossier.titre}"
+                ),
+                "DESCRIPTION:"
+                + _echapper_ics(
+                    f"Dossier Mizane : {dossier.titre} "
+                    f"({dossier.get_statut_display()})"
+                ),
                 "END:VEVENT",
             ]
         )

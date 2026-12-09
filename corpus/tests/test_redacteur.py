@@ -57,6 +57,11 @@ class RedacteurTests(TestCase):
             "acte_adverse": "",
             "faits": "",
             "pieces": "",
+            "en_tete_nom": "Cabinet Test",
+            "en_tete_adresse": "Casablanca",
+            "en_tete_telephone": "0612345678",
+            "en_tete_courriel": "cabinet@test.ma",
+            "en_tete_barreau": "Casablanca",
         }
         donnees.update(champs)
         return self.client.post(self.url, donnees)

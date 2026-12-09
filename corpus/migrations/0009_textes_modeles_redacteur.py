@@ -45,15 +45,22 @@ TEXTES_MODELES = {
     ),
     ("requete", "autre"): (
         "À Monsieur le Président du {tribunal}\n\n"
-        "Requête présentée par : {nom_requerant}, {adresse_requerant}\n"
-        "Contre : {nom_partie_adverse}, {adresse_partie_adverse}\n\n"
-        "Objet : {objet_de_la_requete}\n\n"
+        "Requête présentée par : {nom}, {adresse}\n"
+        "Qualité de la partie : {qualite_partie}\n"
+        "Contre : {destinataire_nom}, {destinataire_adresse}\n\n"
+        "Objet : {objet}\n"
+        "Dossier numéro : {numero_dossier}\n\n"
         "Monsieur le Président,\n\n"
         "J'ai l'honneur de vous exposer les faits suivants : {faits}.\n\n"
-        "Pour ces motifs, je vous demande de bien vouloir : {demandes}.\n\n"
-        "Je joins à la présente les pièces suivantes : {liste_des_pieces}.\n\n"
+        "Arguments : {arguments}.\n\n"
+        "Moyens : {moyens}.\n\n"
+        "En réponse à : {acte_adverse}.\n\n"
+        "Pour ces motifs, je vous demande de bien vouloir : {demande}, "
+        "dans un délai de {delai} jours.\n\n"
+        "Je joins à la présente les pièces suivantes : {pieces}.\n\n"
         "Fait à {ville}, le {date}.\n\n"
-        "{nom_requerant}",
+        "{nom}\n"
+        "{adresse}",
         "",
     ),
     ("conclusions", "autre"): (

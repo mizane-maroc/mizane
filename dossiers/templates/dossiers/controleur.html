@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block titre %}{{ titre_page }} | Mizane{% endblock %}
 {% block contenu %}
-<section class="page-hero"><p class="section-kicker">Contrôle avant signature</p><h1>{{ titre_page }}</h1><p>Colle le texte du document, ou joins un fichier, une photo ou un scan. Mizane signale les clauses à risque avant que tu signes.</p></section>
+<section class="page-hero"><p class="section-kicker">Contrôle avant signature</p><h1>{{ titre_page }}</h1><p>{% if destinataire == "avocat" %}Colle le texte du document, ou joins un fichier, une photo ou un scan. Mizane signale les clauses à risque pour conseiller le client avant signature.{% else %}Colle le texte du document, ou joins un fichier, une photo ou un scan. Mizane signale les clauses à risque avant que tu signes.{% endif %}</p></section>
 <section class="content-card">
 {% if message %}<p class="meta-badge">{{ message }}</p>{% endif %}
 <form method="post" enctype="multipart/form-data">
@@ -21,7 +21,7 @@
 <p>Niveau d'alerte : {% if resultat.feu == "ROUGE" %}rouge, clauses à risque détectées{% else %}orange, lis chaque clause avant de signer{% endif %}</p>
 {% if resultat.clauses_detectees %}
 <ul>
-{% for clause in resultat.clauses_detectees %}<li>{{ clause.alerte_fr }}</li>{% endfor %}
+{% for clause in resultat.clauses_detectees %}<li>{% if clause.alerte_avocat %}{{ clause.alerte_avocat }}{% else %}{{ clause.alerte_fr }}{% endif %}</li>{% endfor %}
 </ul>
 {% else %}
 <p>Aucune clause à risque connue détectée. Cela ne garantit pas que le document est sans risque.</p>

@@ -4,10 +4,11 @@ import json
 from django.conf import settings
 from django.contrib import messages
 from django.contrib.auth import login, logout
+from django.contrib.auth.decorators import login_required
 from django.shortcuts import redirect, render
 from django.urls import reverse
 
-from communs.constantes import SPECIALITES, SPECIALITES_DOMAINES
+from communs.constantes import ROLE_AVOCAT, SPECIALITES, SPECIALITES_DOMAINES
 from comptes import views as vues_api
 
 
@@ -479,6 +480,41 @@ def _libelle_formule_active(utilisateur, profil, formule_gratuite):
     return None
 
 
+def _en_tete_cabinet(profil):
+    """En-tete du cabinet tel qu'il apparaitra en haut des actes.
+
+    Donnees reprises du profil deja serialise (aucune requete
+    supplementaire) : nom, ville et barreau depuis le profil
+    avocat, telephone et courriel depuis le compte. Une valeur
+    manquante s'affiche "Non renseigné" et le drapeau incomplet
+    sert a afficher la note d'invitation a completer le profil.
+    Renvoie None pour un compte qui n'est pas avocat.
+    """
+    if profil.get("role") != "avocat":
+        return None
+    donnees = profil.get("profil") or {}
+
+    def valeur(texte):
+        texte = (texte or "").strip()
+        return texte if texte else "Non renseigné"
+
+    brutes = [
+        donnees.get("nom_complet"),
+        donnees.get("ville"),
+        profil.get("telephone"),
+        profil.get("email"),
+        donnees.get("barreau"),
+    ]
+    return {
+        "nom_complet": valeur(donnees.get("nom_complet")),
+        "ville": valeur(donnees.get("ville")),
+        "telephone": valeur(profil.get("telephone")),
+        "courriel": valeur(profil.get("email")),
+        "barreau": valeur(donnees.get("barreau")),
+        "incomplet": any(not (texte or "").strip() for texte in brutes),
+    }
+
+
 def page_profil(request):
     if not request.user.is_authenticated:
         return redirect(f"{reverse('comptes:page_connexion')}?next={reverse('comptes:page_profil')}")
@@ -489,6 +525,9 @@ def page_profil(request):
         espace_avocat = _espace_avocat(request.user)
     elif profil.get("role") == "citoyen":
         espace_citoyen = _espace_citoyen(profil)
+    en_tete_cabinet = (
+        _en_tete_cabinet(profil) if espace_avocat is not None else None
+    )
     formule_gratuite = bool(
         getattr(request.user, "formule_gratuite", False)
         or request.session.get("mizane_formule_gratuite")
@@ -519,6 +558,7 @@ def page_profil(request):
             "profil": profil,
             "espace_avocat": espace_avocat,
             "espace_citoyen": espace_citoyen,
+            "en_tete_cabinet": en_tete_cabinet,
             "categories_fonctionnalites": (
                 espace_citoyen["categories"] if espace_citoyen else None
             ),
@@ -537,3 +577,24 @@ def page_deconnexion(request):
         logout(request)
         return redirect("parcours:accueil")
     return render(request, "comptes/deconnexion.html")
+
+
+@login_required
+def page_notifications(request):
+    """Page Notifications : les notifications de l'utilisateur
+    connecte, plus recentes d'abord. Aucune fausse notification
+    n'est creee ici : seules celles deja en base s'affichent.
+    """
+    from journal.models import Notification
+
+    notifications = Notification.objects.filter(
+        utilisateur=request.user
+    ).order_by("-cree_le", "-id")
+    return render(
+        request,
+        "comptes/notifications.html",
+        {
+            "notifications": notifications,
+            "est_avocat": request.user.role == ROLE_AVOCAT,
+        },
+    )
