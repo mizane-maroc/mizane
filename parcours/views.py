@@ -1044,8 +1044,16 @@ def abonnement(request):
     # aide du formulaire d'inscription avocat (palier 1 : fiche
     # verifiee, bibliotheque, Bourse ; palier 2 : reception des
     # dossiers citoyens et MRE, cockpit et outils ; palier 3 :
-    # analytics marche et exports). Gratuit = contenu du palier 1,
-    # 0 DH, le temps des tests.
+    # analytics marche et exports). Decision Moulay 2026-12-08 :
+    # la formule Gratuit (temporaire, le temps des tests) a TOUTES
+    # les fonctionnalites du palier 3 tant que l'acces ouvert est
+    # actif ; hors acces ouvert, Gratuit redevient le contenu du
+    # palier 1 (cahier).
+    gratuit_inclus = (
+        [True, True, True, True, True, True, True, True]
+        if getattr(settings, "MIZANE_ACCES_OUVERT", False)
+        else [True, True, True, False, False, False, False, False]
+    )
     def _prix_dh(montant):
         return f"{montant:,}".replace(",", " ") + " DH"
 
@@ -1064,7 +1072,7 @@ def abonnement(request):
             "nom": "Gratuit",
             "prix": "0 DH",
             "note": "Temporaire, le temps des tests",
-            "inclus": [True, True, True, False, False, False, False, False],
+            "inclus": gratuit_inclus,
         },
         {
             "nom": "Palier 1",

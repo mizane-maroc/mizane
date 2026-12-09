@@ -1,6 +1,6 @@
 """Tests du service H2 (vue dediee avocat MRE)."""
 from django.core.exceptions import PermissionDenied
-from django.test import TestCase
+from django.test import TestCase, override_settings
 
 from communs.constantes import PALIER_1, PALIER_2, ROLE_AVOCAT, ROLE_CITOYEN
 from comptes.models import Avocat, Citoyen, Specialite, Utilisateur
@@ -84,6 +84,7 @@ class VueAvocatMreH2Tests(TestCase):
             ).exists()
         )
 
+    @override_settings(MIZANE_ACCES_OUVERT=False)
     def test_refus_avocat_sans_specialite_mre_ou_palier_1(self):
         user_non_mre = Utilisateur.objects.create_user(
             email="avocat.nonmre.h2@mizane.ma",
@@ -117,3 +118,22 @@ class VueAvocatMreH2Tests(TestCase):
 
         with self.assertRaises(PermissionDenied):
             obtenir_vue_avocat_mre_h2(avocat_palier1)
+
+    def test_palier1_mre_accepte_en_acces_ouvert(self):
+        """Decision Moulay 2026-12-08 : Gratuit = palier 3 le temps
+        des tests ; un avocat palier 1 a la specialite mre accede a
+        la vue MRE tant que l'acces ouvert est actif."""
+        avocat_palier1 = Avocat.objects.create(
+            utilisateur=Utilisateur.objects.create_user(
+                email="avocat.p1.ouvert.h2@mizane.ma",
+                password="MotDePasseValide123!",
+                role=ROLE_AVOCAT,
+            ),
+            nom_complet="Me Leila Kettani",
+            ville="Casablanca",
+            barreau="Casablanca",
+            palier=PALIER_1,
+        )
+        avocat_palier1.specialites.add(self.spec_mre)
+        vue = obtenir_vue_avocat_mre_h2(avocat_palier1)
+        self.assertIn("dossiers_f8", vue)
