@@ -17,19 +17,29 @@ from journal.models import JournalHorodate
 
 
 def _avocat_est_mre_et_eligible(avocat):
-    """Verifie que l'avocat est palier 2 ou 3 et possede la specialite mre."""
+    """Verifie que l'avocat possede la specialite mre et, hors acces
+    ouvert, qu'il est palier 2 ou 3. En acces ouvert, tout avocat a
+    la specialite mre est eligible, quel que soit son palier
+    (decision Moulay 2026-12-08 : Gratuit = palier 3 le temps des
+    tests)."""
     if avocat is None or not isinstance(avocat, Avocat):
         return False
+    if not avocat.specialites.filter(nom="mre").exists():
+        return False
+    from django.conf import settings
+
+    if getattr(settings, "MIZANE_ACCES_OUVERT", False):
+        return True
     if avocat.palier not in (PALIER_2, PALIER_3):
         return False
-    return avocat.specialites.filter(nom="mre").exists()
+    return True
 
 
 def obtenir_vue_avocat_mre_h2(avocat):
     """Construit la vue dediee avocat MRE (dossiers F8 et Passeports MRE).
 
-    Leve `PermissionDenied` si l'avocat n'est pas palier 2/3 ou n'a pas
-    la specialite `mre`.
+    Leve `PermissionDenied` si l'avocat n'a pas la specialite `mre`
+    ou, hors acces ouvert, s'il n'est pas palier 2/3.
     """
     if not _avocat_est_mre_et_eligible(avocat):
         raise PermissionDenied(

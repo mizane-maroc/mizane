@@ -40,7 +40,10 @@ def _resoudre_profil_citoyen(utilisateur_ou_citoyen):
 
 
 def _resoudre_profil_avocat(avocat_ou_utilisateur):
-    """Retourne un profil comptes.Avocat de palier 2 ou 3, ou None."""
+    """Retourne un profil comptes.Avocat de palier 2 ou 3, ou None.
+    En acces ouvert, tout profil avocat est accepte, quel que soit
+    son palier (decision Moulay 2026-12-08 : Gratuit = palier 3 le
+    temps des tests)."""
     if avocat_ou_utilisateur is None:
         return None
 
@@ -61,7 +64,15 @@ def _resoudre_profil_avocat(avocat_ou_utilisateur):
     else:
         raise ValidationError("Destinataire avocat invalide.")
 
-    if profil is None or getattr(profil, "palier", None) not in (
+    if profil is None:
+        raise ValidationError(
+            "La transmission du Passeport est reservee aux avocats de palier 2 ou 3."
+        )
+    from django.conf import settings
+
+    if getattr(settings, "MIZANE_ACCES_OUVERT", False):
+        return profil
+    if getattr(profil, "palier", None) not in (
         PALIER_2,
         PALIER_3,
     ):
