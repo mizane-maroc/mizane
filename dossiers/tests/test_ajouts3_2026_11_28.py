@@ -131,7 +131,7 @@ class TestAjouts3(TestCase):
         self.assertEqual(resultat["analytics"], [{"ville": "Casablanca", "specialite": "Baux", "dossiers": 3}])
         self.assertNotIn("Citoyen Ajouts3", str(resultat))
         csv_contenu = exporter_dossiers_csv_palier3(self.avocat)
-        self.assertIn("dossier,statut,ville,specialite,date_envoi", csv_contenu)
+        self.assertIn("dossier;statut;ville;specialite;date_envoi", csv_contenu)
         AlerteDelai.objects.create(
             avocat=self.avocat,
             dossier=self.dossier,

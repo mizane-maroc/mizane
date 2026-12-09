@@ -63,8 +63,12 @@ def construire_analytics_marche_palier3(avocat):
 
 def exporter_dossiers_csv_palier3(avocat):
     _exiger_palier3(avocat)
+    # Excel en locale francaise decoupe sur le point-virgule (separateur
+    # de liste Windows fr) et ne detecte l'UTF-8 que via le BOM : sans
+    # les deux, tout le fichier tient dans une seule colonne.
     sortie = io.StringIO()
-    ecrivain = csv.writer(sortie)
+    sortie.write("\ufeff")
+    ecrivain = csv.writer(sortie, delimiter=";")
     ecrivain.writerow(["dossier", "statut", "ville", "specialite", "date_envoi"])
     dossiers = (
         DossierF8.objects.filter(avocat=avocat)
