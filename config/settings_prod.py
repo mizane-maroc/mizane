@@ -92,11 +92,20 @@ SECURE_CONTENT_TYPE_NOSNIFF = True
 CSRF_COOKIE_HTTPONLY = True
 SESSION_COOKIE_SAMESITE = "Strict"
 
-# Courriels : a configurer avec le prestataire retenu.
-EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
+# Courriels : API HTTPS Brevo si BREVO_API_KEY est presente (Render
+# gratuit bloque le SMTP sortant, ports 25, 465, 587), sinon SMTP
+# classique. Decision de Moulay le 12 decembre 2026 : Brevo gratuit.
+BREVO_API_KEY = os.environ.get("BREVO_API_KEY", "")
+if BREVO_API_KEY:
+    EMAIL_BACKEND = "config.email_backend_brevo.BrevoEmailBackend"
+else:
+    EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
 EMAIL_HOST = os.environ.get("EMAIL_HOST", "")
 EMAIL_PORT = int(os.environ.get("EMAIL_PORT", "587"))
 EMAIL_USE_TLS = True
+# Delai maximal de la connexion SMTP : un echec courriel ne doit
+# plus bloquer un worker jusqu'a expiration.
+EMAIL_TIMEOUT = 10
 EMAIL_HOST_USER = os.environ.get("EMAIL_HOST_USER", "")
 EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "")
 DEFAULT_FROM_EMAIL = os.environ.get(
