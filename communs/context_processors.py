@@ -27,6 +27,10 @@ LIBELLES_BREADCRUMB = {
     ("mre", "accueil"): "Parcours MRE",
     ("avocats", "page_avocats"): "Avocats",
     ("dossiers", "page_cockpit_avocat_f3"): "Tableau de bord avocat",
+    ("dossiers", "page_agenda"): "Mon agenda",
+    ("dossiers", "page_conversations"): "Mes conversations",
+    ("dossiers", "page_conversation"): "Conversation",
+    ("dossiers", "page_mes_rendez_vous"): "Mes rendez-vous",
     ("dossiers", "page_depot_f0"): "Dépôt de document",
     ("dossiers", "page_controleur_citoyen"): "Contrôleur de document",
     ("communaute", "page_bourse"): "Bourse aux jurisprudences",
@@ -64,7 +68,21 @@ def langue_globale(request):
     from communs.constantes import LANGUES_CHAMP_DATE
     from communs.textes import textes_interface, textes_recherche
 
+    messages_non_lus = 0
+    utilisateur = getattr(request, "user", None)
+    if utilisateur is not None and getattr(
+        utilisateur, "is_authenticated", False
+    ):
+        try:
+            from dossiers.services_messagerie import (
+                nombre_messages_non_lus,
+            )
+
+            messages_non_lus = nombre_messages_non_lus(utilisateur)
+        except Exception:
+            messages_non_lus = 0
     return {
+        "messages_non_lus": messages_non_lus,
         "langue": langue,
         # Lot 1 (2026-12-07) : langue a poser sur les champs de
         # saisie de date, pour que le navigateur affiche la date

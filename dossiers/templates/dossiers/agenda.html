@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block titre %}Mon agenda : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card">
+  <h1>Mon agenda</h1>
+  {% if erreur_acces %}
+    <p>{{ erreur_acces }}</p>
+  {% elif palier_insuffisant %}
+    <p>L'agenda des délais et des audiences est réservé aux paliers 2 et 3.</p>
+    <p><a href="{% url 'parcours:abonnement' %}">Voir les formules d'abonnement</a></p>
+  {% elif agenda %}
+    <p>{{ agenda.total }} échéance(s), dont {{ agenda.urgentes }} urgente(s).</p>
+    <p class="flex flex-wrap gap-2">
+      <a href="{% url 'dossiers:page_agenda' %}" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold no-underline">Liste</a>
+      <a href="{% url 'dossiers:page_agenda' %}?vue=calendrier" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-slate-900 text-xs font-bold no-underline">Calendrier</a>
+      <a href="{% url 'alertes:nouveau' %}" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 text-xs font-bold no-underline">Nouvelle échéance</a>
+      <a href="{% url 'dossiers:export_calendrier_palier3' %}" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-slate-900 text-xs font-bold no-underline">Exporter .ics</a>
+      <a href="{% url 'dossiers:page_conversations' %}" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-slate-900 text-xs font-bold no-underline">Mes conversations{% if messages_non_lus %} ({{ messages_non_lus }} non lu(s)){% endif %}</a>
+    </p>
+
+    {% if vue == "calendrier" %}
+      <p class="flex flex-wrap gap-2 items-center">
+        <a href="{% url 'dossiers:page_agenda' %}?vue=calendrier&amp;annee={{ mois_precedent.0 }}&amp;mois={{ mois_precedent.1 }}">Mois précédent</a>
+        <strong>{{ mois }}/{{ annee }}</strong>
+        <a href="{% url 'dossiers:page_agenda' %}?vue=calendrier&amp;annee={{ mois_suivant.0 }}&amp;mois={{ mois_suivant.1 }}">Mois suivant</a>
+      </p>
+      <table class="w-full text-xs" style="border-collapse:collapse">
+        <thead>
+          <tr>
+            <th>Lundi</th><th>Mardi</th><th>Mercredi</th><th>Jeudi</th><th>Vendredi</th><th>Samedi</th><th>Dimanche</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for semaine in semaines %}
+          <tr>
+            {% for jour in semaine %}
+            <td class="align-top border border-slate-200 p-1" {% if jour and jour.aujourdhui %}style="background:#fef3c7"{% endif %}>
+              {% if jour %}
+                <a href="{% url 'dossiers:page_agenda' %}?vue=calendrier&amp;annee={{ annee }}&amp;mois={{ mois }}&amp;jour={{ jour.date|date:'Y-m-d' }}"><strong>{{ jour.numero }}</strong></a>
+                {% for echeance in jour.echeances %}
+                  <div><span aria-hidden="true" class="couleur-{{ echeance.couleur }}" style="display:inline-block;width:.55rem;height:.55rem;border-radius:9999px"></span> {{ echeance.libelle|truncatechars:28 }}</div>
+                {% endfor %}
+                {% if jour.autres %}<div>+ {{ jour.autres }} autre(s)</div>{% endif %}
+              {% endif %}
+            </td>
+            {% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% if jour_choisi %}
+        <h2 class="text-lg font-extrabold text-slate-900 mt-6">Échéances du {{ jour_choisi|date:"d/m/Y" }}</h2>
+        {% include "dossiers/_lignes_agenda.html" with lignes=lignes_jour %}
+      {% endif %}
+    {% else %}
+      {% if agenda.lignes %}
+        {% include "dossiers/_lignes_agenda.html" with lignes=agenda.lignes %}
+      {% else %}
+        <p>Aucune échéance. Les limites d'acceptation, vos alertes de délai et vos rendez-vous confirmés apparaîtront ici.</p>
+      {% endif %}
+    {% endif %}
+
+    <h2 class="text-lg font-extrabold text-slate-900 mt-6">Proposer un rendez-vous</h2>
+    {% if dossiers_acceptes %}
+      {% for dossier in dossiers_acceptes %}
+      <form method="post" action="{% url 'dossiers:proposer_rendez_vous' dossier.id %}" class="flex flex-wrap gap-2 items-end my-2">
+        {% csrf_token %}
+        <span class="text-sm font-bold">{{ dossier.titre }}</span>
+        <label class="text-xs">Date et heure
+          <input type="datetime-local" name="date_heure" required lang="{{ lang_champ_date }}">
+        </label>
+        <label class="text-xs">Mode
+          <select name="mode">
+            <option value="visio">Visio</option>
+            <option value="telephone">Téléphone</option>
+            <option value="cabinet">Cabinet</option>
+          </select>
+        </label>
+        <label class="text-xs">Note
+          <input type="text" name="note">
+        </label>
+        <button type="submit" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold cursor-pointer">Proposer ce créneau</button>
+      </form>
+      {% endfor %}
+    {% else %}
+      <p>Aucun dossier accepté pour le moment. Un rendez-vous se propose sur un dossier transmis.</p>
+    {% endif %}
+  {% endif %}
+</section>
+{% endblock %}

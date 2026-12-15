@@ -97,7 +97,7 @@ class ReceptionMreTests(TestCase):
         self.assertContains(reponse, "Identite masquee avant acceptation")
         self.assertNotContains(reponse, "Citoyen MRE Test")
         self.assertNotContains(reponse, "mre@test.ma")
-        self.assertNotContains(reponse, "Contacter le citoyen")
+        self.assertNotContains(reponse, "Écrire au citoyen")
 
     def test_prendre_en_charge_debloque_les_coordonnees(self):
         self.client.force_login(self.utilisateur_avocat)
@@ -108,7 +108,8 @@ class ReceptionMreTests(TestCase):
         self.assertContains(reponse, "pris en charge")
         self.assertContains(reponse, "Citoyen MRE Test")
         self.assertContains(reponse, "mre@test.ma")
-        self.assertContains(reponse, "Contacter le citoyen")
+        self.assertContains(reponse, "Écrire au citoyen")
+        self.assertNotContains(reponse, "mailto:")
         self.dossier.refresh_from_db()
         self.assertEqual(self.dossier.statut, "accepte")
 

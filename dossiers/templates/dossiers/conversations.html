@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% load mizane_format %}
+{% block titre %}Mes conversations : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card">
+  <h1>Mes conversations</h1>
+  <p class="text-sm text-slate-600">Messagerie sécurisée dans Mizane, autour d'un dossier accepté. Aucun paiement dans le fil. Mizane ne lit pas le contenu des messages.</p>
+  {% if lignes %}
+  <ul class="space-y-2">
+    {% for ligne in lignes %}
+    <li class="border border-slate-200 rounded-xl p-3">
+      <a class="font-bold text-slate-900 no-underline" href="{% url 'dossiers:page_conversation' ligne.dossier.id %}">{{ ligne.dossier.titre }}</a>
+      <span class="text-xs text-slate-600">{{ ligne.autre_nom|nettoyer }}</span>
+      {% if ligne.non_lus %}<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">{{ ligne.non_lus }} non lu(s)</span>{% endif %}
+      {% if ligne.conversation.cloturee %}<span class="text-xs text-slate-600">Conversation clôturée</span>{% else %}<span class="text-xs text-slate-600">Conversation ouverte</span>{% endif %}
+      {% if ligne.dernier_message %}
+        <p class="text-sm text-slate-700">{{ ligne.dernier_texte }}</p>
+        <p class="text-xs text-slate-500">{{ ligne.dernier_message.cree_le|date:"d/m/Y à H:i" }}</p>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+    <p>Aucune conversation. Les conversations s'ouvrent quand un dossier est accepté.</p>
+  {% endif %}
+</section>
+{% endblock %}

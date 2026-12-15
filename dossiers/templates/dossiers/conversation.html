@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+{% load mizane_format %}
+{% block titre %}Conversation : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card">
+  <p><a href="{% url 'dossiers:page_conversations' %}">&larr; Mes conversations</a></p>
+  {% if erreur_acces %}
+    <p>{{ erreur_acces }}</p>
+  {% elif conversation %}
+    <h1>{{ dossier.titre }}</h1>
+    <p class="text-sm text-slate-600">
+      {{ autre_nom|nettoyer }} : {{ dossier.get_statut_display }}
+      {% if est_avocat %}
+        : <a href="{% url 'dossiers:page_reception_mre_detail' dossier.id %}">Voir le dossier</a>
+      {% endif %}
+    </p>
+    <p class="text-xs text-slate-600">Texte seul, 4 000 caractères maximum. Aucun paiement ni lien de paiement dans le fil. Mizane ne lit pas le contenu des messages.</p>
+
+    {% if rendez_vous.confirme %}
+      <p class="text-sm text-slate-800">Rendez-vous confirmé : {{ rendez_vous.confirme.date_heure|date:"d/m/Y à H:i" }}, {{ rendez_vous.confirme.get_mode_display }}.{% if rendez_vous.confirme.note %} Note : {{ rendez_vous.confirme.note }}{% endif %}
+        <form method="post" action="{% url 'dossiers:annuler_rendez_vous' rendez_vous.confirme.id %}" class="inline">
+          {% csrf_token %}
+          <input type="hidden" name="retour" value="{{ request.path }}">
+          <button type="submit" class="text-xs font-bold cursor-pointer">Annuler le rendez-vous</button>
+        </form>
+      </p>
+    {% endif %}
+    {% for proposition in rendez_vous.proposes %}
+      <p class="text-sm text-slate-800">Créneau proposé : {{ proposition.date_heure|date:"d/m/Y à H:i" }}, {{ proposition.get_mode_display }}.{% if proposition.note %} Note : {{ proposition.note }}{% endif %}
+        {% if proposition.propose_par_id != user.id %}
+        <form method="post" action="{% url 'dossiers:confirmer_rendez_vous' proposition.id %}" class="inline">
+          {% csrf_token %}
+          <input type="hidden" name="retour" value="{{ request.path }}">
+          <button type="submit" class="text-xs font-bold cursor-pointer">Confirmer ce créneau</button>
+        </form>
+        {% endif %}
+        <form method="post" action="{% url 'dossiers:annuler_rendez_vous' proposition.id %}" class="inline">
+          {% csrf_token %}
+          <input type="hidden" name="retour" value="{{ request.path }}">
+          <button type="submit" class="text-xs font-bold cursor-pointer">Annuler</button>
+        </form>
+      </p>
+    {% endfor %}
+    <form method="post" action="{% url 'dossiers:proposer_rendez_vous' dossier.id %}" class="flex flex-wrap gap-2 items-end my-2">
+      {% csrf_token %}
+      <input type="hidden" name="retour" value="{{ request.path }}">
+      <span class="text-sm font-bold">Proposer un autre créneau</span>
+      <label class="text-xs">Date et heure
+        <input type="datetime-local" name="date_heure" required lang="{{ lang_champ_date }}">
+      </label>
+      <label class="text-xs">Mode
+        <select name="mode">
+          <option value="visio">Visio</option>
+          <option value="telephone">Téléphone</option>
+          <option value="cabinet">Cabinet</option>
+        </select>
+      </label>
+      <button type="submit" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold cursor-pointer">Proposer ce créneau</button>
+    </form>
+
+    {% if conversation.cloturee %}
+      <p role="status" class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-sm font-semibold text-slate-900">Conversation clôturée ({{ conversation.get_motif_cloture_display }}). Le fil reste visible en lecture seule.</p>
+    {% endif %}
+
+    <div class="space-y-2 my-4">
+      {% for message in fil %}
+        {% if message.auteur_id == user.id %}
+          <div class="text-right">
+            <span class="inline-block px-3 py-2 rounded-xl bg-slate-900 text-white text-sm">{{ message.texte|linebreaksbr }}</span>
+            <div class="text-xs text-slate-500">{{ message.cree_le|date:"d/m/Y à H:i" }}{% if message.lu %} : Lu{% endif %}</div>
+          </div>
+        {% else %}
+          <div class="text-left">
+            <span class="inline-block px-3 py-2 rounded-xl bg-slate-100 text-slate-900 text-sm">{{ message.texte|linebreaksbr }}</span>
+            <div class="text-xs text-slate-500">{{ message.cree_le|date:"d/m/Y à H:i" }}</div>
+          </div>
+        {% endif %}
+      {% empty %}
+        <p class="text-sm text-slate-600">Aucun message pour le moment. Écrivez le premier message ci-dessous.</p>
+      {% endfor %}
+    </div>
+
+    {% if not conversation.cloturee %}
+    <form method="post">
+      {% csrf_token %}
+      <input type="hidden" name="action" value="envoyer">
+      <label class="text-sm font-bold" for="texte-message">Votre message</label>
+      <textarea id="texte-message" name="texte" rows="4" maxlength="4000" class="w-full border border-slate-300 rounded-xl p-2" required></textarea>
+      <p class="flex flex-wrap gap-2 items-center">
+        <button type="submit" class="px-4 py-2 rounded-xl bg-amber-500 text-slate-950 text-sm font-bold cursor-pointer">Envoyer</button>
+        {% if est_avocat %}
+          <a class="text-xs font-bold" href="{% url 'dossiers:page_dossier_pack_audience_f4' dossier.id %}">Ajouter une pièce au dossier</a>
+        {% else %}
+          <a class="text-xs font-bold" href="{% url 'dossiers:page_passeport_preuves' %}">Ajouter une pièce au dossier</a>
+        {% endif %}
+      </p>
+    </form>
+    <div class="flex flex-wrap gap-2 mt-4">
+      <form method="post" class="inline">
+        {% csrf_token %}
+        <input type="hidden" name="action" value="cloturer">
+        <button type="submit" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-slate-900 text-xs font-bold cursor-pointer">Clôturer la conversation</button>
+      </form>
+    </div>
+    {% endif %}
+    <form method="post" class="inline">
+      {% csrf_token %}
+      <input type="hidden" name="action" value="signaler">
+      <button type="submit" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-slate-900 text-xs font-bold cursor-pointer">Signaler un problème</button>
+    </form>
+  {% endif %}
+</section>
+{% endblock %}

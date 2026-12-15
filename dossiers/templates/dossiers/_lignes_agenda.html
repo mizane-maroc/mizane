@@ -1,0 +1,24 @@
+<ul class="space-y-2">
+  {% for ligne in lignes %}
+  <li class="flex flex-wrap gap-2 items-center border border-slate-200 rounded-xl p-3">
+    <span aria-hidden="true" title="{{ ligne.couleur }}" class="couleur-{{ ligne.couleur }}" style="display:inline-block;width:.7rem;height:.7rem;border-radius:9999px"></span>
+    <span class="text-sm font-bold text-slate-900">{{ ligne.libelle }}</span>
+    <span class="text-xs text-slate-600">
+      {% if ligne.type == "acceptation_f8" %}Acceptation F8{% elif ligne.type == "delai" %}Délai{% elif ligne.type == "mahakim" %}Audience Mahakim{% elif ligne.type == "rendez_vous" %}Rendez-vous{% endif %}
+    </span>
+    <span class="text-xs text-slate-600">{{ ligne.date_limite|date:"d/m/Y à H:i" }} : {{ ligne.delai_restant }}</span>
+    {% if ligne.detail %}<span class="text-xs text-slate-600">{{ ligne.detail }}</span>{% endif %}
+    {% if ligne.dossier_id %}
+      <a class="text-xs font-bold" href="{% url 'dossiers:page_reception_mre_detail' ligne.dossier_id %}">Voir le dossier</a>
+    {% endif %}
+    {% if ligne.type == "delai" %}
+      <form method="post" action="{% url 'alertes:marquer_traitee' ligne.identifiant %}" class="inline">
+        {% csrf_token %}
+        <button type="submit" class="text-xs font-bold cursor-pointer">Marquer traitée</button>
+      </form>
+    {% endif %}
+  </li>
+  {% empty %}
+  <li class="text-sm text-slate-600">Aucune échéance ce jour-là.</li>
+  {% endfor %}
+</ul>
