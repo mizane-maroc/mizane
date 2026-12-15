@@ -14,6 +14,7 @@ from dossiers import views_passeport_page
 from dossiers import views_controleur
 from dossiers import views_pack_heritier, views_passeport_preuves_page
 from dossiers import views_qr_i3
+from dossiers import views_agenda_messagerie
 
 app_name = "dossiers"
 
@@ -155,5 +156,64 @@ urlpatterns += [
         "api/passeport/succession/",
         views_passeport.api_passeport_calcul_succession,
         name="api_passeport_calcul_succession",
+    ),
+]
+
+urlpatterns += [
+    # Agenda et messagerie interne (etape 1, 15 decembre 2026).
+    path(
+        "agenda/",
+        views_agenda_messagerie.page_agenda,
+        name="page_agenda",
+    ),
+    path(
+        "agenda/rendez-vous/<int:dossier_id>/proposer/",
+        views_agenda_messagerie.proposer_rendez_vous_vue,
+        name="proposer_rendez_vous",
+    ),
+    path(
+        "agenda/rendez-vous/<int:rendez_vous_id>/confirmer/",
+        views_agenda_messagerie.confirmer_rendez_vous_vue,
+        name="confirmer_rendez_vous",
+    ),
+    path(
+        "agenda/rendez-vous/<int:rendez_vous_id>/annuler/",
+        views_agenda_messagerie.annuler_rendez_vous_vue,
+        name="annuler_rendez_vous",
+    ),
+    path(
+        "mes-rendez-vous/",
+        views_agenda_messagerie.page_mes_rendez_vous,
+        name="page_mes_rendez_vous",
+    ),
+    path(
+        "conversations/",
+        views_agenda_messagerie.page_conversations,
+        name="page_conversations",
+    ),
+    path(
+        "<int:dossier_id>/conversation/",
+        views_agenda_messagerie.page_conversation,
+        name="page_conversation",
+    ),
+    path(
+        "api/conversation/<int:dossier_id>/envoyer/",
+        views_agenda_messagerie.api_envoyer_message,
+        name="api_envoyer_message",
+    ),
+    path(
+        "api/conversation/<int:dossier_id>/marquer-lu/",
+        views_agenda_messagerie.api_marquer_lu,
+        name="api_marquer_lu",
+    ),
+    path(
+        "api/conversation/<int:dossier_id>/cloturer/",
+        views_agenda_messagerie.api_cloturer_conversation,
+        name="api_cloturer_conversation",
+    ),
+    path(
+        "api/conversation/<int:dossier_id>/signaler/",
+        views_agenda_messagerie.api_signaler_conversation,
+        name="api_signaler_conversation",
     ),
 ]

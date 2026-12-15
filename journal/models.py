@@ -49,6 +49,9 @@ class JournalHorodate(ModeleBase):
     EVENEMENT_PP_FAIT_MODIFIE = "pp_fait_modifie"
     EVENEMENT_PP_PIECE_RATTACHEE = "pp_piece_rattachee"
     EVENEMENT_PP_PARTAGE_F8 = "pp_partage_f8"
+    EVENEMENT_CONVERSATION_CREEE = "conversation_creee"
+    EVENEMENT_CONVERSATION_CLOTUREE = "conversation_cloturee"
+    EVENEMENT_CONVERSATION_SIGNALEE = "conversation_signalee"
     EVENEMENTS = [
         (EVENEMENT_TRANSMISSION_F8, "Transmission F8"),
         (EVENEMENT_ACCEPTATION_F8, "Acceptation F8"),
@@ -118,6 +121,18 @@ class JournalHorodate(ModeleBase):
         (
             EVENEMENT_PP_PARTAGE_F8,
             "Passeport de preuves transmis en F8",
+        ),
+        (
+            EVENEMENT_CONVERSATION_CREEE,
+            "Conversation creee a l acceptation",
+        ),
+        (
+            EVENEMENT_CONVERSATION_CLOTUREE,
+            "Conversation cloturee",
+        ),
+        (
+            EVENEMENT_CONVERSATION_SIGNALEE,
+            "Conversation signalee",
         ),
     ]
 
@@ -210,11 +225,13 @@ class Notification(ModeleBase):
     TYPE_NOUVEAU_DOSSIER_F8 = "nouveau_dossier_f8"
     TYPE_MAJ_BO = "maj_bo"
     TYPE_IDEE_PUBLIEE = "idee_publiee"
+    TYPE_MESSAGE = "message"
     TYPES = [
         (TYPE_DELAI, "Delai"),
         (TYPE_NOUVEAU_DOSSIER_F8, "Nouveau dossier F8"),
         (TYPE_MAJ_BO, "Mise a jour BO"),
         (TYPE_IDEE_PUBLIEE, "Idee publiee"),
+        (TYPE_MESSAGE, "Message"),
     ]
 
     CANAL_APPLICATION = "application"

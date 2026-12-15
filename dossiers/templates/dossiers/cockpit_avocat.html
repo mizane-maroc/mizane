@@ -13,6 +13,8 @@
       {% endif %}
     </div>
     <nav class="flex flex-wrap gap-2" aria-label="Outils avocat">
+      <a href="{% url 'dossiers:page_agenda' %}" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline">Mon agenda</a>
+      <a href="{% url 'dossiers:page_conversations' %}" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline">Messages{% if messages_non_lus %} ({{ messages_non_lus }} non lu(s)){% endif %}</a>
       <a href="{% url 'dossiers:page_reception_mre' %}" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline">Dossiers MRE</a>
       <a href="{% url 'dossiers:page_controleur_avocat' %}" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline">Contrôleur clauses</a>
       <a href="{% url 'corpus:page_redacteur' %}" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold no-underline">Rédacteur d'actes</a>

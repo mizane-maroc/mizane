@@ -10,7 +10,12 @@ from django.utils import timezone
 
 from communs.constantes import DOSSIER_ACCEPTE, DOSSIER_NOUVEAU
 from corpus.models import VeilleBO
-from dossiers.models import AlerteDelai, DossierF8
+from dossiers.models import (
+    AlerteDelai,
+    DossierF8,
+    RendezVous,
+    SuiviMahakimManuel,
+)
 
 SEUIL_ANONYMISATION = 3
 
@@ -175,6 +180,77 @@ def exporter_calendrier_ics_palier3(avocat):
                 + _echapper_ics(
                     f"Dossier Mizane : {dossier.titre} "
                     f"({dossier.get_statut_display()})"
+                ),
+                "END:VEVENT",
+            ]
+        )
+    # Agenda (etape 1) : prochaines dates Mahakim saisies a la
+    # main, futures seulement. Les dates candidates confirmees
+    # passent deja par l alerte de delai liee : pas de doublon.
+    from datetime import datetime, time
+
+    suivis = SuiviMahakimManuel.objects.filter(
+        avocat=avocat,
+        prochaine_date__isnull=False,
+        prochaine_date__gte=timezone.now().date(),
+    ).select_related("dossier").order_by("prochaine_date", "id")
+    for suivi in suivis:
+        moment = timezone.make_aware(
+            datetime.combine(suivi.prochaine_date, time(9, 0))
+        )
+        lignes.extend(
+            [
+                "BEGIN:VEVENT",
+                f"UID:mizane-suivi-{suivi.id}@mizane",
+                f"DTSTAMP:{horodatage}",
+                f"DTSTART:{_formater_date_ics(moment)}",
+                "DTEND:"
+                + _formater_date_ics(moment + timedelta(hours=1)),
+                "SUMMARY:"
+                + _echapper_ics(
+                    "Audience / prochaine date : "
+                    f"{suivi.statut_saisi}"
+                    + (
+                        f" ({suivi.reference_mahakim})"
+                        if suivi.reference_mahakim
+                        else ""
+                    )
+                ),
+                "DESCRIPTION:"
+                + _echapper_ics(
+                    f"Dossier Mizane : {suivi.dossier.titre}"
+                    + (f". {suivi.note}" if suivi.note else "")
+                ),
+                "END:VEVENT",
+            ]
+        )
+    # Agenda (etape 1) : rendez-vous confirmes seulement.
+    rendez_vous = RendezVous.objects.filter(
+        dossier__avocat=avocat,
+        dossier__statut=DOSSIER_ACCEPTE,
+        statut=RendezVous.STATUT_CONFIRME,
+    ).select_related("dossier", "dossier__citoyen").order_by(
+        "date_heure", "id"
+    )
+    for rdv in rendez_vous:
+        lignes.extend(
+            [
+                "BEGIN:VEVENT",
+                f"UID:mizane-rdv-{rdv.id}@mizane",
+                f"DTSTAMP:{horodatage}",
+                f"DTSTART:{_formater_date_ics(rdv.date_heure)}",
+                "DTEND:"
+                + _formater_date_ics(
+                    rdv.date_heure + timedelta(hours=1)
+                ),
+                "SUMMARY:"
+                + _echapper_ics(
+                    f"Rendez-vous : {rdv.dossier.titre}"
+                ),
+                "DESCRIPTION:"
+                + _echapper_ics(
+                    f"Mode : {rdv.get_mode_display()}. "
+                    f"Citoyen : {rdv.dossier.citoyen.nom_complet}"
                 ),
                 "END:VEVENT",
             ]

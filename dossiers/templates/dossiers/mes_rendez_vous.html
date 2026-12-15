@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% load mizane_format %}
+{% block titre %}Mes rendez-vous : Mizane{% endblock %}
+{% block contenu %}
+<section class="content-card">
+  <h1>Mes rendez-vous</h1>
+  <p><a href="{% url 'dossiers:page_conversations' %}">Mes conversations{% if messages_non_lus %} ({{ messages_non_lus }} non lu(s)){% endif %}</a></p>
+  {% if rendez_vous %}
+  <ul class="space-y-2">
+    {% for rdv in rendez_vous %}
+    <li class="border border-slate-200 rounded-xl p-3">
+      <span class="font-bold text-slate-900">{{ rdv.dossier.titre }}</span>
+      <span class="text-sm text-slate-700">{{ rdv.date_heure|date:"d/m/Y à H:i" }}, {{ rdv.get_mode_display }}</span>
+      {% if rdv.dossier.avocat %}<span class="text-xs text-slate-600">{{ rdv.dossier.avocat.nom_complet|nettoyer }}</span>{% endif %}
+      <a class="text-xs font-bold" href="{% url 'dossiers:page_conversation' rdv.dossier.id %}">Écrire à l'avocat</a>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+    <p>Aucun rendez-vous confirmé pour le moment.</p>
+  {% endif %}
+  {% if propositions %}
+    <h2 class="text-lg font-extrabold text-slate-900 mt-6">Créneaux proposés</h2>
+    <ul class="space-y-2">
+      {% for proposition in propositions %}
+      <li class="border border-slate-200 rounded-xl p-3">
+        <span class="font-bold text-slate-900">{{ proposition.dossier.titre }}</span>
+        <span class="text-sm text-slate-700">{{ proposition.date_heure|date:"d/m/Y à H:i" }}, {{ proposition.get_mode_display }}</span>
+        {% if proposition.propose_par_id != user.id %}
+        <form method="post" action="{% url 'dossiers:confirmer_rendez_vous' proposition.id %}" class="inline">
+          {% csrf_token %}
+          <input type="hidden" name="retour" value="{{ request.path }}">
+          <button type="submit" class="text-xs font-bold cursor-pointer">Confirmer ce créneau</button>
+        </form>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</section>
+{% endblock %}

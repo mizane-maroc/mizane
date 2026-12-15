@@ -212,6 +212,15 @@ def accepter_dossier_f8(dossier, avocat):
     dossier.statut = DOSSIER_ACCEPTE
     dossier.save()
 
+    # Messagerie interne : la conversation s ouvre a
+    # l acceptation, dans la meme transaction que la prise en
+    # charge. Aucune conversation avant acceptation.
+    from dossiers.services_messagerie import (
+        creer_conversation_a_acceptation,
+    )
+
+    creer_conversation_a_acceptation(dossier)
+
     JournalHorodate.objects.create(
         evenement=JournalHorodate.EVENEMENT_ACCEPTATION_F8,
         acteur=avocat.utilisateur,
@@ -248,6 +257,24 @@ def liberer_dossier_f8(dossier, motif="REFUS_AVOCAT"):
     """Libere le dossier sans penalite : plus de destinataire, plus
     de date limite, statut libere. Journalise la liberation."""
     ancien_avocat = dossier.avocat
+    # Messagerie interne : si une conversation existait, elle
+    # est cloturee, fil en lecture seule (motif dossier libere).
+    from dossiers.models import Conversation
+    from dossiers.services_messagerie import cloturer_conversation
+
+    conversation = Conversation.objects.filter(
+        dossier=dossier
+    ).first()
+    if conversation is not None and not conversation.cloturee:
+        cloturer_conversation(
+            conversation,
+            Conversation.MOTIF_DOSSIER_LIBERE,
+            acteur=(
+                ancien_avocat.utilisateur
+                if ancien_avocat
+                else None
+            ),
+        )
     dossier.avocat = None
     dossier.statut = DOSSIER_LIBERE
     dossier.date_limite_acceptation = None

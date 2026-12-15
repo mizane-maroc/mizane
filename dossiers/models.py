@@ -900,3 +900,12 @@ from dossiers.models_passeport_preuves import (  # noqa: E402,F401
     PasseportPreuves,
     PiecePasseport,
 )
+
+# Modeles agenda et messagerie interne (etape 1 du rattrapage des
+# 47 items, 15 decembre 2026) : importes a la fin pour la
+# decouverte Django, comme les modeles d alerte.
+from dossiers.models_agenda_messagerie import (  # noqa: E402,F401
+    Conversation,
+    Message,
+    RendezVous,
+)

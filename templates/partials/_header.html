@@ -13,6 +13,8 @@
       {% if user.is_authenticated and user.role == "avocat" %}
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'comptes:page_profil' %}">Espace avocat</a>
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'dossiers:page_cockpit_avocat_f3' %}">Cockpit</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'dossiers:page_agenda' %}">Mon agenda</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'dossiers:page_conversations' %}">Messages{% if messages_non_lus %} ({{ messages_non_lus }}){% endif %}</a>
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'corpus:page_bibliotheque' %}">{{ textes.bibliotheque|default:"Bibliothèque" }}</a>
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'corpus:page_redacteur' %}">{{ textes.redacteur|default:"Rédacteur" }}</a>
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'communaute:page_traducteur_f1' %}">Traducteur</a>
@@ -24,6 +26,8 @@
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'parcours:abonnement' %}">Tarifs</a>
       {% elif user.is_authenticated %}
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'comptes:page_profil' %}">Espace citoyen</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'dossiers:page_conversations' %}">Messages{% if messages_non_lus %} ({{ messages_non_lus }}){% endif %}</a>
+        <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'dossiers:page_mes_rendez_vous' %}">Mes rendez-vous</a>
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'parcours:accueil' %}#domaines">100 Domaines</a>
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'calculateurs:index' %}">Outils &amp; Calculateurs</a>
         <a class="hover:text-slate-950 whitespace-nowrap no-underline transition" href="{% url 'parcours:abonnement' %}">Tarifs</a>
