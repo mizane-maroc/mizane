@@ -47,6 +47,7 @@ MIDDLEWARE = [
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
+    "config.middleware_site_ferme.SitePublicFermeMiddleware",
     "comptes.middleware.SessionRevocationMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
@@ -152,6 +153,11 @@ LOGOUT_REDIRECT_URL = "/"
 # Tous les montants monetaires sont TTC en dirhams : aucune TVA ne
 # s'ajoute au prix affiche ni au montant envoye au paiement.
 MIZANE_ACCES_OUVERT = True
+
+# Fermeture temporaire du site public (decision de Moulay du
+# 19 decembre 2026) : faux par defaut, active en production par la
+# variable d'environnement MIZANE_SITE_PUBLIC_FERME.
+MIZANE_SITE_PUBLIC_FERME = False
 
 MIZANE_TARIFS = {
     "citoyen_mensuel_ttc_dh": 149,
