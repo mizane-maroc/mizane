@@ -111,3 +111,10 @@ EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "")
 DEFAULT_FROM_EMAIL = os.environ.get(
     "DEFAULT_FROM_EMAIL", "noreply@mizane-maroc.ma"
 )
+
+# Fermeture temporaire du site public (decision de Moulay du
+# 19 decembre 2026) : reversible par variable d'environnement,
+# aucune donnee supprimee, les comptes connectes gardent l'acces.
+MIZANE_SITE_PUBLIC_FERME = os.environ.get(
+    "MIZANE_SITE_PUBLIC_FERME", ""
+).strip().lower() in ("1", "true", "oui")
