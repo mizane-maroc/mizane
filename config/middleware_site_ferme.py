@@ -15,9 +15,6 @@ CHEMINS_AUTORISES = (
     "/comptes/se-connecter/",
     "/comptes/connexion/",
     "/comptes/mot-de-passe-oublie/",
-    # Temporaire, sauvegarde du 27 decembre 2026, protege par jeton,
-    # a retirer apres export reussi.
-    "/export-sauvegarde-2026-12-27/",
 )
 
 PAGE_FERMEE = """<!DOCTYPE html>

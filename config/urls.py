@@ -8,7 +8,6 @@ from django.views.generic import RedirectView
 
 from recherche.views import service_worker
 
-from .vue_export_sauvegarde import export_sauvegarde
 
 
 def sante(request):
@@ -20,12 +19,6 @@ urlpatterns = [
     path("", RedirectView.as_view(pattern_name="parcours:accueil", permanent=False), name="accueil"),
     path("admin/", admin.site.urls),
     path("sante/", sante, name="sante"),
-    # Temporaire, sauvegarde du 27 decembre 2026, a retirer apres export.
-    path(
-        "export-sauvegarde-2026-12-27/",
-        export_sauvegarde,
-        name="export_sauvegarde",
-    ),
     path("sw.js", service_worker, name="service_worker_global"),
     path("comptes/", include("comptes.urls")),
     path("avocats/", include("comptes.urls_avocats")),
