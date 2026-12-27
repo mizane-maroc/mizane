@@ -6,21 +6,38 @@ restauration en isole, puis laisser la base expirer sans payer.
 Endpoint temporaire, protege par jeton en en-tete compare en temps
 constant a la variable MIZANE_EXPORT_TOKEN. A retirer apres export
 reussi, avec la variable, puis redeployer.
+
+Export par partie pour tenir dans la memoire du service gratuit :
+partie=manifeste renvoie les comptes par modele en JSON, partie
+egale a un libelle d'application renvoie le dumpdata de cette seule
+application, compresse gzip, sans copie intermediaire complete.
 """
 import gzip
 import hmac
 import io
-import json
 import os
 
 from django.apps import apps
 from django.core.management import call_command
-from django.http import Http404, HttpResponse
+from django.http import Http404, HttpResponse, JsonResponse
 from django.views.decorators.http import require_GET
 
 # Exclusions justifiees : sessions ephemeres, types de contenu et
 # journal admin recrees par les migrations, sans valeur metier.
 EXCLUSIONS = ("contenttypes", "sessions", "admin.logentry")
+
+
+def _applications_exportables():
+    libelles = []
+    for config in apps.get_app_configs():
+        if config.label in EXCLUSIONS:
+            continue
+        if any(
+            modele._meta.label_lower not in EXCLUSIONS
+            for modele in config.get_models()
+        ):
+            libelles.append(config.label)
+    return libelles
 
 
 @require_GET
@@ -30,28 +47,39 @@ def export_sauvegarde(request):
     if not attendu or not hmac.compare_digest(recu, attendu):
         raise Http404
 
-    manifeste = {}
-    for modele in apps.get_models():
-        etiquette = modele._meta.label_lower
-        if etiquette.split(".")[0] in EXCLUSIONS or etiquette in EXCLUSIONS:
-            continue
-        manifeste[etiquette] = modele.objects.count()
+    partie = request.GET.get("partie", "")
+    if partie == "manifeste":
+        manifeste = {}
+        for modele in apps.get_models():
+            etiquette = modele._meta.label_lower
+            if etiquette.split(".")[0] in EXCLUSIONS or etiquette in EXCLUSIONS:
+                continue
+            manifeste[etiquette] = modele.objects.count()
+        return JsonResponse(
+            {
+                "applications": _applications_exportables(),
+                "manifeste": manifeste,
+            }
+        )
+
+    if partie not in _applications_exportables():
+        raise Http404
 
     tampon = io.StringIO()
     call_command(
         "dumpdata",
+        partie,
         exclude=list(EXCLUSIONS),
         natural_foreign=True,
         natural_primary=True,
         stdout=tampon,
     )
-    charge = json.dumps(
-        {"manifeste": manifeste, "donnees": json.loads(tampon.getvalue())}
-    ).encode("utf-8")
     reponse = HttpResponse(
-        gzip.compress(charge), content_type="application/gzip"
+        gzip.compress(tampon.getvalue().encode("utf-8")),
+        content_type="application/gzip",
     )
     reponse["Content-Disposition"] = (
-        'attachment; filename="mizane-sauvegarde-2026-12-27.json.gz"'
+        'attachment; filename="mizane-sauvegarde-2026-12-27-%s.json.gz"'
+        % partie
     )
     return reponse
