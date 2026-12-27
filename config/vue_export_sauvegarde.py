@@ -18,6 +18,7 @@ import io
 import os
 
 from django.apps import apps
+from django.core import serializers
 from django.core.management import call_command
 from django.http import Http404, HttpResponse, JsonResponse
 from django.views.decorators.http import require_GET
@@ -61,6 +62,37 @@ def export_sauvegarde(request):
                 "manifeste": manifeste,
             }
         )
+
+    if "." in partie:
+        # Tranche d un seul modele, pour les gros modeles du corpus :
+        # partie=corpus.articlebo, debut et limite en parametres.
+        try:
+            modele = apps.get_model(partie)
+        except (LookupError, ValueError):
+            raise Http404
+        if modele is None or partie in EXCLUSIONS:
+            raise Http404
+        try:
+            debut = max(0, int(request.GET.get("debut", "0")))
+            limite = min(2000, max(1, int(request.GET.get("limite", "1000"))))
+        except ValueError:
+            raise Http404
+        objets = modele.objects.order_by("pk")[debut : debut + limite]
+        texte = serializers.serialize(
+            "json",
+            objets,
+            use_natural_foreign_keys=True,
+            use_natural_primary_keys=True,
+        )
+        reponse = HttpResponse(
+            gzip.compress(texte.encode("utf-8")),
+            content_type="application/gzip",
+        )
+        reponse["Content-Disposition"] = (
+            'attachment; filename="mizane-sauvegarde-2026-12-27-%s-%d.json.gz"'
+            % (partie, debut)
+        )
+        return reponse
 
     if partie not in _applications_exportables():
         raise Http404
